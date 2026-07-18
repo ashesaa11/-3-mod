@@ -1,0 +1,241 @@
+﻿# lore dynasties
+2300001 = {
+	name = "Franz"
+	culture = empire
+}
+2300002 = {
+	name = "Todbringer"
+	culture = empire
+}
+2300003 = {
+	name = "Feuerbach"
+	culture = empire
+}
+2300004 = {
+	name = "von Liebwitz"
+	culture = empire
+}
+2300005 = {
+	name = "Gausser"
+	culture = empire
+}
+2300006 = {
+	name = "von Carstein"
+	culture = vampire
+}
+2300007 = {
+	name = "Leoncoeur"
+	culture = bretonnia
+}
+2300008 = {
+	name = "Huebald"
+	culture = bretonnia
+}
+2300009 = {
+	name = "Orion"
+	culture = woodelves
+}
+2300010 = {
+	name = "Bokha"
+	culture = kislev
+}
+2300011 = {
+	name = "Pavlov"
+	culture = kislev
+}
+2300012 = {
+	name = "Dragon"
+	culture = cathay
+}
+2300013 = {
+	name = "Dragon"
+	culture = cathay
+}
+2300014 = {
+	name = "Dragon"
+	culture = cathay
+}
+2300015 = {
+	name = "Seafarer"
+	culture = high_elves
+}
+2300016 = {
+	name = "Aenarion"
+	culture = high_elves
+}
+2300017 = {
+	name = "Avelorn"
+	culture = high_elves
+}
+2300018 = {
+	name = "Anar"
+	culture = high_elves
+}
+2300019 = {
+	name = "Aenarion"
+	culture = dark_elves
+}
+2300020 = {
+	name = "Aenarion"
+	culture = dark_elves
+}
+2300021 = {
+	name = "Hellebron"
+	culture = dark_elves
+}
+2300022 = {
+	name = "Grudgebearer"
+	culture = dwarf
+}
+2300023 = {
+	name = "Ironfist"
+	culture = dwarf
+}
+2300024 = {
+	name = "Ironhide"
+	culture = orcs
+}
+2300025 = {
+	name = "Skarsnik"
+	culture = orcs
+}
+2300026 = {
+	name = "Wurrzag"
+	culture = orcs
+}
+2300027 = {
+	name = "Settra"
+	culture = tomb_kings
+}
+2300028 = {
+	name = "Khalida"
+	culture = tomb_kings
+}
+2300029 = {
+	name = "Wulfrik"
+	culture = norscan
+}
+2300030 = {
+	name = "Throgg"
+	culture = norscan_troll
+}
+2300031 = {
+	name = "Goldtooth"
+	culture = ogre
+}
+2300032 = {
+	name = "Nagash"
+	culture = tomb_kings
+}
+2300033 = {
+	name = "Archaon"
+	culture = chaos_daemon
+}
+2300034 = {
+	name = "Sigvald"
+	culture = chaos_daemon
+}
+2300035 = {
+	name = "Valkia"
+	culture = chaos_daemon
+}
+2300036 = {
+	name = "Zhatan"
+	culture = chaos_dwarf
+}
+2300037 = {
+	name = "Drazhoath"
+	culture = chaos_dwarf
+}
+2300038 = {
+	name = "Mazdamundi"
+	culture = lizardmen
+}
+2300039 = {
+	name = "Kroq-Gar"
+	culture = lizardmen
+}
+2300040 = {
+	name = "Tehenhauin"
+	culture = lizardmen
+}
+2300041 = {
+	name = "Nakai"
+	culture = lizardmen
+}
+2300042 = {
+	name = "Gelt"
+	culture = empire
+}
+2300043 = {
+	name = "Volkmar"
+	culture = empire
+}
+2300044 = {
+	name = "von Draken"
+	culture = empire
+}
+2300045 = {
+	name = "Wulfhart"
+	culture = empire
+}
+2300046 = {
+	name = "von Carstein"
+	culture = vampire
+}
+2300047 = {
+	name = "Aenarion"
+	culture = high_elves
+}
+2300048 = {
+	name = "Ariel"
+	culture = woodelves
+}
+2300049 = {
+	name = "Grombrindal"
+	culture = dwarf
+}
+2300050 = {
+	name = "Ironhammer"
+	culture = dwarf
+}
+2300051 = {
+	name = "Ironbrow"
+	culture = dwarf
+}
+2300052 = {
+	name = "Arkhan"
+	culture = tomb_kings
+}
+2300053 = {
+	name = "Khatep"
+	culture = tomb_kings
+}
+2300054 = {
+	name = "Skrag"
+	culture = ogre
+}
+2300055 = {
+	name = "Kholek"
+	culture = chaos_daemon
+}
+2300056 = {
+	name = "Festus"
+	culture = nurgle
+}
+2300057 = {
+	name = "Glottkin"
+	culture = nurgle
+}
+2300058 = {
+	name = "Kroak"
+	culture = lizardmen
+}
+2300059 = {
+	name = "Gor-Rok"
+	culture = lizardmen
+}
+2300060 = {
+	name = "Oxyotl"
+	culture = lizardmen
+}

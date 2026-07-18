@@ -1,0 +1,1214 @@
+﻿# End Times lore characters (rulers + heroes), generated
+
+3000001 = {
+	name = karl_franz
+	dynasty = 2300001
+	religion = sigmar
+	culture = empire
+	martial = 12
+	diplomacy = 11
+	intrigue = 6
+	stewardship = 8
+	learning = 7
+	prowess = 9
+	trait = creature_empirehuman
+	trait = brave
+	trait = ambitious
+	trait = just
+	2650.1.1 = {
+		birth = yes
+	}
+}
+
+3000002 = {
+	name = boris_todbringer
+	dynasty = 2300002
+	religion = ulric
+	culture = empire
+	martial = 11
+	diplomacy = 6
+	intrigue = 5
+	stewardship = 5
+	learning = 4
+	prowess = 10
+	trait = creature_empirehuman
+	trait = brave
+	trait = stubborn
+	trait = wrathful
+	2652.1.1 = {
+		birth = yes
+	}
+}
+
+3000003 = {
+	name = helmut_feuerbach
+	dynasty = 2300003
+	religion = sigmar
+	culture = empire
+	martial = 8
+	diplomacy = 8
+	intrigue = 5
+	stewardship = 7
+	learning = 6
+	prowess = 7
+	trait = creature_empirehuman
+	trait = brave
+	trait = honest
+	2655.1.1 = {
+		birth = yes
+	}
+}
+
+3000004 = {
+	name = emmanuelle_liebwitz
+	dynasty = 2300004
+	religion = sigmar
+	culture = empire
+	martial = 4
+	diplomacy = 11
+	intrigue = 9
+	stewardship = 8
+	learning = 7
+	prowess = 3
+	trait = creature_empirehuman
+	trait = gregarious
+	trait = arbitrary
+	2660.1.1 = {
+		birth = yes
+	}
+}
+
+3000005 = {
+	name = theoderic_gausser
+	dynasty = 2300005
+	religion = sigmar
+	culture = empire
+	martial = 9
+	diplomacy = 5
+	intrigue = 4
+	stewardship = 4
+	learning = 3
+	prowess = 8
+	trait = creature_empirehuman
+	trait = wrathful
+	trait = brave
+	2658.1.1 = {
+		birth = yes
+	}
+}
+
+3000006 = {
+	name = mannfred_carstein
+	dynasty = 2300006
+	religion = wsoran
+	culture = vampire
+	martial = 11
+	diplomacy = 9
+	intrigue = 12
+	stewardship = 7
+	learning = 10
+	prowess = 11
+	trait = creature_vampire
+	trait = deceitful
+	trait = ambitious
+	trait = callous
+	2050.1.1 = {
+		birth = yes
+	}
+}
+
+3000007 = {
+	name = louen_leoncoeur
+	dynasty = 2300007
+	religion = lady_of_the_lake
+	culture = bretonnia
+	martial = 12
+	diplomacy = 9
+	intrigue = 5
+	stewardship = 6
+	learning = 5
+	prowess = 11
+	trait = creature_bretonnia
+	trait = brave
+	trait = just
+	trait = zealous
+	2648.1.1 = {
+		birth = yes
+	}
+}
+
+3000008 = {
+	name = huebald
+	dynasty = 2300008
+	religion = lady_of_the_lake
+	culture = bretonnia
+	martial = 8
+	diplomacy = 7
+	intrigue = 4
+	stewardship = 6
+	learning = 4
+	prowess = 8
+	trait = creature_bretonnia
+	trait = brave
+	trait = honest
+	2656.1.1 = {
+		birth = yes
+	}
+}
+
+3000009 = {
+	name = orion
+	dynasty = 2300009
+	religion = athel_loren
+	culture = woodelves
+	martial = 14
+	diplomacy = 3
+	intrigue = 4
+	stewardship = 2
+	learning = 3
+	prowess = 14
+	trait = creature_woodelves
+	trait = wrathful
+	trait = brave
+	1000.1.1 = {
+		birth = yes
+	}
+}
+
+3000010 = {
+	name = katarin
+	dynasty = 2300010
+	religion = ursun
+	culture = kislev
+	martial = 8
+	diplomacy = 10
+	intrigue = 9
+	stewardship = 9
+	learning = 10
+	prowess = 7
+	trait = creature_kislev
+	trait = calm
+	trait = diligent
+	trait = ambitious
+	2665.1.1 = {
+		birth = yes
+	}
+}
+
+3000011 = {
+	name = pavel
+	dynasty = 2300011
+	religion = ursun
+	culture = kislev
+	martial = 7
+	diplomacy = 7
+	intrigue = 5
+	stewardship = 7
+	learning = 5
+	prowess = 6
+	trait = creature_kislev
+	trait = brave
+	trait = honest
+	2660.1.1 = {
+		birth = yes
+	}
+}
+
+3000012 = {
+	name = xen_yang
+	dynasty = 2300012
+	religion = cathayan_pantheon
+	culture = cathay
+	martial = 12
+	diplomacy = 12
+	intrigue = 10
+	stewardship = 12
+	learning = 12
+	prowess = 10
+	trait = creature_cathay
+	trait = calm
+	trait = patient
+	trait = diligent
+	1500.1.1 = {
+		birth = yes
+	}
+}
+
+3000013 = {
+	name = miao_ying
+	dynasty = 2300013
+	religion = cathayan_pantheon
+	culture = cathay
+	martial = 10
+	diplomacy = 9
+	intrigue = 7
+	stewardship = 9
+	learning = 8
+	prowess = 9
+	trait = creature_cathay
+	trait = brave
+	trait = diligent
+	1800.1.1 = {
+		birth = yes
+	}
+}
+
+3000014 = {
+	name = zhao_ming
+	dynasty = 2300014
+	religion = cathayan_pantheon
+	culture = cathay
+	martial = 8
+	diplomacy = 10
+	intrigue = 7
+	stewardship = 10
+	learning = 8
+	prowess = 8
+	trait = creature_cathay
+	trait = gregarious
+	trait = diligent
+	1800.1.1 = {
+		birth = yes
+	}
+}
+
+3000015 = {
+	name = finubar
+	dynasty = 2300015
+	religion = asuryan
+	culture = high_elves
+	martial = 7
+	diplomacy = 10
+	intrigue = 9
+	stewardship = 8
+	learning = 9
+	prowess = 7
+	trait = creature_high_elves
+	trait = calm
+	trait = cynical
+	2100.1.1 = {
+		birth = yes
+	}
+}
+
+3000016 = {
+	name = tyrion
+	dynasty = 2300016
+	religion = asuryan
+	culture = high_elves
+	martial = 14
+	diplomacy = 7
+	intrigue = 5
+	stewardship = 5
+	learning = 6
+	prowess = 14
+	trait = creature_high_elves
+	trait = brave
+	trait = arrogant
+	2250.1.1 = {
+		birth = yes
+	}
+}
+
+3000017 = {
+	name = alarielle
+	dynasty = 2300017
+	religion = asuryan
+	culture = high_elves
+	martial = 5
+	diplomacy = 11
+	intrigue = 8
+	stewardship = 9
+	learning = 12
+	prowess = 4
+	trait = creature_high_elves
+	trait = compassionate
+	trait = diligent
+	2200.1.1 = {
+		birth = yes
+	}
+}
+
+3000018 = {
+	name = alith_anar
+	dynasty = 2300018
+	religion = asuryan
+	culture = high_elves
+	martial = 11
+	diplomacy = 6
+	intrigue = 11
+	stewardship = 4
+	learning = 5
+	prowess = 11
+	trait = creature_high_elves
+	trait = deceitful
+	trait = vengeful
+	2300.1.1 = {
+		birth = yes
+	}
+}
+
+3000019 = {
+	name = malekith
+	dynasty = 2300019
+	religion = khaine
+	culture = dark_elves
+	martial = 13
+	diplomacy = 9
+	intrigue = 12
+	stewardship = 8
+	learning = 10
+	prowess = 13
+	trait = creature_dark_elves
+	trait = ambitious
+	trait = wrathful
+	trait = deceitful
+	1600.1.1 = {
+		birth = yes
+	}
+}
+
+3000020 = {
+	name = morathi
+	dynasty = 2300020
+	religion = khaine
+	culture = dark_elves
+	martial = 8
+	diplomacy = 10
+	intrigue = 14
+	stewardship = 7
+	learning = 12
+	prowess = 6
+	trait = creature_dark_elves
+	trait = deceitful
+	trait = lustful
+	trait = ambitious
+	1900.1.1 = {
+		birth = yes
+	}
+}
+
+3000021 = {
+	name = hellebron
+	dynasty = 2300021
+	religion = khaine
+	culture = dark_elves
+	martial = 11
+	diplomacy = 5
+	intrigue = 7
+	stewardship = 4
+	learning = 6
+	prowess = 11
+	trait = creature_dark_elves
+	trait = wrathful
+	trait = zealous
+	2100.1.1 = {
+		birth = yes
+	}
+}
+
+3000022 = {
+	name = thorgrim
+	dynasty = 2300022
+	religion = ancestor_gods
+	culture = dwarf
+	martial = 11
+	diplomacy = 8
+	intrigue = 6
+	stewardship = 9
+	learning = 7
+	prowess = 10
+	trait = creature_dwarf
+	trait = just
+	trait = stubborn
+	trait = vengeful
+	2400.1.1 = {
+		birth = yes
+	}
+}
+
+3000023 = {
+	name = ungrim
+	dynasty = 2300023
+	religion = ancestor_gods
+	culture = dwarf
+	martial = 13
+	diplomacy = 4
+	intrigue = 3
+	stewardship = 4
+	learning = 3
+	prowess = 13
+	trait = creature_dwarf
+	trait = brave
+	trait = wrathful
+	2450.1.1 = {
+		birth = yes
+	}
+}
+
+3000024 = {
+	name = grimgor
+	dynasty = 2300024
+	religion = gork_mork
+	culture = orcs
+	martial = 15
+	diplomacy = 2
+	intrigue = 3
+	stewardship = 2
+	learning = 2
+	prowess = 15
+	trait = creature_orcs
+	trait = wrathful
+	trait = brave
+	trait = impatient
+	2650.1.1 = {
+		birth = yes
+	}
+}
+
+3000025 = {
+	name = skarsnik
+	dynasty = 2300025
+	religion = gork_mork
+	culture = orcs
+	martial = 10
+	diplomacy = 5
+	intrigue = 11
+	stewardship = 6
+	learning = 5
+	prowess = 9
+	trait = creature_orcs
+	trait = deceitful
+	trait = cruel
+	2655.1.1 = {
+		birth = yes
+	}
+}
+
+3000026 = {
+	name = wurrzag
+	dynasty = 2300026
+	religion = gork_mork
+	culture = orcs
+	martial = 9
+	diplomacy = 4
+	intrigue = 5
+	stewardship = 3
+	learning = 11
+	prowess = 10
+	trait = creature_orcs
+	trait = zealous
+	trait = eccentric
+	2660.1.1 = {
+		birth = yes
+	}
+}
+
+3000027 = {
+	name = settra
+	dynasty = 2300027
+	religion = nehekhara
+	culture = tomb_kings
+	martial = 13
+	diplomacy = 9
+	intrigue = 8
+	stewardship = 9
+	learning = 8
+	prowess = 12
+	trait = creature_tomb_kings
+	trait = ambitious
+	trait = arrogant
+	trait = wrathful
+	400.1.1 = {
+		birth = yes
+	}
+}
+
+3000028 = {
+	name = khalida
+	dynasty = 2300028
+	religion = nehekhara
+	culture = tomb_kings
+	martial = 12
+	diplomacy = 7
+	intrigue = 5
+	stewardship = 5
+	learning = 6
+	prowess = 12
+	trait = creature_tomb_kings
+	trait = brave
+	trait = just
+	400.1.1 = {
+		birth = yes
+	}
+}
+
+3000029 = {
+	name = wulfrik
+	dynasty = 2300029
+	religion = dark_gods
+	culture = norscan
+	martial = 13
+	diplomacy = 4
+	intrigue = 5
+	stewardship = 3
+	learning = 3
+	prowess = 13
+	trait = creature_norscan
+	trait = wrathful
+	trait = brave
+	2655.1.1 = {
+		birth = yes
+	}
+}
+
+3000030 = {
+	name = throgg
+	dynasty = 2300030
+	religion = dark_gods
+	culture = norscan_troll
+	martial = 12
+	diplomacy = 3
+	intrigue = 2
+	stewardship = 2
+	learning = 3
+	prowess = 14
+	trait = creature_norscan_troll
+	trait = cruel
+	trait = gluttonous
+	2400.1.1 = {
+		birth = yes
+	}
+}
+
+3000031 = {
+	name = greasus
+	dynasty = 2300031
+	religion = great_maw
+	culture = ogre
+	martial = 12
+	diplomacy = 6
+	intrigue = 5
+	stewardship = 7
+	learning = 3
+	prowess = 13
+	trait = creature_ogre
+	trait = gluttonous
+	trait = greedy
+	trait = wrathful
+	2650.1.1 = {
+		birth = yes
+	}
+}
+
+3000032 = {
+	name = nagash
+	dynasty = 2300032
+	religion = nehekhara
+	culture = tomb_kings
+	martial = 14
+	diplomacy = 7
+	intrigue = 12
+	stewardship = 8
+	learning = 15
+	prowess = 9
+	trait = creature_tomb_kings
+	trait = callous
+	trait = ambitious
+	trait = deceitful
+	300.1.1 = {
+		birth = yes
+	}
+}
+
+3000033 = {
+	name = archaon
+	dynasty = 2300033
+	religion = chaos_undivided
+	culture = chaos_daemon
+	martial = 15
+	diplomacy = 8
+	intrigue = 9
+	stewardship = 6
+	learning = 8
+	prowess = 15
+	trait = creature_chaos_daemon
+	trait = ambitious
+	trait = wrathful
+	trait = zealous
+	2645.1.1 = {
+		birth = yes
+	}
+}
+
+3000034 = {
+	name = sigvald
+	dynasty = 2300034
+	religion = chaos_undivided
+	culture = chaos_daemon
+	martial = 12
+	diplomacy = 6
+	intrigue = 7
+	stewardship = 4
+	learning = 5
+	prowess = 13
+	trait = creature_chaos_daemon
+	trait = arrogant
+	trait = lustful
+	trait = cruel
+	2650.1.1 = {
+		birth = yes
+	}
+}
+
+3000035 = {
+	name = valkia
+	dynasty = 2300035
+	religion = chaos_undivided
+	culture = chaos_daemon
+	martial = 13
+	diplomacy = 3
+	intrigue = 4
+	stewardship = 2
+	learning = 3
+	prowess = 14
+	trait = creature_chaos_daemon
+	trait = wrathful
+	trait = brave
+	2000.1.1 = {
+		birth = yes
+	}
+}
+
+3000036 = {
+	name = zhatan
+	dynasty = 2300036
+	religion = chaos_undivided
+	culture = chaos_dwarf
+	martial = 11
+	diplomacy = 6
+	intrigue = 8
+	stewardship = 10
+	learning = 7
+	prowess = 10
+	trait = creature_chaos_dwarf
+	trait = cruel
+	trait = diligent
+	2500.1.1 = {
+		birth = yes
+	}
+}
+
+3000037 = {
+	name = drazhoath
+	dynasty = 2300037
+	religion = chaos_undivided
+	culture = chaos_dwarf
+	martial = 9
+	diplomacy = 5
+	intrigue = 7
+	stewardship = 9
+	learning = 12
+	prowess = 7
+	trait = creature_chaos_dwarf
+	trait = cynical
+	trait = diligent
+	2500.1.1 = {
+		birth = yes
+	}
+}
+
+3000038 = {
+	name = mazdamundi
+	dynasty = 2300038
+	religion = old_ones
+	culture = lizardmen
+	martial = 12
+	diplomacy = 6
+	intrigue = 5
+	stewardship = 8
+	learning = 14
+	prowess = 8
+	trait = creature_lizardmen
+	trait = calm
+	trait = diligent
+	1000.1.1 = {
+		birth = yes
+	}
+}
+
+3000039 = {
+	name = kroq_gar
+	dynasty = 2300039
+	religion = old_ones
+	culture = lizardmen
+	martial = 14
+	diplomacy = 4
+	intrigue = 3
+	stewardship = 4
+	learning = 4
+	prowess = 14
+	trait = creature_lizardmen
+	trait = brave
+	trait = wrathful
+	900.1.1 = {
+		birth = yes
+	}
+}
+
+3000040 = {
+	name = tehenhauin
+	dynasty = 2300040
+	religion = old_ones
+	culture = lizardmen
+	martial = 9
+	diplomacy = 6
+	intrigue = 6
+	stewardship = 6
+	learning = 11
+	prowess = 8
+	trait = creature_lizardmen
+	trait = zealous
+	trait = diligent
+	1000.1.1 = {
+		birth = yes
+	}
+}
+
+3000041 = {
+	name = nakai
+	dynasty = 2300041
+	religion = old_ones
+	culture = lizardmen
+	martial = 13
+	diplomacy = 3
+	intrigue = 2
+	stewardship = 2
+	learning = 3
+	prowess = 14
+	trait = creature_lizardmen
+	trait = brave
+	trait = calm
+	800.1.1 = {
+		birth = yes
+	}
+}
+
+3000042 = {
+	name = balthasar_gelt
+	dynasty = 2300042
+	religion = sigmar
+	culture = empire
+	martial = 4
+	diplomacy = 7
+	intrigue = 9
+	stewardship = 8
+	learning = 13
+	prowess = 5
+	trait = creature_empirehuman
+	trait = diligent
+	trait = cynical
+	2660.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000001
+	}
+}
+
+3000043 = {
+	name = volkmar
+	dynasty = 2300043
+	religion = sigmar
+	culture = empire
+	martial = 9
+	diplomacy = 8
+	intrigue = 5
+	stewardship = 5
+	learning = 11
+	prowess = 9
+	trait = creature_empirehuman
+	trait = zealous
+	trait = brave
+	2650.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000001
+	}
+}
+
+3000044 = {
+	name = elspeth
+	dynasty = 2300044
+	religion = sigmar
+	culture = empire
+	martial = 6
+	diplomacy = 7
+	intrigue = 9
+	stewardship = 6
+	learning = 12
+	prowess = 7
+	trait = creature_empirehuman
+	trait = callous
+	trait = diligent
+	2660.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000001
+	}
+}
+
+3000045 = {
+	name = markus_wulfhart
+	dynasty = 2300045
+	religion = sigmar
+	culture = empire
+	martial = 11
+	diplomacy = 6
+	intrigue = 7
+	stewardship = 4
+	learning = 5
+	prowess = 11
+	trait = creature_empirehuman
+	trait = brave
+	trait = honest
+	2662.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000001
+	}
+}
+
+3000046 = {
+	name = vlad_carstein
+	dynasty = 2300046
+	religion = wsoran
+	culture = vampire
+	martial = 13
+	diplomacy = 8
+	intrigue = 9
+	stewardship = 6
+	learning = 7
+	prowess = 13
+	trait = creature_vampire
+	trait = cruel
+	trait = arrogant
+	trait = brave
+	1800.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000006
+	}
+}
+
+3000047 = {
+	name = teclis
+	dynasty = 2300047
+	religion = asuryan
+	culture = high_elves
+	martial = 5
+	diplomacy = 8
+	intrigue = 10
+	stewardship = 6
+	learning = 15
+	prowess = 4
+	trait = creature_high_elves
+	trait = diligent
+	trait = calm
+	2250.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000015
+	}
+}
+
+3000048 = {
+	name = ariel
+	dynasty = 2300048
+	religion = athel_loren
+	culture = woodelves
+	martial = 6
+	diplomacy = 9
+	intrigue = 8
+	stewardship = 7
+	learning = 13
+	prowess = 5
+	trait = creature_woodelves
+	trait = calm
+	trait = diligent
+	1000.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000009
+	}
+}
+
+3000049 = {
+	name = grombrindal
+	dynasty = 2300049
+	religion = ancestor_gods
+	culture = dwarf
+	martial = 14
+	diplomacy = 6
+	intrigue = 4
+	stewardship = 5
+	learning = 5
+	prowess = 14
+	trait = creature_dwarf
+	trait = brave
+	trait = just
+	500.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000022
+	}
+}
+
+3000050 = {
+	name = belegar
+	dynasty = 2300050
+	religion = ancestor_gods
+	culture = dwarf
+	martial = 11
+	diplomacy = 7
+	intrigue = 6
+	stewardship = 7
+	learning = 6
+	prowess = 11
+	trait = creature_dwarf
+	trait = brave
+	trait = vengeful
+	2500.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000022
+	}
+}
+
+3000051 = {
+	name = thorek
+	dynasty = 2300051
+	religion = ancestor_gods
+	culture = dwarf
+	martial = 8
+	diplomacy = 5
+	intrigue = 4
+	stewardship = 8
+	learning = 11
+	prowess = 6
+	trait = creature_dwarf
+	trait = diligent
+	trait = stubborn
+	2500.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000022
+	}
+}
+
+3000052 = {
+	name = arkhan
+	dynasty = 2300052
+	religion = nehekhara
+	culture = tomb_kings
+	martial = 11
+	diplomacy = 6
+	intrigue = 9
+	stewardship = 7
+	learning = 13
+	prowess = 10
+	trait = creature_tomb_kings
+	trait = deceitful
+	trait = diligent
+	500.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000027
+	}
+}
+
+3000053 = {
+	name = khatep
+	dynasty = 2300053
+	religion = nehekhara
+	culture = tomb_kings
+	martial = 6
+	diplomacy = 8
+	intrigue = 9
+	stewardship = 8
+	learning = 12
+	prowess = 5
+	trait = creature_tomb_kings
+	trait = cynical
+	trait = diligent
+	500.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000027
+	}
+}
+
+3000054 = {
+	name = skrag
+	dynasty = 2300054
+	religion = great_maw
+	culture = ogre
+	martial = 11
+	diplomacy = 4
+	intrigue = 3
+	stewardship = 3
+	learning = 8
+	prowess = 12
+	trait = creature_ogre
+	trait = gluttonous
+	trait = zealous
+	2650.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000031
+	}
+}
+
+3000055 = {
+	name = kholek
+	dynasty = 2300055
+	religion = chaos_undivided
+	culture = chaos_daemon
+	martial = 14
+	diplomacy = 3
+	intrigue = 3
+	stewardship = 2
+	learning = 3
+	prowess = 15
+	trait = creature_chaos_daemon
+	trait = wrathful
+	trait = cruel
+	1500.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000033
+	}
+}
+
+3000056 = {
+	name = festus
+	dynasty = 2300056
+	religion = chaos_nurgle
+	culture = nurgle
+	martial = 7
+	diplomacy = 5
+	intrigue = 8
+	stewardship = 6
+	learning = 11
+	prowess = 7
+	trait = creature_nurgle
+	trait = callous
+	trait = diligent
+	2660.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000033
+	}
+}
+
+3000057 = {
+	name = glottkin
+	dynasty = 2300057
+	religion = chaos_nurgle
+	culture = nurgle
+	martial = 12
+	diplomacy = 5
+	intrigue = 6
+	stewardship = 5
+	learning = 8
+	prowess = 12
+	trait = creature_nurgle
+	trait = cruel
+	trait = zealous
+	2640.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000033
+	}
+}
+
+3000058 = {
+	name = kroak
+	dynasty = 2300058
+	religion = old_ones
+	culture = lizardmen
+	martial = 10
+	diplomacy = 4
+	intrigue = 3
+	stewardship = 5
+	learning = 15
+	prowess = 9
+	trait = creature_lizardmen
+	trait = calm
+	trait = diligent
+	200.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000038
+	}
+}
+
+3000059 = {
+	name = gor_rok
+	dynasty = 2300059
+	religion = old_ones
+	culture = lizardmen
+	martial = 13
+	diplomacy = 4
+	intrigue = 2
+	stewardship = 3
+	learning = 3
+	prowess = 13
+	trait = creature_lizardmen
+	trait = brave
+	trait = stubborn
+	900.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000038
+	}
+}
+
+3000060 = {
+	name = oxyotl
+	dynasty = 2300060
+	religion = old_ones
+	culture = lizardmen
+	martial = 11
+	diplomacy = 4
+	intrigue = 9
+	stewardship = 3
+	learning = 7
+	prowess = 11
+	trait = creature_lizardmen
+	trait = deceitful
+	trait = diligent
+	900.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000038
+	}
+}

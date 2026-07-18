@@ -1,0 +1,1523 @@
+﻿# End Times lore ruler title history (overrides generated holders via load order)
+e_the_empire = {
+	2696.1.1 = {
+		holder = 3000001
+	}
+}
+k_reikland = {
+	2696.1.1 = {
+		holder = 3000001
+		liege = 0
+	}
+}
+d_reikland = {
+	2696.1.1 = {
+		holder = 3000001
+		liege = k_reikland
+	}
+}
+d_uborik_fortress = {
+	2696.1.1 = {
+		holder = 1000039
+		liege = k_reikland
+	}
+}
+d_stirland = {
+	2696.1.1 = {
+		holder = 1000040
+		liege = k_reikland
+	}
+}
+c_1925 = {
+	2696.1.1 = {
+		holder = 3000001
+		liege = d_reikland
+	}
+}
+k_middenland = {
+	2696.1.1 = {
+		holder = 3000002
+		liege = e_the_empire
+	}
+}
+d_middenland = {
+	2696.1.1 = {
+		holder = 3000002
+		liege = k_middenland
+	}
+}
+d_nordland = {
+	2696.1.1 = {
+		holder = 1000033
+		liege = k_middenland
+	}
+}
+d_loren_forest = {
+	2696.1.1 = {
+		holder = 1000034
+		liege = k_middenland
+	}
+}
+d_hochland = {
+	2696.1.1 = {
+		holder = 1000035
+		liege = k_middenland
+	}
+}
+d_central_mts = {
+	2696.1.1 = {
+		holder = 1000036
+		liege = k_middenland
+	}
+}
+d_osterland = {
+	2696.1.1 = {
+		holder = 1000037
+		liege = k_middenland
+	}
+}
+c_1756 = {
+	2696.1.1 = {
+		holder = 3000002
+		liege = d_middenland
+	}
+}
+k_talabecland = {
+	2696.1.1 = {
+		holder = 3000003
+		liege = e_the_empire
+	}
+}
+d_talabecland = {
+	2696.1.1 = {
+		holder = 3000003
+		liege = k_talabecland
+	}
+}
+d_ostermark = {
+	2696.1.1 = {
+		holder = 1000042
+		liege = k_talabecland
+	}
+}
+d_shijiulin = {
+	2696.1.1 = {
+		holder = 1000043
+		liege = k_talabecland
+	}
+}
+c_1678 = {
+	2696.1.1 = {
+		holder = 3000003
+		liege = d_talabecland
+	}
+}
+k_wissenland = {
+	2696.1.1 = {
+		holder = 3000004
+		liege = e_the_empire
+	}
+}
+d_wissenland = {
+	2696.1.1 = {
+		holder = 3000004
+		liege = k_wissenland
+	}
+}
+d_aveheim = {
+	2696.1.1 = {
+		holder = 1000045
+		liege = k_wissenland
+	}
+}
+d_solland = {
+	2696.1.1 = {
+		holder = 1000046
+		liege = k_wissenland
+	}
+}
+d_suoeryaosai = {
+	2696.1.1 = {
+		holder = 1000047
+		liege = k_wissenland
+	}
+}
+d_moot = {
+	2696.1.1 = {
+		holder = 1000048
+		liege = k_wissenland
+	}
+}
+c_2173 = {
+	2696.1.1 = {
+		holder = 3000004
+		liege = d_wissenland
+	}
+}
+k_western_marches = {
+	2696.1.1 = {
+		holder = 3000005
+		liege = e_the_empire
+	}
+}
+d_weisite = {
+	2696.1.1 = {
+		holder = 3000005
+		liege = k_western_marches
+	}
+}
+d_mist_hills = {
+	2696.1.1 = {
+		holder = 1000031
+		liege = k_western_marches
+	}
+}
+c_1418 = {
+	2696.1.1 = {
+		holder = 3000005
+		liege = d_weisite
+	}
+}
+k_sylvania = {
+	2696.1.1 = {
+		holder = 3000006
+		liege = 0
+	}
+}
+d_north_sylvania = {
+	2696.1.1 = {
+		holder = 3000006
+		liege = k_sylvania
+	}
+}
+d_south_sylvania = {
+	2696.1.1 = {
+		holder = 1000050
+		liege = k_sylvania
+	}
+}
+c_1996 = {
+	2696.1.1 = {
+		holder = 3000006
+		liege = d_north_sylvania
+	}
+}
+e_bretonnia = {
+	2696.1.1 = {
+		holder = 3000007
+	}
+}
+k_couronne = {
+	2696.1.1 = {
+		holder = 3000007
+		liege = 0
+	}
+}
+d_couronne_duchy = {
+	2696.1.1 = {
+		holder = 3000007
+		liege = k_couronne
+	}
+}
+d_lyonesse = {
+	2696.1.1 = {
+		holder = 1000001
+		liege = k_couronne
+	}
+}
+d_arden = {
+	2696.1.1 = {
+		holder = 1000002
+		liege = k_couronne
+	}
+}
+d_brianne_river = {
+	2696.1.1 = {
+		holder = 1000003
+		liege = k_couronne
+	}
+}
+d_bastonne = {
+	2696.1.1 = {
+		holder = 1000004
+		liege = k_couronne
+	}
+}
+c_1575 = {
+	2696.1.1 = {
+		holder = 3000007
+		liege = d_couronne_duchy
+	}
+}
+k_carcassonne = {
+	2696.1.1 = {
+		holder = 3000008
+		liege = e_bretonnia
+	}
+}
+d_carcassonne_duchy = {
+	2696.1.1 = {
+		holder = 3000008
+		liege = k_carcassonne
+	}
+}
+d_chalons = {
+	2696.1.1 = {
+		holder = 1000006
+		liege = k_carcassonne
+	}
+}
+d_corveone = {
+	2696.1.1 = {
+		holder = 1000007
+		liege = k_carcassonne
+	}
+}
+c_2487 = {
+	2696.1.1 = {
+		holder = 3000008
+		liege = d_carcassonne_duchy
+	}
+}
+k_loren = {
+	2696.1.1 = {
+		holder = 3000009
+		liege = 0
+	}
+}
+d_oak_of_ages = {
+	2696.1.1 = {
+		holder = 3000009
+		liege = k_loren
+	}
+}
+d_lordship = {
+	2696.1.1 = {
+		holder = 1000009
+		liege = k_loren
+	}
+}
+d_valaya_anvil = {
+	2696.1.1 = {
+		holder = 1000010
+		liege = k_loren
+	}
+}
+d_flowwater_palace = {
+	2696.1.1 = {
+		holder = 1000011
+		liege = k_loren
+	}
+}
+d_fendoth_hall = {
+	2696.1.1 = {
+		holder = 1000012
+		liege = k_loren
+	}
+}
+c_2621 = {
+	2696.1.1 = {
+		holder = 3000009
+		liege = d_oak_of_ages
+	}
+}
+e_kislev = {
+	2696.1.1 = {
+		holder = 3000010
+	}
+}
+k_northern_provinces = {
+	2696.1.1 = {
+		holder = 3000010
+		liege = 0
+	}
+}
+d_linsky_river = {
+	2696.1.1 = {
+		holder = 3000010
+		liege = k_northern_provinces
+	}
+}
+d_ogre_country = {
+	2696.1.1 = {
+		holder = 1000052
+		liege = k_northern_provinces
+	}
+}
+d_hell_pit = {
+	2696.1.1 = {
+		holder = 1000053
+		liege = k_northern_provinces
+	}
+}
+d_cursed_city = {
+	2696.1.1 = {
+		holder = 1000054
+		liege = k_northern_provinces
+	}
+}
+d_dongfangzhou = {
+	2696.1.1 = {
+		holder = 1000055
+		liege = k_northern_provinces
+	}
+}
+c_1123 = {
+	2696.1.1 = {
+		holder = 3000010
+		liege = d_linsky_river
+	}
+}
+k_southern_provinces = {
+	2696.1.1 = {
+		holder = 3000011
+		liege = e_kislev
+	}
+}
+d_usk_river = {
+	2696.1.1 = {
+		holder = 3000011
+		liege = k_southern_provinces
+	}
+}
+d_nanfangzhou = {
+	2696.1.1 = {
+		holder = 1000057
+		liege = k_southern_provinces
+	}
+}
+c_1323 = {
+	2696.1.1 = {
+		holder = 3000011
+		liege = d_usk_river
+	}
+}
+e_cathay = {
+	2696.1.1 = {
+		holder = 3000012
+	}
+}
+k_yue = {
+	2696.1.1 = {
+		holder = 3000012
+		liege = 0
+	}
+}
+d_grand_canal = {
+	2696.1.1 = {
+		holder = 3000012
+		liege = k_yue
+	}
+}
+d_jianzhilin = {
+	2696.1.1 = {
+		holder = 1000143
+		liege = k_yue
+	}
+}
+d_jushehekou = {
+	2696.1.1 = {
+		holder = 1000144
+		liege = k_yue
+	}
+}
+c_3051 = {
+	2696.1.1 = {
+		holder = 3000012
+		liege = d_grand_canal
+	}
+}
+k_westmark = {
+	2696.1.1 = {
+		holder = 3000013
+		liege = e_cathay
+	}
+}
+d_great_wall = {
+	2696.1.1 = {
+		holder = 3000013
+		liege = k_westmark
+	}
+}
+d_yanbingyuan = {
+	2696.1.1 = {
+		holder = 1000129
+		liege = k_westmark
+	}
+}
+d_jinjilu = {
+	2696.1.1 = {
+		holder = 1000130
+		liege = k_westmark
+	}
+}
+d_xuanyuan = {
+	2696.1.1 = {
+		holder = 1000131
+		liege = k_westmark
+	}
+}
+d_xiaoliulu = {
+	2696.1.1 = {
+		holder = 1000132
+		liege = k_westmark
+	}
+}
+c_1799 = {
+	2696.1.1 = {
+		holder = 3000013
+		liege = d_great_wall
+	}
+}
+k_western_protectorate = {
+	2696.1.1 = {
+		holder = 3000014
+		liege = e_cathay
+	}
+}
+d_warpstone_desert = {
+	2696.1.1 = {
+		holder = 3000014
+		liege = k_western_protectorate
+	}
+}
+d_golden_wastes = {
+	2696.1.1 = {
+		holder = 1000137
+		liege = k_western_protectorate
+	}
+}
+d_tianlilietu = {
+	2696.1.1 = {
+		holder = 1000138
+		liege = k_western_protectorate
+	}
+}
+c_2082 = {
+	2696.1.1 = {
+		holder = 3000014
+		liege = d_warpstone_desert
+	}
+}
+e_ulthuan = {
+	2696.1.1 = {
+		holder = 3000015
+	}
+}
+k_central_kingdom = {
+	2696.1.1 = {
+		holder = 3000015
+		liege = 0
+	}
+}
+d_avalon = {
+	2696.1.1 = {
+		holder = 3000015
+		liege = k_central_kingdom
+	}
+}
+d_ailiang = {
+	2696.1.1 = {
+		holder = 1000196
+		liege = k_central_kingdom
+	}
+}
+d_yitaien = {
+	2696.1.1 = {
+		holder = 1000197
+		liege = k_central_kingdom
+	}
+}
+d_safurui = {
+	2696.1.1 = {
+		holder = 1000198
+		liege = k_central_kingdom
+	}
+}
+d_menwei = {
+	2696.1.1 = {
+		holder = 1000199
+		liege = k_central_kingdom
+	}
+}
+c_2241 = {
+	2696.1.1 = {
+		holder = 3000015
+		liege = d_avalon
+	}
+}
+k_eastern_kingdom = {
+	2696.1.1 = {
+		holder = 3000016
+		liege = e_ulthuan
+	}
+}
+d_kesikui = {
+	2696.1.1 = {
+		holder = 3000016
+		liege = k_eastern_kingdom
+	}
+}
+d_north_yrvys = {
+	2696.1.1 = {
+		holder = 1000193
+		liege = k_eastern_kingdom
+	}
+}
+d_south_yrvys = {
+	2696.1.1 = {
+		holder = 1000194
+		liege = k_eastern_kingdom
+	}
+}
+c_2062 = {
+	2696.1.1 = {
+		holder = 3000016
+		liege = d_kesikui
+	}
+}
+k_beibuwangguo = {
+	2696.1.1 = {
+		holder = 3000017
+		liege = e_ulthuan
+	}
+}
+d_nagarythe = {
+	2696.1.1 = {
+		holder = 3000017
+		liege = k_beibuwangguo
+	}
+}
+d_kaienshengdian = {
+	2696.1.1 = {
+		holder = 1000190
+		liege = k_beibuwangguo
+	}
+}
+d_charuis = {
+	2696.1.1 = {
+		holder = 1000191
+		liege = k_beibuwangguo
+	}
+}
+c_1959 = {
+	2696.1.1 = {
+		holder = 3000017
+		liege = d_nagarythe
+	}
+}
+k_ship_graveyard = {
+	2696.1.1 = {
+		holder = 3000018
+		liege = e_ulthuan
+	}
+}
+d_ship_graveyard_d = {
+	2696.1.1 = {
+		holder = 3000018
+		liege = k_ship_graveyard
+	}
+}
+c_2968 = {
+	2696.1.1 = {
+		holder = 3000018
+		liege = d_ship_graveyard_d
+	}
+}
+e_naggaroth = {
+	2696.1.1 = {
+		holder = 3000019
+	}
+}
+k_wastelands = {
+	2696.1.1 = {
+		holder = 3000019
+		liege = 0
+	}
+}
+d_kumu_forest = {
+	2696.1.1 = {
+		holder = 3000019
+		liege = k_wastelands
+	}
+}
+d_ancient_path = {
+	2696.1.1 = {
+		holder = 1000146
+		liege = k_wastelands
+	}
+}
+d_xianequnfeng = {
+	2696.1.1 = {
+		holder = 1000147
+		liege = k_wastelands
+	}
+}
+d_gangtieaiqiu = {
+	2696.1.1 = {
+		holder = 1000148
+		liege = k_wastelands
+	}
+}
+c_798 = {
+	2696.1.1 = {
+		holder = 3000019
+		liege = d_kumu_forest
+	}
+}
+k_realms_of_terror = {
+	2696.1.1 = {
+		holder = 3000020
+		liege = e_naggaroth
+	}
+}
+d_iron_mts = {
+	2696.1.1 = {
+		holder = 3000020
+		liege = k_realms_of_terror
+	}
+}
+d_black_prison = {
+	2696.1.1 = {
+		holder = 1000150
+		liege = k_realms_of_terror
+	}
+}
+d_lizhuahaian = {
+	2696.1.1 = {
+		holder = 1000151
+		liege = k_realms_of_terror
+	}
+}
+d_liedao = {
+	2696.1.1 = {
+		holder = 1000152
+		liege = k_realms_of_terror
+	}
+}
+d_pobaizhidi = {
+	2696.1.1 = {
+		holder = 1000153
+		liege = k_realms_of_terror
+	}
+}
+d_huagangyanqiuling = {
+	2696.1.1 = {
+		holder = 1000154
+		liege = k_realms_of_terror
+	}
+}
+d_morilindi = {
+	2696.1.1 = {
+		holder = 1000155
+		liege = k_realms_of_terror
+	}
+}
+c_883 = {
+	2696.1.1 = {
+		holder = 3000020
+		liege = d_iron_mts
+	}
+}
+k_western_desert = {
+	2696.1.1 = {
+		holder = 3000021
+		liege = e_naggaroth
+	}
+}
+d_bintiehaian = {
+	2696.1.1 = {
+		holder = 3000021
+		liege = k_western_desert
+	}
+}
+d_red_sands = {
+	2696.1.1 = {
+		holder = 1000157
+		liege = k_western_desert
+	}
+}
+d_iron_sands = {
+	2696.1.1 = {
+		holder = 1000158
+		liege = k_western_desert
+	}
+}
+c_843 = {
+	2696.1.1 = {
+		holder = 3000021
+		liege = d_bintiehaian
+	}
+}
+e_worlds_edge_mts = {
+	2696.1.1 = {
+		holder = 3000022
+	}
+}
+k_nanbuheiseshanmai = {
+	2696.1.1 = {
+		holder = 3000022
+		liege = 0
+	}
+}
+d_silver_road = {
+	2696.1.1 = {
+		holder = 3000022
+		liege = k_nanbuheiseshanmai
+	}
+}
+d_black_mts_duchy = {
+	2696.1.1 = {
+		holder = 1000024
+		liege = k_nanbuheiseshanmai
+	}
+}
+d_blackwater = {
+	2696.1.1 = {
+		holder = 1000025
+		liege = k_nanbuheiseshanmai
+	}
+}
+d_thunder_valley = {
+	2696.1.1 = {
+		holder = 1000026
+		liege = k_nanbuheiseshanmai
+	}
+}
+c_2424 = {
+	2696.1.1 = {
+		holder = 3000022
+		liege = d_silver_road
+	}
+}
+k_north_gray_mts = {
+	2696.1.1 = {
+		holder = 3000023
+		liege = e_worlds_edge_mts
+	}
+}
+d_peak_pass = {
+	2696.1.1 = {
+		holder = 3000023
+		liege = k_north_gray_mts
+	}
+}
+d_north_worlds_edge = {
+	2696.1.1 = {
+		holder = 1000028
+		liege = k_north_gray_mts
+	}
+}
+d_grom_mts = {
+	2696.1.1 = {
+		holder = 1000029
+		liege = k_north_gray_mts
+	}
+}
+c_1849 = {
+	2696.1.1 = {
+		holder = 3000023
+		liege = d_peak_pass
+	}
+}
+e_badlands = {
+	2696.1.1 = {
+		holder = 3000024
+	}
+}
+k_north_badlands = {
+	2696.1.1 = {
+		holder = 3000024
+		liege = 0
+	}
+}
+d_xuehegu = {
+	2696.1.1 = {
+		holder = 3000024
+		liege = k_north_badlands
+	}
+}
+d_death_pass = {
+	2696.1.1 = {
+		holder = 1000076
+		liege = k_north_badlands
+	}
+}
+d_eight_peaks = {
+	2696.1.1 = {
+		holder = 1000077
+		liege = k_north_badlands
+	}
+}
+d_south_worlds_edge = {
+	2696.1.1 = {
+		holder = 1000089
+		liege = k_north_badlands
+	}
+}
+c_2594 = {
+	2696.1.1 = {
+		holder = 3000024
+		liege = d_xuehegu
+	}
+}
+k_edict = {
+	2696.1.1 = {
+		holder = 3000025
+		liege = e_badlands
+	}
+}
+d_south_badlands = {
+	2696.1.1 = {
+		holder = 3000025
+		liege = k_edict
+	}
+}
+d_east_badlands = {
+	2696.1.1 = {
+		holder = 1000080
+		liege = k_edict
+	}
+}
+d_duanya = {
+	2696.1.1 = {
+		holder = 1000081
+		liege = k_edict
+	}
+}
+d_fording_river = {
+	2696.1.1 = {
+		holder = 1000082
+		liege = k_edict
+	}
+}
+c_577 = {
+	2696.1.1 = {
+		holder = 3000025
+		liege = d_south_badlands
+	}
+}
+k_nordland = {
+	2696.1.1 = {
+		holder = 3000026
+		liege = e_badlands
+	}
+}
+d_mad_summoners = {
+	2696.1.1 = {
+		holder = 3000026
+		liege = k_nordland
+	}
+}
+d_evil_lands = {
+	2696.1.1 = {
+		holder = 1000084
+		liege = k_nordland
+	}
+}
+c_3106 = {
+	2696.1.1 = {
+		holder = 3000026
+		liege = d_mad_summoners
+	}
+}
+e_nehekhara = {
+	2696.1.1 = {
+		holder = 3000027
+	}
+}
+k_northern_realms = {
+	2696.1.1 = {
+		holder = 3000027
+		liege = 0
+	}
+}
+d_muzhaouxianag = {
+	2696.1.1 = {
+		holder = 3000027
+		liege = k_northern_realms
+	}
+}
+d_emozhiji = {
+	2696.1.1 = {
+		holder = 1000086
+		liege = k_northern_realms
+	}
+}
+d_fire_mournful = {
+	2696.1.1 = {
+		holder = 1000087
+		liege = k_northern_realms
+	}
+}
+d_wangzhezhidi = {
+	2696.1.1 = {
+		holder = 1000088
+		liege = k_northern_realms
+	}
+}
+d_south_worlds_edge = {
+	2696.1.1 = {
+		holder = 1000089
+		liege = k_northern_realms
+	}
+}
+d_beastlands = {
+	2696.1.1 = {
+		holder = 1000090
+		liege = k_northern_realms
+	}
+}
+c_3243 = {
+	2696.1.1 = {
+		holder = 3000027
+		liege = d_muzhaouxianag
+	}
+}
+k_southern_realms = {
+	2696.1.1 = {
+		holder = 3000028
+		liege = e_nehekhara
+	}
+}
+d_dayoumingsanjiaozhou = {
+	2696.1.1 = {
+		holder = 3000028
+		liege = k_southern_realms
+	}
+}
+d_piaoyishadi = {
+	2696.1.1 = {
+		holder = 1000092
+		liege = k_southern_realms
+	}
+}
+d_kuxingsengzhidi = {
+	2696.1.1 = {
+		holder = 1000093
+		liege = k_southern_realms
+	}
+}
+d_golden_pass = {
+	2696.1.1 = {
+		holder = 1000094
+		liege = k_southern_realms
+	}
+}
+c_3411 = {
+	2696.1.1 = {
+		holder = 3000028
+		liege = d_dayoumingsanjiaozhou
+	}
+}
+e_norsca = {
+	2696.1.1 = {
+		holder = 3000029
+	}
+}
+k_northern_kingdom = {
+	2696.1.1 = {
+		holder = 3000029
+		liege = 0
+	}
+}
+d_naglfari_mts = {
+	2696.1.1 = {
+		holder = 3000029
+		liege = k_northern_kingdom
+	}
+}
+d_hell_peaks = {
+	2696.1.1 = {
+		holder = 1000062
+		liege = k_northern_kingdom
+	}
+}
+d_vanaheim_mts = {
+	2696.1.1 = {
+		holder = 1000063
+		liege = k_northern_kingdom
+	}
+}
+d_ice_fang_mts = {
+	2696.1.1 = {
+		holder = 1000064
+		liege = k_northern_kingdom
+	}
+}
+c_853 = {
+	2696.1.1 = {
+		holder = 3000029
+		liege = d_naglfari_mts
+	}
+}
+k_troll_country = {
+	2696.1.1 = {
+		holder = 3000030
+		liege = e_norsca
+	}
+}
+d_giant_home_mts = {
+	2696.1.1 = {
+		holder = 3000030
+		liege = k_troll_country
+	}
+}
+d_troll_mts = {
+	2696.1.1 = {
+		holder = 1000059
+		liege = k_troll_country
+	}
+}
+d_hell_mts = {
+	2696.1.1 = {
+		holder = 1000060
+		liege = k_troll_country
+	}
+}
+c_828 = {
+	2696.1.1 = {
+		holder = 3000030
+		liege = d_giant_home_mts
+	}
+}
+e_ogre_kingdoms = {
+	2696.1.1 = {
+		holder = 3000031
+	}
+}
+k_ogre_kingdoms = {
+	2696.1.1 = {
+		holder = 3000031
+		liege = 0
+	}
+}
+d_ancient_giant_land = {
+	2696.1.1 = {
+		holder = 3000031
+		liege = k_ogre_kingdoms
+	}
+}
+d_bone_road = {
+	2696.1.1 = {
+		holder = 1000122
+		liege = k_ogre_kingdoms
+	}
+}
+d_aiton_mts = {
+	2696.1.1 = {
+		holder = 1000123
+		liege = k_ogre_kingdoms
+	}
+}
+c_1859 = {
+	2696.1.1 = {
+		holder = 3000031
+		liege = d_ancient_giant_land
+	}
+}
+k_nagash_izar = {
+	2696.1.1 = {
+		holder = 3000032
+		liege = 0
+	}
+}
+d_long_tusk_road = {
+	2696.1.1 = {
+		holder = 3000032
+		liege = k_nagash_izar
+	}
+}
+d_guntansanjiaozhou = {
+	2696.1.1 = {
+		holder = 1000125
+		liege = k_nagash_izar
+	}
+}
+d_nagash_country = {
+	2696.1.1 = {
+		holder = 1000126
+		liege = k_nagash_izar
+	}
+}
+d_dragon_isles = {
+	2696.1.1 = {
+		holder = 1000127
+		liege = k_nagash_izar
+	}
+}
+c_2583 = {
+	2696.1.1 = {
+		holder = 3000032
+		liege = d_long_tusk_road
+	}
+}
+e_chaos_wastes = {
+	2696.1.1 = {
+		holder = 3000033
+	}
+}
+k_central_wastes = {
+	2696.1.1 = {
+		holder = 3000033
+		liege = 0
+	}
+}
+d_xuezhao = {
+	2696.1.1 = {
+		holder = 3000033
+		liege = k_central_wastes
+	}
+}
+d_ancient_sea_road = {
+	2696.1.1 = {
+		holder = 1000114
+		liege = k_central_wastes
+	}
+}
+d_kadesh = {
+	2696.1.1 = {
+		holder = 1000115
+		liege = k_central_wastes
+	}
+}
+d_chimera_heights = {
+	2696.1.1 = {
+		holder = 1000116
+		liege = k_central_wastes
+	}
+}
+d_east_road = {
+	2696.1.1 = {
+		holder = 1000117
+		liege = k_central_wastes
+	}
+}
+c_743 = {
+	2696.1.1 = {
+		holder = 3000033
+		liege = d_xuezhao
+	}
+}
+k_western_wastes = {
+	2696.1.1 = {
+		holder = 3000034
+		liege = e_chaos_wastes
+	}
+}
+d_shattered_realm = {
+	2696.1.1 = {
+		holder = 3000034
+		liege = k_western_wastes
+	}
+}
+d_north_chaos_wastes = {
+	2696.1.1 = {
+		holder = 1000107
+		liege = k_western_wastes
+	}
+}
+d_lengzhe = {
+	2696.1.1 = {
+		holder = 1000108
+		liege = k_western_wastes
+	}
+}
+d_eternal_circle = {
+	2696.1.1 = {
+		holder = 1000109
+		liege = k_western_wastes
+	}
+}
+d_fetid_midstream = {
+	2696.1.1 = {
+		holder = 1000110
+		liege = k_western_wastes
+	}
+}
+d_huanxiangpingyuan = {
+	2696.1.1 = {
+		holder = 1000111
+		liege = k_western_wastes
+	}
+}
+d_xuehuopubu = {
+	2696.1.1 = {
+		holder = 1000112
+		liege = k_western_wastes
+	}
+}
+c_899 = {
+	2696.1.1 = {
+		holder = 3000034
+		liege = d_shattered_realm
+	}
+}
+k_eastern_wastes = {
+	2696.1.1 = {
+		holder = 3000035
+		liege = e_chaos_wastes
+	}
+}
+d_yantianaiqiu = {
+	2696.1.1 = {
+		holder = 3000035
+		liege = k_eastern_wastes
+	}
+}
+d_dongbucaoyuan = {
+	2696.1.1 = {
+		holder = 1000119
+		liege = k_eastern_wastes
+	}
+}
+d_red_earth_wastes = {
+	2696.1.1 = {
+		holder = 1000120
+		liege = k_eastern_wastes
+	}
+}
+c_1174 = {
+	2696.1.1 = {
+		holder = 3000035
+		liege = d_yantianaiqiu
+	}
+}
+e_gash_kadarak = {
+	2696.1.1 = {
+		holder = 3000036
+	}
+}
+k_northern_wastes = {
+	2696.1.1 = {
+		holder = 3000036
+		liege = 0
+	}
+}
+d_haigugaoyuan = {
+	2696.1.1 = {
+		holder = 3000036
+		liege = k_northern_wastes
+	}
+}
+d_ancestor_wastes = {
+	2696.1.1 = {
+		holder = 1000067
+		liege = k_northern_wastes
+	}
+}
+d_zhaerpingyuan = {
+	2696.1.1 = {
+		holder = 1000068
+		liege = k_northern_wastes
+	}
+}
+d_jiashikadelake = {
+	2696.1.1 = {
+		holder = 1000069
+		liege = k_northern_wastes
+	}
+}
+c_1379 = {
+	2696.1.1 = {
+		holder = 3000036
+		liege = d_haigugaoyuan
+	}
+}
+k_south_chaos_kingdom = {
+	2696.1.1 = {
+		holder = 3000037
+		liege = e_gash_kadarak
+	}
+}
+d_langye = {
+	2696.1.1 = {
+		holder = 3000037
+		liege = k_south_chaos_kingdom
+	}
+}
+d_fallen_star_wastes = {
+	2696.1.1 = {
+		holder = 1000071
+		liege = k_south_chaos_kingdom
+	}
+}
+d_tiger_wastes = {
+	2696.1.1 = {
+		holder = 1000072
+		liege = k_south_chaos_kingdom
+	}
+}
+d_haigupingyuan = {
+	2696.1.1 = {
+		holder = 1000073
+		liege = k_south_chaos_kingdom
+	}
+}
+d_siyanliekou = {
+	2696.1.1 = {
+		holder = 1000074
+		liege = k_south_chaos_kingdom
+	}
+}
+c_2303 = {
+	2696.1.1 = {
+		holder = 3000037
+		liege = d_langye
+	}
+}
+e_lustria = {
+	2696.1.1 = {
+		holder = 3000038
+	}
+}
+k_central_lush_kingdom = {
+	2696.1.1 = {
+		holder = 3000038
+		liege = 0
+	}
+}
+d_haiguiqundao = {
+	2696.1.1 = {
+		holder = 3000038
+		liege = k_central_lush_kingdom
+	}
+}
+d_kuiweizhahe = {
+	2696.1.1 = {
+		holder = 1000171
+		liege = k_central_lush_kingdom
+	}
+}
+d_blood_summoners = {
+	2696.1.1 = {
+		holder = 1000172
+		liege = k_central_lush_kingdom
+	}
+}
+d_huoshanqundao = {
+	2696.1.1 = {
+		holder = 1000173
+		liege = k_central_lush_kingdom
+	}
+}
+d_kings_jungle = {
+	2696.1.1 = {
+		holder = 1000174
+		liege = k_central_lush_kingdom
+	}
+}
+c_3337 = {
+	2696.1.1 = {
+		holder = 3000038
+		liege = d_haiguiqundao
+	}
+}
+k_south_forest_kingdom = {
+	2696.1.1 = {
+		holder = 3000039
+		liege = e_lustria
+	}
+}
+d_suotigezhiji = {
+	2696.1.1 = {
+		holder = 3000039
+		liege = k_south_forest_kingdom
+	}
+}
+d_brass_desert = {
+	2696.1.1 = {
+		holder = 1000176
+		liege = k_south_forest_kingdom
+	}
+}
+d_lost_valley = {
+	2696.1.1 = {
+		holder = 1000177
+		liege = k_south_forest_kingdom
+	}
+}
+d_headhunter_jungle = {
+	2696.1.1 = {
+		holder = 1000178
+		liege = k_south_forest_kingdom
+	}
+}
+c_3588 = {
+	2696.1.1 = {
+		holder = 3000039
+		liege = d_suotigezhiji
+	}
+}
+k_northern_forests = {
+	2696.1.1 = {
+		holder = 3000040
+		liege = e_lustria
+	}
+}
+d_elama_summoners = {
+	2696.1.1 = {
+		holder = 3000040
+		liege = k_northern_forests
+	}
+}
+d_ruxingconglin = {
+	2696.1.1 = {
+		holder = 1000166
+		liege = k_northern_forests
+	}
+}
+d_green_mist_jungle = {
+	2696.1.1 = {
+		holder = 1000167
+		liege = k_northern_forests
+	}
+}
+d_koujishangu = {
+	2696.1.1 = {
+		holder = 1000168
+		liege = k_northern_forests
+	}
+}
+d_piranha_summoners = {
+	2696.1.1 = {
+		holder = 1000169
+		liege = k_northern_forests
+	}
+}
+c_3137 = {
+	2696.1.1 = {
+		holder = 3000040
+		liege = d_elama_summoners
+	}
+}
+k_lost_kingdom = {
+	2696.1.1 = {
+		holder = 3000041
+		liege = e_lustria
+	}
+}
+d_kaochenpingyuan = {
+	2696.1.1 = {
+		holder = 3000041
+		liege = k_lost_kingdom
+	}
+}
+d_yeshenlinlu = {
+	2696.1.1 = {
+		holder = 1000180
+		liege = k_lost_kingdom
+	}
+}
+d_posuiqundao = {
+	2696.1.1 = {
+		holder = 1000181
+		liege = k_lost_kingdom
+	}
+}
+c_489 = {
+	2696.1.1 = {
+		holder = 3000041
+		liege = d_kaochenpingyuan
+	}
+}
