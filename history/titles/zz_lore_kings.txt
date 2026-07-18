@@ -608,19 +608,19 @@ c_1959 = {
 }
 k_ship_graveyard = {
 	2696.1.1 = {
-		holder = 3000018
-		liege = e_ulthuan
+		holder = 3000064
+		liege = 0
 	}
 }
 d_ship_graveyard_d = {
 	2696.1.1 = {
-		holder = 3000018
+		holder = 3000064
 		liege = k_ship_graveyard
 	}
 }
 c_2968 = {
 	2696.1.1 = {
-		holder = 3000018
+		holder = 3000064
 		liege = d_ship_graveyard_d
 	}
 }
@@ -1519,5 +1519,179 @@ c_489 = {
 	2696.1.1 = {
 		holder = 3000041
 		liege = d_kaochenpingyuan
+	}
+}
+k_eastmark = {
+	2696.1.1 = {
+		holder = 3000066
+		liege = e_cathay
+	}
+}
+d_bright_moon = {
+	2696.1.1 = {
+		holder = 3000066
+		liege = k_eastmark
+	}
+}
+d_tianhu = {
+	2696.1.1 = {
+		holder = 1000134
+		liege = k_eastmark
+	}
+}
+d_yujiangsanjiaozhou = {
+	2696.1.1 = {
+		holder = 1000135
+		liege = k_eastmark
+	}
+}
+c_2246 = {
+	2696.1.1 = {
+		holder = 3000066
+		liege = d_bright_moon
+	}
+}
+k_southmark = {
+	2696.1.1 = {
+		holder = 3000067
+		liege = e_cathay
+	}
+}
+d_tiantingheyuan = {
+	2696.1.1 = {
+		holder = 3000067
+		liege = k_southmark
+	}
+}
+d_nongchangpendi = {
+	2696.1.1 = {
+		holder = 1000140
+		liege = k_southmark
+	}
+}
+d_lishan = {
+	2696.1.1 = {
+		holder = 1000141
+		liege = k_southmark
+	}
+}
+c_2551 = {
+	2696.1.1 = {
+		holder = 3000067
+		liege = d_tiantingheyuan
+	}
+}
+k_south_lush_kingdom = {
+	2696.1.1 = {
+		holder = 3000059
+		liege = e_lustria
+	}
+}
+d_jungle_heart = {
+	2696.1.1 = {
+		holder = 3000059
+		liege = k_south_lush_kingdom
+	}
+}
+d_central_rainforest = {
+	2696.1.1 = {
+		holder = 1000101
+		liege = k_south_lush_kingdom
+	}
+}
+d_western_jungle = {
+	2696.1.1 = {
+		holder = 1000102
+		liege = k_south_lush_kingdom
+	}
+}
+d_god_jungle = {
+	2696.1.1 = {
+		holder = 1000103
+		liege = k_south_lush_kingdom
+	}
+}
+d_southern_jungle = {
+	2696.1.1 = {
+		holder = 1000104
+		liege = k_south_lush_kingdom
+	}
+}
+d_limintan = {
+	2696.1.1 = {
+		holder = 1000105
+		liege = k_south_lush_kingdom
+	}
+}
+c_3542 = {
+	2696.1.1 = {
+		holder = 3000059
+		liege = d_jungle_heart
+	}
+}
+k_north_lush_kingdom = {
+	2696.1.1 = {
+		holder = 3000068
+		liege = e_lustria
+	}
+}
+d_titan_peaks = {
+	2696.1.1 = {
+		holder = 3000068
+		liege = k_north_lush_kingdom
+	}
+}
+d_qilianghaian = {
+	2696.1.1 = {
+		holder = 1000160
+		liege = k_north_lush_kingdom
+	}
+}
+d_huibaihaian = {
+	2696.1.1 = {
+		holder = 1000161
+		liege = k_north_lush_kingdom
+	}
+}
+d_lusiqiyadixia = {
+	2696.1.1 = {
+		holder = 1000162
+		liege = k_north_lush_kingdom
+	}
+}
+d_dixiahaiang = {
+	2696.1.1 = {
+		holder = 1000163
+		liege = k_north_lush_kingdom
+	}
+}
+d_pahuaxia_jungle = {
+	2696.1.1 = {
+		holder = 1000164
+		liege = k_north_lush_kingdom
+	}
+}
+c_2482 = {
+	2696.1.1 = {
+		holder = 3000068
+		liege = d_titan_peaks
+	}
+}
+c_1376 = {
+	2696.1.1 = {
+		holder = 3000065
+		liege = 0
+	}
+}
+c_1377 = {
+	2696.1.1 = {
+		holder = 3000065
+		liege = 0
+	}
+}
+c_1378 = {
+	2696.1.1 = {
+		holder = 3000065
+		liege = 0
 	}
 }

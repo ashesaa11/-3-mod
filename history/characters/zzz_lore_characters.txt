@@ -346,7 +346,9 @@
 	2300.1.1 = {
 		birth = yes
 	}
-}
+	2696.1.1 = {
+		employer = 3000015
+	}
 
 3000019 = {
 	name = malekith
@@ -1164,9 +1166,6 @@
 	200.1.1 = {
 		birth = yes
 	}
-	2696.1.1 = {
-		employer = 3000038
-	}
 }
 
 3000059 = {
@@ -1185,9 +1184,6 @@
 	trait = stubborn
 	900.1.1 = {
 		birth = yes
-	}
-	2696.1.1 = {
-		employer = 3000038
 	}
 }
 
@@ -1208,7 +1204,99 @@
 	900.1.1 = {
 		birth = yes
 	}
-	2696.1.1 = {
-		employer = 3000038
+}
+
+3000064 = {
+	name = luthor_harkon
+	dynasty = 2300064
+	religion = wsoran
+	culture = vampire_coast
+	martial = 12
+	diplomacy = 6
+	intrigue = 9
+	stewardship = 6
+	learning = 7
+	prowess = 12
+	trait = creature_vampire_coast
+		trait = sadistic
+	trait = arrogant
+	1800.1.1 = {
+		birth = yes
+	}
+}
+
+3000065 = {
+	name = khazrak
+	dynasty = 2300065
+	religion = chaos_undivided
+	culture = beastman
+	martial = 13
+	diplomacy = 3
+	intrigue = 8
+	stewardship = 3
+	learning = 4
+	prowess = 13
+	trait = creature_beastman
+	trait = wrathful
+	trait = deceitful
+	2650.1.1 = {
+		birth = yes
+	}
+}
+
+3000066 = {
+	name = yin_yin
+	dynasty = 2300003
+	religion = cathayan_pantheon
+	culture = cathay
+	martial = 9
+	diplomacy = 11
+	intrigue = 8
+	stewardship = 9
+	learning = 9
+	prowess = 8
+	trait = creature_cathay
+	trait = calm
+	trait = diligent
+	1800.1.1 = {
+		birth = yes
+	}
+}
+
+3000067 = {
+	name = li_dao
+	dynasty = 2300003
+	religion = cathayan_pantheon
+	culture = cathay
+	martial = 10
+	diplomacy = 7
+	intrigue = 6
+	stewardship = 8
+	learning = 8
+	prowess = 10
+	trait = creature_cathay
+	trait = wrathful
+	trait = brave
+	1800.1.1 = {
+		birth = yes
+	}
+}
+
+3000068 = {
+	name = tiktaqto
+	dynasty = 2300068
+	religion = old_ones
+	culture = lizardmen
+	martial = 11
+	diplomacy = 5
+	intrigue = 7
+	stewardship = 4
+	learning = 6
+	prowess = 12
+	trait = creature_lizardmen
+	trait = brave
+	trait = diligent
+	900.1.1 = {
+		birth = yes
 	}
 }

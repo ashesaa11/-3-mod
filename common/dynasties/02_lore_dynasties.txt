@@ -239,3 +239,15 @@
 	name = "Oxyotl"
 	culture = lizardmen
 }
+2300064 = {
+	name = "Harkon"
+	culture = vampire_coast
+}
+2300065 = {
+	name = "One-Eye"
+	culture = beastman
+}
+2300068 = {
+	name = "Tiktaq'to"
+	culture = lizardmen
+}

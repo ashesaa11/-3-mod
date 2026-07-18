@@ -244,20 +244,20 @@
 ## laolunluolunsenlin
 #1376
 1850 = {
-	culture = empire
-	religion = ulric
+	culture = beastman
+	religion = chaos_undivided
 	holding = castle_holding
 }
 #1377
 1877 = {
-	culture = empire
-	religion = ulric
+	culture = beastman
+	religion = chaos_undivided
 	holding = castle_holding
 }
 #1378
 1706 = {
-	culture = empire
-	religion = ulric
+	culture = beastman
+	religion = chaos_undivided
 	holding = castle_holding
 }
 ## huokeling

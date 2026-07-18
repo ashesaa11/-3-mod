@@ -2,19 +2,19 @@
 ## zanchuanfenchangk
 #2968
 6553 = {
-	culture = vampire
+	culture = vampire_coast
 	religion = wsoran
 	holding = castle_holding
 }
 #2969
 6734 = {
-	culture = vampire
+	culture = vampire_coast
 	religion = wsoran
 	holding = castle_holding
 }
 #2970
 6606 = {
-	culture = vampire
+	culture = vampire_coast
 	religion = wsoran
 	holding = castle_holding
 }
