@@ -1,0 +1,60 @@
+﻿# Skaven characters
+3000061 = {
+	name = ikit_claw
+	dynasty = 2300061
+	religion = great_horned_rat
+	culture = clan_skryre
+	martial = 10
+	diplomacy = 6
+	intrigue = 12
+	stewardship = 9
+	learning = 13
+	prowess = 7
+	trait = creature_skaven
+	trait = deceitful
+	trait = diligent
+	2660.1.1 = {
+		birth = yes
+	}
+}
+
+3000062 = {
+	name = lord_skrolk
+	dynasty = 2300062
+	religion = great_horned_rat
+	culture = clan_pestilens
+	martial = 11
+	diplomacy = 4
+	intrigue = 9
+	stewardship = 5
+	learning = 10
+	prowess = 10
+	trait = creature_skaven
+	trait = zealous
+	trait = callous
+	2655.1.1 = {
+		birth = yes
+	}
+}
+
+3000063 = {
+	name = thanquol
+	dynasty = 2300063
+	religion = great_horned_rat
+	culture = clan_skryre
+	martial = 7
+	diplomacy = 9
+	intrigue = 14
+	stewardship = 6
+	learning = 12
+	prowess = 6
+	trait = creature_skaven
+	trait = deceitful
+	trait = cynical
+	2665.1.1 = {
+		birth = yes
+	}
+	2696.1.1 = {
+		employer = 3000061
+	}
+}

@@ -2,8 +2,8 @@
 ## suotigezhiji
 #3588
 8785 = {
-	culture = lizardmen
-	religion = old_ones
+	culture = clan_pestilens
+	religion = great_horned_rat
 	holding = tribal_holding
 }
 #3589

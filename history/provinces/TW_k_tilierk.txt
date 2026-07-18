@@ -14,8 +14,8 @@
 }
 #2888
 6683 = {
-	culture = southern_realms
-	religion = southern_pantheon
+	culture = clan_skryre
+	religion = great_horned_rat
 	holding = castle_holding
 }
 #2889
@@ -26,8 +26,8 @@
 }
 #2890
 6410 = {
-	culture = southern_realms
-	religion = southern_pantheon
+	culture = clan_skryre
+	religion = great_horned_rat
 	holding = castle_holding
 }
 #2973

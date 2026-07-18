@@ -392,3 +392,11 @@
 
  # End Times lore characters
 
+
+ # Skaven
+ c_2888: "Skavenblight"
+ c_2890: "Blighted Marshes"
+ c_3588: "Quetza"
+ ikit_claw: "Ikit Claw"
+ lord_skrolk: "Lord Skrolk"
+ thanquol: "Thanquol"
