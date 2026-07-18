@@ -82,12 +82,11 @@
 | 模块 | 文件数 | 来源 | replace_path |
 |---|---|---|---|
 | common/landed_titles | 1 | ThumbWar | ✓ |
-| common/religion/religions | 1 (00_chaos.txt) | ThumbWar | ✓ |
 | common/religion/doctrine_types | 7 | ThumbWar | ✓ |
-| common/religion/holy_site_types | 3 | ThumbWar | ✓ |
+| common/religion/holy_site_types | 2 | ThumbWar+vanilla | ✓ |
 | common/religion/religion_family_types | 8 | ThumbWar | ✓ |
 | common/religion/religion_types | 56 | ThumbWar | ✓ |
-| common/culture | 32 | ThumbWar | ✓ |
+| common/culture | 21 cultures + 67 traditions + 51 name_lists | ThumbWar+vanilla | ✓ |
 | common/modifiers | 131 | ThumbWar | ✓ |
 | common/dynasties | 9 | ThumbWar | ✓ |
 | common/dynasty_houses | 5 | ThumbWar | ✓ |
@@ -107,15 +106,14 @@
 | history/titles | 56 | ThumbWar+Twar4 | ✓ |
 | gfx/interface/bookmarks | 5 | Twar2 | 无 |
 | gfx/interface/icons/traits | 20 | Twar2 | 无 |
-| gfx/interface/illustrations | 55 | Twar2 | 无 |
+| gfx/interface/illustrations | 5 | Twar2 | 无 |
 | localization/simp_chinese | 11 | Twar4 | 无 |
 | gfx/map/map_object_data | 44 | 沙盒+自动生成 | ✓ |
 
-### 6. .mod 文件 replace_path 配置
+### 6. .mod 文件 replace_path 配置（19 条，阶段 0 后）
 ```
 replace_path="common/bookmark_portraits"
 replace_path="common/bookmarks"
-replace_path="common/religion/religions"
 replace_path="common/religion/doctrine_types"
 replace_path="common/religion/holy_site_types"
 replace_path="common/religion/religion_family_types"
@@ -146,8 +144,9 @@ replace_path="map_data"
 ### 1. localization 缺失翻译
 - 部分公国翻译刚补上（31个），需验证游戏内是否正确显示
 - 伯爵领和男爵领的翻译质量参差不齐，有些是随机生成的
-- `thumb_name_l_simp_chinese.yml` 第28行有缩进错误（`l_simp_chinese:` 前有多余空格）
-- 该文件中有 `Invalid character` 错误（特殊字符如 `é`, `ä`, `ü` 在 key name 中）
+- ~~`thumb_name_l_simp_chinese.yml` 第28行缩进错误~~ ✅ 阶段 0 已修复
+- ~~`tw_dynasty.yml` 第 2 行重复 header~~ ✅ 阶段 0 已修复
+- 该文件中有 `Invalid character` 错误（特殊字符如 `é`, `ä`, `ü` 在 key name 中）— 阶段 0 扫描未发现控制字符，待游戏内验证
 
 ### 2. Git push 失败
 - 最后一次 commit (206c881) 未推送成功（GitHub 连接超时）
@@ -185,3 +184,45 @@ replace_path="map_data"
 - provinces.png 像素坐标 → 游戏坐标: x_game = pixel_x, z_game = pixel_y
 - 海洋省份使用 Twar2 原始坐标（部分有）或 provinces.png 中心坐标
 - 4 个海洋省份 (9424, 9473, 9483, 9493) 在 provinces.png 上没有像素
+
+---
+
+## 阶段 0 修复（2026-07-18，commit 6730b83 ~ ce6b794）
+
+### 0A yml 与杂项
+- 修复 `tw_dynasty.yml` 第 2 行重复 header、`thumb_name_l_simp_chinese.yml` 第 28 行重复 header
+- `thmub_race_triggers.txt` → `thumb_race_triggers.txt`
+
+### 0B 宗教目录去重
+- 删除 `common/religion/religions/`（旧版 1.17 残留拷贝，34 vanilla + chaos），保留 `religion_types/`（56 文件，含全部 TW 信仰，唯一母本）
+- 两个 .mod 文件 replace_path 同步移除该条目（20 → 19 条）
+
+### 0C 文化/宗教 key 英文化（rename_keys.py，112 文件）
+- 文化：`empireman→empire, batuoniya→bretonnia, jisilifu→kislev, nanfangwangguo→southern_realms, zhendan→cathay, airen→dwarf, gaodengjinglin→high_elves, heianjinglin→dark_elves, gumuwang→tomb_kings, xixueguihaiang→vampire_coast, bloodsucker→vampire, kongnue→khorne, senie→slaanesh, hundunairen→chaos_dwarf, hundunemo→chaos_daemon, shirenmo→ogre, xiyiren→lizardmen, nuosikahuman→norscan, nuosikajumo→norscan_troll, fuhuai→clan_pestilens, shikuli→clan_skryre`（保留 orcs/beastman/nurgle/tzeentch/woodelves）
+- 信仰：`sigma→sigmar, uric→ulric, wuersong→ursun, hushenxiannv→lady_of_the_lake, airenxianzhu→ancestor_gods, aisuoluolun→athel_loren, nanfangzhuguo→southern_pantheon, nuosika→dark_gods, dajiaoshu→great_horned_rat, gaomao→gork_mork, washaneishi→wsoran, chaos_hundunairen→chaos_undivided, chaos_emo→chaos_daemon, gusheng→old_ones, longdiyuehou→cathayan_pantheon, gumuwang_nihekala→nehekhara, kaien→khaine, asuyan→asuryan`
+- pillars/圣地/tradition_tw_* 同步改名；`nuosikar_religion→norsca_religion`
+- 105 处 dynasty vanilla 残留 culture 引用（anglo_saxon 等）→ empire
+- **未动**：17 个 `*r` 后缀占位信仰（zhendanr/empirer 等，00_chaos.txt 内，无引用无本地化，留待阶段 1 宗教重构）
+- **去重**：vanilla 拷贝文件存在拼接重复（00_language.txt 76 个重复块、5 个宗教文件 38 个重复 faith 块），已清除；5 个 TW 信仰在 vanilla 文件中有被遮蔽的旧副本，已删除（现行行为不变）
+- **现状**：文化 26 个、TW 信仰 18 个，引用全部可解析
+
+### 0D 引用完整性修复
+- **复制 vanilla `common/culture/traditions/`（16 文件）和 `name_lists/`（51 文件）**——此前 replace_path 屏蔽了 vanilla 传统和姓名列表，文化定义里大量引用悬空
+- `holy_site_types`：1 个站点的残版 → vanilla 完整文件 + 补 `wsoran_1`、`great_horned_rat_1`
+- 清除 dynasty 文件中 10,259 行未定义 culture 引用（han/baranis/butr 等 vanilla 残留，纯装饰字段）
+- 删除沙盒残留：`history/characters/berber.txt`、`history/provinces/k_maghreb.txt`、`history/titles/k_maghreb.txt`
+- 简中本地化补 30 个 key：11 文化（cathay 震旦、khorne 恐虐、slaanesh 色孽…）+ 10 pillar 名 + 9 信仰
+
+### ⚠️ 发现的数据问题（阶段 2 处理）
+- **角色文化默认值错误**：3,819/3,851 角色 culture=bretonnia（生成时的默认值），而省份文化分布正确多样。角色文化需要按领地/宗教重新分配
+- 角色缺 trait/技能/家族关系；55 个 k_ 头衔几乎无顶级 holder
+
+### 开发工具（repo 根目录 *.py）
+| 脚本 | 用途 |
+|---|---|
+| yml_check.py | yml BOM/header/重复 key/控制字符扫描 |
+| enumerate_keys.py | 枚举文化/信仰/pillar key（BOM 感知） |
+| ref_check.py | replace_path 目录交叉引用完整性检查 |
+| dedup_scan.py | 文件内重复块扫描与去重 |
+| rename_keys.py | key 批量重命名（左边界防护+最长优先） |
+| check_refs.py / compare_blocks.py / remove_blocks.py / fix_refs.py / fix2.py | 一次性修复脚本（留档） |

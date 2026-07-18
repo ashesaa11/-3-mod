@@ -25,10 +25,10 @@ CK3 战锤奇幻全面转换 mod，从 ThumbWar（1.17）迁移到 CK3 1.19 兼�
 - **踩坑记录**：replace_path 丢失过多次（原因不明，可能是文件被覆盖），导致 vanilla 数据和 mod 数据混合加载引发崩溃。**每次修改文件后都要检查 replace_path 是否完整**
 - 添加新模块时，必须**同时更新** `.mod` 和 `descriptor.mod` 的 replace_path
 
-当前 replace_path 列表（20条）:
+当前 replace_path 列表（19条）:
 ```
 common/bookmark_portraits, common/bookmarks,
-common/religion/religions, common/religion/doctrine_types,
+common/religion/doctrine_types,
 common/religion/holy_site_types, common/religion/religion_family_types,
 common/religion/religion_types, common/landed_titles,
 common/culture, common/modifiers, common/dynasties,
@@ -37,6 +37,7 @@ history/characters, history/provinces, history/province_mappings,
 history/titles, gfx/map/map_object_data/generated,
 gfx/map/map_object_data, map_data
 ```
+注意：`common/religion/religions` 已于阶段 0 删除（旧版重复目录，1.19 规范只用 `religion_types/`），不要再加回。
 
 ### 2. 本地化文件格式
 - 所有 `.yml` 文件**必须**使用 **UTF-8 BOM** 编码（文件头 `EF BB BF`）
@@ -49,6 +50,8 @@ gfx/map/map_object_data, map_data
 - **伯爵领和男爵领**：使用数字 key（c_1~c_3698, b_1~b_9412），无需改名
 - 新增头衔时：帝国/王国/公国用英文战锤名称，伯爵领/男爵领用数字 ID
 - 详细映射表见 `MIGRATION_PROGRESS.md`
+- **文化/信仰 key 也已英文化**（阶段 0 完成）：如 `empireman→empire`、`sigma→sigmar`、`hushenxiannv→lady_of_the_lake`。新增文化/信仰/pillar/圣地 key 一律用英文战锤名称，禁止再用拼音
+- 例外：17 个 `*r` 后缀占位信仰（zhendanr 等，00_chaos.txt 内，无引用）仍为拼音，留待宗教重构时处理
 
 ### 4. 1.19 版本技术变化
 - **Terrain mask 分辨率**: 从 8192×4096 → **9216×4608**（必须缩放，否则闪退）
@@ -91,6 +94,9 @@ gfx/map/map_object_data, map_data
 | Twar2 8个目录导致崩溃 | 不确定是文件本身还是 replace_path 丢失 | 已重新迁移，replace_path 补全后正常 |
 | bash heredoc 超长脚本 | 脚本太长导致 syntax error | 写入 .py 文件再执行 |
 | 非 mask 文件放入 masks/ | colormap.dds/flatmap.dds 放错目录 | 移到正确的 terrain/ 或 flat_maps/ |
+| religions/ 与 religion_types/ 重复 | 旧版 religions/（1.17 格式）与新母本同时被 replace_path | 阶段 0 已删 religions/，1.19 只用 religion_types/ |
+| vanilla 拷贝文件拼接重复 | 00_language.txt 等内容被复制了两遍（2x 行数） | dedup_scan.py 扫描去重 |
+| replace_path 屏蔽 vanilla 子目录 | common/culture 的 traditions/name_lists 被整体屏蔽但文化仍在引用 | 把 vanilla 对应文件复制进 mod 补齐 |
 
 ### 不要做的事
 - **不要猜测崩溃原因**——必须读 error.log 和 crash dump
@@ -100,6 +106,8 @@ gfx/map/map_object_data, map_data
 - **不要在 bash heredoc 中写超长 Python 脚本**——写入 .py 文件再执行
 - **不要把非 mask 文件放入 `masks/` 目录**（如 colormap.dds, flatmap.dds）
 - **不要忽略 replace_path 的同步更新**——`.mod` 和 `descriptor.mod` 必须一致
+- **不要用 `^` 锚定 grep 查文件第 1 行的 key**——UTF-8 BOM 会遮挡行首，导致漏匹配（用非锚定匹配或先读文件确认）
+- **不要重建 `common/religion/religions/` 目录**——已废弃，1.19 只用 `religion_types/`
 
 ## 诊断路径
 
@@ -107,6 +115,18 @@ gfx/map/map_object_data, map_data
 2. **Crash dumps**: `C:\Users\Lenovo\Documents\Paradox Interactive\Crusader Kings III\crashes\`
 3. **Setup log**: `C:\Users\Lenovo\Documents\Paradox Interactive\Crusader Kings III\logs\setup.log`
 4. **Vanilla 参考**: `D:\Steam\steamapps\common\Crusader Kings III\game\`
+
+## 开发工具（repo 根目录）
+
+| 脚本 | 用途 |
+|---|---|
+| `yml_check.py` | yml BOM/header/重复 key/控制字符扫描（改本地化后必跑） |
+| `ref_check.py` | replace_path 目录交叉引用完整性检查（定义 vs 引用） |
+| `dedup_scan.py` | 文件内重复定义块扫描与去重（`scan`/`dedup` 模式） |
+| `enumerate_keys.py` | 枚举文化/信仰/pillar key（BOM 感知） |
+| `rename_keys.py` | key 批量重命名（左边界防护+最长优先，`dry`/`apply` 模式） |
+
+改动内容数据后建议依次跑：`python yml_check.py && python ref_check.py`
 
 ## 当前状态
 
