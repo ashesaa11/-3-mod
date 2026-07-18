@@ -1,4 +1,4 @@
-# CK3 1.19 Mod 迁移进度文档
+﻿# CK3 1.19 Mod 迁移进度文档
 
 ## 项目概述
 
@@ -290,3 +290,23 @@ replace_path="map_data"
 - trait 修正：cruel（CK2 残留，CK3 无效）→ sadistic
 - **未部署**：鼠人（clan_pestilens/clan_skryre 文化无任何省份，无领土可给）、南方诸国/殖民领等次要势力（保持生成角色）、东境/南境等 14 个 k_ 仍架空
 - 496 个无头衔角色仍为 bretonnia+sigmar（家眷类，后续处理）
+
+---
+
+## 鼠人部署 + ET 对齐（2026-07-19，commit 0d8646b, 8e63bd0）
+
+### 鼠人（原零省份消失种族）
+- Clan Skryre：c_2888（改名 斯卡文魔都/Skavenblight）+ c_2890（枯萎沼泽），伊基特·克劳统治，川奎罗为廷臣
+- Clan Pestilens：c_3588（奎特扎，露丝契亚），斯克罗克领主统治
+- 3 块领地省份转为鼠人文化 + great_horned_rat 信仰
+
+### ET 对齐修正
+- **k_ship_graveyard**：原错配给高精阿里斯·安纳尔 → 改为卢瑟·哈肯（吸血鬼海岸），安纳尔降为芬努巴廷臣；省份转 vampire_coast 文化
+- **k_troll_country**：50 伯爵领省份转 norscan_troll 文化（巨魔国度名副其实，斯洛格治下）
+- **野兽人部署**（原零省份）：卡兹拉克·独眼统治洛伦森林 3 伯爵领（德拉克瓦尔德）
+- **震旦龙族补署**：胤隐（k_eastmark 东境）、黎导（k_southmark 南境）
+- **蜥蜴人补署**：哥罗克升 k_south_lush_kingdom、提克塔克托 k_north_lush_kingdom（277 个蜥蜴人伯爵领纳入统治）
+- k_ 实封王国达 45 个
+
+### 已知
+- 间歇性崩溃（0x...FB76E7）本轮约 1/3 启动概率，崩溃前日志指向 vanilla TGP 脚本评估错误（situations/triggers 引用缺失头衔）；后续可考虑屏蔽 vanilla TGP situations 降低概率（待用户决策）
