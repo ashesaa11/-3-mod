@@ -9,7 +9,7 @@ set_race_trait_action = {
 		every_living_character = {
 			limit = {
 				NOT = {
-					has_trait = race
+					has_trait_with_flag = race_trait
 				}
 			}
 			copy_race_effect = {
