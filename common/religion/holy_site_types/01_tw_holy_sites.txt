@@ -12,3 +12,4 @@ ulric_1 = { county = c_1756 }
 ursun_1 = { county = c_1123 }
 wsoran_1 = { county = c_1996 }
 great_horned_rat_1 = { county = c_2886 }
+great_maw_1 = { county = c_1859 }

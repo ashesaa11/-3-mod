@@ -227,6 +227,20 @@
 			doctrine = tenet_warmonger
 			doctrine = tenet_ancestor_worship
 		}
+
+		great_maw = {
+			color = { 0.6 0.4 0.1 }
+			icon = tengri
+			reformed_icon = tengri_reformed
+
+			holy_site = great_maw_1
+
+			doctrine = unreformed_faith_doctrine
+
+			doctrine = tenet_warmonger
+			doctrine = tenet_ancestor_worship
+			doctrine = tenet_ritual_cannibalism
+		}
 		#tengri_reformed = {
 		#	color = { 0.1 0.3 0.85 }
 		#	icon = tengri
