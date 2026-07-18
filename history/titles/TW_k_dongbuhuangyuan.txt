@@ -414,7 +414,7 @@ c_1476 = {
 }
 
 ##hongtuhuangyuan
-d_hongtuhuangyuan = {
+d_red_earth_wastes = {
   2696.1.1 = {
     holder = 1000120
     liege = 0
@@ -423,13 +423,13 @@ d_hongtuhuangyuan = {
 c_1521 = {
   2696.1.1 = {
     holder = 1001809
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_1522 = {
   2696.1.1 = {
     holder = 1001810
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_1523 = {
@@ -441,85 +441,85 @@ c_1523 = {
 c_1524 = {
   2696.1.1 = {
     holder = 1001811
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_1525 = {
   2696.1.1 = {
     holder = 1001812
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_1526 = {
   2696.1.1 = {
     holder = 1001813
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_1527 = {
   2696.1.1 = {
     holder = 1001814
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_1528 = {
   2696.1.1 = {
     holder = 1001815
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_1529 = {
   2696.1.1 = {
     holder = 1001816
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_1530 = {
   2696.1.1 = {
     holder = 1001817
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_1531 = {
   2696.1.1 = {
     holder = 1001818
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_1532 = {
   2696.1.1 = {
     holder = 1001819
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_69 = {
   2696.1.1 = {
     holder = 1001820
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_529 = {
   2696.1.1 = {
     holder = 1001821
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_289 = {
   2696.1.1 = {
     holder = 1001822
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_224 = {
   2696.1.1 = {
     holder = 1001823
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_524 = {
   2696.1.1 = {
     holder = 1001824
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_194 = {
@@ -531,7 +531,7 @@ c_194 = {
 c_334 = {
   2696.1.1 = {
     holder = 1001825
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_549 = {
@@ -555,30 +555,30 @@ c_549 = {
 c_216 = {
   2696.1.1 = {
     holder = 1001826
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_620 = {
   2696.1.1 = {
     holder = 1001827
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_221 = {
   2696.1.1 = {
     holder = 1001828
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_370 = {
   2696.1.1 = {
     holder = 1001829
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }
 c_610 = {
   2696.1.1 = {
     holder = 1001830
-    liege = d_hongtuhuangyuan
+    liege = d_red_earth_wastes
   }
 }

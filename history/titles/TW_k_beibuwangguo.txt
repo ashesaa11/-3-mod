@@ -2,7 +2,7 @@
 ###beibuwangguo
 
 ##najiaruisi
-d_najiaruisi = {
+d_nagarythe = {
   2696.1.1 = {
     holder = 1000189
     liege = 0
@@ -11,19 +11,19 @@ d_najiaruisi = {
 c_1959 = {
   2696.1.1 = {
     holder = 1003186
-    liege = d_najiaruisi
+    liege = d_nagarythe
   }
 }
 c_1960 = {
   2696.1.1 = {
     holder = 1003187
-    liege = d_najiaruisi
+    liege = d_nagarythe
   }
 }
 c_1961 = {
   2696.1.1 = {
     holder = 1003188
-    liege = d_najiaruisi
+    liege = d_nagarythe
   }
 }
 c_1962 = {
@@ -35,7 +35,7 @@ c_1962 = {
 c_2079 = {
   2696.1.1 = {
     holder = 1003189
-    liege = d_najiaruisi
+    liege = d_nagarythe
   }
 }
 c_1875 = {
@@ -47,13 +47,13 @@ c_1875 = {
 c_198 = {
   2696.1.1 = {
     holder = 1003190
-    liege = d_najiaruisi
+    liege = d_nagarythe
   }
 }
 c_217 = {
   2696.1.1 = {
     holder = 1003191
-    liege = d_najiaruisi
+    liege = d_nagarythe
   }
 }
 c_496 = {
@@ -71,19 +71,19 @@ c_354 = {
 c_226 = {
   2696.1.1 = {
     holder = 1003192
-    liege = d_najiaruisi
+    liege = d_nagarythe
   }
 }
 c_160 = {
   2696.1.1 = {
     holder = 1003193
-    liege = d_najiaruisi
+    liege = d_nagarythe
   }
 }
 c_508 = {
   2696.1.1 = {
     holder = 1003194
-    liege = d_najiaruisi
+    liege = d_nagarythe
   }
 }
 
@@ -162,7 +162,7 @@ c_1664 = {
 }
 
 ##charuisi
-d_charuisi = {
+d_charuis = {
   2696.1.1 = {
     holder = 1000191
     liege = 0
@@ -171,13 +171,13 @@ d_charuisi = {
 c_1886 = {
   2696.1.1 = {
     holder = 1003202
-    liege = d_charuisi
+    liege = d_charuis
   }
 }
 c_1887 = {
   2696.1.1 = {
     holder = 1003203
-    liege = d_charuisi
+    liege = d_charuis
   }
 }
 c_1888 = {
@@ -201,43 +201,43 @@ c_1945 = {
 c_1946 = {
   2696.1.1 = {
     holder = 1003204
-    liege = d_charuisi
+    liege = d_charuis
   }
 }
 c_1947 = {
   2696.1.1 = {
     holder = 1003205
-    liege = d_charuisi
+    liege = d_charuis
   }
 }
 c_1948 = {
   2696.1.1 = {
     holder = 1003206
-    liege = d_charuisi
+    liege = d_charuis
   }
 }
 c_2053 = {
   2696.1.1 = {
     holder = 1003207
-    liege = d_charuisi
+    liege = d_charuis
   }
 }
 c_2054 = {
   2696.1.1 = {
     holder = 1003208
-    liege = d_charuisi
+    liege = d_charuis
   }
 }
 c_2055 = {
   2696.1.1 = {
     holder = 1003209
-    liege = d_charuisi
+    liege = d_charuis
   }
 }
 c_2056 = {
   2696.1.1 = {
     holder = 1003210
-    liege = d_charuisi
+    liege = d_charuis
   }
 }
 c_2057 = {
@@ -249,18 +249,18 @@ c_2057 = {
 c_2058 = {
   2696.1.1 = {
     holder = 1003211
-    liege = d_charuisi
+    liege = d_charuis
   }
 }
 c_2059 = {
   2696.1.1 = {
     holder = 1003212
-    liege = d_charuisi
+    liege = d_charuis
   }
 }
 c_2060 = {
   2696.1.1 = {
     holder = 1003213
-    liege = d_charuisi
+    liege = d_charuis
   }
 }

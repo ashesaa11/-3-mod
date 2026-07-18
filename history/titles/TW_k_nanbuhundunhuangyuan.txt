@@ -154,7 +154,7 @@ c_3695 = {
 }
 
 ##nanbuhuangyuan
-d_nanbuhuangyuan = {
+d_southern_wastes = {
   2696.1.1 = {
     holder = 1000183
     liege = 0
@@ -163,61 +163,61 @@ d_nanbuhuangyuan = {
 c_3681 = {
   2696.1.1 = {
     holder = 1003063
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_3682 = {
   2696.1.1 = {
     holder = 1003064
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_3683 = {
   2696.1.1 = {
     holder = 1003065
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_3684 = {
   2696.1.1 = {
     holder = 1003066
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_3685 = {
   2696.1.1 = {
     holder = 1003067
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_3686 = {
   2696.1.1 = {
     holder = 1003068
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_3687 = {
   2696.1.1 = {
     holder = 1003069
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_3688 = {
   2696.1.1 = {
     holder = 1003070
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_3689 = {
   2696.1.1 = {
     holder = 1003071
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_3690 = {
   2696.1.1 = {
     holder = 1003072
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_3659 = {
@@ -235,7 +235,7 @@ c_3660 = {
 c_3661 = {
   2696.1.1 = {
     holder = 1003073
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_3662 = {
@@ -247,61 +247,61 @@ c_3662 = {
 c_3663 = {
   2696.1.1 = {
     holder = 1003074
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_3664 = {
   2696.1.1 = {
     holder = 1003075
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_3665 = {
   2696.1.1 = {
     holder = 1003076
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_3666 = {
   2696.1.1 = {
     holder = 1003077
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_3667 = {
   2696.1.1 = {
     holder = 1003078
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_3668 = {
   2696.1.1 = {
     holder = 1003079
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_409 = {
   2696.1.1 = {
     holder = 1003080
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_617 = {
   2696.1.1 = {
     holder = 1003081
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_393 = {
   2696.1.1 = {
     holder = 1003082
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_481 = {
   2696.1.1 = {
     holder = 1003083
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_613 = {
@@ -313,43 +313,43 @@ c_613 = {
 c_616 = {
   2696.1.1 = {
     holder = 1003084
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_544 = {
   2696.1.1 = {
     holder = 1003085
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_484 = {
   2696.1.1 = {
     holder = 1003086
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_625 = {
   2696.1.1 = {
     holder = 1003087
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_236 = {
   2696.1.1 = {
     holder = 1003088
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_379 = {
   2696.1.1 = {
     holder = 1003089
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 c_552 = {
   2696.1.1 = {
     holder = 1003090
-    liege = d_nanbuhuangyuan
+    liege = d_southern_wastes
   }
 }
 
@@ -554,7 +554,7 @@ c_3710 = {
 }
 
 ##emolin
-d_emolin = {
+d_demon_forest = {
   2696.1.1 = {
     holder = 1000185
     liege = 0
@@ -563,25 +563,25 @@ d_emolin = {
 c_3697 = {
   2696.1.1 = {
     holder = 1003117
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_3698 = {
   2696.1.1 = {
     holder = 1003118
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_3699 = {
   2696.1.1 = {
     holder = 1003119
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_3700 = {
   2696.1.1 = {
     holder = 1003120
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_3701 = {
@@ -599,97 +599,97 @@ c_3702 = {
 c_3703 = {
   2696.1.1 = {
     holder = 1003121
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_3704 = {
   2696.1.1 = {
     holder = 1003122
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_3705 = {
   2696.1.1 = {
     holder = 1003123
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_3706 = {
   2696.1.1 = {
     holder = 1003124
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_3707 = {
   2696.1.1 = {
     holder = 1003125
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_525 = {
   2696.1.1 = {
     holder = 1003126
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_366 = {
   2696.1.1 = {
     holder = 1003127
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_322 = {
   2696.1.1 = {
     holder = 1003128
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_326 = {
   2696.1.1 = {
     holder = 1003129
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_164 = {
   2696.1.1 = {
     holder = 1003130
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_362 = {
   2696.1.1 = {
     holder = 1003131
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_286 = {
   2696.1.1 = {
     holder = 1003132
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_605 = {
   2696.1.1 = {
     holder = 1003133
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_614 = {
   2696.1.1 = {
     holder = 1003134
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_72 = {
   2696.1.1 = {
     holder = 1003135
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_300 = {
   2696.1.1 = {
     holder = 1003136
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }
 c_563 = {
@@ -707,6 +707,6 @@ c_612 = {
 c_286 = {
   2696.1.1 = {
     holder = 1003137
-    liege = d_emolin
+    liege = d_demon_forest
   }
 }

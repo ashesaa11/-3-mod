@@ -1,0 +1,132 @@
+﻿kar = {
+	# monthly_lifestyle_xp_gain_mult = 0.2
+	health = 0.4
+	domicile_monthly_gold_add = 0.5
+
+	group = pepole
+
+	# flag = ruler_designer_human
+	# flag = mammal_class
+	# flag = human_class
+	flag = pepole_trait
+
+
+	inherit_chance = 0
+
+
+	desc = trait_kar_desc
+	
+	ruler_designer_cost = 200
+
+	# ai_energy = 20
+}
+
+bayerl_saz = {
+	# monthly_lifestyle_xp_gain_mult = 0.2
+	health = 0.4
+
+	group = pepole
+
+	# flag = ruler_designer_human
+	# flag = mammal_class
+	# flag = human_class
+	flag = pepole_trait
+
+
+	inherit_chance = 0
+
+
+	desc = trait_bayerl_saz_desc	
+	
+	ruler_designer_cost = 200
+
+	# ai_energy = 20
+}
+
+earls_peace = {
+	# monthly_lifestyle_xp_gain_mult = 0.2
+	health = 0.4
+
+	group = pepole
+
+	# flag = ruler_designer_human
+	# flag = mammal_class
+	# flag = human_class
+	flag = pepole_trait
+
+
+	inherit_chance = 0
+
+
+	desc = trait_earls_peace_desc
+	
+	ruler_designer_cost = 200
+
+	# ai_energy = 20
+}
+
+fessut = {
+	# monthly_lifestyle_xp_gain_mult = 0.2
+	health = 0.4
+
+	group = pepole
+
+	# flag = ruler_designer_human
+	# flag = mammal_class
+	# flag = human_class
+	flag = pepole_trait
+
+
+	inherit_chance = 0
+
+
+	desc = trait_fessut_desc
+	
+	ruler_designer_cost = 200
+
+	# ai_energy = 20
+}
+
+frad = {
+	# monthly_lifestyle_xp_gain_mult = 0.2
+	health = 0.4
+
+	group = pepole
+
+	# flag = ruler_designer_human
+	# flag = mammal_class
+	# flag = human_class
+	flag = pepole_trait
+
+
+	inherit_chance = 0
+
+
+	desc = trait_frad_desc
+	
+	ruler_designer_cost = 200
+
+	# ai_energy = 20
+}
+
+azzhan = {
+	# monthly_lifestyle_xp_gain_mult = 0.2
+	health = 0.4
+
+	group = pepole
+
+	# flag = ruler_designer_human
+	# flag = mammal_class
+	# flag = human_class
+	flag = pepole_trait
+
+
+	inherit_chance = 0
+
+
+	desc = trait_azzhan_desc
+	
+	ruler_designer_cost = 200
+
+	# ai_energy = 20
+}

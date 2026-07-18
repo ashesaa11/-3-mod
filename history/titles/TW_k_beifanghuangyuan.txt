@@ -184,7 +184,7 @@ c_1593 = {
 }
 
 ##zuzhouhuangyuan
-d_zuzhouhuangyuan = {
+d_ancestor_wastes = {
   2696.1.1 = {
     holder = 1000067
     liege = 0
@@ -193,115 +193,115 @@ d_zuzhouhuangyuan = {
 c_1724 = {
   2696.1.1 = {
     holder = 1000826
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1725 = {
   2696.1.1 = {
     holder = 1000827
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1726 = {
   2696.1.1 = {
     holder = 1000828
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1727 = {
   2696.1.1 = {
     holder = 1000829
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1728 = {
   2696.1.1 = {
     holder = 1000830
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1729 = {
   2696.1.1 = {
     holder = 1000831
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1730 = {
   2696.1.1 = {
     holder = 1000832
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1731 = {
   2696.1.1 = {
     holder = 1000833
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1732 = {
   2696.1.1 = {
     holder = 1000834
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1733 = {
   2696.1.1 = {
     holder = 1000835
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1734 = {
   2696.1.1 = {
     holder = 1000836
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1735 = {
   2696.1.1 = {
     holder = 1000837
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1736 = {
   2696.1.1 = {
     holder = 1000838
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1737 = {
   2696.1.1 = {
     holder = 1000839
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1738 = {
   2696.1.1 = {
     holder = 1000840
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1739 = {
   2696.1.1 = {
     holder = 1000841
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1740 = {
   2696.1.1 = {
     holder = 1000842
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1741 = {
   2696.1.1 = {
     holder = 1000843
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1742 = {
   2696.1.1 = {
     holder = 1000844
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1743 = {
@@ -313,19 +313,19 @@ c_1743 = {
 c_1744 = {
   2696.1.1 = {
     holder = 1000845
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1745 = {
   2696.1.1 = {
     holder = 1000846
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1746 = {
   2696.1.1 = {
     holder = 1000847
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1747 = {
@@ -337,13 +337,13 @@ c_1747 = {
 c_1748 = {
   2696.1.1 = {
     holder = 1000848
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1749 = {
   2696.1.1 = {
     holder = 1000849
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1750 = {
@@ -361,13 +361,13 @@ c_1751 = {
 c_1752 = {
   2696.1.1 = {
     holder = 1000850
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 c_1753 = {
   2696.1.1 = {
     holder = 1000851
-    liege = d_zuzhouhuangyuan
+    liege = d_ancestor_wastes
   }
 }
 

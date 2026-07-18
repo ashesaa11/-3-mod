@@ -1,0 +1,59 @@
+﻿l_simp_chinese:
+  empireman: "帝国"
+  bloodsucker: "吸血鬼"
+  nurgle: "纳垢"
+  beastman: "野兽人"
+  orcs: "绿皮"
+  woodelves: "木精灵"
+  tzeentch: "奸奇"
+  batuoniya: "巴托尼亚"
+  batuoniya_adj: "巴托尼亚"
+  nanfangwangguo: "南方王国"
+  nanfangwangguo_adj: "南方王国"
+  jisilifu: "基斯里夫"
+  jisilifu_adj: "基斯里夫"
+  fuhuai: "腐坏氏族"
+  fuhuai_adj: "腐坏氏族"
+  shikuli: "史库里氏族"
+  shikuli_adj: "史库里氏族"
+  nuosikahuman: "诺斯卡人类"
+  nuosikahuman_adj: "诺斯卡人类"
+  nuosikajumo: "诺斯卡巨魔"
+  nuosikajumo_adj: "诺斯卡巨魔"
+  airen: "矮人"
+  airen_adj: "矮人"
+  
+  ##############################战锤传承描述
+  heritage_human_name: "人类"
+  heritage_orcs_name: "兽人"
+  heritage_bloodsucker_name: "吸血鬼"
+  heritage_nurgle_name: "纳垢"
+  heritage_beastman_name: "野兽人"
+  heritage_woodelves_name: "木精灵"
+  heritage_tzeentch_name: "奸奇"
+  heritage_airen_name: "矮人"
+  heritage_shuren_name: "鼠人"
+  heritage_nuosika_name: "诺斯卡"
+
+
+
+  ##############################战锤语言描述
+  language_human_name: "人类语"
+  language_empire_name: "帝国语"
+  language_jisilifu_name: "基斯里夫语"
+  language_nanfangwangguo_name: "南方王国语"
+  language_batuoniya_name: "巴托尼亚语"
+  language_airen_name: "矮人语"
+  language_orcs_name: "兽人语"
+  language_bloodsucker_name: "吸血鬼语"
+  language_nurgle_name: "纳垢语"
+  language_beastman_name: "野兽人语"
+  language_woodelves_name: "木精灵语"
+  language_tzeentch_name: "奸奇语"
+  language_shuren_name: "鼠人语"
+  language_nuosika_name: "诺斯卡语"
+
+
+
+
+

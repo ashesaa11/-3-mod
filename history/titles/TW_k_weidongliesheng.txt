@@ -2,7 +2,7 @@
 ###weidongliesheng
 
 ##haoyuelin
-d_haoyuelin = {
+d_bright_moon = {
   2696.1.1 = {
     holder = 1000133
     liege = 0
@@ -11,13 +11,13 @@ d_haoyuelin = {
 c_2246 = {
   2696.1.1 = {
     holder = 1002121
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2247 = {
   2696.1.1 = {
     holder = 1002122
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2248 = {
@@ -29,43 +29,43 @@ c_2248 = {
 c_2249 = {
   2696.1.1 = {
     holder = 1002123
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2250 = {
   2696.1.1 = {
     holder = 1002124
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2251 = {
   2696.1.1 = {
     holder = 1002125
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2252 = {
   2696.1.1 = {
     holder = 1002126
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2253 = {
   2696.1.1 = {
     holder = 1002127
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2254 = {
   2696.1.1 = {
     holder = 1002128
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2255 = {
   2696.1.1 = {
     holder = 1002129
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2256 = {
@@ -77,115 +77,115 @@ c_2256 = {
 c_2257 = {
   2696.1.1 = {
     holder = 1002130
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2258 = {
   2696.1.1 = {
     holder = 1002131
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2259 = {
   2696.1.1 = {
     holder = 1002132
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2260 = {
   2696.1.1 = {
     holder = 1002133
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2261 = {
   2696.1.1 = {
     holder = 1002134
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2262 = {
   2696.1.1 = {
     holder = 1002135
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2263 = {
   2696.1.1 = {
     holder = 1002136
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2264 = {
   2696.1.1 = {
     holder = 1002137
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2265 = {
   2696.1.1 = {
     holder = 1002138
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2266 = {
   2696.1.1 = {
     holder = 1002139
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2267 = {
   2696.1.1 = {
     holder = 1002140
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2268 = {
   2696.1.1 = {
     holder = 1002141
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2269 = {
   2696.1.1 = {
     holder = 1002142
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2270 = {
   2696.1.1 = {
     holder = 1002143
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2271 = {
   2696.1.1 = {
     holder = 1002144
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2272 = {
   2696.1.1 = {
     holder = 1002145
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2273 = {
   2696.1.1 = {
     holder = 1002146
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2274 = {
   2696.1.1 = {
     holder = 1002147
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2275 = {
   2696.1.1 = {
     holder = 1002148
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2276 = {
@@ -197,19 +197,19 @@ c_2276 = {
 c_2277 = {
   2696.1.1 = {
     holder = 1002149
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2446 = {
   2696.1.1 = {
     holder = 1002150
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2447 = {
   2696.1.1 = {
     holder = 1002151
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2448 = {
@@ -221,25 +221,25 @@ c_2448 = {
 c_2449 = {
   2696.1.1 = {
     holder = 1002152
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2450 = {
   2696.1.1 = {
     holder = 1002153
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2451 = {
   2696.1.1 = {
     holder = 1002154
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 c_2452 = {
   2696.1.1 = {
     holder = 1002155
-    liege = d_haoyuelin
+    liege = d_bright_moon
   }
 }
 

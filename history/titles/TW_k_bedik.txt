@@ -94,7 +94,7 @@ c_2607 = {
 }
 
 ##siwangaikou
-d_siwangaikou = {
+d_death_pass = {
   2696.1.1 = {
     holder = 1000076
     liege = 0
@@ -109,37 +109,37 @@ c_2573 = {
 c_2574 = {
   2696.1.1 = {
     holder = 1000999
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2575 = {
   2696.1.1 = {
     holder = 1001000
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2576 = {
   2696.1.1 = {
     holder = 1001001
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2577 = {
   2696.1.1 = {
     holder = 1001002
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2578 = {
   2696.1.1 = {
     holder = 1001003
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2579 = {
   2696.1.1 = {
     holder = 1001004
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2580 = {
@@ -157,138 +157,138 @@ c_2541 = {
 c_2542 = {
   2696.1.1 = {
     holder = 1001005
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2543 = {
   2696.1.1 = {
     holder = 1001006
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2709 = {
   2696.1.1 = {
     holder = 1001007
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2710 = {
   2696.1.1 = {
     holder = 1001008
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2711 = {
   2696.1.1 = {
     holder = 1001009
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2712 = {
   2696.1.1 = {
     holder = 1001010
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2713 = {
   2696.1.1 = {
     holder = 1001011
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2714 = {
   2696.1.1 = {
     holder = 1001012
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2715 = {
   2696.1.1 = {
     holder = 1001013
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2716 = {
   2696.1.1 = {
     holder = 1001014
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2717 = {
   2696.1.1 = {
     holder = 1001015
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2718 = {
   2696.1.1 = {
     holder = 1001016
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2719 = {
   2696.1.1 = {
     holder = 1001017
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2720 = {
   2696.1.1 = {
     holder = 1001018
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2721 = {
   2696.1.1 = {
     holder = 1001019
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2722 = {
   2696.1.1 = {
     holder = 1001020
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2791 = {
   2696.1.1 = {
     holder = 1001021
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2792 = {
   2696.1.1 = {
     holder = 1001022
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2793 = {
   2696.1.1 = {
     holder = 1001023
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2794 = {
   2696.1.1 = {
     holder = 1001024
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2795 = {
   2696.1.1 = {
     holder = 1001025
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 c_2796 = {
   2696.1.1 = {
     holder = 1001026
-    liege = d_siwangaikou
+    liege = d_death_pass
   }
 }
 
 ##bafengshan
-d_bafengshan = {
+d_eight_peaks = {
   2696.1.1 = {
     holder = 1000077
     liege = 0
@@ -303,61 +303,61 @@ c_2869 = {
 c_2870 = {
   2696.1.1 = {
     holder = 1001027
-    liege = d_bafengshan
+    liege = d_eight_peaks
   }
 }
 c_2871 = {
   2696.1.1 = {
     holder = 1001028
-    liege = d_bafengshan
+    liege = d_eight_peaks
   }
 }
 c_2872 = {
   2696.1.1 = {
     holder = 1001029
-    liege = d_bafengshan
+    liege = d_eight_peaks
   }
 }
 c_2873 = {
   2696.1.1 = {
     holder = 1001030
-    liege = d_bafengshan
+    liege = d_eight_peaks
   }
 }
 c_2874 = {
   2696.1.1 = {
     holder = 1001031
-    liege = d_bafengshan
+    liege = d_eight_peaks
   }
 }
 c_2875 = {
   2696.1.1 = {
     holder = 1001032
-    liege = d_bafengshan
+    liege = d_eight_peaks
   }
 }
 c_2876 = {
   2696.1.1 = {
     holder = 1001033
-    liege = d_bafengshan
+    liege = d_eight_peaks
   }
 }
 c_2877 = {
   2696.1.1 = {
     holder = 1001034
-    liege = d_bafengshan
+    liege = d_eight_peaks
   }
 }
 c_2878 = {
   2696.1.1 = {
     holder = 1001035
-    liege = d_bafengshan
+    liege = d_eight_peaks
   }
 }
 c_2879 = {
   2696.1.1 = {
     holder = 1001036
-    liege = d_bafengshan
+    liege = d_eight_peaks
   }
 }
 c_2880 = {
@@ -369,13 +369,13 @@ c_2880 = {
 c_2881 = {
   2696.1.1 = {
     holder = 1001037
-    liege = d_bafengshan
+    liege = d_eight_peaks
   }
 }
 c_2961 = {
   2696.1.1 = {
     holder = 1001038
-    liege = d_bafengshan
+    liege = d_eight_peaks
   }
 }
 c_2962 = {
@@ -387,36 +387,36 @@ c_2962 = {
 c_2963 = {
   2696.1.1 = {
     holder = 1001039
-    liege = d_bafengshan
+    liege = d_eight_peaks
   }
 }
 c_2964 = {
   2696.1.1 = {
     holder = 1001040
-    liege = d_bafengshan
+    liege = d_eight_peaks
   }
 }
 c_2965 = {
   2696.1.1 = {
     holder = 1001041
-    liege = d_bafengshan
+    liege = d_eight_peaks
   }
 }
 c_2966 = {
   2696.1.1 = {
     holder = 1001042
-    liege = d_bafengshan
+    liege = d_eight_peaks
   }
 }
 c_2967 = {
   2696.1.1 = {
     holder = 1001043
-    liege = d_bafengshan
+    liege = d_eight_peaks
   }
 }
 
 ##nanshijiebianyuanhsanmai
-d_nanshijiebianyuanhsanmai = {
+d_south_worlds_edge = {
   2696.1.1 = {
     holder = 1000078
     liege = 0
@@ -431,7 +431,7 @@ c_3012 = {
 c_3013 = {
   2696.1.1 = {
     holder = 1001044
-    liege = d_nanshijiebianyuanhsanmai
+    liege = d_south_worlds_edge
   }
 }
 c_3014 = {
@@ -443,7 +443,7 @@ c_3014 = {
 c_3015 = {
   2696.1.1 = {
     holder = 1001045
-    liege = d_nanshijiebianyuanhsanmai
+    liege = d_south_worlds_edge
   }
 }
 c_3016 = {
@@ -461,30 +461,30 @@ c_2797 = {
 c_2798 = {
   2696.1.1 = {
     holder = 1001046
-    liege = d_nanshijiebianyuanhsanmai
+    liege = d_south_worlds_edge
   }
 }
 c_2799 = {
   2696.1.1 = {
     holder = 1001047
-    liege = d_nanshijiebianyuanhsanmai
+    liege = d_south_worlds_edge
   }
 }
 c_2800 = {
   2696.1.1 = {
     holder = 1001048
-    liege = d_nanshijiebianyuanhsanmai
+    liege = d_south_worlds_edge
   }
 }
 c_2801 = {
   2696.1.1 = {
     holder = 1001049
-    liege = d_nanshijiebianyuanhsanmai
+    liege = d_south_worlds_edge
   }
 }
 c_2802 = {
   2696.1.1 = {
     holder = 1001050
-    liege = d_nanshijiebianyuanhsanmai
+    liege = d_south_worlds_edge
   }
 }

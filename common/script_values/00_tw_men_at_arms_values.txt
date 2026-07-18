@@ -1,0 +1,14 @@
+﻿######################
+# Men-at-Arms Values #
+######################
+
+#########
+# Costs #
+#########
+
+@high_maint_mult = 3
+
+### Base Cost Values
+ tank_recruitment_cost = @[heavy_cavalry_recruitment_cost * 5.3]
+ tank_low_maint_cost = @[heavy_cavalry_low_maint_cost * 5.3]
+ tank_high_maint_cost = @[heavy_cavalry_high_maint_cost * 5.3]

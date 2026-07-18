@@ -1,0 +1,3 @@
+﻿has_race_trait_trigger = {
+	has_trait = race
+}

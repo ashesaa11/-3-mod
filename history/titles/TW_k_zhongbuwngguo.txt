@@ -2,7 +2,7 @@
 ###zhongbuwngguo
 
 ##awalong
-d_awalong = {
+d_avalon = {
   2696.1.1 = {
     holder = 1000195
     liege = 0
@@ -11,13 +11,13 @@ d_awalong = {
 c_2241 = {
   2696.1.1 = {
     holder = 1003261
-    liege = d_awalong
+    liege = d_avalon
   }
 }
 c_2242 = {
   2696.1.1 = {
     holder = 1003262
-    liege = d_awalong
+    liege = d_avalon
   }
 }
 c_2243 = {
@@ -29,13 +29,13 @@ c_2243 = {
 c_2244 = {
   2696.1.1 = {
     holder = 1003263
-    liege = d_awalong
+    liege = d_avalon
   }
 }
 c_2245 = {
   2696.1.1 = {
     holder = 1003264
-    liege = d_awalong
+    liege = d_avalon
   }
 }
 c_2144 = {
@@ -47,43 +47,43 @@ c_2144 = {
 c_2145 = {
   2696.1.1 = {
     holder = 1003265
-    liege = d_awalong
+    liege = d_avalon
   }
 }
 c_2146 = {
   2696.1.1 = {
     holder = 1003266
-    liege = d_awalong
+    liege = d_avalon
   }
 }
 c_2147 = {
   2696.1.1 = {
     holder = 1003267
-    liege = d_awalong
+    liege = d_avalon
   }
 }
 c_2148 = {
   2696.1.1 = {
     holder = 1003268
-    liege = d_awalong
+    liege = d_avalon
   }
 }
 c_2149 = {
   2696.1.1 = {
     holder = 1003269
-    liege = d_awalong
+    liege = d_avalon
   }
 }
 c_2150 = {
   2696.1.1 = {
     holder = 1003270
-    liege = d_awalong
+    liege = d_avalon
   }
 }
 c_2151 = {
   2696.1.1 = {
     holder = 1003271
-    liege = d_awalong
+    liege = d_avalon
   }
 }
 c_2152 = {
@@ -95,7 +95,7 @@ c_2152 = {
 c_2153 = {
   2696.1.1 = {
     holder = 1003272
-    liege = d_awalong
+    liege = d_avalon
   }
 }
 

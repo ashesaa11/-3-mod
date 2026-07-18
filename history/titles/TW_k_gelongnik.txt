@@ -2,7 +2,7 @@
 ###gelongnik
 
 ##gelongni
-d_gelongni = {
+d_couronne_duchy = {
   2696.1.1 = {
     holder = 1000000
     liege = 0
@@ -11,7 +11,7 @@ d_gelongni = {
 c_1575 = {
   2696.1.1 = {
     holder = 1000201
-    liege = d_gelongni
+    liege = d_couronne_duchy
   }
 }
 c_1576 = {
@@ -23,7 +23,7 @@ c_1576 = {
 c_1577 = {
   2696.1.1 = {
     holder = 1000202
-    liege = d_gelongni
+    liege = d_couronne_duchy
   }
 }
 c_1578 = {
@@ -35,67 +35,67 @@ c_1578 = {
 c_1579 = {
   2696.1.1 = {
     holder = 1000203
-    liege = d_gelongni
+    liege = d_couronne_duchy
   }
 }
 c_1580 = {
   2696.1.1 = {
     holder = 1000204
-    liege = d_gelongni
+    liege = d_couronne_duchy
   }
 }
 c_1581 = {
   2696.1.1 = {
     holder = 1000205
-    liege = d_gelongni
+    liege = d_couronne_duchy
   }
 }
 c_1582 = {
   2696.1.1 = {
     holder = 1000206
-    liege = d_gelongni
+    liege = d_couronne_duchy
   }
 }
 c_1583 = {
   2696.1.1 = {
     holder = 1000207
-    liege = d_gelongni
+    liege = d_couronne_duchy
   }
 }
 c_1584 = {
   2696.1.1 = {
     holder = 1000208
-    liege = d_gelongni
+    liege = d_couronne_duchy
   }
 }
 c_1585 = {
   2696.1.1 = {
     holder = 1000209
-    liege = d_gelongni
+    liege = d_couronne_duchy
   }
 }
 c_1765 = {
   2696.1.1 = {
     holder = 1000210
-    liege = d_gelongni
+    liege = d_couronne_duchy
   }
 }
 c_1766 = {
   2696.1.1 = {
     holder = 1000211
-    liege = d_gelongni
+    liege = d_couronne_duchy
   }
 }
 c_1767 = {
   2696.1.1 = {
     holder = 1000212
-    liege = d_gelongni
+    liege = d_couronne_duchy
   }
 }
 c_1768 = {
   2696.1.1 = {
     holder = 1000213
-    liege = d_gelongni
+    liege = d_couronne_duchy
   }
 }
 c_1568 = {
@@ -106,7 +106,7 @@ c_1568 = {
 }
 
 ##niangnisihaiang
-d_niangnisihaiang = {
+d_lyonesse = {
   2696.1.1 = {
     holder = 1000001
     liege = 0
@@ -121,7 +121,7 @@ c_1880 = {
 c_1881 = {
   2696.1.1 = {
     holder = 1000214
-    liege = d_niangnisihaiang
+    liege = d_lyonesse
   }
 }
 c_1882 = {
@@ -133,7 +133,7 @@ c_1882 = {
 c_1883 = {
   2696.1.1 = {
     holder = 1000215
-    liege = d_niangnisihaiang
+    liege = d_lyonesse
   }
 }
 c_1884 = {
@@ -151,30 +151,30 @@ c_1885 = {
 c_2133 = {
   2696.1.1 = {
     holder = 1000216
-    liege = d_niangnisihaiang
+    liege = d_lyonesse
   }
 }
 c_2134 = {
   2696.1.1 = {
     holder = 1000217
-    liege = d_niangnisihaiang
+    liege = d_lyonesse
   }
 }
 c_2135 = {
   2696.1.1 = {
     holder = 1000218
-    liege = d_niangnisihaiang
+    liege = d_lyonesse
   }
 }
 c_2136 = {
   2696.1.1 = {
     holder = 1000219
-    liege = d_niangnisihaiang
+    liege = d_lyonesse
   }
 }
 
 ##yadengsenlin
-d_yadengsenlin = {
+d_arden = {
   2696.1.1 = {
     holder = 1000002
     liege = 0
@@ -183,7 +183,7 @@ d_yadengsenlin = {
 c_1876 = {
   2696.1.1 = {
     holder = 1000220
-    liege = d_yadengsenlin
+    liege = d_arden
   }
 }
 c_1877 = {
@@ -201,25 +201,25 @@ c_1878 = {
 c_1879 = {
   2696.1.1 = {
     holder = 1000221
-    liege = d_yadengsenlin
+    liege = d_arden
   }
 }
 c_1941 = {
   2696.1.1 = {
     holder = 1000222
-    liege = d_yadengsenlin
+    liege = d_arden
   }
 }
 c_1942 = {
   2696.1.1 = {
     holder = 1000223
-    liege = d_yadengsenlin
+    liege = d_arden
   }
 }
 c_1943 = {
   2696.1.1 = {
     holder = 1000224
-    liege = d_yadengsenlin
+    liege = d_arden
   }
 }
 c_1944 = {
@@ -230,7 +230,7 @@ c_1944 = {
 }
 
 ##bunienniehe
-d_bunienniehe = {
+d_brianne_river = {
   2696.1.1 = {
     holder = 1000003
     liege = 0
@@ -239,13 +239,13 @@ d_bunienniehe = {
 c_2186 = {
   2696.1.1 = {
     holder = 1000225
-    liege = d_bunienniehe
+    liege = d_brianne_river
   }
 }
 c_2187 = {
   2696.1.1 = {
     holder = 1000226
-    liege = d_bunienniehe
+    liege = d_brianne_river
   }
 }
 c_2188 = {
@@ -257,7 +257,7 @@ c_2188 = {
 c_2189 = {
   2696.1.1 = {
     holder = 1000227
-    liege = d_bunienniehe
+    liege = d_brianne_river
   }
 }
 c_2190 = {
@@ -275,30 +275,30 @@ c_2191 = {
 c_2390 = {
   2696.1.1 = {
     holder = 1000228
-    liege = d_bunienniehe
+    liege = d_brianne_river
   }
 }
 c_2391 = {
   2696.1.1 = {
     holder = 1000229
-    liege = d_bunienniehe
+    liege = d_brianne_river
   }
 }
 c_2392 = {
   2696.1.1 = {
     holder = 1000230
-    liege = d_bunienniehe
+    liege = d_brianne_river
   }
 }
 c_2393 = {
   2696.1.1 = {
     holder = 1000231
-    liege = d_bunienniehe
+    liege = d_brianne_river
   }
 }
 
 ##basituonie
-d_basituonie = {
+d_bastonne = {
   2696.1.1 = {
     holder = 1000004
     liege = 0
@@ -307,43 +307,43 @@ d_basituonie = {
 c_2159 = {
   2696.1.1 = {
     holder = 1000232
-    liege = d_basituonie
+    liege = d_bastonne
   }
 }
 c_2160 = {
   2696.1.1 = {
     holder = 1000233
-    liege = d_basituonie
+    liege = d_bastonne
   }
 }
 c_2161 = {
   2696.1.1 = {
     holder = 1000234
-    liege = d_basituonie
+    liege = d_bastonne
   }
 }
 c_2162 = {
   2696.1.1 = {
     holder = 1000235
-    liege = d_basituonie
+    liege = d_bastonne
   }
 }
 c_2163 = {
   2696.1.1 = {
     holder = 1000236
-    liege = d_basituonie
+    liege = d_bastonne
   }
 }
 c_2164 = {
   2696.1.1 = {
     holder = 1000237
-    liege = d_basituonie
+    liege = d_bastonne
   }
 }
 c_2165 = {
   2696.1.1 = {
     holder = 1000238
-    liege = d_basituonie
+    liege = d_bastonne
   }
 }
 c_2166 = {
@@ -355,13 +355,13 @@ c_2166 = {
 c_2167 = {
   2696.1.1 = {
     holder = 1000239
-    liege = d_basituonie
+    liege = d_bastonne
   }
 }
 c_2168 = {
   2696.1.1 = {
     holder = 1000240
-    liege = d_basituonie
+    liege = d_bastonne
   }
 }
 c_2169 = {
@@ -373,7 +373,7 @@ c_2169 = {
 c_2170 = {
   2696.1.1 = {
     holder = 1000241
-    liege = d_basituonie
+    liege = d_bastonne
   }
 }
 c_2171 = {
@@ -385,6 +385,6 @@ c_2171 = {
 c_2172 = {
   2696.1.1 = {
     holder = 1000242
-    liege = d_basituonie
+    liege = d_bastonne
   }
 }

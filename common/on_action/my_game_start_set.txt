@@ -1,0 +1,29 @@
+﻿on_game_start = {
+	on_actions = {
+		set_race_trait_action
+	}
+}
+
+set_race_trait_action = {
+	effect = {
+		every_living_character = {
+			limit = {
+				NOT = {
+					has_trait = race
+				}
+			}
+			copy_race_effect = {
+				CHARACTER = this
+			}
+			trigger_race_giving_no_gene_effect = yes
+		}
+		# every_ruler = {
+		# 	limit = { NOT = { has_trait = race } }
+		# 	copy_race_effect = { CHARACTER = this }
+		# 	trigger_race_giving_no_gene_effect = yes
+		# 	# add_gold = 10000
+		# }
+	}
+}
+
+

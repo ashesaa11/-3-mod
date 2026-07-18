@@ -2,7 +2,7 @@
 ###huangyuan
 
 ##kumulin
-d_kumulin = {
+d_kumu_forest = {
   2696.1.1 = {
     holder = 1000145
     liege = 0
@@ -11,37 +11,37 @@ d_kumulin = {
 c_798 = {
   2696.1.1 = {
     holder = 1002431
-    liege = d_kumulin
+    liege = d_kumu_forest
   }
 }
 c_799 = {
   2696.1.1 = {
     holder = 1002432
-    liege = d_kumulin
+    liege = d_kumu_forest
   }
 }
 c_800 = {
   2696.1.1 = {
     holder = 1002433
-    liege = d_kumulin
+    liege = d_kumu_forest
   }
 }
 c_801 = {
   2696.1.1 = {
     holder = 1002434
-    liege = d_kumulin
+    liege = d_kumu_forest
   }
 }
 c_575 = {
   2696.1.1 = {
     holder = 1002435
-    liege = d_kumulin
+    liege = d_kumu_forest
   }
 }
 c_258 = {
   2696.1.1 = {
     holder = 1002436
-    liege = d_kumulin
+    liege = d_kumu_forest
   }
 }
 c_546 = {
@@ -53,7 +53,7 @@ c_546 = {
 c_624 = {
   2696.1.1 = {
     holder = 1002437
-    liege = d_kumulin
+    liege = d_kumu_forest
   }
 }
 c_174 = {
@@ -65,19 +65,19 @@ c_174 = {
 c_545 = {
   2696.1.1 = {
     holder = 1002438
-    liege = d_kumulin
+    liege = d_kumu_forest
   }
 }
 c_341 = {
   2696.1.1 = {
     holder = 1002439
-    liege = d_kumulin
+    liege = d_kumu_forest
   }
 }
 c_522 = {
   2696.1.1 = {
     holder = 1002440
-    liege = d_kumulin
+    liege = d_kumu_forest
   }
 }
 c_339 = {
@@ -94,7 +94,7 @@ c_472 = {
 }
 
 ##luguzhilu
-d_luguzhilu = {
+d_ancient_path = {
   2696.1.1 = {
     holder = 1000146
     liege = 0
@@ -103,43 +103,43 @@ d_luguzhilu = {
 c_698 = {
   2696.1.1 = {
     holder = 1002441
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_699 = {
   2696.1.1 = {
     holder = 1002442
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_700 = {
   2696.1.1 = {
     holder = 1002443
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_701 = {
   2696.1.1 = {
     holder = 1002444
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_702 = {
   2696.1.1 = {
     holder = 1002445
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_703 = {
   2696.1.1 = {
     holder = 1002446
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_704 = {
   2696.1.1 = {
     holder = 1002447
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_714 = {
@@ -151,49 +151,49 @@ c_714 = {
 c_715 = {
   2696.1.1 = {
     holder = 1002448
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_716 = {
   2696.1.1 = {
     holder = 1002449
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_717 = {
   2696.1.1 = {
     holder = 1002450
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_718 = {
   2696.1.1 = {
     holder = 1002451
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_719 = {
   2696.1.1 = {
     holder = 1002452
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_720 = {
   2696.1.1 = {
     holder = 1002453
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_721 = {
   2696.1.1 = {
     holder = 1002454
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_722 = {
   2696.1.1 = {
     holder = 1002455
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_723 = {
@@ -205,13 +205,13 @@ c_723 = {
 c_724 = {
   2696.1.1 = {
     holder = 1002456
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_725 = {
   2696.1.1 = {
     holder = 1002457
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_880 = {
@@ -223,13 +223,13 @@ c_880 = {
 c_881 = {
   2696.1.1 = {
     holder = 1002458
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 c_882 = {
   2696.1.1 = {
     holder = 1002459
-    liege = d_luguzhilu
+    liege = d_ancient_path
   }
 }
 

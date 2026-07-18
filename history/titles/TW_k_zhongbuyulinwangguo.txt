@@ -336,7 +336,7 @@ c_3535 = {
 }
 
 ##xixuewenzhaozhe
-d_xixuewenzhaozhe = {
+d_blood_summoners = {
   2696.1.1 = {
     holder = 1000172
     liege = 0
@@ -345,13 +345,13 @@ d_xixuewenzhaozhe = {
 c_3400 = {
   2696.1.1 = {
     holder = 1002954
-    liege = d_xixuewenzhaozhe
+    liege = d_blood_summoners
   }
 }
 c_3401 = {
   2696.1.1 = {
     holder = 1002955
-    liege = d_xixuewenzhaozhe
+    liege = d_blood_summoners
   }
 }
 c_3402 = {
@@ -363,67 +363,67 @@ c_3402 = {
 c_3403 = {
   2696.1.1 = {
     holder = 1002956
-    liege = d_xixuewenzhaozhe
+    liege = d_blood_summoners
   }
 }
 c_3404 = {
   2696.1.1 = {
     holder = 1002957
-    liege = d_xixuewenzhaozhe
+    liege = d_blood_summoners
   }
 }
 c_3405 = {
   2696.1.1 = {
     holder = 1002958
-    liege = d_xixuewenzhaozhe
+    liege = d_blood_summoners
   }
 }
 c_3406 = {
   2696.1.1 = {
     holder = 1002959
-    liege = d_xixuewenzhaozhe
+    liege = d_blood_summoners
   }
 }
 c_3407 = {
   2696.1.1 = {
     holder = 1002960
-    liege = d_xixuewenzhaozhe
+    liege = d_blood_summoners
   }
 }
 c_3408 = {
   2696.1.1 = {
     holder = 1002961
-    liege = d_xixuewenzhaozhe
+    liege = d_blood_summoners
   }
 }
 c_3409 = {
   2696.1.1 = {
     holder = 1002962
-    liege = d_xixuewenzhaozhe
+    liege = d_blood_summoners
   }
 }
 c_3410 = {
   2696.1.1 = {
     holder = 1002963
-    liege = d_xixuewenzhaozhe
+    liege = d_blood_summoners
   }
 }
 c_3496 = {
   2696.1.1 = {
     holder = 1002964
-    liege = d_xixuewenzhaozhe
+    liege = d_blood_summoners
   }
 }
 c_3497 = {
   2696.1.1 = {
     holder = 1002965
-    liege = d_xixuewenzhaozhe
+    liege = d_blood_summoners
   }
 }
 c_3498 = {
   2696.1.1 = {
     holder = 1002966
-    liege = d_xixuewenzhaozhe
+    liege = d_blood_summoners
   }
 }
 c_3499 = {
@@ -441,19 +441,19 @@ c_439 = {
 c_518 = {
   2696.1.1 = {
     holder = 1002967
-    liege = d_xixuewenzhaozhe
+    liege = d_blood_summoners
   }
 }
 c_67 = {
   2696.1.1 = {
     holder = 1002968
-    liege = d_xixuewenzhaozhe
+    liege = d_blood_summoners
   }
 }
 c_353 = {
   2696.1.1 = {
     holder = 1002969
-    liege = d_xixuewenzhaozhe
+    liege = d_blood_summoners
   }
 }
 
@@ -484,7 +484,7 @@ c_265 = {
 }
 
 ##wangdaoyulin
-d_wangdaoyulin = {
+d_kings_jungle = {
   2696.1.1 = {
     holder = 1000174
     liege = 0
@@ -493,25 +493,25 @@ d_wangdaoyulin = {
 c_3374 = {
   2696.1.1 = {
     holder = 1002970
-    liege = d_wangdaoyulin
+    liege = d_kings_jungle
   }
 }
 c_3375 = {
   2696.1.1 = {
     holder = 1002971
-    liege = d_wangdaoyulin
+    liege = d_kings_jungle
   }
 }
 c_3376 = {
   2696.1.1 = {
     holder = 1002972
-    liege = d_wangdaoyulin
+    liege = d_kings_jungle
   }
 }
 c_3377 = {
   2696.1.1 = {
     holder = 1002973
-    liege = d_wangdaoyulin
+    liege = d_kings_jungle
   }
 }
 c_3378 = {
@@ -523,19 +523,19 @@ c_3378 = {
 c_3379 = {
   2696.1.1 = {
     holder = 1002974
-    liege = d_wangdaoyulin
+    liege = d_kings_jungle
   }
 }
 c_3380 = {
   2696.1.1 = {
     holder = 1002975
-    liege = d_wangdaoyulin
+    liege = d_kings_jungle
   }
 }
 c_3435 = {
   2696.1.1 = {
     holder = 1002976
-    liege = d_wangdaoyulin
+    liege = d_kings_jungle
   }
 }
 c_3436 = {
@@ -547,19 +547,19 @@ c_3436 = {
 c_3437 = {
   2696.1.1 = {
     holder = 1002977
-    liege = d_wangdaoyulin
+    liege = d_kings_jungle
   }
 }
 c_3353 = {
   2696.1.1 = {
     holder = 1002978
-    liege = d_wangdaoyulin
+    liege = d_kings_jungle
   }
 }
 c_3356 = {
   2696.1.1 = {
     holder = 1002979
-    liege = d_wangdaoyulin
+    liege = d_kings_jungle
   }
 }
 c_91 = {
@@ -571,6 +571,6 @@ c_91 = {
 c_70 = {
   2696.1.1 = {
     holder = 1002980
-    liege = d_wangdaoyulin
+    liege = d_kings_jungle
   }
 }

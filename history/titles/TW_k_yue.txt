@@ -2,7 +2,7 @@
 ###yue
 
 ##dayunhe
-d_dayunhe = {
+d_grand_canal = {
   2696.1.1 = {
     holder = 1000142
     liege = 0
@@ -11,7 +11,7 @@ d_dayunhe = {
 c_3051 = {
   2696.1.1 = {
     holder = 1002401
-    liege = d_dayunhe
+    liege = d_grand_canal
   }
 }
 c_3052 = {
@@ -23,31 +23,31 @@ c_3052 = {
 c_3053 = {
   2696.1.1 = {
     holder = 1002402
-    liege = d_dayunhe
+    liege = d_grand_canal
   }
 }
 c_3054 = {
   2696.1.1 = {
     holder = 1002403
-    liege = d_dayunhe
+    liege = d_grand_canal
   }
 }
 c_3055 = {
   2696.1.1 = {
     holder = 1002404
-    liege = d_dayunhe
+    liege = d_grand_canal
   }
 }
 c_3056 = {
   2696.1.1 = {
     holder = 1002405
-    liege = d_dayunhe
+    liege = d_grand_canal
   }
 }
 c_3057 = {
   2696.1.1 = {
     holder = 1002406
-    liege = d_dayunhe
+    liege = d_grand_canal
   }
 }
 c_3058 = {
@@ -59,49 +59,49 @@ c_3058 = {
 c_3059 = {
   2696.1.1 = {
     holder = 1002407
-    liege = d_dayunhe
+    liege = d_grand_canal
   }
 }
 c_3156 = {
   2696.1.1 = {
     holder = 1002408
-    liege = d_dayunhe
+    liege = d_grand_canal
   }
 }
 c_3157 = {
   2696.1.1 = {
     holder = 1002409
-    liege = d_dayunhe
+    liege = d_grand_canal
   }
 }
 c_3158 = {
   2696.1.1 = {
     holder = 1002410
-    liege = d_dayunhe
+    liege = d_grand_canal
   }
 }
 c_3159 = {
   2696.1.1 = {
     holder = 1002411
-    liege = d_dayunhe
+    liege = d_grand_canal
   }
 }
 c_3160 = {
   2696.1.1 = {
     holder = 1002412
-    liege = d_dayunhe
+    liege = d_grand_canal
   }
 }
 c_3161 = {
   2696.1.1 = {
     holder = 1002413
-    liege = d_dayunhe
+    liege = d_grand_canal
   }
 }
 c_3162 = {
   2696.1.1 = {
     holder = 1002414
-    liege = d_dayunhe
+    liege = d_grand_canal
   }
 }
 c_3163 = {
@@ -113,7 +113,7 @@ c_3163 = {
 c_3164 = {
   2696.1.1 = {
     holder = 1002415
-    liege = d_dayunhe
+    liege = d_grand_canal
   }
 }
 c_3165 = {

@@ -2,7 +2,7 @@
 ###tilierk
 
 ##tilier
-d_tilier = {
+d_tilea_duchy = {
   2696.1.1 = {
     holder = 1000016
     liege = 0
@@ -11,7 +11,7 @@ d_tilier = {
 c_2886 = {
   2696.1.1 = {
     holder = 1000284
-    liege = d_tilier
+    liege = d_tilea_duchy
   }
 }
 c_2887 = {
@@ -23,7 +23,7 @@ c_2887 = {
 c_2888 = {
   2696.1.1 = {
     holder = 1000285
-    liege = d_tilier
+    liege = d_tilea_duchy
   }
 }
 c_2889 = {
@@ -41,54 +41,54 @@ c_2890 = {
 c_2973 = {
   2696.1.1 = {
     holder = 1000286
-    liege = d_tilier
+    liege = d_tilea_duchy
   }
 }
 c_2974 = {
   2696.1.1 = {
     holder = 1000287
-    liege = d_tilier
+    liege = d_tilea_duchy
   }
 }
 c_2975 = {
   2696.1.1 = {
     holder = 1000288
-    liege = d_tilier
+    liege = d_tilea_duchy
   }
 }
 c_3099 = {
   2696.1.1 = {
     holder = 1000289
-    liege = d_tilier
+    liege = d_tilea_duchy
   }
 }
 c_3100 = {
   2696.1.1 = {
     holder = 1000290
-    liege = d_tilier
+    liege = d_tilea_duchy
   }
 }
 c_3101 = {
   2696.1.1 = {
     holder = 1000291
-    liege = d_tilier
+    liege = d_tilea_duchy
   }
 }
 c_252 = {
   2696.1.1 = {
     holder = 1000292
-    liege = d_tilier
+    liege = d_tilea_duchy
   }
 }
 c_237 = {
   2696.1.1 = {
     holder = 1000293
-    liege = d_tilier
+    liege = d_tilea_duchy
   }
 }
 c_252 = {
   2696.1.1 = {
     holder = 1000294
-    liege = d_tilier
+    liege = d_tilea_duchy
   }
 }

@@ -2,7 +2,7 @@
 ###aisitaliyak
 
 ##yilanashanmai
-d_yilanashanmai = {
+d_yllana_mts = {
   2696.1.1 = {
     holder = 1000013
     liege = 0
@@ -17,7 +17,7 @@ c_2834 = {
 c_2835 = {
   2696.1.1 = {
     holder = 1000259
-    liege = d_yilanashanmai
+    liege = d_yllana_mts
   }
 }
 c_2836 = {
@@ -29,13 +29,13 @@ c_2836 = {
 c_2837 = {
   2696.1.1 = {
     holder = 1000260
-    liege = d_yilanashanmai
+    liege = d_yllana_mts
   }
 }
 c_2944 = {
   2696.1.1 = {
     holder = 1000261
-    liege = d_yilanashanmai
+    liege = d_yllana_mts
   }
 }
 c_2945 = {
@@ -47,7 +47,7 @@ c_2945 = {
 c_2946 = {
   2696.1.1 = {
     holder = 1000262
-    liege = d_yilanashanmai
+    liege = d_yllana_mts
   }
 }
 c_2947 = {

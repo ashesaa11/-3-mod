@@ -2,7 +2,7 @@
 ###beifangwangguo
 
 ##nagefalishanmai
-d_nagefalishanmai = {
+d_naglfari_mts = {
   2696.1.1 = {
     holder = 1000061
     liege = 0
@@ -11,25 +11,25 @@ d_nagefalishanmai = {
 c_853 = {
   2696.1.1 = {
     holder = 1000725
-    liege = d_nagefalishanmai
+    liege = d_naglfari_mts
   }
 }
 c_854 = {
   2696.1.1 = {
     holder = 1000726
-    liege = d_nagefalishanmai
+    liege = d_naglfari_mts
   }
 }
 c_855 = {
   2696.1.1 = {
     holder = 1000727
-    liege = d_nagefalishanmai
+    liege = d_naglfari_mts
   }
 }
 c_856 = {
   2696.1.1 = {
     holder = 1000728
-    liege = d_nagefalishanmai
+    liege = d_naglfari_mts
   }
 }
 c_780 = {
@@ -41,19 +41,19 @@ c_780 = {
 c_781 = {
   2696.1.1 = {
     holder = 1000729
-    liege = d_nagefalishanmai
+    liege = d_naglfari_mts
   }
 }
 c_782 = {
   2696.1.1 = {
     holder = 1000730
-    liege = d_nagefalishanmai
+    liege = d_naglfari_mts
   }
 }
 c_783 = {
   2696.1.1 = {
     holder = 1000731
-    liege = d_nagefalishanmai
+    liege = d_naglfari_mts
   }
 }
 c_784 = {
@@ -65,25 +65,25 @@ c_784 = {
 c_785 = {
   2696.1.1 = {
     holder = 1000732
-    liege = d_nagefalishanmai
+    liege = d_naglfari_mts
   }
 }
 c_786 = {
   2696.1.1 = {
     holder = 1000733
-    liege = d_nagefalishanmai
+    liege = d_naglfari_mts
   }
 }
 c_787 = {
   2696.1.1 = {
     holder = 1000734
-    liege = d_nagefalishanmai
+    liege = d_naglfari_mts
   }
 }
 c_788 = {
   2696.1.1 = {
     holder = 1000735
-    liege = d_nagefalishanmai
+    liege = d_naglfari_mts
   }
 }
 c_789 = {
@@ -100,7 +100,7 @@ c_790 = {
 }
 
 ##diyudingfengshanmai
-d_diyudingfengshanmai = {
+d_hell_peaks = {
   2696.1.1 = {
     holder = 1000062
     liege = 0
@@ -109,7 +109,7 @@ d_diyudingfengshanmai = {
 c_792 = {
   2696.1.1 = {
     holder = 1000736
-    liege = d_diyudingfengshanmai
+    liege = d_hell_peaks
   }
 }
 c_793 = {
@@ -127,13 +127,13 @@ c_794 = {
 c_705 = {
   2696.1.1 = {
     holder = 1000737
-    liege = d_diyudingfengshanmai
+    liege = d_hell_peaks
   }
 }
 c_706 = {
   2696.1.1 = {
     holder = 1000738
-    liege = d_diyudingfengshanmai
+    liege = d_hell_peaks
   }
 }
 c_707 = {
@@ -145,19 +145,19 @@ c_707 = {
 c_708 = {
   2696.1.1 = {
     holder = 1000739
-    liege = d_diyudingfengshanmai
+    liege = d_hell_peaks
   }
 }
 c_709 = {
   2696.1.1 = {
     holder = 1000740
-    liege = d_diyudingfengshanmai
+    liege = d_hell_peaks
   }
 }
 c_710 = {
   2696.1.1 = {
     holder = 1000741
-    liege = d_diyudingfengshanmai
+    liege = d_hell_peaks
   }
 }
 c_711 = {
@@ -169,18 +169,18 @@ c_711 = {
 c_712 = {
   2696.1.1 = {
     holder = 1000742
-    liege = d_diyudingfengshanmai
+    liege = d_hell_peaks
   }
 }
 c_713 = {
   2696.1.1 = {
     holder = 1000743
-    liege = d_diyudingfengshanmai
+    liege = d_hell_peaks
   }
 }
 
 ##wanahaimushanmai
-d_wanahaimushanmai = {
+d_vanaheim_mts = {
   2696.1.1 = {
     holder = 1000063
     liege = 0
@@ -189,13 +189,13 @@ d_wanahaimushanmai = {
 c_813 = {
   2696.1.1 = {
     holder = 1000744
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_814 = {
   2696.1.1 = {
     holder = 1000745
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_815 = {
@@ -207,31 +207,31 @@ c_815 = {
 c_816 = {
   2696.1.1 = {
     holder = 1000746
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_817 = {
   2696.1.1 = {
     holder = 1000747
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_818 = {
   2696.1.1 = {
     holder = 1000748
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_819 = {
   2696.1.1 = {
     holder = 1000749
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_820 = {
   2696.1.1 = {
     holder = 1000750
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_821 = {
@@ -243,121 +243,121 @@ c_821 = {
 c_822 = {
   2696.1.1 = {
     holder = 1000751
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_823 = {
   2696.1.1 = {
     holder = 1000752
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_824 = {
   2696.1.1 = {
     holder = 1000753
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_825 = {
   2696.1.1 = {
     holder = 1000754
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_826 = {
   2696.1.1 = {
     holder = 1000755
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_827 = {
   2696.1.1 = {
     holder = 1000756
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_984 = {
   2696.1.1 = {
     holder = 1000757
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_985 = {
   2696.1.1 = {
     holder = 1000758
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_986 = {
   2696.1.1 = {
     holder = 1000759
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_987 = {
   2696.1.1 = {
     holder = 1000760
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_988 = {
   2696.1.1 = {
     holder = 1000761
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_989 = {
   2696.1.1 = {
     holder = 1000762
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_990 = {
   2696.1.1 = {
     holder = 1000763
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_1049 = {
   2696.1.1 = {
     holder = 1000764
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_1050 = {
   2696.1.1 = {
     holder = 1000765
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_1051 = {
   2696.1.1 = {
     holder = 1000766
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_1052 = {
   2696.1.1 = {
     holder = 1000767
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_1053 = {
   2696.1.1 = {
     holder = 1000768
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_1054 = {
   2696.1.1 = {
     holder = 1000769
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_1055 = {
   2696.1.1 = {
     holder = 1000770
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_1056 = {
@@ -369,48 +369,48 @@ c_1056 = {
 c_1057 = {
   2696.1.1 = {
     holder = 1000771
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_1058 = {
   2696.1.1 = {
     holder = 1000772
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_1059 = {
   2696.1.1 = {
     holder = 1000773
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_1060 = {
   2696.1.1 = {
     holder = 1000774
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_1061 = {
   2696.1.1 = {
     holder = 1000775
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_1062 = {
   2696.1.1 = {
     holder = 1000776
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 c_874 = {
   2696.1.1 = {
     holder = 1000777
-    liege = d_wanahaimushanmai
+    liege = d_vanaheim_mts
   }
 }
 
 ##bingyashanmai
-d_bingyashanmai = {
+d_ice_fang_mts = {
   2696.1.1 = {
     holder = 1000064
     liege = 0
@@ -419,67 +419,67 @@ d_bingyashanmai = {
 c_1206 = {
   2696.1.1 = {
     holder = 1000778
-    liege = d_bingyashanmai
+    liege = d_ice_fang_mts
   }
 }
 c_1207 = {
   2696.1.1 = {
     holder = 1000779
-    liege = d_bingyashanmai
+    liege = d_ice_fang_mts
   }
 }
 c_1208 = {
   2696.1.1 = {
     holder = 1000780
-    liege = d_bingyashanmai
+    liege = d_ice_fang_mts
   }
 }
 c_1209 = {
   2696.1.1 = {
     holder = 1000781
-    liege = d_bingyashanmai
+    liege = d_ice_fang_mts
   }
 }
 c_1042 = {
   2696.1.1 = {
     holder = 1000782
-    liege = d_bingyashanmai
+    liege = d_ice_fang_mts
   }
 }
 c_1043 = {
   2696.1.1 = {
     holder = 1000783
-    liege = d_bingyashanmai
+    liege = d_ice_fang_mts
   }
 }
 c_1044 = {
   2696.1.1 = {
     holder = 1000784
-    liege = d_bingyashanmai
+    liege = d_ice_fang_mts
   }
 }
 c_909 = {
   2696.1.1 = {
     holder = 1000785
-    liege = d_bingyashanmai
+    liege = d_ice_fang_mts
   }
 }
 c_910 = {
   2696.1.1 = {
     holder = 1000786
-    liege = d_bingyashanmai
+    liege = d_ice_fang_mts
   }
 }
 c_911 = {
   2696.1.1 = {
     holder = 1000787
-    liege = d_bingyashanmai
+    liege = d_ice_fang_mts
   }
 }
 c_912 = {
   2696.1.1 = {
     holder = 1000788
-    liege = d_bingyashanmai
+    liege = d_ice_fang_mts
   }
 }
 c_913 = {
@@ -497,13 +497,13 @@ c_914 = {
 c_915 = {
   2696.1.1 = {
     holder = 1000789
-    liege = d_bingyashanmai
+    liege = d_ice_fang_mts
   }
 }
 c_916 = {
   2696.1.1 = {
     holder = 1000790
-    liege = d_bingyashanmai
+    liege = d_ice_fang_mts
   }
 }
 c_917 = {
@@ -515,24 +515,24 @@ c_917 = {
 c_918 = {
   2696.1.1 = {
     holder = 1000791
-    liege = d_bingyashanmai
+    liege = d_ice_fang_mts
   }
 }
 c_919 = {
   2696.1.1 = {
     holder = 1000792
-    liege = d_bingyashanmai
+    liege = d_ice_fang_mts
   }
 }
 c_920 = {
   2696.1.1 = {
     holder = 1000793
-    liege = d_bingyashanmai
+    liege = d_ice_fang_mts
   }
 }
 c_921 = {
   2696.1.1 = {
     holder = 1000794
-    liege = d_bingyashanmai
+    liege = d_ice_fang_mts
   }
 }

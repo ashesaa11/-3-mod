@@ -1,8 +1,8 @@
-﻿e_batuoniya = {
+﻿e_bretonnia = {
     color = { 147 165 111 }
-    k_gelongnik = {
+    k_couronne = {
         color = { 60 55 53 }
-        d_gelongni = {
+        d_couronne_duchy = {
             color = { 92 8 125 }
             c_1575 = {
                 color = { 38 156 93 }
@@ -99,7 +99,7 @@
                 b_2169 = { province = 2169 }
             }
         }
-        d_niangnisihaiang = {
+        d_lyonesse = {
             color = { 120 194 50 }
             c_1880 = {
                 color = { 2 197 151 }
@@ -162,7 +162,7 @@
                 b_3794 = { province = 3794 }
             }
         }
-        d_yadengsenlin = {
+        d_arden = {
             color = { 250 213 27 }
             c_1876 = {
                 color = { 5 177 44 }
@@ -212,7 +212,7 @@
                 b_3304 = { province = 3304 }
             }
         }
-        d_bunienniehe = {
+        d_brianne_river = {
             color = { 209 12 221 }
             c_2186 = {
                 color = { 138 182 47 }
@@ -271,7 +271,7 @@
                 b_4835 = { province = 4835 }
             }
         }
-        d_basituonie = {
+        d_bastonne = {
             color = { 55 115 226 }
             c_2159 = {
                 color = { 74 220 181 }
@@ -359,9 +359,9 @@
             }
         }
     }
-    k_kaerkasong = {
+    k_carcassonne = {
         color = { 236 223 184 }
-        d_kaerkasong = {
+        d_carcassonne_duchy = {
             color = { 29 7 63 }
             c_2487 = {
                 color = { 103 141 151 }
@@ -458,7 +458,7 @@
                 b_5935 = { province = 5935 }
             }
         }
-        d_xialong = {
+        d_chalons = {
             color = { 136 204 228 }
             c_2478 = {
                 color = { 62 50 7 }
@@ -484,7 +484,7 @@
                 b_5398 = { province = 5398 }
             }
         }
-        d_keweiluo = {
+        d_corveone = {
             color = { 78 156 252 }
             c_2421 = {
                 color = { 34 194 30 }
@@ -504,9 +504,9 @@
             }
         }
     }
-    k_aisuoluolun = {
+    k_loren = {
         color = { 202 68 60 }
-        d_shidaixiangshu = {
+        d_oak_of_ages = {
             color = { 160 178 116 }
             c_2621 = {
                 color = { 166 75 182 }
@@ -516,7 +516,7 @@
                 b_5359 = { province = 5359 }
             }
         }
-        d_junwanglin = {
+        d_lordship = {
             color = { 140 225 26 }
             c_2723 = {
                 color = { 77 40 114 }
@@ -530,7 +530,7 @@
                 b_5687 = { province = 5687 }
             }
         }
-        d_waertiezeng = {
+        d_valaya_anvil = {
             color = { 88 199 73 }
             c_2440 = {
                 color = { 61 5 241 }
@@ -565,7 +565,7 @@
                 b_5662 = { province = 5662 }
             }
         }
-        d_liushuigong = {
+        d_flowwater_palace = {
             color = { 81 153 108 }
             c_2438 = {
                 color = { 175 213 238 }
@@ -580,7 +580,7 @@
                 b_4750 = { province = 4750 }
             }
         }
-        d_fenduoyanting = {
+        d_fendoth_hall = {
             color = { 86 50 92 }
             c_2505 = {
                 color = { 12 29 78 }
@@ -596,11 +596,11 @@
     }
 }
 
-e_leimandiguo = {
+e_empire_of_man = {
     color = { 2 225 209 }
-    k_aisitaliyak = {
+    k_estalia = {
         color = { 59 131 193 }
-        d_yilanashanmai = {
+        d_yllana_mts = {
             color = { 60 85 121 }
             c_2834 = {
                 color = { 249 60 237 }
@@ -793,9 +793,9 @@ e_leimandiguo = {
             }
         }
     }
-    k_tilierk = {
+    k_tilea = {
         color = { 164 72 231 }
-        d_tilier = {
+        d_tilea_duchy = {
             color = { 235 139 244 }
             c_2886 = {
                 color = { 10 88 46 }
@@ -879,9 +879,9 @@ e_leimandiguo = {
             }
         }
     }
-    k_bianjingqinwangling = {
+    k_border_princes = {
         color = { 251 66 110 }
-        d_xibianjingqinwangling = {
+        d_west_border_princes = {
             color = { 203 184 120 }
             c_2774 = {
                 color = { 169 156 193 }
@@ -972,7 +972,7 @@ e_leimandiguo = {
                 b_7052 = { province = 7052 }
             }
         }
-        d_dongbianjingqinwangling = {
+        d_east_border_princes = {
             color = { 46 117 197 }
             c_2648 = {
                 color = { 130 217 122 }
@@ -1044,11 +1044,11 @@ e_leimandiguo = {
     }
 }
 
-e_huishan = {
+e_gray_mountains = {
     color = { 27 216 162 }
-    k_beibuhuiseshanmaiwangguo = {
+    k_north_gray_mts_kingdom = {
         color = { 166 145 213 }
-        d_jintekuanshan = {
+        d_gunthar_mine = {
             color = { 19 171 120 }
             c_1812 = {
                 color = { 143 124 246 }
@@ -1076,7 +1076,7 @@ e_huishan = {
                 b_2722 = { province = 2722 }
             }
         }
-        d_beibuhuiseshanmai = {
+        d_north_gray_mts = {
             color = { 67 24 4 }
             c_2026 = {
                 color = { 135 80 110 }
@@ -1127,9 +1127,9 @@ e_huishan = {
             }
         }
     }
-    k_nanbuhuiseshanmaiwangguo = {
+    k_south_gray_mts_kingdom = {
         color = { 100 169 92 }
-        d_nanbuhuiseshanmai = {
+        d_south_gray_mts = {
             color = { 99 12 165 }
             c_2175 = {
                 color = { 255 228 74 }
@@ -1229,7 +1229,7 @@ e_huishan = {
                 b_5085 = { province = 5085 }
             }
         }
-        d_shandidongku = {
+        d_underway_caverns = {
             color = { 85 13 120 }
             c_2633 = {
                 color = { 171 119 190 }
@@ -1328,11 +1328,11 @@ e_huishan = {
     }
 }
 
-e_heiseshanmaie = {
+e_worlds_edge_mts = {
     color = { 46 216 126 }
     k_nanbuheiseshanmai = {
         color = { 221 76 164 }
-        d_baiyinzhilu = {
+        d_silver_road = {
             color = { 200 170 39 }
             c_2424 = {
                 color = { 40 71 34 }
@@ -1435,7 +1435,7 @@ e_heiseshanmaie = {
                 b_5086 = { province = 5086 }
             }
         }
-        d_heiseshanmai = {
+        d_black_mts_duchy = {
             color = { 180 254 254 }
             c_2454 = {
                 color = { 40 98 191 }
@@ -1509,7 +1509,7 @@ e_heiseshanmaie = {
                 b_5480 = { province = 5480 }
             }
         }
-        d_heishui = {
+        d_blackwater = {
             color = { 237 221 183 }
             c_2430 = {
                 color = { 149 61 175 }
@@ -1531,7 +1531,7 @@ e_heiseshanmaie = {
                 b_4829 = { province = 4829 }
             }
         }
-        d_leigufeng = {
+        d_thunder_valley = {
             color = { 126 231 155 }
             c_2233 = {
                 color = { 228 241 178 }
@@ -1615,9 +1615,9 @@ e_heiseshanmaie = {
             }
         }
     }
-    k_beibuhuiseshanmai = {
+    k_north_gray_mts = {
         color = { 136 43 129 }
-        d_jianfengaikou = {
+        d_peak_pass = {
             color = { 95 202 183 }
             c_1849 = {
                 color = { 246 212 250 }
@@ -1667,7 +1667,7 @@ e_heiseshanmaie = {
                 b_3359 = { province = 3359 }
             }
         }
-        d_beishijiebianyuanshanmai = {
+        d_north_worlds_edge = {
             color = { 4 36 174 }
             c_1599 = {
                 color = { 127 130 239 }
@@ -1858,7 +1858,7 @@ e_heiseshanmaie = {
                 b_2220 = { province = 2220 }
             }
         }
-        d_geluomaidenishanmai = {
+        d_grom_mts = {
             color = { 68 41 236 }
             c_956 = {
                 color = { 12 171 255 }
@@ -1975,9 +1975,9 @@ e_heiseshanmaie = {
     }
 }
 
-e_empire = {
+e_the_empire = {
     color = { 148 79 81 }
-    k_westk = {
+    k_western_marches = {
         color = { 175 158 93 }
         d_weisite = {
             color = { 152 180 36 }
@@ -2051,7 +2051,7 @@ e_empire = {
                 b_2847 = { province = 2847 }
             }
         }
-        d_miwuqiuling = {
+        d_mist_hills = {
             color = { 142 223 32 }
             c_1331 = {
                 color = { 184 194 239 }
@@ -2097,9 +2097,9 @@ e_empire = {
             }
         }
     }
-    k_midengk = {
+    k_middenland = {
         color = { 239 25 167 }
-        d_midengling = {
+        d_middenland = {
             color = { 40 129 83 }
             c_1756 = {
                 color = { 2 103 130 }
@@ -2254,7 +2254,7 @@ e_empire = {
                 b_2396 = { province = 2396 }
             }
         }
-        d_nuodengling = {
+        d_nordland = {
             color = { 16 2 121 }
             c_1263 = {
                 color = { 16 205 87 }
@@ -2326,7 +2326,7 @@ e_empire = {
                 b_1748 = { province = 1748 }
             }
         }
-        d_laolunluolunsenlin = {
+        d_loren_forest = {
             color = { 12 14 7 }
             c_1376 = {
                 color = { 150 235 88 }
@@ -2346,7 +2346,7 @@ e_empire = {
                 b_1706 = { province = 1706 }
             }
         }
-        d_huokeling = {
+        d_hochland = {
             color = { 118 164 60 }
             c_1455 = {
                 color = { 69 203 63 }
@@ -2394,7 +2394,7 @@ e_empire = {
                 b_1716 = { province = 1716 }
             }
         }
-        d_zhongbushanmai = {
+        d_central_mts = {
             color = { 217 29 200 }
             c_1356 = {
                 color = { 226 237 186 }
@@ -2428,7 +2428,7 @@ e_empire = {
                 b_1851 = { province = 1851 }
             }
         }
-        d_aositeling = {
+        d_osterland = {
             color = { 160 226 244 }
             c_1217 = {
                 color = { 224 118 245 }
@@ -2492,9 +2492,9 @@ e_empire = {
             }
         }
     }
-    k_ruikek = {
+    k_reikland = {
         color = { 224 237 188 }
-        d_ruikeling = {
+        d_reikland = {
             color = { 152 101 238 }
             c_1925 = {
                 color = { 140 179 143 }
@@ -2577,7 +2577,7 @@ e_empire = {
                 b_3962 = { province = 3962 }
             }
         }
-        d_wuboruikeyaosai = {
+        d_uborik_fortress = {
             color = { 244 107 146 }
             c_2158 = {
                 color = { 204 161 18 }
@@ -2586,7 +2586,7 @@ e_empire = {
                 b_3806 = { province = 3806 }
             }
         }
-        d_sitier = {
+        d_stirland = {
             color = { 175 133 187 }
             c_2020 = {
                 color = { 166 89 29 }
@@ -2677,9 +2677,9 @@ e_empire = {
             }
         }
     }
-    k_talabeikek = {
+    k_talabecland = {
         color = { 191 36 150 }
-        d_talabeikeling = {
+        d_talabecland = {
             color = { 139 20 139 }
             c_1678 = {
                 color = { 73 126 65 }
@@ -2853,7 +2853,7 @@ e_empire = {
                 b_1963 = { province = 1963 }
             }
         }
-        d_aositemake = {
+        d_ostermark = {
             color = { 4 211 93 }
             c_1505 = {
                 color = { 23 108 81 }
@@ -2987,9 +2987,9 @@ e_empire = {
             }
         }
     }
-    k_weisenk = {
+    k_wissenland = {
         color = { 157 250 219 }
-        d_weisengling = {
+        d_wissenland = {
             color = { 175 160 219 }
             c_2173 = {
                 color = { 1 242 153 }
@@ -3035,7 +3035,7 @@ e_empire = {
                 b_4838 = { province = 4838 }
             }
         }
-        d_aiweiling = {
+        d_aveheim = {
             color = { 216 106 201 }
             c_2222 = {
                 color = { 44 172 50 }
@@ -3108,7 +3108,7 @@ e_empire = {
                 b_4509 = { province = 4509 }
             }
         }
-        d_suoerling = {
+        d_solland = {
             color = { 67 180 113 }
             c_2414 = {
                 color = { 178 10 105 }
@@ -3151,7 +3151,7 @@ e_empire = {
                 b_5360 = { province = 5360 }
             }
         }
-        d_muteling = {
+        d_moot = {
             color = { 81 67 238 }
             c_2154 = {
                 color = { 98 225 118 }
@@ -3176,9 +3176,9 @@ e_empire = {
             }
         }
     }
-    k_xierwaniya = {
+    k_sylvania = {
         color = { 29 127 249 }
-        d_beixierwaniya = {
+        d_north_sylvania = {
             color = { 243 161 117 }
             c_1996 = {
                 color = { 195 71 120 }
@@ -3247,7 +3247,7 @@ e_empire = {
                 b_3132 = { province = 3132 }
             }
         }
-        d_nanxierwaniya = {
+        d_south_sylvania = {
             color = { 100 168 254 }
             c_2284 = {
                 color = { 97 121 141 }
@@ -3385,11 +3385,11 @@ e_empire = {
     }
 }
 
-e_jisilifu = {
+e_kislev = {
     color = { 1 219 22 }
-    k_beifangxingsheng = {
+    k_northern_provinces = {
         color = { 25 154 238 }
-        d_linsikehe = {
+        d_linsky_river = {
             color = { 65 200 71 }
             c_1123 = {
                 color = { 210 158 67 }
@@ -3433,7 +3433,7 @@ e_jisilifu = {
                 b_1422 = { province = 1422 }
             }
         }
-        d_jumoguodu = {
+        d_ogre_country = {
             color = { 137 210 110 }
             c_1008 = {
                 color = { 70 105 119 }
@@ -3605,7 +3605,7 @@ e_jisilifu = {
                 b_857 = { province = 857 }
             }
         }
-        d_diyushenken = {
+        d_hell_pit = {
             color = { 190 142 219 }
             c_1020 = {
                 color = { 71 182 28 }
@@ -3626,7 +3626,7 @@ e_jisilifu = {
                 b_989 = { province = 989 }
             }
         }
-        d_shouzhuzhicheng = {
+        d_cursed_city = {
             color = { 55 216 190 }
             c_1077 = {
                 color = { 38 77 187 }
@@ -3767,9 +3767,9 @@ e_jisilifu = {
             }
         }
     }
-    k_nanfangxingsheng = {
+    k_southern_provinces = {
         color = { 9 151 191 }
-        d_wusikehe = {
+        d_usk_river = {
             color = { 70 124 174 }
             c_1323 = {
                 color = { 254 52 23 }
@@ -3955,11 +3955,11 @@ e_jisilifu = {
     }
 }
 
-e_nuosika = {
+e_norsca = {
     color = { 186 184 197 }
-    k_jumowangguo = {
+    k_troll_country = {
         color = { 242 121 240 }
-        d_jurenzhixiangshanmai = {
+        d_giant_home_mts = {
             color = { 225 136 194 }
             c_828 = {
                 color = { 130 229 123 }
@@ -4069,7 +4069,7 @@ e_nuosika = {
                 b_668 = { province = 668 }
             }
         }
-        d_jumoshanmai = {
+        d_troll_mts = {
             color = { 43 14 225 }
             c_850 = {
                 color = { 119 207 157 }
@@ -4164,7 +4164,7 @@ e_nuosika = {
                 b_838 = { province = 838 }
             }
         }
-        d_diyushanmai = {
+        d_hell_mts = {
             color = { 46 242 17 }
             c_694 = {
                 color = { 89 21 32 }
@@ -4246,9 +4246,9 @@ e_nuosika = {
             }
         }
     }
-    k_beifangwangguo = {
+    k_northern_kingdom = {
         color = { 15 164 172 }
-        d_nagefalishanmai = {
+        d_naglfari_mts = {
             color = { 187 164 52 }
             c_853 = {
                 color = { 91 17 56 }
@@ -4330,7 +4330,7 @@ e_nuosika = {
                 b_465 = { province = 465 }
             }
         }
-        d_diyudingfengshanmai = {
+        d_hell_peaks = {
             color = { 25 110 180 }
             c_792 = {
                 color = { 151 46 203 }
@@ -4398,7 +4398,7 @@ e_nuosika = {
                 b_309 = { province = 309 }
             }
         }
-        d_wanahaimushanmai = {
+        d_vanaheim_mts = {
             color = { 144 178 229 }
             c_813 = {
                 color = { 58 152 68 }
@@ -4594,7 +4594,7 @@ e_nuosika = {
                 b_584 = { province = 584 }
             }
         }
-        d_bingyashanmai = {
+        d_ice_fang_mts = {
             color = { 236 2 235 }
             c_1206 = {
                 color = { 179 213 26 }
@@ -4702,7 +4702,7 @@ e_nuosika = {
             }
         }
     }
-    k_aobienk = {
+    k_albion = {
         color = { 105 189 67 }
         d_aobien = {
             color = { 81 68 223 }
@@ -4765,9 +4765,9 @@ e_nuosika = {
     }
 }
 
-e_jiashikadelakek = {
+e_gash_kadarak = {
     color = { 73 187 15 }
-    k_beifanghuangyuan = {
+    k_northern_wastes = {
         color = { 156 69 101 }
         d_haigugaoyuan = {
             color = { 2 99 15 }
@@ -4935,7 +4935,7 @@ e_jiashikadelakek = {
                 b_2407 = { province = 2407 }
             }
         }
-        d_zuzhouhuangyuan = {
+        d_ancestor_wastes = {
             color = { 48 140 177 }
             c_1724 = {
                 color = { 48 247 126 }
@@ -5475,7 +5475,7 @@ e_jiashikadelakek = {
             }
         }
     }
-    k_nanfanghundunwangguo = {
+    k_south_chaos_kingdom = {
         color = { 198 141 68 }
         d_langye = {
             color = { 61 59 101 }
@@ -5619,7 +5619,7 @@ e_jiashikadelakek = {
                 b_5491 = { province = 5491 }
             }
         }
-        d_bengxinghuanagyuan = {
+        d_fallen_star_wastes = {
             color = { 219 99 236 }
             c_2469 = {
                 color = { 204 24 161 }
@@ -5737,7 +5737,7 @@ e_jiashikadelakek = {
                 b_5515 = { province = 5515 }
             }
         }
-        d_huxiaohuangyuan = {
+        d_tiger_wastes = {
             color = { 67 213 102 }
             c_2672 = {
                 color = { 216 171 152 }
@@ -6011,9 +6011,9 @@ e_jiashikadelakek = {
     }
 }
 
-e_edie = {
+e_badlands = {
     color = { 23 214 41 }
-    k_bedik = {
+    k_north_badlands = {
         color = { 125 214 31 }
         d_xuehegu = {
             color = { 103 230 135 }
@@ -6099,7 +6099,7 @@ e_edie = {
                 b_5361 = { province = 5361 }
             }
         }
-        d_siwangaikou = {
+        d_death_pass = {
             color = { 237 216 150 }
             c_2573 = {
                 color = { 143 163 80 }
@@ -6258,7 +6258,7 @@ e_edie = {
                 b_5968 = { province = 5968 }
             }
         }
-        d_bafengshan = {
+        d_eight_peaks = {
             color = { 210 6 179 }
             c_2869 = {
                 color = { 69 105 236 }
@@ -6382,7 +6382,7 @@ e_edie = {
                 b_6527 = { province = 6527 }
             }
         }
-        d_nanshijiebianyuanhsanmai = {
+        d_south_worlds_edge = {
             color = { 50 228 66 }
             c_3012 = {
                 color = { 34 42 100 }
@@ -6448,9 +6448,9 @@ e_edie = {
             }
         }
     }
-    k_edik = {
+    k_edict = {
         color = { 7 254 36 }
-        d_nanedi = {
+        d_south_badlands = {
             color = { 24 238 187 }
             c_577 = {
                 color = { 198 182 63 }
@@ -6594,7 +6594,7 @@ e_edie = {
                 b_7135 = { province = 7135 }
             }
         }
-        d_dongedi = {
+        d_east_badlands = {
             color = { 177 98 230 }
             c_3041 = {
                 color = { 75 250 216 }
@@ -6783,7 +6783,7 @@ e_edie = {
                 b_7453 = { province = 7453 }
             }
         }
-        d_dushuihe = {
+        d_fording_river = {
             color = { 55 139 254 }
             c_3129 = {
                 color = { 127 149 169 }
@@ -6896,9 +6896,9 @@ e_edie = {
             }
         }
     }
-    k_nedik = {
+    k_nordland = {
         color = { 84 45 111 }
-        d_fengkuangzhaozhe = {
+        d_mad_summoners = {
             color = { 76 153 123 }
             c_3106 = {
                 color = { 145 186 159 }
@@ -7002,7 +7002,7 @@ e_edie = {
                 b_7101 = { province = 7101 }
             }
         }
-        d_xiedi = {
+        d_evil_lands = {
             color = { 210 20 121 }
             c_2695 = {
                 color = { 0 28 80 }
@@ -7186,9 +7186,9 @@ e_edie = {
     }
 }
 
-e_nihekala = {
+e_nehekhara = {
     color = { 174 66 144 }
-    k_beibulieguo = {
+    k_northern_realms = {
         color = { 105 83 53 }
         d_muzhaouxianag = {
             color = { 118 76 188 }
@@ -7504,7 +7504,7 @@ e_nihekala = {
                 b_7887 = { province = 7887 }
             }
         }
-        d_huosirenhuaiken = {
+        d_fire_mournful = {
             color = { 42 15 136 }
             c_3348 = {
                 color = { 116 17 158 }
@@ -7786,7 +7786,7 @@ e_nihekala = {
                 b_7878 = { province = 7878 }
             }
         }
-        d_nanshijiebianyuanshanmai = {
+        d_south_worlds_edge = {
             color = { 234 213 102 }
             c_3463 = {
                 color = { 229 239 161 }
@@ -7916,7 +7916,7 @@ e_nihekala = {
                 b_8340 = { province = 8340 }
             }
         }
-        d_yeshouguodu = {
+        d_beastlands = {
             color = { 187 176 152 }
             c_3453 = {
                 color = { 0 247 32 }
@@ -8063,7 +8063,7 @@ e_nihekala = {
             }
         }
     }
-    k_nanfanglieguo = {
+    k_southern_realms = {
         color = { 191 237 218 }
         d_dayoumingsanjiaozhou = {
             color = { 34 164 30 }
@@ -8296,7 +8296,7 @@ e_nihekala = {
                 b_8562 = { province = 8562 }
             }
         }
-        d_huangjinaikou = {
+        d_golden_pass = {
             color = { 229 146 200 }
             c_3585 = {
                 color = { 132 53 208 }
@@ -8363,7 +8363,7 @@ e_nihekala = {
             }
         }
     }
-    k_alabiwangguo = {
+    k_arabia = {
         color = { 248 244 79 }
         d_siliezhidi = {
             color = { 123 38 92 }
@@ -8473,7 +8473,7 @@ e_nihekala = {
                 b_8243 = { province = 8243 }
             }
         }
-        d_alabihaiang = {
+        d_arabian_coast = {
             color = { 141 131 22 }
             c_3260 = {
                 color = { 229 173 47 }
@@ -8535,7 +8535,7 @@ e_nihekala = {
                 b_7754 = { province = 7754 }
             }
         }
-        d_cikezhidi = {
+        d_assassin_land = {
             color = { 40 160 245 }
             c_3290 = {
                 color = { 45 54 54 }
@@ -8641,7 +8641,7 @@ e_nihekala = {
                 b_8101 = { province = 8101 }
             }
         }
-        d_alabidashamo = {
+        d_arabian_desert = {
             color = { 166 106 160 }
             c_3386 = {
                 color = { 115 239 134 }
@@ -8724,7 +8724,7 @@ e_nihekala = {
                 b_8107 = { province = 8107 }
             }
         }
-        d_atalanshanmai = {
+        d_atalan_mts = {
             color = { 123 49 33 }
             c_3306 = {
                 color = { 83 211 88 }
@@ -8800,9 +8800,9 @@ e_nihekala = {
             }
         }
     }
-    k_nanbuyulinwangguo = {
+    k_south_lush_kingdom = {
         color = { 72 172 64 }
-        d_conglinzhixin = {
+        d_jungle_heart = {
             color = { 247 21 13 }
             c_3542 = {
                 color = { 66 79 31 }
@@ -8833,7 +8833,7 @@ e_nihekala = {
                 b_8613 = { province = 8613 }
             }
         }
-        d_zhongyangyulin = {
+        d_central_rainforest = {
             color = { 249 213 174 }
             c_3566 = {
                 color = { 2 103 34 }
@@ -8991,7 +8991,7 @@ e_nihekala = {
                 b_9042 = { province = 9042 }
             }
         }
-        d_xibuyulin = {
+        d_western_jungle = {
             color = { 20 239 38 }
             c_3554 = {
                 color = { 180 208 59 }
@@ -9134,7 +9134,7 @@ e_nihekala = {
                 b_8942 = { province = 8942 }
             }
         }
-        d_zhushenyulin = {
+        d_god_jungle = {
             color = { 215 69 108 }
             c_3630 = {
                 color = { 80 247 250 }
@@ -9301,7 +9301,7 @@ e_nihekala = {
                 b_9132 = { province = 9132 }
             }
         }
-        d_nanbuyulin = {
+        d_southern_jungle = {
             color = { 119 204 114 }
             c_631 = {
                 color = { 47 207 156 }
@@ -9473,11 +9473,11 @@ e_nihekala = {
     }
 }
 
-e_hundunhuangyuan = {
+e_chaos_wastes = {
     color = { 82 202 218 }
-    k_xibuhuangyuan = {
+    k_western_wastes = {
         color = { 164 189 99 }
-        d_posuizhidi = {
+        d_shattered_realm = {
             color = { 81 116 184 }
             c_899 = {
                 color = { 155 207 129 }
@@ -9542,7 +9542,7 @@ e_hundunhuangyuan = {
                 b_303 = { province = 303 }
             }
         }
-        d_beifanaghundunhuangyuan = {
+        d_north_chaos_wastes = {
             color = { 9 97 224 }
             c_40 = {
                 color = { 146 227 182 }
@@ -9756,7 +9756,7 @@ e_hundunhuangyuan = {
                 b_147 = { province = 147 }
             }
         }
-        d_yonghenghuanjiao = {
+        d_eternal_circle = {
             color = { 94 4 29 }
             c_1 = {
                 color = { 56 213 90 }
@@ -9847,7 +9847,7 @@ e_hundunhuangyuan = {
                 b_105 = { province = 105 }
             }
         }
-        d_echouzhongliu = {
+        d_fetid_midstream = {
             color = { 216 203 203 }
             c_686 = {
                 color = { 211 217 55 }
@@ -10260,7 +10260,7 @@ e_hundunhuangyuan = {
             }
         }
     }
-    k_zhongbuhuangyuan = {
+    k_central_wastes = {
         color = { 182 245 50 }
         d_xuezhao = {
             color = { 50 139 153 }
@@ -10448,7 +10448,7 @@ e_hundunhuangyuan = {
                 b_673 = { province = 673 }
             }
         }
-        d_guhaizhilu = {
+        d_ancient_sea_road = {
             color = { 132 170 133 }
             c_900 = {
                 color = { 75 79 118 }
@@ -10669,7 +10669,7 @@ e_hundunhuangyuan = {
                 b_1340 = { province = 1340 }
             }
         }
-        d_kadasha = {
+        d_kadesh = {
             color = { 108 183 50 }
             c_726 = {
                 color = { 28 192 164 }
@@ -10816,7 +10816,7 @@ e_hundunhuangyuan = {
                 b_973 = { province = 973 }
             }
         }
-        d_qimeilagaodi = {
+        d_chimera_heights = {
             color = { 155 118 26 }
             c_961 = {
                 color = { 132 183 72 }
@@ -10939,7 +10939,7 @@ e_hundunhuangyuan = {
                 b_1525 = { province = 1525 }
             }
         }
-        d_dongxingzhilu = {
+        d_east_road = {
             color = { 58 209 146 }
             c_1130 = {
                 color = { 226 13 107 }
@@ -11167,7 +11167,7 @@ e_hundunhuangyuan = {
             }
         }
     }
-    k_dongbuhuangyuan = {
+    k_eastern_wastes = {
         color = { 22 25 91 }
         d_yantianaiqiu = {
             color = { 141 22 86 }
@@ -11502,7 +11502,7 @@ e_hundunhuangyuan = {
                 b_1997 = { province = 1997 }
             }
         }
-        d_hongtuhuangyuan = {
+        d_red_earth_wastes = {
             color = { 9 148 67 }
             c_1521 = {
                 color = { 29 217 22 }
@@ -11660,11 +11660,11 @@ e_hundunhuangyuan = {
     }
 }
 
-e_zhongbushirenmowangguo = {
+e_ogre_kingdoms = {
     color = { 68 16 212 }
-    k_shirenmowangguo = {
+    k_ogre_kingdoms = {
         color = { 74 226 127 }
-        d_yuangujurenzhidi = {
+        d_ancient_giant_land = {
             color = { 51 90 7 }
             c_1859 = {
                 color = { 122 24 223 }
@@ -11830,7 +11830,7 @@ e_zhongbushirenmowangguo = {
                 b_3678 = { province = 3678 }
             }
         }
-        d_baiguzhilu = {
+        d_bone_road = {
             color = { 178 102 78 }
             c_1972 = {
                 color = { 95 0 179 }
@@ -12117,7 +12117,7 @@ e_zhongbushirenmowangguo = {
                 b_4383 = { province = 4383 }
             }
         }
-        d_aitongshanmai = {
+        d_aiton_mts = {
             color = { 134 119 219 }
             c_2302 = {
                 color = { 239 235 189 }
@@ -12245,9 +12245,9 @@ e_zhongbushirenmowangguo = {
             }
         }
     }
-    k_naobulawangguo = {
+    k_nagash_izar = {
         color = { 149 2 183 }
-        d_changyazhilu = {
+        d_long_tusk_road = {
             color = { 85 66 104 }
             c_2583 = {
                 color = { 177 137 23 }
@@ -12465,7 +12465,7 @@ e_zhongbushirenmowangguo = {
         d_guntansanjiaozhou = {
             color = { 207 215 105 }
         }
-        d_naobulaguodu = {
+        d_nagash_country = {
             color = { 10 235 75 }
             c_2812 = {
                 color = { 56 115 47 }
@@ -12769,7 +12769,7 @@ e_zhongbushirenmowangguo = {
                 b_6917 = { province = 6917 }
             }
         }
-        d_julongqundao = {
+        d_dragon_isles = {
             color = { 137 239 30 }
             c_3288 = {
                 color = { 214 239 116 }
@@ -12916,11 +12916,11 @@ e_zhongbushirenmowangguo = {
     }
 }
 
-e_zhendan = {
+e_cathay = {
     color = { 214 94 129 }
-    k_weibeiliesheng = {
+    k_westmark = {
         color = { 51 110 183 }
-        d_changcheng = {
+        d_great_wall = {
             color = { 135 93 15 }
             c_1799 = {
                 color = { 195 148 241 }
@@ -13608,9 +13608,9 @@ e_zhendan = {
             }
         }
     }
-    k_weidongliesheng = {
+    k_eastmark = {
         color = { 36 149 35 }
-        d_haoyuelin = {
+        d_bright_moon = {
             color = { 242 33 115 }
             c_2246 = {
                 color = { 106 126 141 }
@@ -14092,9 +14092,9 @@ e_zhendan = {
             }
         }
     }
-    k_xiyuduhu = {
+    k_western_protectorate = {
         color = { 12 21 193 }
-        d_ciyuanshishamo = {
+        d_warpstone_desert = {
             color = { 23 250 114 }
             c_2082 = {
                 color = { 195 113 184 }
@@ -14299,7 +14299,7 @@ e_zhendan = {
                 b_4994 = { province = 4994 }
             }
         }
-        d_jinshenhuangyuan = {
+        d_golden_wastes = {
             color = { 4 137 108 }
             c_2532 = {
                 color = { 202 38 32 }
@@ -14838,7 +14838,7 @@ e_zhendan = {
             }
         }
     }
-    k_weinanliesheng = {
+    k_southmark = {
         color = { 34 119 11 }
         d_tiantingheyuan = {
             color = { 85 69 167 }
@@ -15451,7 +15451,7 @@ e_zhendan = {
     }
     k_yue = {
         color = { 239 18 20 }
-        d_dayunhe = {
+        d_grand_canal = {
             color = { 121 210 228 }
             c_3051 = {
                 color = { 119 33 95 }
@@ -15692,11 +15692,11 @@ e_zhendan = {
     }
 }
 
-e_najialuosi = {
+e_naggaroth = {
     color = { 178 109 245 }
-    k_huangyuan = {
+    k_wastelands = {
         color = { 91 75 199 }
-        d_kumulin = {
+        d_kumu_forest = {
             color = { 141 157 250 }
             c_798 = {
                 color = { 195 189 222 }
@@ -15773,7 +15773,7 @@ e_najialuosi = {
                 b_686 = { province = 686 }
             }
         }
-        d_luguzhilu = {
+        d_ancient_path = {
             color = { 211 72 201 }
             c_698 = {
                 color = { 130 10 195 }
@@ -16008,9 +16008,9 @@ e_najialuosi = {
             }
         }
     }
-    k_kongbuguodu = {
+    k_realms_of_terror = {
         color = { 9 73 137 }
-        d_gangtieshanmai = {
+        d_iron_mts = {
             color = { 116 63 165 }
             c_883 = {
                 color = { 244 177 243 }
@@ -16113,7 +16113,7 @@ e_najialuosi = {
                 b_1362 = { province = 1362 }
             }
         }
-        d_heiselaodi = {
+        d_black_prison = {
             color = { 141 123 180 }
             c_1092 = {
                 color = { 39 126 241 }
@@ -17093,7 +17093,7 @@ e_najialuosi = {
             }
         }
     }
-    k_xifangshamowangguo = {
+    k_western_desert = {
         color = { 243 179 180 }
         d_bintiehaian = {
             color = { 147 245 29 }
@@ -17240,7 +17240,7 @@ e_najialuosi = {
                 b_1439 = { province = 1439 }
             }
         }
-        d_hongshashamo = {
+        d_red_sands = {
             color = { 132 10 104 }
             c_1316 = {
                 color = { 117 97 207 }
@@ -17424,7 +17424,7 @@ e_najialuosi = {
                 b_3196 = { province = 3196 }
             }
         }
-        d_tieshashamo = {
+        d_iron_sands = {
             color = { 109 239 96 }
             c_1963 = {
                 color = { 248 188 165 }
@@ -17522,9 +17522,9 @@ e_najialuosi = {
             }
         }
     }
-    k_beimeiyulinwangguo = {
+    k_north_lush_kingdom = {
         color = { 153 51 194 }
-        d_taitanqunfeng = {
+        d_titan_peaks = {
             color = { 76 61 121 }
             c_2482 = {
                 color = { 229 153 149 }
@@ -18320,7 +18320,7 @@ e_najialuosi = {
                 b_5719 = { province = 5719 }
             }
         }
-        d_pahualaxiaayulin = {
+        d_pahuaxia_jungle = {
             color = { 145 185 48 }
             c_3004 = {
                 color = { 163 29 243 }
@@ -18467,11 +18467,11 @@ e_najialuosi = {
     }
 }
 
-e_nanmeidiguo = {
+e_lustria = {
     color = { 24 150 93 }
-    k_beifaanyulin = {
+    k_northern_forests = {
         color = { 112 222 196 }
-        d_ailamazhaozhe = {
+        d_elama_summoners = {
             color = { 172 163 139 }
             c_3137 = {
                 color = { 77 185 36 }
@@ -18617,7 +18617,7 @@ e_nanmeidiguo = {
                 b_7555 = { province = 7555 }
             }
         }
-        d_lvwuyulin = {
+        d_green_mist_jungle = {
             color = { 218 170 162 }
             c_3189 = {
                 color = { 135 14 172 }
@@ -18872,7 +18872,7 @@ e_nanmeidiguo = {
                 b_7706 = { province = 7706 }
             }
         }
-        d_shirenyuzhaozhe = {
+        d_piranha_summoners = {
             color = { 168 36 240 }
             c_3252 = {
                 color = { 97 210 41 }
@@ -18990,7 +18990,7 @@ e_nanmeidiguo = {
             }
         }
     }
-    k_zhongbuyulinwangguo = {
+    k_central_lush_kingdom = {
         color = { 138 98 184 }
         d_haiguiqundao = {
             color = { 204 200 131 }
@@ -19283,7 +19283,7 @@ e_nanmeidiguo = {
                 b_8620 = { province = 8620 }
             }
         }
-        d_xixuewenzhaozhe = {
+        d_blood_summoners = {
             color = { 158 171 152 }
             c_3400 = {
                 color = { 126 12 232 }
@@ -19407,7 +19407,7 @@ e_nanmeidiguo = {
                 b_8642 = { province = 8642 }
             }
         }
-        d_wangdaoyulin = {
+        d_kings_jungle = {
             color = { 163 103 78 }
             c_3374 = {
                 color = { 36 226 136 }
@@ -19487,7 +19487,7 @@ e_nanmeidiguo = {
             }
         }
     }
-    k_nanfangyulinwanagguo = {
+    k_south_forest_kingdom = {
         color = { 210 170 54 }
         d_suotigezhiji = {
             color = { 85 15 75 }
@@ -19550,7 +19550,7 @@ e_nanmeidiguo = {
                 b_8798 = { province = 8798 }
             }
         }
-        d_huangtongshamo = {
+        d_brass_desert = {
             color = { 6 6 197 }
             c_3537 = {
                 color = { 89 52 94 }
@@ -19615,7 +19615,7 @@ e_nanmeidiguo = {
                 b_8987 = { province = 8987 }
             }
         }
-        d_shiluoxigu = {
+        d_lost_valley = {
             color = { 162 225 88 }
             c_3578 = {
                 color = { 204 173 108 }
@@ -19726,7 +19726,7 @@ e_nanmeidiguo = {
                 b_8657 = { province = 8657 }
             }
         }
-        d_lietouzheconglin = {
+        d_headhunter_jungle = {
             color = { 147 21 93 }
             c_513 = {
                 color = { 39 249 166 }
@@ -19801,7 +19801,7 @@ e_nanmeidiguo = {
             }
         }
     }
-    k_shiluowangguo = {
+    k_lost_kingdom = {
         color = { 175 253 185 }
         d_kaochenpingyuan = {
             color = { 63 114 149 }
@@ -20007,9 +20007,9 @@ e_nanmeidiguo = {
     }
 }
 
-e_nanbuhundunhuangyuan = {
+e_south_chaos_wastes = {
     color = { 8 28 36 }
-    k_nanbuhundunhuangyuan = {
+    k_south_chaos_wastes = {
         color = { 6 70 87 }
         d_binghuopingyuan = {
             color = { 133 233 32 }
@@ -20128,7 +20128,7 @@ e_nanbuhundunhuangyuan = {
                 b_9336 = { province = 9336 }
             }
         }
-        d_nanbuhuangyuan = {
+        d_southern_wastes = {
             color = { 174 67 210 }
             c_3681 = {
                 color = { 237 15 188 }
@@ -20423,7 +20423,7 @@ e_nanbuhundunhuangyuan = {
                 b_9415 = { province = 9415 }
             }
         }
-        d_emolin = {
+        d_demon_forest = {
             color = { 204 193 168 }
             c_3697 = {
                 color = { 176 193 162 }
@@ -20560,9 +20560,9 @@ e_nanbuhundunhuangyuan = {
     }
 }
 
-e_xinshijiezhiminling = {
+e_new_world_colonies = {
     color = { 126 160 136 }
-    k_xinshijiezhiminling = {
+    k_new_world_colonies = {
         color = { 235 28 48 }
         d_liedaoxin = {
             color = { 64 125 5 }
@@ -20735,11 +20735,11 @@ e_xinshijiezhiminling = {
     }
 }
 
-e_aosuan = {
+e_ulthuan = {
     color = { 210 89 75 }
-    k_xibuwnagguo = {
+    k_western_kingdom = {
         color = { 194 45 200 }
-        d_tailunluoke = {
+        d_tyrion_locke = {
             color = { 164 157 47 }
             c_2486 = {
                 color = { 223 159 92 }
@@ -20850,7 +20850,7 @@ e_aosuan = {
                 b_4530 = { province = 4530 }
             }
         }
-        d_kaleduo = {
+        d_caledor = {
             color = { 87 177 240 }
             c_576 = {
                 color = { 208 179 10 }
@@ -20897,7 +20897,7 @@ e_aosuan = {
     }
     k_beibuwangguo = {
         color = { 53 64 181 }
-        d_najiaruisi = {
+        d_nagarythe = {
             color = { 194 142 120 }
             c_1959 = {
                 color = { 16 4 163 }
@@ -21038,7 +21038,7 @@ e_aosuan = {
                 b_2515 = { province = 2515 }
             }
         }
-        d_charuisi = {
+        d_charuis = {
             color = { 35 159 193 }
             c_1886 = {
                 color = { 249 154 94 }
@@ -21142,7 +21142,7 @@ e_aosuan = {
             }
         }
     }
-    k_dongbuwngguo = {
+    k_eastern_kingdom = {
         color = { 11 208 230 }
         d_kesikui = {
             color = { 150 122 6 }
@@ -21235,7 +21235,7 @@ e_aosuan = {
                 b_4178 = { province = 4178 }
             }
         }
-        d_beiyiruisi = {
+        d_north_yrvys = {
             color = { 29 166 139 }
             c_2380 = {
                 color = { 33 88 79 }
@@ -21405,7 +21405,7 @@ e_aosuan = {
                 b_5211 = { province = 5211 }
             }
         }
-        d_nanyiruisi = {
+        d_south_yrvys = {
             color = { 95 211 171 }
             c_2773 = {
                 color = { 152 74 47 }
@@ -21510,9 +21510,9 @@ e_aosuan = {
             }
         }
     }
-    k_zhongbuwngguo = {
+    k_central_kingdom = {
         color = { 62 198 247 }
-        d_awalong = {
+        d_avalon = {
             color = { 218 77 135 }
             c_2241 = {
                 color = { 2 43 186 }
@@ -21996,9 +21996,9 @@ e_aosuan = {
             }
         }
     }
-    k_zanchuanfenchangk = {
+    k_ship_graveyard = {
         color = { 76 61 10 }
-        d_zanchuanfenchangk = {
+        d_ship_graveyard_d = {
             color = { 97 245 85 }
             c_2968 = {
                 color = { 187 187 58 }

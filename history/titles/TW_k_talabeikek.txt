@@ -2,7 +2,7 @@
 ###talabeikek
 
 ##talabeikeling
-d_talabeikeling = {
+d_talabecland = {
   2696.1.1 = {
     holder = 1000041
     liege = 0
@@ -11,13 +11,13 @@ d_talabeikeling = {
 c_1678 = {
   2696.1.1 = {
     holder = 1000528
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1679 = {
   2696.1.1 = {
     holder = 1000529
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1680 = {
@@ -29,37 +29,37 @@ c_1680 = {
 c_1681 = {
   2696.1.1 = {
     holder = 1000530
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1682 = {
   2696.1.1 = {
     holder = 1000531
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1683 = {
   2696.1.1 = {
     holder = 1000532
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1684 = {
   2696.1.1 = {
     holder = 1000533
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1627 = {
   2696.1.1 = {
     holder = 1000534
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1628 = {
   2696.1.1 = {
     holder = 1000535
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1629 = {
@@ -71,79 +71,79 @@ c_1629 = {
 c_1630 = {
   2696.1.1 = {
     holder = 1000536
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1631 = {
   2696.1.1 = {
     holder = 1000537
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1632 = {
   2696.1.1 = {
     holder = 1000538
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1633 = {
   2696.1.1 = {
     holder = 1000539
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1637 = {
   2696.1.1 = {
     holder = 1000540
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1638 = {
   2696.1.1 = {
     holder = 1000541
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1639 = {
   2696.1.1 = {
     holder = 1000542
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1640 = {
   2696.1.1 = {
     holder = 1000543
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1641 = {
   2696.1.1 = {
     holder = 1000544
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1642 = {
   2696.1.1 = {
     holder = 1000545
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1436 = {
   2696.1.1 = {
     holder = 1000546
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1437 = {
   2696.1.1 = {
     holder = 1000547
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1438 = {
   2696.1.1 = {
     holder = 1000548
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1439 = {
@@ -155,36 +155,36 @@ c_1439 = {
 c_1440 = {
   2696.1.1 = {
     holder = 1000549
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1441 = {
   2696.1.1 = {
     holder = 1000550
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1442 = {
   2696.1.1 = {
     holder = 1000551
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1443 = {
   2696.1.1 = {
     holder = 1000552
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 c_1444 = {
   2696.1.1 = {
     holder = 1000553
-    liege = d_talabeikeling
+    liege = d_talabecland
   }
 }
 
 ##aositemake
-d_aositemake = {
+d_ostermark = {
   2696.1.1 = {
     holder = 1000042
     liege = 0
@@ -199,7 +199,7 @@ c_1505 = {
 c_1506 = {
   2696.1.1 = {
     holder = 1000554
-    liege = d_aositemake
+    liege = d_ostermark
   }
 }
 c_1507 = {
@@ -211,31 +211,31 @@ c_1507 = {
 c_1508 = {
   2696.1.1 = {
     holder = 1000555
-    liege = d_aositemake
+    liege = d_ostermark
   }
 }
 c_1509 = {
   2696.1.1 = {
     holder = 1000556
-    liege = d_aositemake
+    liege = d_ostermark
   }
 }
 c_1510 = {
   2696.1.1 = {
     holder = 1000557
-    liege = d_aositemake
+    liege = d_ostermark
   }
 }
 c_1594 = {
   2696.1.1 = {
     holder = 1000558
-    liege = d_aositemake
+    liege = d_ostermark
   }
 }
 c_1595 = {
   2696.1.1 = {
     holder = 1000559
-    liege = d_aositemake
+    liege = d_ostermark
   }
 }
 c_1596 = {
@@ -247,61 +247,61 @@ c_1596 = {
 c_1597 = {
   2696.1.1 = {
     holder = 1000560
-    liege = d_aositemake
+    liege = d_ostermark
   }
 }
 c_1598 = {
   2696.1.1 = {
     holder = 1000561
-    liege = d_aositemake
+    liege = d_ostermark
   }
 }
 c_1665 = {
   2696.1.1 = {
     holder = 1000562
-    liege = d_aositemake
+    liege = d_ostermark
   }
 }
 c_1666 = {
   2696.1.1 = {
     holder = 1000563
-    liege = d_aositemake
+    liege = d_ostermark
   }
 }
 c_1667 = {
   2696.1.1 = {
     holder = 1000564
-    liege = d_aositemake
+    liege = d_ostermark
   }
 }
 c_1668 = {
   2696.1.1 = {
     holder = 1000565
-    liege = d_aositemake
+    liege = d_ostermark
   }
 }
 c_1658 = {
   2696.1.1 = {
     holder = 1000566
-    liege = d_aositemake
+    liege = d_ostermark
   }
 }
 c_1659 = {
   2696.1.1 = {
     holder = 1000567
-    liege = d_aositemake
+    liege = d_ostermark
   }
 }
 c_1660 = {
   2696.1.1 = {
     holder = 1000568
-    liege = d_aositemake
+    liege = d_ostermark
   }
 }
 c_1661 = {
   2696.1.1 = {
     holder = 1000569
-    liege = d_aositemake
+    liege = d_ostermark
   }
 }
 c_1662 = {

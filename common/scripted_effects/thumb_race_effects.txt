@@ -1,0 +1,211 @@
+﻿trigger_race_giving_no_gene_effect = {
+	trigger_event = THUMB.10
+}
+
+set_race_effect = {
+	remove_racial_traits_effect = yes
+	add_trait = $RACE$
+	# if = {
+	# 	limit = { has_trait = creature_vrykul }
+	# 	if = {
+	# 		limit = {
+	# 			age > 300 #Leave this one be
+	# 			exists = location
+	# 			location = { geographical_region = world_northrend_howling_fjord }
+	# 		}
+	# 		add_character_modifier = hibernated_modifier
+	# 	}
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		OR = {
+	# 			is_being_gene_trigger = { BEING = being_undead }
+	# 			has_trait_with_flag = undead_class
+	# 		}
+	# 	}
+	# 	become_undead_no_notification_event_effect = yes
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		OR = {
+	# 			is_being_gene_trigger = { BEING = being_demon }
+	# 		}
+	# 	}
+	# 	become_demon_effect = yes
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		OR = {
+	# 			is_being_gene_trigger = { BEING = being_void }
+	# 		}
+	# 	}
+	# 	become_being_void_effect = yes
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		OR = {
+	# 			is_being_gene_trigger = { BEING = being_life }
+	# 		}
+	# 	}
+	# 	become_being_life_effect = yes
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		OR = {
+	# 			is_being_gene_trigger = { BEING = being_order }
+	# 		}
+	# 	}
+	# 	become_being_order_effect = yes
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		is_being_gene_trigger = { BEING = being_light }
+	# 	}
+	# 	become_being_light_effect = yes
+	# }
+	# if = {
+	# 	limit = {
+	# 		has_trait = dire
+	# 		dire_possible_trigger = no
+	# 	}
+	# 	remove_trait = dire
+	# }
+	# if = {
+	# 	limit = {
+	# 		has_trait = scaly
+	# 		scaly_possible_trigger = no
+	# 	}
+	# 	remove_trait = scaly
+	# }
+	# if = {
+	# 	limit = {
+	# 		has_trait = wretched
+	# 		wretched_possible_trigger = no
+	# 	}
+	# 	remove_trait = wretched
+	# }
+	add_character_flag = race_giving_fired_flag
+}
+
+# copy_race_effect = {
+# 	# Add new races always at the end
+# 	$CHARACTER$ = {
+# 		# if = {
+# 		# 	limit = {
+# 		# 		has_culture = culture:empireman
+# 		# 	}
+# 		# 	add_character_flag = race_human
+# 		# }
+# 		# if = {
+# 		# 	limit = {
+# 		# 		has_culture = culture:nurgle
+# 		# 	}
+# 		# 	random_character_trait = {
+# 		# 		limit = {
+# 		# 			has_trait_flag = race_trait
+# 		# 			has_trait_flag = nurgle_class
+# 		# 		}
+# 		# 		save_temporary_scope_as = this_trait
+# 		# 	}
+# 		# }
+# 		random_character_trait = {
+# 			limit = {
+# 				has_trait_flag = race_trait
+# 				# has_trait_flag = human_class
+# 			}
+# 			save_temporary_scope_as = this_trait
+# 		}
+# 	}
+
+# 	if = {
+# 		limit = {
+# 			exists = scope:this_trait
+# 		}
+# 		set_race_effect = {
+# 			RACE = scope:this_trait
+# 		}
+# 	}
+# }
+
+copy_race_effect = {
+	$CHARACTER$ = {
+		if = {
+			limit = { has_culture = culture:empireman }
+			set_race_effect = { RACE = creature_empirehuman }
+		}
+		if = {
+			limit = { has_culture = culture:nurgle }
+			set_race_effect = { RACE = creature_nurgle }
+		}
+		if = {
+			limit = { has_culture = culture:tzeentch }
+			set_race_effect = { RACE = creature_tzeentch }
+		}
+		if = {
+			limit = { has_culture = culture:bloodsucker }
+			set_race_effect = { RACE = creature_bloodsucker }
+		}
+		if = {
+			limit = { has_culture = culture:woodelves }
+			set_race_effect = { RACE = creature_woodelves }
+		}
+		if = {
+			limit = { has_culture = culture:orcs }
+			set_race_effect = { RACE = creature_orcs }
+		}
+		if = {
+			limit = { has_culture = culture:beastman }
+			set_race_effect = { RACE = creature_beastman }
+		}
+		if = {
+			limit = { has_culture = culture:jisilifu }
+			set_race_effect = { RACE = creature_jisilifu }
+		}
+		if = {
+			limit = { has_culture = culture:nuosikahuman }
+			set_race_effect = { RACE = creature_nuosikahuman }
+		}
+		if = {
+			limit = { has_culture = culture:nuosikajumo }
+			set_race_effect = { RACE = creature_nuosikajumo }
+		}
+		if = {
+			limit = { has_culture = culture:batuoniya }
+			set_race_effect = { RACE = creature_batuoniya }
+		}
+		if = {
+			limit = { has_culture = culture:airen }
+			set_race_effect = { RACE = creature_airen }
+		}
+		if = {
+			limit = { has_culture = culture:shikuli }
+			set_race_effect = { RACE = creature_shuren }
+		}
+		if = {
+			limit = { has_culture = culture:fuhuai }
+			set_race_effect = { RACE = creature_shuren }
+		}
+		if = {
+			limit = { has_culture = culture:nanfangwangguo }
+			set_race_effect = { RACE = creature_nanfangwangguo }
+		}
+	}
+	# 添加更多文化与种族对应
+}
+
+
+remove_racial_traits_effect = {
+	if = {
+		limit = {
+			any_character_trait = {
+				has_trait_flag = race_trait
+			}
+		}
+		random_character_trait = {
+			limit = {
+				has_trait_flag = race_trait
+			}
+			prev = { remove_trait = prev }
+		}
+	}
+}

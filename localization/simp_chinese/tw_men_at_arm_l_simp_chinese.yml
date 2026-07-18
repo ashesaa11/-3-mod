@@ -1,0 +1,42 @@
+﻿l_simp_chinese:
+#Cultural MaA
+tank: "蒸汽坦克"
+swordsmen: "帝国剑士"
+grailknight: "圣杯骑士"
+bloodknights: "血骑士"
+chaoswarriors: "混沌勇士"
+nurglelords: "大不净者"
+nuosikawarriors: "诺斯卡勇士"
+graveguard: "荒坟守卫"
+blackorc: "黑兽人"
+ironbreakers: "碎铁勇士"
+skavenslaver: "奴隶鼠"
+bigbeastman: "大角兽"
+gesa: "披甲哥萨"
+
+#MaA Descriptions
+tank_flavor: "#F 由帝国工程师打造的蒸汽动力战争机器，装甲厚重，火力惊人，能碾碎敌军的防线。#!"
+
+swordsmen_flavor: "#F 帝国正规军的中坚力量，受过严格训练，以纪律与钢铁意志维系阵线。#!"
+
+grailknight_flavor: "#F 布列塔尼亚最神圣的骑士，饮下圣杯后获得超凡的力量与勇气，被视为正义的化身。#!"
+
+bloodknights_flavor: "#F 诅咒的吸血鬼骑士，沉迷于战斗与鲜血，所到之处血流成河。#!"
+
+chaoswarriors_flavor: "#F 向混沌诸神献身的狂战士，披戴魔能铸造的重甲，是黑暗意志的行走化身。#!"
+
+nurglelords_flavor: "#F 瘟疫之神纳垢的宠儿，腐烂、臃肿却永不衰败，将瘟疫与绝望散播于战场。#!"
+
+nuosikawarriors_flavor: "#F 来自北境的野蛮战士，凶残嗜血，信奉混沌，以掠夺和杀戮为乐。#!"
+
+graveguard_flavor: "#F 从墓穴中复苏的古代战士，作为亡灵领主的守护者，冷酷无情地斩杀入侵者。#!"
+
+blackorc_flavor: "#F 兽人中最强壮、最好战的分支，黑色的皮肤象征着他们残暴与顽强的意志。#!"
+
+ironbreakers_flavor: "#F 矮人矿道的终极守卫，身披厚重板甲，组成坚不可摧的盾墙守护家园。#!"
+
+skavenslaver_flavor: "#F 鼠人的最底层奴隶军，被迫用生命填补战场，以数量与卑劣战术淹没敌人。#!"
+
+beastman_flavor: "#F 混沌造就的畸形怪物，纳垢大魔。#!"
+
+gesa_flavor: "#F 披甲哥萨，基斯里夫的中坚力量#!"

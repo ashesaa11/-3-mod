@@ -260,7 +260,7 @@ c_191 = {
 }
 
 ##huangjinaikou
-d_huangjinaikou = {
+d_golden_pass = {
   2696.1.1 = {
     holder = 1000094
     liege = 0
@@ -275,7 +275,7 @@ c_3585 = {
 c_3586 = {
   2696.1.1 = {
     holder = 1001308
-    liege = d_huangjinaikou
+    liege = d_golden_pass
   }
 }
 c_3587 = {
@@ -293,37 +293,37 @@ c_60 = {
 c_338 = {
   2696.1.1 = {
     holder = 1001309
-    liege = d_huangjinaikou
+    liege = d_golden_pass
   }
 }
 c_284 = {
   2696.1.1 = {
     holder = 1001310
-    liege = d_huangjinaikou
+    liege = d_golden_pass
   }
 }
 c_287 = {
   2696.1.1 = {
     holder = 1001311
-    liege = d_huangjinaikou
+    liege = d_golden_pass
   }
 }
 c_192 = {
   2696.1.1 = {
     holder = 1001312
-    liege = d_huangjinaikou
+    liege = d_golden_pass
   }
 }
 c_585 = {
   2696.1.1 = {
     holder = 1001313
-    liege = d_huangjinaikou
+    liege = d_golden_pass
   }
 }
 c_623 = {
   2696.1.1 = {
     holder = 1001314
-    liege = d_huangjinaikou
+    liege = d_golden_pass
   }
 }
 c_251 = {

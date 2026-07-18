@@ -1,0 +1,361 @@
+﻿creature_empirehuman = {
+	# opposites = {
+	# 	creature_nurgle
+	# 	creature_nurgle
+	# 	creature_bloodsucker
+	# 	creature_beastman
+	# 	creature_orcs
+	# }
+	learning = 1
+	monthly_lifestyle_xp_gain_mult = 0.2
+	# health = 0.5
+
+	
+	group = race
+
+	flag = ruler_designer_human
+	flag = mammal_class
+	flag = human_class
+	flag = race_trait
+
+
+	inherit_chance = 100
+	parent_inheritance_sex = male
+	# both_parent_has_inherit_chance = 100
+
+	#opposite_opinion = -80
+
+	desc = trait_creature_empirehuman_desc
+	
+	ruler_designer_cost = 0
+
+	# ai_energy = 20
+}
+
+creature_nurgle = {
+	# opposites = {
+	# 	creature_empirehuman
+	# }
+	prowess = 6
+	monthly_lifestyle_xp_gain_mult = -1
+	immortal = yes
+	set_immortal_age = 30
+	
+	inherit_chance = 100
+	parent_inheritance_sex = male
+    group = race
+
+
+	flag = ruler_designer_nurgle
+	flag = mammal_class
+	flag = nurgle_class
+	flag = race_trait
+
+	#opposite_opinion = -80
+
+	desc = trait_creature_nurgle_desc
+	
+	ruler_designer_cost = 0
+
+	# ai_energy = 20
+}
+
+creature_tzeentch = {
+	# opposites = {
+	# 	creature_empirehuman
+	# 	creature_nurgle
+	# }
+	intrigue = 4
+	prowess = 2
+	monthly_lifestyle_xp_gain_mult = -1
+	immortal = yes
+	set_immortal_age = 30
+	
+	inherit_chance = 100
+	parent_inheritance_sex = male
+    group = race
+
+	flag = race_trait
+
+	#opposite_opinion = -80
+	
+	ruler_designer_cost = 0
+
+	desc = trait_creature_tzeentch_desc
+	
+
+	# ai_energy = 20
+}
+
+creature_bloodsucker = {
+	# opposites = {
+	# 	creature_empirehuman
+	# 	creature_nurgle
+	# 	creature_nurgle
+	# }
+	prowess = 3
+	intrigue = 4
+	monthly_lifestyle_xp_gain_mult = -1
+	immortal = yes
+	set_immortal_age = 30
+	
+	inherit_chance = 100
+	parent_inheritance_sex = male
+    group = race
+
+	flag = race_trait
+
+	#opposite_opinion = -80
+	
+	ruler_designer_cost = 0
+
+	desc = trait_creature_bloodsucker_desc
+
+	# ai_energy = 20
+}
+
+creature_woodelves = {
+	# opposites = {
+	# 	creature_nurgle
+	# 	creature_nurgle
+	# 	creature_bloodsucker
+	# 	creature_beastman
+	# 	creature_orcs
+	# }
+	martial = 2
+	intrigue = 3
+	prowess = 3
+
+	monthly_lifestyle_xp_gain_mult = -1.2
+	immortal = yes
+	set_immortal_age = 30
+	
+	inherit_chance = 100
+	parent_inheritance_sex = male
+    group = race
+
+	flag = race_trait
+
+	#opposite_opinion = -80
+	
+	ruler_designer_cost = 0
+
+	desc = trait_creature_woodelves_desc
+
+	# ai_energy = 20
+}
+
+creature_beastman = {
+	# opposites = {
+	# 	creature_bloodsucker
+	# 	creature_woodelves
+	# 	creature_empirehuman
+	# }
+	martial = 3
+	prowess = 8
+
+	monthly_lifestyle_xp_gain_mult = -0.6
+	health = 1
+	
+	inherit_chance = 100
+	parent_inheritance_sex = male
+    group = race
+
+	flag = race_trait
+	
+	#opposite_opinion = -80
+	
+	ruler_designer_cost = 0
+
+	desc = trait_creature_beastman_desc
+
+	# ai_energy = 20
+}
+
+creature_orcs = {
+	# opposites = {
+	# 	creature_empirehuman
+	# 	creature_nurgle
+	# 	creature_nurgle
+	# 	creature_bloodsucker
+	# 	creature_woodelves
+	# 	creature_beastman
+	# }
+	prowess = 10
+	monthly_lifestyle_xp_gain_mult = -0.6
+	health = 0.8
+	
+	inherit_chance = 100
+	parent_inheritance_sex = male
+    group = race
+
+	flag = race_trait
+
+	#opposite_opinion = -80
+	
+	ruler_designer_cost = 0
+
+	desc = trait_creature_orcs_desc
+
+	# ai_energy = 20
+}
+
+creature_shuren = {
+	# opposites = {
+	# 	creature_empirehuman
+	# }
+	inheritance = 2
+	monthly_lifestyle_xp_gain_mult = 0.1
+	health = 0.1
+	
+	inherit_chance = 100
+	parent_inheritance_sex = male
+    group = race
+
+	flag = race_trait
+
+	#opposite_opinion = -80
+	
+	ruler_designer_cost = 0
+
+
+	# ai_energy = 20
+}
+
+creature_airen = {
+	# opposites = {
+	# 	creature_nurgle
+	# 	creature_bloodsucker
+	# 	creature_woodelves
+	# 	creature_beastman
+	# }
+	prowess = 3
+	monthly_lifestyle_xp_gain_mult = -0.7
+	health = 2.5
+	
+	inherit_chance = 100
+	parent_inheritance_sex = male
+    group = race
+
+	flag = race_trait
+
+	#opposite_opinion = -80
+	
+	ruler_designer_cost = 0
+
+
+	# ai_energy = 20
+}
+
+creature_jisilifu = {
+	# opposites = {
+	# 	creature_nurgle
+	# 	creature_bloodsucker
+	# 	creature_beastman
+	# }
+	prowess = 1
+	monthly_lifestyle_xp_gain_mult = 0.1
+	
+	inherit_chance = 100
+	parent_inheritance_sex = male
+    group = race
+
+	flag = race_trait
+
+	#opposite_opinion = -80
+	
+	ruler_designer_cost = 0
+
+
+	# ai_energy = 20
+}
+
+creature_nuosikahuman = {
+	# opposites = {
+	# 	creature_empirehuman
+	# 	creature_bloodsucker
+	# 	creature_woodelves
+	# }
+	prowess = 3
+	# monthly_lifestyle_xp_gain_mult = 
+	
+	inherit_chance = 100
+	parent_inheritance_sex = male
+    group = race
+
+	flag = race_trait
+
+	#opposite_opinion = -80
+	
+	ruler_designer_cost = 0
+
+
+	# ai_energy = 20
+}
+
+creature_nuosikajumo = {
+	# opposites = {
+	# 	creature_empirehuman
+	# 	creature_woodelves
+	# }
+	prowess = 8
+	monthly_lifestyle_xp_gain_mult = -1.3
+	health = 1.5
+	
+	inherit_chance = 100
+	parent_inheritance_sex = male
+    group = race
+
+	flag = race_trait
+
+	#opposite_opinion = -80
+	
+	ruler_designer_cost = 0
+
+
+	# ai_energy = 20
+}
+
+creature_batuoniya = {
+	# opposites = {
+	# 	creature_beastman
+	# }
+	diplomacy = -1
+	monthly_piety  = 0.4
+	# monthly_prestige = 1
+	# monthly_lifestyle_xp_gain_mult = -0.5
+	# health = 0.8
+	
+	inherit_chance = 100
+	parent_inheritance_sex = male
+    group = race
+
+	flag = race_trait
+
+	#opposite_opinion = -80
+	
+	ruler_designer_cost = 0
+
+	# ai_energy = 20
+}
+
+creature_nanfangwangguo = {
+	# opposites = {
+	# 	creature_nuosikahuman
+	# }
+	# prowess = 10
+	# monthly_lifestyle_xp_gain_mult = -0.5
+	# health = 0.8
+	
+	inherit_chance = 100
+	parent_inheritance_sex = male
+    group = race
+
+	flag = race_trait
+
+	#opposite_opinion = -80
+	
+	ruler_designer_cost = 0
+
+	# ai_energy = 20
+}

@@ -2,7 +2,7 @@
 ###beibuhuiseshanmaiwangguo
 
 ##jintekuanshan
-d_jintekuanshan = {
+d_gunthar_mine = {
   2696.1.1 = {
     holder = 1000019
     liege = 0
@@ -17,7 +17,7 @@ c_1812 = {
 c_1813 = {
   2696.1.1 = {
     holder = 1000321
-    liege = d_jintekuanshan
+    liege = d_gunthar_mine
   }
 }
 c_1814 = {
@@ -35,12 +35,12 @@ c_1815 = {
 c_1816 = {
   2696.1.1 = {
     holder = 1000322
-    liege = d_jintekuanshan
+    liege = d_gunthar_mine
   }
 }
 
 ##beibuhuiseshanmai
-d_beibuhuiseshanmai = {
+d_north_gray_mts = {
   2696.1.1 = {
     holder = 1000020
     liege = 0
@@ -55,13 +55,13 @@ c_2026 = {
 c_2027 = {
   2696.1.1 = {
     holder = 1000323
-    liege = d_beibuhuiseshanmai
+    liege = d_north_gray_mts
   }
 }
 c_2028 = {
   2696.1.1 = {
     holder = 1000324
-    liege = d_beibuhuiseshanmai
+    liege = d_north_gray_mts
   }
 }
 c_2029 = {
@@ -73,7 +73,7 @@ c_2029 = {
 c_2137 = {
   2696.1.1 = {
     holder = 1000325
-    liege = d_beibuhuiseshanmai
+    liege = d_north_gray_mts
   }
 }
 c_2138 = {
@@ -85,12 +85,12 @@ c_2138 = {
 c_2139 = {
   2696.1.1 = {
     holder = 1000326
-    liege = d_beibuhuiseshanmai
+    liege = d_north_gray_mts
   }
 }
 c_2002 = {
   2696.1.1 = {
     holder = 1000327
-    liege = d_beibuhuiseshanmai
+    liege = d_north_gray_mts
   }
 }

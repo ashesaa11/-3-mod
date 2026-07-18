@@ -76,7 +76,7 @@ c_3521 = {
 }
 
 ##huangtongshamo
-d_huangtongshamo = {
+d_brass_desert = {
   2696.1.1 = {
     holder = 1000176
     liege = 0
@@ -85,19 +85,19 @@ d_huangtongshamo = {
 c_3537 = {
   2696.1.1 = {
     holder = 1002989
-    liege = d_huangtongshamo
+    liege = d_brass_desert
   }
 }
 c_3538 = {
   2696.1.1 = {
     holder = 1002990
-    liege = d_huangtongshamo
+    liege = d_brass_desert
   }
 }
 c_3539 = {
   2696.1.1 = {
     holder = 1002991
-    liege = d_huangtongshamo
+    liege = d_brass_desert
   }
 }
 c_3540 = {
@@ -127,42 +127,42 @@ c_3604 = {
 c_3623 = {
   2696.1.1 = {
     holder = 1002992
-    liege = d_huangtongshamo
+    liege = d_brass_desert
   }
 }
 c_3624 = {
   2696.1.1 = {
     holder = 1002993
-    liege = d_huangtongshamo
+    liege = d_brass_desert
   }
 }
 c_3621 = {
   2696.1.1 = {
     holder = 1002994
-    liege = d_huangtongshamo
+    liege = d_brass_desert
   }
 }
 c_3622 = {
   2696.1.1 = {
     holder = 1002995
-    liege = d_huangtongshamo
+    liege = d_brass_desert
   }
 }
 c_3643 = {
   2696.1.1 = {
     holder = 1002996
-    liege = d_huangtongshamo
+    liege = d_brass_desert
   }
 }
 c_441 = {
   2696.1.1 = {
     holder = 1002997
-    liege = d_huangtongshamo
+    liege = d_brass_desert
   }
 }
 
 ##shiluoxigu
-d_shiluoxigu = {
+d_lost_valley = {
   2696.1.1 = {
     holder = 1000177
     liege = 0
@@ -171,19 +171,19 @@ d_shiluoxigu = {
 c_3578 = {
   2696.1.1 = {
     holder = 1002998
-    liege = d_shiluoxigu
+    liege = d_lost_valley
   }
 }
 c_3579 = {
   2696.1.1 = {
     holder = 1002999
-    liege = d_shiluoxigu
+    liege = d_lost_valley
   }
 }
 c_3580 = {
   2696.1.1 = {
     holder = 1003000
-    liege = d_shiluoxigu
+    liege = d_lost_valley
   }
 }
 c_3581 = {
@@ -195,7 +195,7 @@ c_3581 = {
 c_3582 = {
   2696.1.1 = {
     holder = 1003001
-    liege = d_shiluoxigu
+    liege = d_lost_valley
   }
 }
 c_3583 = {
@@ -207,7 +207,7 @@ c_3583 = {
 c_3584 = {
   2696.1.1 = {
     holder = 1003002
-    liege = d_shiluoxigu
+    liege = d_lost_valley
   }
 }
 c_3612 = {
@@ -219,13 +219,13 @@ c_3612 = {
 c_3613 = {
   2696.1.1 = {
     holder = 1003003
-    liege = d_shiluoxigu
+    liege = d_lost_valley
   }
 }
 c_3614 = {
   2696.1.1 = {
     holder = 1003004
-    liege = d_shiluoxigu
+    liege = d_lost_valley
   }
 }
 c_3615 = {
@@ -237,54 +237,54 @@ c_3615 = {
 c_3616 = {
   2696.1.1 = {
     holder = 1003005
-    liege = d_shiluoxigu
+    liege = d_lost_valley
   }
 }
 c_3617 = {
   2696.1.1 = {
     holder = 1003006
-    liege = d_shiluoxigu
+    liege = d_lost_valley
   }
 }
 c_3618 = {
   2696.1.1 = {
     holder = 1003007
-    liege = d_shiluoxigu
+    liege = d_lost_valley
   }
 }
 c_3561 = {
   2696.1.1 = {
     holder = 1003008
-    liege = d_shiluoxigu
+    liege = d_lost_valley
   }
 }
 c_3562 = {
   2696.1.1 = {
     holder = 1003009
-    liege = d_shiluoxigu
+    liege = d_lost_valley
   }
 }
 c_3563 = {
   2696.1.1 = {
     holder = 1003010
-    liege = d_shiluoxigu
+    liege = d_lost_valley
   }
 }
 c_3564 = {
   2696.1.1 = {
     holder = 1003011
-    liege = d_shiluoxigu
+    liege = d_lost_valley
   }
 }
 c_3565 = {
   2696.1.1 = {
     holder = 1003012
-    liege = d_shiluoxigu
+    liege = d_lost_valley
   }
 }
 
 ##lietouzheconglin
-d_lietouzheconglin = {
+d_headhunter_jungle = {
   2696.1.1 = {
     holder = 1000178
     liege = 0
@@ -293,7 +293,7 @@ d_lietouzheconglin = {
 c_513 = {
   2696.1.1 = {
     holder = 1003013
-    liege = d_lietouzheconglin
+    liege = d_headhunter_jungle
   }
 }
 c_324 = {
@@ -305,19 +305,19 @@ c_324 = {
 c_199 = {
   2696.1.1 = {
     holder = 1003014
-    liege = d_lietouzheconglin
+    liege = d_headhunter_jungle
   }
 }
 c_349 = {
   2696.1.1 = {
     holder = 1003015
-    liege = d_lietouzheconglin
+    liege = d_headhunter_jungle
   }
 }
 c_274 = {
   2696.1.1 = {
     holder = 1003016
-    liege = d_lietouzheconglin
+    liege = d_headhunter_jungle
   }
 }
 c_628 = {
@@ -329,19 +329,19 @@ c_628 = {
 c_580 = {
   2696.1.1 = {
     holder = 1003017
-    liege = d_lietouzheconglin
+    liege = d_headhunter_jungle
   }
 }
 c_595 = {
   2696.1.1 = {
     holder = 1003018
-    liege = d_lietouzheconglin
+    liege = d_headhunter_jungle
   }
 }
 c_530 = {
   2696.1.1 = {
     holder = 1003019
-    liege = d_lietouzheconglin
+    liege = d_headhunter_jungle
   }
 }
 c_161 = {
@@ -353,12 +353,12 @@ c_161 = {
 c_331 = {
   2696.1.1 = {
     holder = 1003020
-    liege = d_lietouzheconglin
+    liege = d_headhunter_jungle
   }
 }
 c_323 = {
   2696.1.1 = {
     holder = 1003021
-    liege = d_lietouzheconglin
+    liege = d_headhunter_jungle
   }
 }

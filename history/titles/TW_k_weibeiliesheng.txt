@@ -2,7 +2,7 @@
 ###weibeiliesheng
 
 ##changcheng
-d_changcheng = {
+d_great_wall = {
   2696.1.1 = {
     holder = 1000128
     liege = 0
@@ -11,7 +11,7 @@ d_changcheng = {
 c_1799 = {
   2696.1.1 = {
     holder = 1002025
-    liege = d_changcheng
+    liege = d_great_wall
   }
 }
 c_1800 = {
@@ -29,7 +29,7 @@ c_1784 = {
 c_1785 = {
   2696.1.1 = {
     holder = 1002026
-    liege = d_changcheng
+    liege = d_great_wall
   }
 }
 c_1782 = {

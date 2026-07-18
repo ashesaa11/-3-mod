@@ -2,7 +2,7 @@
 ###aisuoluolun
 
 ##shidaixiangshu
-d_shidaixiangshu = {
+d_oak_of_ages = {
   2696.1.1 = {
     holder = 1000008
     liege = 0
@@ -16,7 +16,7 @@ c_2621 = {
 }
 
 ##junwanglin
-d_junwanglin = {
+d_lordship = {
   2696.1.1 = {
     holder = 1000009
     liege = 0
@@ -36,7 +36,7 @@ c_2724 = {
 }
 
 ##waertiezeng
-d_waertiezeng = {
+d_valaya_anvil = {
   2696.1.1 = {
     holder = 1000010
     liege = 0
@@ -51,7 +51,7 @@ c_2440 = {
 c_2441 = {
   2696.1.1 = {
     holder = 1000257
-    liege = d_waertiezeng
+    liege = d_valaya_anvil
   }
 }
 c_2442 = {
@@ -69,12 +69,12 @@ c_2443 = {
 c_2444 = {
   2696.1.1 = {
     holder = 1000258
-    liege = d_waertiezeng
+    liege = d_valaya_anvil
   }
 }
 
 ##liushuigong
-d_liushuigong = {
+d_flowwater_palace = {
   2696.1.1 = {
     holder = 1000011
     liege = 0
@@ -94,7 +94,7 @@ c_2439 = {
 }
 
 ##fenduoyanting
-d_fenduoyanting = {
+d_fendoth_hall = {
   2696.1.1 = {
     holder = 1000012
     liege = 0

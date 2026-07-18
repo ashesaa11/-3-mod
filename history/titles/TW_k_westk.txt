@@ -82,7 +82,7 @@ c_1787 = {
 }
 
 ##miwuqiuling
-d_miwuqiuling = {
+d_mist_hills = {
   2696.1.1 = {
     holder = 1000031
     liege = 0
@@ -91,13 +91,13 @@ d_miwuqiuling = {
 c_1331 = {
   2696.1.1 = {
     holder = 1000454
-    liege = d_miwuqiuling
+    liege = d_mist_hills
   }
 }
 c_1332 = {
   2696.1.1 = {
     holder = 1000455
-    liege = d_miwuqiuling
+    liege = d_mist_hills
   }
 }
 c_1333 = {
@@ -109,7 +109,7 @@ c_1333 = {
 c_1451 = {
   2696.1.1 = {
     holder = 1000456
-    liege = d_miwuqiuling
+    liege = d_mist_hills
   }
 }
 c_1452 = {

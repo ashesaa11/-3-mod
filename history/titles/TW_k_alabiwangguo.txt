@@ -124,7 +124,7 @@ c_3430 = {
 }
 
 ##alabihaiang
-d_alabihaiang = {
+d_arabian_coast = {
   2696.1.1 = {
     holder = 1000096
     liege = 0
@@ -145,13 +145,13 @@ c_3261 = {
 c_3262 = {
   2696.1.1 = {
     holder = 1001331
-    liege = d_alabihaiang
+    liege = d_arabian_coast
   }
 }
 c_3263 = {
   2696.1.1 = {
     holder = 1001332
-    liege = d_alabihaiang
+    liege = d_arabian_coast
   }
 }
 c_3264 = {
@@ -163,19 +163,19 @@ c_3264 = {
 c_3217 = {
   2696.1.1 = {
     holder = 1001333
-    liege = d_alabihaiang
+    liege = d_arabian_coast
   }
 }
 c_3218 = {
   2696.1.1 = {
     holder = 1001334
-    liege = d_alabihaiang
+    liege = d_arabian_coast
   }
 }
 c_619 = {
   2696.1.1 = {
     holder = 1001335
-    liege = d_alabihaiang
+    liege = d_arabian_coast
   }
 }
 c_357 = {
@@ -187,18 +187,18 @@ c_357 = {
 c_348 = {
   2696.1.1 = {
     holder = 1001336
-    liege = d_alabihaiang
+    liege = d_arabian_coast
   }
 }
 c_90 = {
   2696.1.1 = {
     holder = 1001337
-    liege = d_alabihaiang
+    liege = d_arabian_coast
   }
 }
 
 ##cikezhidi
-d_cikezhidi = {
+d_assassin_land = {
   2696.1.1 = {
     holder = 1000097
     liege = 0
@@ -207,13 +207,13 @@ d_cikezhidi = {
 c_3290 = {
   2696.1.1 = {
     holder = 1001338
-    liege = d_cikezhidi
+    liege = d_assassin_land
   }
 }
 c_3291 = {
   2696.1.1 = {
     holder = 1001339
-    liege = d_cikezhidi
+    liege = d_assassin_land
   }
 }
 c_3270 = {
@@ -225,37 +225,37 @@ c_3270 = {
 c_3354 = {
   2696.1.1 = {
     holder = 1001340
-    liege = d_cikezhidi
+    liege = d_assassin_land
   }
 }
 c_3355 = {
   2696.1.1 = {
     holder = 1001341
-    liege = d_cikezhidi
+    liege = d_assassin_land
   }
 }
 c_207 = {
   2696.1.1 = {
     holder = 1001342
-    liege = d_cikezhidi
+    liege = d_assassin_land
   }
 }
 c_398 = {
   2696.1.1 = {
     holder = 1001343
-    liege = d_cikezhidi
+    liege = d_assassin_land
   }
 }
 c_271 = {
   2696.1.1 = {
     holder = 1001344
-    liege = d_cikezhidi
+    liege = d_assassin_land
   }
 }
 c_235 = {
   2696.1.1 = {
     holder = 1001345
-    liege = d_cikezhidi
+    liege = d_assassin_land
   }
 }
 c_372 = {
@@ -267,25 +267,25 @@ c_372 = {
 c_599 = {
   2696.1.1 = {
     holder = 1001346
-    liege = d_cikezhidi
+    liege = d_assassin_land
   }
 }
 c_269 = {
   2696.1.1 = {
     holder = 1001347
-    liege = d_cikezhidi
+    liege = d_assassin_land
   }
 }
 c_3417 = {
   2696.1.1 = {
     holder = 1001348
-    liege = d_cikezhidi
+    liege = d_assassin_land
   }
 }
 c_3418 = {
   2696.1.1 = {
     holder = 1001349
-    liege = d_cikezhidi
+    liege = d_assassin_land
   }
 }
 c_3419 = {
@@ -297,24 +297,24 @@ c_3419 = {
 c_3420 = {
   2696.1.1 = {
     holder = 1001350
-    liege = d_cikezhidi
+    liege = d_assassin_land
   }
 }
 c_3421 = {
   2696.1.1 = {
     holder = 1001351
-    liege = d_cikezhidi
+    liege = d_assassin_land
   }
 }
 c_3422 = {
   2696.1.1 = {
     holder = 1001352
-    liege = d_cikezhidi
+    liege = d_assassin_land
   }
 }
 
 ##alabidashamo
-d_alabidashamo = {
+d_arabian_desert = {
   2696.1.1 = {
     holder = 1000098
     liege = 0
@@ -323,43 +323,43 @@ d_alabidashamo = {
 c_3386 = {
   2696.1.1 = {
     holder = 1001353
-    liege = d_alabidashamo
+    liege = d_arabian_desert
   }
 }
 c_3387 = {
   2696.1.1 = {
     holder = 1001354
-    liege = d_alabidashamo
+    liege = d_arabian_desert
   }
 }
 c_3388 = {
   2696.1.1 = {
     holder = 1001355
-    liege = d_alabidashamo
+    liege = d_arabian_desert
   }
 }
 c_3389 = {
   2696.1.1 = {
     holder = 1001356
-    liege = d_alabidashamo
+    liege = d_arabian_desert
   }
 }
 c_3390 = {
   2696.1.1 = {
     holder = 1001357
-    liege = d_alabidashamo
+    liege = d_arabian_desert
   }
 }
 c_3391 = {
   2696.1.1 = {
     holder = 1001358
-    liege = d_alabidashamo
+    liege = d_arabian_desert
   }
 }
 c_3392 = {
   2696.1.1 = {
     holder = 1001359
-    liege = d_alabidashamo
+    liege = d_arabian_desert
   }
 }
 c_3393 = {
@@ -383,13 +383,13 @@ c_3395 = {
 c_3396 = {
   2696.1.1 = {
     holder = 1001360
-    liege = d_alabidashamo
+    liege = d_arabian_desert
   }
 }
 c_3397 = {
   2696.1.1 = {
     holder = 1001361
-    liege = d_alabidashamo
+    liege = d_arabian_desert
   }
 }
 c_3398 = {
@@ -401,12 +401,12 @@ c_3398 = {
 c_3399 = {
   2696.1.1 = {
     holder = 1001362
-    liege = d_alabidashamo
+    liege = d_arabian_desert
   }
 }
 
 ##atalanshanmai
-d_atalanshanmai = {
+d_atalan_mts = {
   2696.1.1 = {
     holder = 1000099
     liege = 0
@@ -415,7 +415,7 @@ d_atalanshanmai = {
 c_3306 = {
   2696.1.1 = {
     holder = 1001363
-    liege = d_atalanshanmai
+    liege = d_atalan_mts
   }
 }
 c_3307 = {
@@ -427,7 +427,7 @@ c_3307 = {
 c_3308 = {
   2696.1.1 = {
     holder = 1001364
-    liege = d_atalanshanmai
+    liege = d_atalan_mts
   }
 }
 c_3316 = {
@@ -439,19 +439,19 @@ c_3316 = {
 c_3317 = {
   2696.1.1 = {
     holder = 1001365
-    liege = d_atalanshanmai
+    liege = d_atalan_mts
   }
 }
 c_3318 = {
   2696.1.1 = {
     holder = 1001366
-    liege = d_atalanshanmai
+    liege = d_atalan_mts
   }
 }
 c_3319 = {
   2696.1.1 = {
     holder = 1001367
-    liege = d_atalanshanmai
+    liege = d_atalan_mts
   }
 }
 c_3320 = {
@@ -463,24 +463,24 @@ c_3320 = {
 c_3357 = {
   2696.1.1 = {
     holder = 1001368
-    liege = d_atalanshanmai
+    liege = d_atalan_mts
   }
 }
 c_3358 = {
   2696.1.1 = {
     holder = 1001369
-    liege = d_atalanshanmai
+    liege = d_atalan_mts
   }
 }
 c_3359 = {
   2696.1.1 = {
     holder = 1001370
-    liege = d_atalanshanmai
+    liege = d_atalan_mts
   }
 }
 c_3360 = {
   2696.1.1 = {
     holder = 1001371
-    liege = d_atalanshanmai
+    liege = d_atalan_mts
   }
 }

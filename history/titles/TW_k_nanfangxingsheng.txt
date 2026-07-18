@@ -2,7 +2,7 @@
 ###nanfangxingsheng
 
 ##wusikehe
-d_wusikehe = {
+d_usk_river = {
   2696.1.1 = {
     holder = 1000056
     liege = 0
@@ -17,25 +17,25 @@ c_1323 = {
 c_1324 = {
   2696.1.1 = {
     holder = 1000660
-    liege = d_wusikehe
+    liege = d_usk_river
   }
 }
 c_1325 = {
   2696.1.1 = {
     holder = 1000661
-    liege = d_wusikehe
+    liege = d_usk_river
   }
 }
 c_1326 = {
   2696.1.1 = {
     holder = 1000662
-    liege = d_wusikehe
+    liege = d_usk_river
   }
 }
 c_1327 = {
   2696.1.1 = {
     holder = 1000663
-    liege = d_wusikehe
+    liege = d_usk_river
   }
 }
 c_1328 = {
@@ -47,7 +47,7 @@ c_1328 = {
 c_1329 = {
   2696.1.1 = {
     holder = 1000664
-    liege = d_wusikehe
+    liege = d_usk_river
   }
 }
 c_1330 = {

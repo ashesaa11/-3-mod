@@ -2,7 +2,7 @@
 ###nanbuhuiseshanmaiwangguo
 
 ##nanbuhuiseshanmai
-d_nanbuhuiseshanmai = {
+d_south_gray_mts = {
   2696.1.1 = {
     holder = 1000021
     liege = 0
@@ -11,25 +11,25 @@ d_nanbuhuiseshanmai = {
 c_2175 = {
   2696.1.1 = {
     holder = 1000328
-    liege = d_nanbuhuiseshanmai
+    liege = d_south_gray_mts
   }
 }
 c_2176 = {
   2696.1.1 = {
     holder = 1000329
-    liege = d_nanbuhuiseshanmai
+    liege = d_south_gray_mts
   }
 }
 c_2177 = {
   2696.1.1 = {
     holder = 1000330
-    liege = d_nanbuhuiseshanmai
+    liege = d_south_gray_mts
   }
 }
 c_2178 = {
   2696.1.1 = {
     holder = 1000331
-    liege = d_nanbuhuiseshanmai
+    liege = d_south_gray_mts
   }
 }
 c_2179 = {
@@ -41,31 +41,31 @@ c_2179 = {
 c_2394 = {
   2696.1.1 = {
     holder = 1000332
-    liege = d_nanbuhuiseshanmai
+    liege = d_south_gray_mts
   }
 }
 c_2395 = {
   2696.1.1 = {
     holder = 1000333
-    liege = d_nanbuhuiseshanmai
+    liege = d_south_gray_mts
   }
 }
 c_2396 = {
   2696.1.1 = {
     holder = 1000334
-    liege = d_nanbuhuiseshanmai
+    liege = d_south_gray_mts
   }
 }
 c_2397 = {
   2696.1.1 = {
     holder = 1000335
-    liege = d_nanbuhuiseshanmai
+    liege = d_south_gray_mts
   }
 }
 c_2398 = {
   2696.1.1 = {
     holder = 1000336
-    liege = d_nanbuhuiseshanmai
+    liege = d_south_gray_mts
   }
 }
 c_2399 = {
@@ -83,30 +83,30 @@ c_2500 = {
 c_2501 = {
   2696.1.1 = {
     holder = 1000337
-    liege = d_nanbuhuiseshanmai
+    liege = d_south_gray_mts
   }
 }
 c_2502 = {
   2696.1.1 = {
     holder = 1000338
-    liege = d_nanbuhuiseshanmai
+    liege = d_south_gray_mts
   }
 }
 c_2503 = {
   2696.1.1 = {
     holder = 1000339
-    liege = d_nanbuhuiseshanmai
+    liege = d_south_gray_mts
   }
 }
 c_2504 = {
   2696.1.1 = {
     holder = 1000340
-    liege = d_nanbuhuiseshanmai
+    liege = d_south_gray_mts
   }
 }
 
 ##shandidongku
-d_shandidongku = {
+d_underway_caverns = {
   2696.1.1 = {
     holder = 1000022
     liege = 0
@@ -115,43 +115,43 @@ d_shandidongku = {
 c_2633 = {
   2696.1.1 = {
     holder = 1000341
-    liege = d_shandidongku
+    liege = d_underway_caverns
   }
 }
 c_2634 = {
   2696.1.1 = {
     holder = 1000342
-    liege = d_shandidongku
+    liege = d_underway_caverns
   }
 }
 c_2635 = {
   2696.1.1 = {
     holder = 1000343
-    liege = d_shandidongku
+    liege = d_underway_caverns
   }
 }
 c_2636 = {
   2696.1.1 = {
     holder = 1000344
-    liege = d_shandidongku
+    liege = d_underway_caverns
   }
 }
 c_2637 = {
   2696.1.1 = {
     holder = 1000345
-    liege = d_shandidongku
+    liege = d_underway_caverns
   }
 }
 c_2638 = {
   2696.1.1 = {
     holder = 1000346
-    liege = d_shandidongku
+    liege = d_underway_caverns
   }
 }
 c_2639 = {
   2696.1.1 = {
     holder = 1000347
-    liege = d_shandidongku
+    liege = d_underway_caverns
   }
 }
 c_2640 = {
@@ -163,55 +163,55 @@ c_2640 = {
 c_2641 = {
   2696.1.1 = {
     holder = 1000348
-    liege = d_shandidongku
+    liege = d_underway_caverns
   }
 }
 c_2642 = {
   2696.1.1 = {
     holder = 1000349
-    liege = d_shandidongku
+    liege = d_underway_caverns
   }
 }
 c_2643 = {
   2696.1.1 = {
     holder = 1000350
-    liege = d_shandidongku
+    liege = d_underway_caverns
   }
 }
 c_2644 = {
   2696.1.1 = {
     holder = 1000351
-    liege = d_shandidongku
+    liege = d_underway_caverns
   }
 }
 c_2645 = {
   2696.1.1 = {
     holder = 1000352
-    liege = d_shandidongku
+    liege = d_underway_caverns
   }
 }
 c_2646 = {
   2696.1.1 = {
     holder = 1000353
-    liege = d_shandidongku
+    liege = d_underway_caverns
   }
 }
 c_2647 = {
   2696.1.1 = {
     holder = 1000354
-    liege = d_shandidongku
+    liege = d_underway_caverns
   }
 }
 c_2940 = {
   2696.1.1 = {
     holder = 1000355
-    liege = d_shandidongku
+    liege = d_underway_caverns
   }
 }
 c_2941 = {
   2696.1.1 = {
     holder = 1000356
-    liege = d_shandidongku
+    liege = d_underway_caverns
   }
 }
 c_2942 = {
