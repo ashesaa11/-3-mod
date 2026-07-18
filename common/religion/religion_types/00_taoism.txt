@@ -310,26 +310,6 @@
 			doctrine = tenet_mendicant_preachers
 		}
 
-		shangqing = {
-			color = { 8 140 131 }
-			icon = shangqing
 
-			holy_site = jenne
-
-			doctrine = tenet_monasticism
-			doctrine = tenet_asceticism
-			doctrine = tenet_pacifism
-		}
-
-		quanzhen = {
-			color = { 8 140 131 }
-			icon = quanzhen
-
-			holy_site = jenne
-			
-			doctrine = tenet_esotericism
-			doctrine = tenet_inner_journey
-			doctrine = tenet_pacifism
-		}
 	}
 }

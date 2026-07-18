@@ -318,55 +318,6 @@
 			doctrine = special_doctrine_naked_priests # Digambara, or "sky-clad", these Jain monks do not wear clothes as part of their religious practices.
 		}
 
-		svetambara = {
-			color = { 0.9 0.8 0.2 }
-			icon = svetambara
 
-			holy_site = jenne
-
-			doctrine = tenet_dharmic_pacifism
-			doctrine = tenet_asceticism
-			doctrine = tenet_monasticism
-
-			localization = {
-				DevoteeMale = svetambara_devotee_male
-				DevoteeMalePlural = svetambara_devotee_male_plural
-				DevoteeFemale = svetambara_devotee_female
-				DevoteeFemalePlural = svetambara_devotee_female_plural
-				PriestMale = svetambara_devotee_male
-				PriestMalePlural = svetambara_devotee_male_plural
-				PriestFemale = svetambara_devotee_female
-				PriestFemalePlural = svetambara_devotee_female_plural
-			}
-		}
-
-		yapaniya = {
-			color = { 1.0 0.9 0.6 }
-			icon = yapaniya
-
-			holy_site = jenne
-
-			doctrine = tenet_dharmic_pacifism
-			doctrine = tenet_asceticism
-			doctrine = tenet_vows_of_poverty
-
-			doctrine = doctrine_kinslaying_shunned
-			doctrine = doctrine_gender_equal
-
-			doctrine = special_doctrine_naked_priests
-
-			doctrine = doctrine_clerical_gender_either
-
-			localization = {
-				DevoteeMale = svetambara_devotee_male
-				DevoteeMalePlural = svetambara_devotee_male_plural
-				DevoteeFemale = svetambara_devotee_female
-				DevoteeFemalePlural = svetambara_devotee_female_plural
-				PriestMale = svetambara_devotee_male
-				PriestMalePlural = svetambara_devotee_male_plural
-				PriestFemale = svetambara_devotee_female
-				PriestFemalePlural = svetambara_devotee_female_plural
-			}
-		}
 	}
 }
