@@ -6,10 +6,11 @@
 		language = language_woodelves
 		martial_custom = martial_custom_male_only
 		head_determination = head_determination_domain
-		traditions = {
-			tradition_ruling_caste
-			tradition_religious_patronage
-		}
+	traditions = {
+		tradition_tw_athel_loren
+		tradition_ruling_caste
+		tradition_religious_patronage
+	}
 		name_list = name_list_saxon
 		coa_gfx = {
 			german_group_coa_gfx

@@ -9,6 +9,7 @@
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {
+		tradition_tw_asuryan
 		tradition_storytellers
 		tradition_runestones
 		tradition_things

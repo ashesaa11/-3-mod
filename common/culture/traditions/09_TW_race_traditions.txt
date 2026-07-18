@@ -1,0 +1,673 @@
+############################
+# TW Race Traditions       #
+# Each unlocks race MAA via#
+# unlock_maa_tw_* parameter#
+############################
+
+tradition_tw_waaagh = {
+	category = combat
+	layers = {
+		0 = martial
+		1 = steppe
+		4 = swords.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:orcs
+			any_parent_culture_or_above = { this = culture:orcs }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_orc_boyz = yes
+	}
+	character_modifier = {
+		prowess = 2
+		heavy_infantry_damage_mult = 0.15
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_grudge = {
+	category = combat
+	layers = {
+		0 = martial
+		1 = western
+		4 = mountain.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:dwarf
+			any_parent_culture_or_above = { this = culture:dwarf }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_dwarf_warriors = yes
+	}
+	character_modifier = {
+		heavy_infantry_toughness_mult = 0.15
+		stewardship = 1
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_pestilens = {
+	category = ritual
+	layers = {
+		0 = learning
+		1 = asian
+		4 = temple.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:clan_pestilens
+			any_parent_culture_or_above = { this = culture:clan_pestilens }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_plague_monks = yes
+	}
+	character_modifier = {
+		monthly_piety_gain_mult = 0.2
+		disease_resistance_health_boost = 0.3
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_skryre = {
+	category = combat
+	layers = {
+		0 = learning
+		1 = asian
+		4 = battle.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:clan_skryre
+			any_parent_culture_or_above = { this = culture:clan_skryre }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_warpfire_throwers = yes
+	}
+	character_modifier = {
+		learning = 2
+		archers_damage_mult = 0.1
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_nurgle_rot = {
+	category = ritual
+	layers = {
+		0 = learning
+		1 = steppe
+		4 = temple.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:nurgle
+			any_parent_culture_or_above = { this = culture:nurgle }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_plaguebearers = yes
+	}
+	character_modifier = {
+		disease_resistance_health_boost = 0.3
+		monthly_piety_gain_mult = 0.15
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_tzeentch_schemes = {
+	category = societal
+	layers = {
+		0 = intrigue
+		1 = steppe
+		4 = diplomacy.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:tzeentch
+			any_parent_culture_or_above = { this = culture:tzeentch }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_horrors = yes
+	}
+	character_modifier = {
+		intrigue = 2
+		learning = 2
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_khorne_blood = {
+	category = combat
+	layers = {
+		0 = martial
+		1 = steppe
+		4 = battle.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:khorne
+			any_parent_culture_or_above = { this = culture:khorne }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_bloodletters = yes
+	}
+	character_modifier = {
+		prowess = 3
+		heavy_infantry_damage_mult = 0.1
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_slaanesh_pleasure = {
+	category = societal
+	layers = {
+		0 = intrigue
+		1 = steppe
+		4 = greeting.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:slaanesh
+			any_parent_culture_or_above = { this = culture:slaanesh }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_daemonettes = yes
+	}
+	character_modifier = {
+		intrigue = 2
+		stress_gain_mult = -0.1
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_hashut = {
+	category = realm
+	layers = {
+		0 = steward
+		1 = mena
+		4 = crown.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:chaos_dwarf
+			any_parent_culture_or_above = { this = culture:chaos_dwarf }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_chaos_dwarf_warriors = yes
+	}
+	character_modifier = {
+		stewardship = 2
+		heavy_infantry_toughness_mult = 0.1
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_daemon = {
+	category = combat
+	layers = {
+		0 = martial
+		1 = steppe
+		4 = fight.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:chaos_daemon
+			any_parent_culture_or_above = { this = culture:chaos_daemon }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_daemonspawn = yes
+	}
+	character_modifier = {
+		prowess = 2
+		knight_effectiveness_mult = 0.2
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_beastherd = {
+	category = combat
+	layers = {
+		0 = martial
+		1 = steppe
+		4 = horses.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:beastman
+			any_parent_culture_or_above = { this = culture:beastman }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_gors = yes
+	}
+	character_modifier = {
+		skirmishers_damage_mult = 0.15
+		pursue_efficiency = 0.1
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_vampire_undeath = {
+	category = realm
+	layers = {
+		0 = intrigue
+		1 = mediterranean
+		4 = crown.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:vampire
+			any_parent_culture_or_above = { this = culture:vampire }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_grave_guard = yes
+	}
+	character_modifier = {
+		men_at_arms_cap = 1
+		learning = 1
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_vampire_coast_guns = {
+	category = combat
+	layers = {
+		0 = martial
+		1 = mediterranean
+		4 = bow.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:vampire_coast
+			any_parent_culture_or_above = { this = culture:vampire_coast }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_deck_gunners = yes
+	}
+	character_modifier = {
+		archers_damage_mult = 0.15
+		stewardship = 1
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_nehekharan = {
+	category = realm
+	layers = {
+		0 = steward
+		1 = mena
+		4 = desert.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:tomb_kings
+			any_parent_culture_or_above = { this = culture:tomb_kings }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_tomb_guard = yes
+	}
+	character_modifier = {
+		monthly_piety_gain_mult = 0.15
+		heavy_infantry_toughness_mult = 0.1
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_asuryan = {
+	category = combat
+	layers = {
+		0 = martial
+		1 = mediterranean
+		4 = soldiers2.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:high_elves
+			any_parent_culture_or_above = { this = culture:high_elves }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_spearelves = yes
+	}
+	character_modifier = {
+		pikemen_damage_mult = 0.15
+		learning = 1
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_khaine = {
+	category = combat
+	layers = {
+		0 = martial
+		1 = mediterranean
+		4 = swords.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:dark_elves
+			any_parent_culture_or_above = { this = culture:dark_elves }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_shades = yes
+	}
+	character_modifier = {
+		prowess = 2
+		pursue_efficiency = 0.1
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_athel_loren = {
+	category = combat
+	layers = {
+		0 = martial
+		1 = western
+		4 = forest.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:woodelves
+			any_parent_culture_or_above = { this = culture:woodelves }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_glade_guard = yes
+	}
+	character_modifier = {
+		archers_damage_mult = 0.2
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_old_ones = {
+	category = realm
+	layers = {
+		0 = learning
+		1 = indian
+		4 = jungle.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:lizardmen
+			any_parent_culture_or_above = { this = culture:lizardmen }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_saurus = yes
+	}
+	character_modifier = {
+		heavy_infantry_damage_mult = 0.1
+		heavy_infantry_toughness_mult = 0.1
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_great_maw = {
+	category = combat
+	layers = {
+		0 = martial
+		1 = steppe
+		4 = soldiers4.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:ogre
+			any_parent_culture_or_above = { this = culture:ogre }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_ogre_bulls = yes
+	}
+	character_modifier = {
+		prowess = 2
+		heavy_infantry_damage_mult = 0.15
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_norscan_raids = {
+	category = combat
+	layers = {
+		0 = martial
+		1 = steppe
+		4 = shield.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:norscan
+			this = culture:norscan_troll
+			any_parent_culture_or_above = { this = culture:norscan }
+			any_parent_culture_or_above = { this = culture:norscan_troll }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_marauders = yes
+	}
+	character_modifier = {
+		skirmishers_damage_mult = 0.15
+		pursue_efficiency = 0.1
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_cathay_harmony = {
+	category = realm
+	layers = {
+		0 = steward
+		1 = asian
+		4 = council.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:cathay
+			any_parent_culture_or_above = { this = culture:cathay }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_jade_warriors = yes
+	}
+	character_modifier = {
+		stewardship = 2
+		monthly_prestige_gain_mult = 0.1
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_kislev_ice = {
+	category = combat
+	layers = {
+		0 = martial
+		1 = steppe
+		4 = soldiers3.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:kislev
+			any_parent_culture_or_above = { this = culture:kislev }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_kossars = yes
+	}
+	character_modifier = {
+		prowess = 1
+		archer_cavalry_damage_mult = 0.1
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}
+
+tradition_tw_southern_mercs = {
+	category = realm
+	layers = {
+		0 = steward
+		1 = mediterranean
+		4 = diplomat.dds
+	}
+	is_shown = {
+		OR = {
+			this = culture:southern_realms
+			any_parent_culture_or_above = { this = culture:southern_realms }
+		}
+	}
+	parameters = {
+		unlock_maa_tw_pikemen = yes
+	}
+	character_modifier = {
+		men_at_arms_cap = 1
+		stewardship = 1
+	}
+	cost = {
+		prestige = {
+			add = { value = tradition_base_cost desc = BASE format = "BASE_VALUE_FORMAT" }
+			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	ai_will_do = { value = 100 }
+}

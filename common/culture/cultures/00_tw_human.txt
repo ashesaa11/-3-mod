@@ -6,12 +6,13 @@
 		language = language_empire
 		martial_custom = martial_custom_male_only
 		head_determination = head_determination_domain
-		traditions = {
-			tradition_astute_diplomats
-			tradition_ruling_caste
-			tradition_formation_fighting
-			tradition_xenophilic
-		}
+	traditions = {
+		tradition_tw_empire
+		tradition_astute_diplomats
+		tradition_ruling_caste
+		tradition_formation_fighting
+		tradition_xenophilic
+	}
 		name_list = name_list_saxon
 		coa_gfx = {
 			german_group_coa_gfx
@@ -44,6 +45,7 @@ bretonnia = {
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {
+		tradition_tw_bretonnia
 		tradition_chanson_de_geste
 		tradition_hereditary_hierarchy
 		tradition_chivalry
@@ -72,6 +74,7 @@ kislev = {
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {
+		tradition_tw_kislev_ice
 		tradition_druzhina
 		tradition_mendicant_mystics
 		tradition_welcoming
@@ -102,6 +105,7 @@ southern_realms = {
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {
+		tradition_tw_southern_mercs
 		tradition_martial_admiration
 		tradition_castle_keepers
 		tradition_chivalry
