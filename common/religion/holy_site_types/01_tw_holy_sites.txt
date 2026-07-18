@@ -10,3 +10,5 @@ dark_gods_1 = { county = c_8 }
 sigmar_1 = { county = c_9 }
 ulric_1 = { county = c_10 }
 ursun_1 = { county = c_11 }
+wsoran_1 = { county = c_12 }
+great_horned_rat_1 = { county = c_13 }

@@ -14,7 +14,6 @@
 		birth = 1039.1.1
 		title = c_canarias
 		government = tribal_government
-		culture = baranis
 		religion = "west_african_pagan"
 		difficulty = "BOOKMARK_CHARACTER_DIFFICULTY_EASY"
 		history_id = 20842
