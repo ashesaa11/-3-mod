@@ -1300,3 +1300,22 @@
 		birth = yes
 	}
 }
+
+3000069 = {
+	name = sehenesmet
+	dynasty = 2300069
+	religion = nehekhara
+	culture = tomb_kings
+	martial = 11
+	diplomacy = 7
+	intrigue = 6
+	stewardship = 9
+	learning = 11
+	prowess = 10
+	trait = creature_tomb_kings
+	trait = diligent
+	trait = just
+	500.1.1 = {
+		birth = yes
+	}
+}

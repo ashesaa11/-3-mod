@@ -251,3 +251,7 @@
 	name = "Tiktaq'to"
 	culture = lizardmen
 }
+2300069 = {
+	name = "Sehenesmet"
+	culture = tomb_kings
+}

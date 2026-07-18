@@ -1695,3 +1695,45 @@ c_1378 = {
 		liege = 0
 	}
 }
+k_arabia = {
+	2696.1.1 = {
+		holder = 3000069
+		liege = e_nehekhara
+	}
+}
+d_siliezhidi = {
+	2696.1.1 = {
+		holder = 3000069
+		liege = k_arabia
+	}
+}
+d_arabian_coast = {
+	2696.1.1 = {
+		holder = 1000096
+		liege = k_arabia
+	}
+}
+d_assassin_land = {
+	2696.1.1 = {
+		holder = 1000097
+		liege = k_arabia
+	}
+}
+d_arabian_desert = {
+	2696.1.1 = {
+		holder = 1000098
+		liege = k_arabia
+	}
+}
+d_atalan_mts = {
+	2696.1.1 = {
+		holder = 1000099
+		liege = k_arabia
+	}
+}
+c_3348 = {
+	2696.1.1 = {
+		holder = 3000069
+		liege = d_siliezhidi
+	}
+}
