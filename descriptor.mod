@@ -5,7 +5,6 @@ tags={
 name="thumbawar1.9_2"
 replace_path="common/bookmark_portraits"
 replace_path="common/bookmarks"
-replace_path="common/religion/religions"
 replace_path="common/religion/doctrine_types"
 replace_path="common/religion/holy_site_types"
 replace_path="common/religion/religion_family_types"
