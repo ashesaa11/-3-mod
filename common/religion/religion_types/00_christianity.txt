@@ -1154,7 +1154,7 @@
 
 		
 		
-		nanfangzhuguo = {
+		southern_pantheon = {
 			color = { 210 235 87 }
 			holy_site = jenne
 		

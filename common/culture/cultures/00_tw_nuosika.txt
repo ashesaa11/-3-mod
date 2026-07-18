@@ -1,10 +1,10 @@
-﻿nuosikahuman = {
+﻿norscan = {
 	color = norse
 	# T_ 222 þ 254 Ð 208 T_ 240 E_
 	
 	ethos = ethos_bellicose
-	heritage = heritage_nuosika
-	language = language_nuosika
+	heritage = heritage_norscan
+	language = language_norscan
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {
@@ -48,13 +48,13 @@
 	}
 }
 
-nuosikajumo = {
+norscan_troll = {
 	color = norse
 	# T_ 222 þ 254 Ð 208 T_ 240 E_
 	
 	ethos = ethos_bellicose
-	heritage = heritage_nuosika
-	language = language_nuosika
+	heritage = heritage_norscan
+	language = language_norscan
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {

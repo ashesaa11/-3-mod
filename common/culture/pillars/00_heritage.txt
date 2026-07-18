@@ -492,11 +492,11 @@ heritage_orcs = {
 	}
 	audio_parameter = european
 }
-heritage_bloodsucker = {
+heritage_vampire = {
 	type = heritage
 	is_shown = {
 		heritage_is_shown_trigger = {
-			HERITAGE = heritage_bloodsucker
+			HERITAGE = heritage_vampire
 		}
 	}
 	audio_parameter = european
@@ -538,31 +538,31 @@ heritage_tzeentch = {
 	audio_parameter = european
 }
 
-heritage_airen = {
+heritage_dwarf = {
 	type = heritage
 	is_shown = {
 		heritage_is_shown_trigger = {
-			HERITAGE = heritage_airen
+			HERITAGE = heritage_dwarf
 		}
 	}
 	audio_parameter = european
 }
 
-heritage_shuren = {
+heritage_skaven = {
 	type = heritage
 	is_shown = {
 		heritage_is_shown_trigger = {
-			HERITAGE = heritage_shuren
+			HERITAGE = heritage_skaven
 		}
 	}
 	audio_parameter = european
 }
 
-heritage_nuosika = {
+heritage_norscan = {
 	type = heritage
 	is_shown = {
 		heritage_is_shown_trigger = {
-			HERITAGE = heritage_nuosika
+			HERITAGE = heritage_norscan
 		}
 	}
 	audio_parameter = european

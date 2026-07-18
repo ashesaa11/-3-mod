@@ -250,7 +250,7 @@
 	piety_icon_group = "islam"
 
 	faiths = {
-		chaos_emo = { #Arabian Sunni Islam
+		chaos_daemon = { #Arabian Sunni Islam
 			color = { 0 0.6 0 }
 			icon = sunni
 
@@ -312,7 +312,7 @@
 			doctrine = doctrine_pluralism_pluralistic
 		}
 
-		chaos_hundunairen = { # Persian Sunni Islam
+		chaos_undivided = { # Persian Sunni Islam
 			color = { 0.1 0.5 0.3 }
 			icon = maturidi
 

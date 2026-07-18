@@ -24,7 +24,7 @@ easteregg_alexia_belfort = {
 	dynasty = easteregg_de_belfort
 	dna = easteregg_alexia_belfort
 	religion = catholic
-	culture = french
+	culture = empire
 	female = yes
 	sexuality = bisexual
 

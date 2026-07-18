@@ -482,7 +482,7 @@ easteregg_mathilda_bjarnehed = {
 	dna = easteregg_mathilda_bjarnehed
 	dynasty = vanity_bjarnehed
 	religion = catholic
-	culture = swedish
+	culture = empire
 	female = yes
 
 	trait = education_learning_3
@@ -638,7 +638,7 @@ easteregg_linnea_thimren = {
 	dna = easteregg_linnea_thimren
 	dynasty = vanity_thimren
 	religion = norse_pagan
-	culture = swedish
+	culture = empire
 	female = yes
 
 	# Stats
@@ -725,7 +725,7 @@ easteregg_sean_hughes = {
 	dna = easteregg_sean_hughes
 	dynasty = vanity_hughes
 	religion = catholic
-	culture = saxon
+	culture = empire
 
 	trait = education_stewardship_3
 	# trait = beauty_good_1 # To replace; commented for now
@@ -767,7 +767,7 @@ easteregg_petter_vilberg = {
 	dna = easteregg_petter_vilberg
 	dynasty = vanity_vilberg
 	religion = catholic
-	culture = norwegian
+	culture = empire
 	martial = 6
 	diplomacy = 6
 	stewardship = 7
@@ -808,7 +808,7 @@ easteregg_maximilian_olbers = {
 	dna = easteregg_maximilian_olbers
 	dynasty = vanity_olbers
 	religion = catholic
-	culture = swedish
+	culture = empire
 	martial = 6
 	diplomacy = 7
 	stewardship = 6
@@ -1082,7 +1082,7 @@ easteregg_paul_depre = {
 	dna = easteregg_paul_depre
 	dynasty = vanity_depre
 	religion = catholic
-	culture = franconian
+	culture = empire
 
 	martial = 5
 	diplomacy = 7
@@ -1128,7 +1128,7 @@ easteregg_debbie_lane = {
 	dna = easteregg_debbie_lane
 	dynasty = vanity_lane
 	religion = catholic
-	culture = norse
+	culture = empire
 	female = yes
 
 	#Skills
@@ -1229,7 +1229,7 @@ easteregg_nicholas_meredith = {
 	name = "Nicholas"
 	dynasty = vanity_meredith
 	religion = catholic
-	culture = anglo_saxon
+	culture = empire
 	
 	#Skills
 	prowess = 11
@@ -1286,7 +1286,7 @@ easteregg_william_riggott = {
 	name = "William"
 	dynasty = vanity_riggott
 	religion = catholic
-	culture = anglo_saxon
+	culture = empire
 	
 	#Education
 	trait = education_learning_2
@@ -1322,7 +1322,7 @@ easteregg_anna_johansson = {
 	name = "Anna"
 	dynasty = vanity_johansson_2
 	religion = norse_pagan
-	culture = swedish
+	culture = empire
 	
 	#Education
 	trait = education_diplomacy_2
@@ -1358,7 +1358,7 @@ easteregg_arkadiusz_majewski = {
 	name = "Arkadiusz"
 	dynasty = vanity_majewski
 	religion = catholic
-	culture = polish
+	culture = empire
 	
 	#Skills
 	diplomacy = 4
@@ -1404,7 +1404,7 @@ easteregg_artur_kacprzak = {
 	dna = easteregg_artur_kacprzak_dna
 	dynasty = vanity_kacprzak
 	religion = catholic
-	culture = polish
+	culture = empire
 
 	#Skills
 	diplomacy = 6
@@ -1460,7 +1460,7 @@ easteregg_anton_leirnes = {
 	dna = easteregg_anton_leirnes
 	dynasty = vanity_leirnes
 	religion = norse_pagan
-	culture = swedish
+	culture = empire
 	#Skills
 	diplomacy = 5
 	martial = 8
@@ -1550,7 +1550,7 @@ easteregg_joel_hansson = {
 	dynasty = vanity_brock
 	dna = easteregg_joel_hansson
 	religion = norse_pagan
-	culture = norse
+	culture = empire
 	father = easteregg_joel_hansson_father
 	
 	# Please no commander
@@ -1636,7 +1636,7 @@ easteregg_max_weltz = {
 	dynasty = vanity_du_welz
 	dna = easteregg_max_weltz
 	religion = catholic
-	culture = french
+	culture = empire
 	
 	#Skills
 	diplomacy = 2
@@ -1785,7 +1785,7 @@ easteregg_viktor_stadler = {
 	name = "Viktor"
 	dynasty = vanity_stadler
 	religion = catholic
-	culture = swedish
+	culture = empire
 	
 	#Skills
 	diplomacy = 5
@@ -1832,7 +1832,7 @@ easteregg_jesse_henning = {
 	name = "Jesse"
 	dynasty = vanity_henning
 	religion = catholic
-	culture = saxon
+	culture = empire
 	
 	#Education
 	trait = education_diplomacy_4
@@ -1862,7 +1862,7 @@ easteregg_rodrigue_delrue = {
 	name = "Rodrigue"
 	dynasty = vanity_delrue
 	religion = catholic
-	culture = french
+	culture = empire
 
 	diplomacy = 4
 	
@@ -1895,7 +1895,7 @@ easteregg_hanna_lohman = {
 	dna = easteregg_hanna_lohman
 	dynasty = vanity_lohman
 	religion = catholic
-	culture = norse
+	culture = empire
 	female = yes
 	
 	#Skills
@@ -1945,7 +1945,7 @@ easteregg_daniel_moore = {
 	name = "Daniel"
 	dynasty = vanity_moore
 	religion = catholic
-	culture = anglo_saxon
+	culture = empire
 	female = no
 
 	#Skills
@@ -1991,7 +1991,7 @@ easteregg_bartosz_byczynski = {
 	name = "Bartosz"
 	dynasty = vanity_byczynski
 	religion = catholic
-	culture = polish
+	culture = empire
 
 	#Skills
 	diplomacy = 5
@@ -2039,7 +2039,7 @@ easteregg_joseph_gardener = {
 	name = "Joseph"
 	dynasty = vanity_gardener
 	religion = catholic
-	culture = anglo_saxon
+	culture = empire
 	female = no
 
 	#Skills
@@ -2096,7 +2096,7 @@ easteregg_peter_johannesson = {
 	dna = easteregg_peter_johannesson
 	dynasty = vanity_johannesson
 	religion = catholic
-	culture = swedish
+	culture = empire
 	female = no
 
 	#Education
@@ -2145,7 +2145,7 @@ easteregg_troy_goodfellow = {
 	name = "Troy"
 	dynasty = vanity_goodfellow
 	religion = insular_celtic
-	culture = irish
+	culture = empire
 	female = no
 
 	#Skills
@@ -2185,7 +2185,7 @@ easteregg_katya_boestad = {
 	dna = easteregg_katya_boestad
 	dynasty = vanity_boestad
 	religion = bogomilist
-	culture = swedish
+	culture = empire
 	female = yes
 
 	#Skills
@@ -2248,7 +2248,7 @@ easteregg_bianca_savazzi = {
 	dna = easteregg_bianca_savazzi
 	dynasty = vanity_savazzi
 	religion = catholic
-	culture = italian
+	culture = empire
 	female = yes
 
 	#Skills
@@ -2313,7 +2313,7 @@ easteregg_steacy_mcilwham = {
 	name = Steacy
 	dynasty = vanity_mcilwham
 	religion = catholic
-	culture = scottish
+	culture = empire
 	sexuality = heterosexual
 	female = yes
 	dna = easteregg_steacy_mcilwham
@@ -2362,7 +2362,7 @@ easteregg_nils_wadensten = {
 	dna = easteregg_nils_wadensten
 	dynasty = vanity_wadensten
 	religion = norse_pagan
-	culture = swedish
+	culture = empire
 	
 	#Education
 	trait = education_martial_4
@@ -2399,7 +2399,7 @@ easteregg_andreas_olsson = {
 	name = "Andreas"
 	dynasty = vanity_olsson
 	religion = norse_pagan
-	culture = norse
+	culture = empire
 	female = no
 
 	#Skills
@@ -2459,7 +2459,7 @@ easteregg_henrik_lohmander = {
 	name = "Henrik"
 	dynasty = vanity_lohmander
 	religion = "shaivism"
-	culture = swedish
+	culture = empire
 	female = no
 	dna = easteregg_henrik_lohmander
 	
@@ -5341,7 +5341,7 @@ easteregg_david_drake = {
 	name = "David"
 	dynasty = vanity_drake
 	religion = catholic
-	culture = anglo_saxon
+	culture = empire
 	#Education
 	trait = education_learning_2
 	#Personality Traits

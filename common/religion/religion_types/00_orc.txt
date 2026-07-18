@@ -214,12 +214,12 @@
 	}	
 
 	faiths = {
-		gaomao = {
+		gork_mork = {
 			color = { 0.0 0.2 0.8 }
 			icon = tengri
 			reformed_icon = tengri_reformed
 
-			holy_site = gaomao_1
+			holy_site = gork_mork_1
 
 			doctrine = unreformed_faith_doctrine
 

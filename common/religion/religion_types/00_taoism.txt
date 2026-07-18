@@ -285,7 +285,7 @@
 		}
 	
 
-		longdiyuehou = {
+		cathayan_pantheon = {
 			color = { 8 140 131 }
 			icon = taoism
 

@@ -975,7 +975,7 @@
 		}
 	
 
-		asuyan = { #Arabian Sunni Islam
+		asuryan = { #Arabian Sunni Islam
 			color = { 0 0.6 0 }
 			icon = sunni
 
@@ -995,7 +995,7 @@
 			doctrine = doctrine_temporal_head
 		}
 		
-		kaien = { # Iberian Sunni Islam
+		khaine = { # Iberian Sunni Islam
 			color = { 0 0.4 0 }
 			icon = muwalladi
 

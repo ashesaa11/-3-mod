@@ -1,378 +1,378 @@
-### beifangxingsheng
+﻿### beifangxingsheng
 ## linsikehe
 #1123
 1272 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1124
 1152 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1125
 1352 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1126
 1163 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1127
 1097 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1128
 1328 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1129
 1365 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 ## jumoguodu
 #1008
 1063 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1009
 920 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1010
 954 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1011
 1010 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1012
 1021 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1013
 1055 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1014
 878 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #998
 884 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #999
 917 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1000
 853 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1028
 1079 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1029
 988 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1030
 1353 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1031
 1267 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1032
 1177 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1033
 1214 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1034
 1336 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1035
 6593 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1036
 1043 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1037
 1210 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1038
 1293 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1039
 1277 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1040
 1176 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1041
 999 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #993
 861 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #994
 1078 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #995
 969 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #996
 955 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #997
 828 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 ## diyushenken
 #1020
 935 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1021
 948 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1022
 1034 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 ## shouzhuzhicheng
 #1077
 1423 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1078
 1188 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1079
 1011 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1080
 1270 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1081
 1398 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1082
 1153 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1083
 1309 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1084
 1135 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 ## dongfangzhou
 #1015
 971 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1016
 1012 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1017
 950 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1018
 1104 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1299
 1531 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1300
 1435 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1301
 1490 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1109
 1248 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1110
 1200 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1111
 1230 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1112
 1074 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1113
 1338 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1114
 1171 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1156
 1316 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }
 #1157
 1354 = {
-	culture = jisilifu
-	religion = wuersong
+	culture = kislev
+	religion = ursun
 	holding = castle_holding
 }

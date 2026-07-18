@@ -1,32 +1,32 @@
 ﻿l_simp_chinese:
- sigma: "西格玛教会"
- sigma_adj: "西格玛教会"
+ sigmar: "西格玛教会"
+ sigmar_adj: "西格玛教会"
  order_religion: "秩序"
  order_religion_adj: "秩序"
 
- uric: "尤里克"
- uric_adj: "尤里克"
+ ulric: "尤里克"
+ ulric_adj: "尤里克"
 
- wuersong: "乌尔松"
- wuersong_adj: "乌尔松"
+ ursun: "乌尔松"
+ ursun_adj: "乌尔松"
 
- airenxianzhu: "矮人先祖"
- airenxianzhu_adj: "矮人先祖"
+ ancestor_gods: "矮人先祖"
+ ancestor_gods_adj: "矮人先祖"
  
- hushenxiannv: "湖神仙女"
- hushenxiannv_adj: "湖神仙女"
+ lady_of_the_lake: "湖神仙女"
+ lady_of_the_lake_adj: "湖神仙女"
 
- aisuoluolun: "艾索洛伦"
- aisuoluolun_adj: "艾索洛伦"
+ athel_loren: "艾索洛伦"
+ athel_loren_adj: "艾索洛伦"
  
- nanfangzhuguo: "南方信仰"
- nanfangzhuguo_adj: "南方信仰"
+ southern_pantheon: "南方信仰"
+ southern_pantheon_adj: "南方信仰"
 
- nuosika: "黑暗诸神"
- nuosika_adj: "黑暗诸神"
+ dark_gods: "黑暗诸神"
+ dark_gods_adj: "黑暗诸神"
 
- dajiaoshu: "大角鼠"
- dajiaoshu_adj: "大角鼠"
+ great_horned_rat: "大角鼠"
+ great_horned_rat_adj: "大角鼠"
 
 
 
@@ -39,15 +39,15 @@
  chaos_religion: "混沌"
  chaos_religion_adj: "混沌"
 
- washaneishi: "瓦沙内什"
- washaneishi_adj: "瓦沙内什"
+ wsoran: "瓦沙内什"
+ wsoran_adj: "瓦沙内什"
  dark_religion: "黑暗"
  dark_religion_adj: "黑暗"
 
  orcs_religion: "兽人信仰"
  orcs_religion_adj: "兽人信仰"
- gaomao: "搞毛"
- gaomao_adj: "搞毛"
+ gork_mork: "搞毛"
+ gork_mork_adj: "搞毛"
 
 
  #Catholic-Group Faiths

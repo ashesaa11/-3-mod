@@ -6,7 +6,7 @@
 # EP3 Traditions 	 #
 ######################
 
-tradition_tw_empireman = {
+tradition_tw_empire = {
 
 	category = regional
 
@@ -18,9 +18,9 @@ tradition_tw_empireman = {
 
 	is_shown = {
 		OR = {
-			this = culture:empireman
+			this = culture:empire
 			any_parent_culture_or_above = {
-				this = culture:empireman
+				this = culture:empire
 			}
 		}
 		# DLC check.
@@ -137,7 +137,7 @@ tradition_tw_empireman = {
 	}
 }
 
-tradition_tw_batuoniya = {
+tradition_tw_bretonnia = {
 
 	category = regional
 
@@ -149,9 +149,9 @@ tradition_tw_batuoniya = {
 
 	is_shown = {
 		OR = {
-			this = culture:batuoniya
+			this = culture:bretonnia
 			any_parent_culture_or_above = {
-				this = culture:batuoniya
+				this = culture:bretonnia
 			}
 		}
 		# DLC check.

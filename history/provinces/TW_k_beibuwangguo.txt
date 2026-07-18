@@ -1,244 +1,244 @@
-### beibuwangguo
+﻿### beibuwangguo
 ## najiaruisi
 #1959
 3724 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1960
 3502 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1961
 3524 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1962
 3236 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #2079
 3578 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1875
 3007 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #198
 3205 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #217
 3074 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #496
 3038 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #354
 3126 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #226
 3579 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #160
 3416 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #508
 3291 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 ## kaienshengdian
 #1695
 2731 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1696
 2803 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1697
 2751 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1698
 2934 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1699
 2584 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1676
 2566 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1764
 2649 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1858
 2946 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1755
 2613 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1677
 2567 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1664
 2515 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 ## charuisi
 #1886
 3085 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1887
 3292 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1888
 3293 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1889
 3165 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1945
 3439 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1946
 3368 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1947
 3221 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #1948
 3539 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #2053
 3693 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #2054
 3661 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #2055
 3983 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #2056
 3503 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #2057
 3564 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #2058
 3668 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #2059
 3750 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }
 #2060
 3694 = {
-	culture = gaodengjinglin
-	religion = asuyan
+	culture = high_elves
+	religion = asuryan
 	holding = castle_holding
 }

@@ -1421,68 +1421,68 @@ language_albanian = {
 	color = albanian
 }
 ############################################TW
-language_jisilifu = {
+language_kislev = {
 	type = language
 	is_shown = {
 		language_is_shown_trigger = {
-			LANGUAGE = language_jisilifu
+			LANGUAGE = language_kislev
 		}
 	}
 	ai_will_do = {
 		value = 10
 		if = {
-			limit = { has_cultural_pillar = language_jisilifu }
+			limit = { has_cultural_pillar = language_kislev }
 			multiply = 10
 		}
 	}
 	
 	color = english
 }
-language_nanfangwangguo = {
+language_southern_realms = {
 	type = language
 	is_shown = {
 		language_is_shown_trigger = {
-			LANGUAGE = language_nanfangwangguo
+			LANGUAGE = language_southern_realms
 		}
 	}
 	ai_will_do = {
 		value = 10
 		if = {
-			limit = { has_cultural_pillar = language_nanfangwangguo }
+			limit = { has_cultural_pillar = language_southern_realms }
 			multiply = 10
 		}
 	}
 	
 	color = english
 }
-language_batuoniya = {
+language_bretonnia = {
 	type = language
 	is_shown = {
 		language_is_shown_trigger = {
-			LANGUAGE = language_batuoniya
+			LANGUAGE = language_bretonnia
 		}
 	}
 	ai_will_do = {
 		value = 10
 		if = {
-			limit = { has_cultural_pillar = language_batuoniya }
+			limit = { has_cultural_pillar = language_bretonnia }
 			multiply = 10
 		}
 	}
 	
 	color = english
 }
-language_airen = {
+language_dwarf = {
 	type = language
 	is_shown = {
 		language_is_shown_trigger = {
-			LANGUAGE = language_airen
+			LANGUAGE = language_dwarf
 		}
 	}
 	ai_will_do = {
 		value = 10
 		if = {
-			limit = { has_cultural_pillar = language_airen }
+			limit = { has_cultural_pillar = language_dwarf }
 			multiply = 10
 		}
 	}
@@ -1508,17 +1508,17 @@ language_orcs = {
 	color = english
 }
 
-language_bloodsucker = {
+language_vampire = {
 	type = language
 	is_shown = {
 		language_is_shown_trigger = {
-			LANGUAGE = language_bloodsucker
+			LANGUAGE = language_vampire
 		}
 	}
 	ai_will_do = {
 		value = 10
 		if = {
-			limit = { has_cultural_pillar = language_bloodsucker }
+			limit = { has_cultural_pillar = language_vampire }
 			multiply = 10
 		}
 	}
@@ -1593,34 +1593,34 @@ language_tzeentch = {
 	
 	color = english
 }
-language_shuren = {
+language_skaven = {
 	type = language
 	is_shown = {
 		language_is_shown_trigger = {
-			LANGUAGE = language_shuren
+			LANGUAGE = language_skaven
 		}
 	}
 	ai_will_do = {
 		value = 10
 		if = {
-			limit = { has_cultural_pillar = language_shuren }
+			limit = { has_cultural_pillar = language_skaven }
 			multiply = 10
 		}
 	}
 	
 	color = english
 }
-language_nuosika = {
+language_norscan = {
 	type = language
 	is_shown = {
 		language_is_shown_trigger = {
-			LANGUAGE = language_nuosika
+			LANGUAGE = language_norscan
 		}
 	}
 	ai_will_do = {
 		value = 10
 		if = {
-			limit = { has_cultural_pillar = language_nuosika }
+			limit = { has_cultural_pillar = language_norscan }
 			multiply = 10
 		}
 	}

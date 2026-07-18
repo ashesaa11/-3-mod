@@ -1,81 +1,81 @@
-### beibuhuiseshanmaiwangguo
+﻿### beibuhuiseshanmaiwangguo
 ## jintekuanshan
 #1812
 2927 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #1813
 3013 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #1814
 3086 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #1815
 2804 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #1816
 2722 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 ## beibuhuiseshanmai
 #2026
 3674 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2027
 3605 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2028
 3633 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2029
 3442 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2137
 4154 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2138
 3826 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2139
 3709 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2002
 3419 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }

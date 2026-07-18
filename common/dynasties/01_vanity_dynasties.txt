@@ -216,7 +216,7 @@ vanity_lundh = {
 
 vanity_wickerstrom = {
 	name = "dynn_wickerstrom"
-	culture = swedish
+	culture = empire
 	motto = dynn_wickerstrom_motto
 }
 
@@ -234,7 +234,7 @@ vanity_sorokin = {
 
 vanity_du_welz = {
 	name = "dynn_du_welz"
-	culture = french
+	culture = empire
 	motto = dynn_du_welz_motto
 }
 
@@ -356,13 +356,13 @@ vanity_wadensten = {
 
 vanity_lohmander = {
 	name = "dynn_lohmander"
-	culture = swedish
+	culture = empire
 	motto = dynn_lohmander_motto
 }
 
 vanity_harris = {
 	name = "dynn_Harris"
-	culture = anglo_saxon
+	culture = empire
 	motto = dynn_Harris_motto
 }
 
@@ -380,25 +380,25 @@ vanity_kaltsogiannis = {
 
 vanity_springmountain = {
 	name = "dynn_Springmountain"
-	culture = norse
+	culture = empire
 	motto = dynn_Springmountain_motto
 }
 
 vanity_cederslatt = {
 	name = "dynn_CederslA_tt"
-	culture = norse
+	culture = empire
 	motto = dynn_CederslA_tt_motto
 }
 
 vanity_borg = {
     name = "dynn_Borg"
-    culture = swedish
+    culture = empire
     motto = dynn_Borg_motto
 }
 
 vanity_welch = {
 	name = "dynn_Welch"
-	culture = anglo_saxon
+	culture = empire
 	motto = dynn_Welch_motto
 }
 
@@ -410,43 +410,43 @@ vanity_debaldassi = {
 
 vanity_blomberg = {
 	name = "dynn_Blomberg"
-	culture = swedish
+	culture = empire
 	motto = dynn_blomberg_motto
 }
 
 vanity_parkin = {
 	name = "dynn_Parkin"
-	culture = anglo_saxon
+	culture = empire
 	motto = dynn_Parkin_motto
 }
 
 vanity_bochenek = {
 	name = "dynn_Bochenek"
-	culture = polish
+	culture = empire
 	motto = dynn_Bochenek_motto
 }
 
 vanity_opara = {
 	name = "dynn_Opara"
-	culture = polish
+	culture = empire
 	motto = dynn_Opara_motto
 }
 
 vanity_mierzwa = {
 	name = "dynn_Mierzwa"
-	culture = polish
+	culture = empire
 	motto = dynn_Mierzwa_motto
 }
 
 vanity_lechnata = {
 	name = "dynn_Lechnata"
-	culture = polish
+	culture = empire
 	motto = dynn_Lechnata_motto
 }
 
 vanity_poreba = {
 	name = "dynn_Poreba"
-	culture = polish
+	culture = empire
 	motto = dynn_Poreba_motto
 }
 
@@ -464,19 +464,19 @@ vanity_mccallum = {
 
 vanity_deneche = {
 	name = "dynn_Deneche"
-	culture = swedish
+	culture = empire
 	motto = dynn_Deneche_motto
 }
 
 vanity_johansson_3 = {
 	name = "dynn_Johansson"
-	culture = swedish
+	culture = empire
 	motto = dynn_Johansson_3_motto
 }
 
 vanity_beaumont = {
 	name = "dynn_Beaumont"
-	culture = anglo_saxon
+	culture = empire
 	motto = dynn_Beaumont_vanity_motto #Differentiate from the historic Beaumonts
 }
 
@@ -494,19 +494,19 @@ vanity_cortell = {
 
 vanity_arvidsson_radestig = {
 	name = "dynn_Arvidsson_Radestig"
-	culture = swedish
+	culture = empire
 	motto = dynn_Arvidsson_Radestig_motto
 }
 
 vanity_af_brantevik = {
 	name = "dynn_brantevik"
-	culture = norse
+	culture = empire
 	motto = dynn_brantevik_vanity_motto 
 }
 
 vanity_newcombe = {
   name = "dynn_Newcombe"
-  culture = anglo_saxon
+  culture = empire
   motto = dynn_Newcombe_motto
 }
 
@@ -524,7 +524,7 @@ vanity_runge_moller = {
 
 vanity_carrick = {
 	name = "dynn_Carrick"
-	culture = scottish
+	culture = empire
 	motto = dynn_Carrick_motto
 }
 
@@ -536,19 +536,19 @@ vanity_bragalini = {
 
 vanity_wickman = {
 	name = "dynn_Wickman"
-	culture = swedish
+	culture = empire
 	motto = dynn_Wickman_motto
 }
 
 vanity_strom = {
 	name = "dynn_Strom"
-	culture = swedish
+	culture = empire
 	motto = dynn_Strom_motto
 }
 
 vanity_astrup_hallkvist = {
 	name = "dynn_Astrup_Hallkvist"
-	culture = norse
+	culture = empire
 	motto = dynn_Astrup_Hallkvist_motto
 }
 
@@ -560,19 +560,19 @@ vanity_voleau = {
 
 vanity_berg_hulthen = {
 	name = "dynn_Berg_Hulthen"
-	culture = swedish
+	culture = empire
 	motto = dynn_Berg_Hulthen_vanity_motto
 }
 
 vanity_uhl = {
 	name = "dynn_Uhl"
-	culture = saxon
+	culture = empire
 	motto = dynn_Uhl_motto
 }
 
 vanity_cantalini = {
 	name = "dynn_Cantalini"
-	culture = italian
+	culture = empire
 	motto = dynn_Cantalini_motto
 }
 
@@ -584,13 +584,13 @@ vanity_melosso = {
 
 vanity_kowalczyk = {
 	name = "dynn_Kowalczyk"
-	culture = polish
+	culture = empire
 	motto = dynn_Kowalczyk_motto
 }
 
 vanity_jorstedt = {
 	name = "dynn_Jorstedt"
-	culture = swedish
+	culture = empire
 	motto = dynn_Jorstedt_motto
 }
 
@@ -602,19 +602,19 @@ vanity_pazos = {
 
 vanity_matsdotter = {
 	name = "dynn_Matsdotter"
-	culture = swedish
+	culture = empire
 	motto = dynn_Matsdotter_motto
 }
 
 vanity_hermansson = {
 	name = "dynn_Hermansson"
-	culture = swedish
+	culture = empire
 	#motto = dynn_Hermansson_motto
 }
 
 vanity_broekhof = {
 	name = "dynn_Broekhof"
-	culture = swedish
+	culture = empire
 	#motto = dynn_Broekhof_motto
 }
 
@@ -810,7 +810,7 @@ vanity_wessman = {
 
 vanity_holmqvist = {
 	name = "dynn_Holmqvist"
-	culture = swedish
+	culture = empire
 	#motto = dynn_Holmqvist_motto
 }
 
@@ -872,6 +872,6 @@ dynn_kobyla_late = {
 vanity_ceanneidigh = {
 	name = dynn_Ceanneidigh
 	prefix = "dynnp_ua"
-	culture = irish
+	culture = empire
 	motto = dynn_ceanneidigh_motto
 }

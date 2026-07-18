@@ -242,11 +242,11 @@
 	piety_icon_group = "christian"
 
 	faiths = {
-		sigma = {
+		sigmar = {
 			color = { 0.8 0.8 0.6 }
 			graphical_faith = "catholic_gfx"
 			
-			holy_site = sigma_1
+			holy_site = sigmar_1
 			
 			#Special Tolerance
 			doctrine = special_doctrine_ecumenical_christian
@@ -310,11 +310,11 @@
 			}
 		}
 
-		uric = {
+		ulric = {
 			color = { 0.4 0.5 0.8 }
 			icon = conversos
 			
-			holy_site = uric_1
+			holy_site = ulric_1
 		
 			# Tenets
 			doctrine = tenet_communion
@@ -333,10 +333,10 @@
 			doctrine = special_doctrine_ecumenical_christian	
 		}
 
-		wuersong = {
+		ursun = {
 			color = { 0.7 0 0.5 }
 			
-			holy_site = wuersong_1
+			holy_site = ursun_1
 		
 			#Special Tolerance
 			doctrine = special_doctrine_ecumenical_christian
@@ -401,12 +401,12 @@
 			}			
 		}
 
-		hushenxiannv = {
+		lady_of_the_lake = {
 			color = { 153 117 134 }
 			icon = bosnian_church
 			graphical_faith = "catholic_gfx"
 			
-			holy_site = hushenxiannv_1
+			holy_site = lady_of_the_lake_1
 		
 			#Special Tolerance
 			#It should be noted that the Krstjani were never *really* ecumenical. Just isolated rural Christians, mostly forgotten by both the Orthodox and Catholic churches. When they started to become relevant, passive tolerance of them faded into persecution rather quickly.
@@ -464,12 +464,12 @@
 			}
 		}
 
-		airenxianzhu = {
+		ancestor_gods = {
 			color = { 0.5 0.5 0.3 }
 			icon = insular_celtic
 			graphical_faith = "catholic_gfx"
 			
-			holy_site = airenxianzhu_1
+			holy_site = ancestor_gods_1
 		
 			#Special Tolerance
 			doctrine = special_doctrine_ecumenical_christian
@@ -578,12 +578,12 @@
 			}
 		}
 
-		aisuoluolun = {
+		athel_loren = {
 			color = { 0.4 0.2 0.5 }
 			icon = christianity_waldensian
 			graphical_faith = "catholic_gfx"
 		
-			holy_site = aisuoluolun_1
+			holy_site = athel_loren_1
 		
 			#Main Group
 			doctrine = doctrine_pluralism_pluralistic
@@ -598,9 +598,9 @@
 			doctrine = tenet_aniconism
 		}
 
-		# nanfangzhuguo = {
+		# southern_pantheon = {
 		# 	color = { 210 235 87 }
-		# 	holy_site = nanfangzhuguo_1
+		# 	holy_site = southern_pantheon_1
 		
 		# 	#Special Tolerance
 		# 	doctrine = special_doctrine_ecumenical_christian

@@ -1,760 +1,760 @@
-### xiyuduhu
+﻿### xiyuduhu
 ## ciyuanshishamo
 #2082
 4539 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2083
 4930 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2084
 4348 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2085
 5192 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2086
 4922 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2087
 5162 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2088
 4745 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2089
 4135 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2090
 5181 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2091
 5335 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2092
 5033 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2093
 4587 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2094
 3688 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2095
 4821 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2096
 5247 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2097
 4237 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2098
 5107 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2099
 4719 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2100
 4924 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2101
 4588 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2102
 4432 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2103
 4690 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2104
 4110 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2105
 4280 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2106
 4886 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2107
 3885 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2108
 4893 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2109
 5295 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2110
 3996 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2111
 4822 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2112
 5329 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2113
 4511 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2114
 4444 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2115
 3902 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2116
 4994 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 ## jinshenhuangyuan
 #2532
 5418 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2533
 5535 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2534
 5624 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2535
 5537 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2536
 5401 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2537
 5659 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2538
 5632 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2539
 5551 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2540
 5364 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2755
 6324 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2756
 6367 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2757
 6253 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2758
 6345 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2759
 5822 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2760
 6193 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2761
 6095 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2762
 6164 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2763
 5798 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2764
 6013 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2765
 5872 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2766
 6487 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2767
 5946 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2768
 6392 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2769
 5976 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2770
 6074 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2771
 5871 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2551
 5902 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2552
 5469 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2553
 5561 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2554
 5845 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2555
 5750 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2556
 5914 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2557
 6168 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2558
 6184 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2559
 6254 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2560
 6169 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2561
 5510 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2562
 6276 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2563
 6375 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2564
 6087 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2565
 5682 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2566
 6142 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2567
 5336 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2568
 5596 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2569
 6096 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2570
 6005 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2571
 5749 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2572
 6079 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 ## tianlilietu
 #2930
 6919 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2931
 6393 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2932
 6537 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2933
 6535 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2934
 6512 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2935
 6872 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2936
 6406 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2937
 6676 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2938
 6407 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2939
 6584 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2976
 6994 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2977
 7235 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2978
 6732 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2979
 6665 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2980
 6612 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2981
 7019 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2982
 7080 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2983
 7044 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2984
 6761 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2985
 7056 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2986
 7129 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2987
 6927 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2988
 6796 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2989
 6899 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2990
 6913 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2991
 7161 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2992
 6985 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2993
 6677 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2994
 7070 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #3089
 7334 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #3090
 7179 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #3091
 7484 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #3092
 7357 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #3093
 7206 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #3094
 7457 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #3095
 7020 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #3096
 7397 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #3097
 7236 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #3098
 7260 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2971
 6785 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #2972
 6556 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #3039
 6786 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }
 #3040
 6922 = {
-	culture = zhendan
-	religion = longdiyuehou
+	culture = cathay
+	religion = cathayan_pantheon
 	holding = castle_holding
 }

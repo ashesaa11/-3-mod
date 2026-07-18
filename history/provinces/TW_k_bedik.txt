@@ -1,461 +1,461 @@
-### bedik
+﻿### bedik
 ## xuehegu
 #2594
 6059 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2595
 5416 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2596
 5789 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2597
 6058 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2598
 6009 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2599
 5980 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2600
 5569 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2601
 5508 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2602
 5967 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2603
 5879 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2604
 6002 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2605
 5966 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2606
 5592 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2607
 5361 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 ## siwangaikou
 #2573
 5309 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2574
 5929 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2575
 5584 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2576
 5468 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2577
 5486 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2578
 5716 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2579
 5399 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2580
 5593 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2541
 5430 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2542
 5664 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2543
 5271 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2709
 6243 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2710
 5937 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2711
 5981 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2712
 5702 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2713
 6124 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2714
 6045 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2715
 5546 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2716
 5599 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2717
 5756 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2718
 6364 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2719
 5989 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2720
 5896 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2721
 5821 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2722
 6258 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2791
 6402 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2792
 6106 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2793
 6145 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2794
 6167 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2795
 6363 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2796
 5968 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 ## bafengshan
 #2869
 6614 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2870
 6204 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2871
 6646 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2872
 6793 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2873
 6442 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2874
 6412 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2875
 6852 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2876
 6411 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2877
 6390 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2878
 6581 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2879
 6789 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2880
 6671 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2881
 6710 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2961
 6662 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2962
 6738 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2963
 6645 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2964
 6774 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2965
 6528 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2966
 6609 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2967
 6527 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 ## nanshijiebianyuanhsanmai
 #3012
 6663 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #3013
 6806 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #3014
 6997 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #3015
 6996 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #3016
 6858 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2797
 6356 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2798
 6212 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2799
 6125 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2800
 6191 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2801
 6397 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }
 #2802
 5982 = {
-	culture = airen
-	religion = airenxianzhu
+	culture = dwarf
+	religion = ancestor_gods
 	holding = castle_holding
 }

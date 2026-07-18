@@ -1,1086 +1,1086 @@
-### zhongbuhuangyuan
+﻿### zhongbuhuangyuan
 ## xuezhao
 #743
 398 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #744
 695 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #745
 494 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #746
 358 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #747
 517 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #748
 335 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #749
 639 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #750
 697 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #751
 578 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #752
 499 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #753
 593 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #754
 523 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #755
 425 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #756
 297 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #674
 453 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #675
 229 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #676
 326 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #677
 263 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #678
 244 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #679
 319 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #680
 298 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #681
 238 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #682
 192 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #683
 399 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #684
 221 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #685
 200 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #802
 704 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #803
 461 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #804
 442 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #805
 782 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #806
 601 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #807
 539 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #808
 792 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #809
 610 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #810
 525 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #811
 524 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #812
 673 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 ## guhaizhilu
 #900
 804 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #901
 805 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #902
 658 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #903
 752 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #904
 725 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #905
 806 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #906
 921 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #907
 796 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #858
 961 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #859
 829 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #860
 830 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #861
 882 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #862
 903 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #863
 911 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #864
 1123 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #865
 571 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #866
 972 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #867
 1003 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #868
 889 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #869
 675 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #870
 904 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #871
 656 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #872
 991 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #873
 929 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1115
 1412 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1116
 1189 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1117
 1311 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1118
 1250 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1119
 1492 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1120
 1139 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1121
 1485 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1122
 1122 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1063
 1690 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1064
 1124 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1065
 1425 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1066
 1583 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1067
 1460 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1068
 1223 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1069
 1066 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1070
 1594 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1071
 1496 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1072
 1600 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1073
 1232 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1074
 1296 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1075
 1257 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1076
 1340 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 ## kadasha
 #726
 501 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #727
 426 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #728
 369 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #729
 674 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #730
 281 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #731
 685 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #732
 602 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #733
 589 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #734
 677 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #735
 536 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #736
 443 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #737
 691 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #738
 579 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #739
 509 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #740
 324 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #741
 394 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #742
 705 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #922
 957 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #923
 1206 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #924
 1023 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #925
 715 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #926
 992 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #927
 771 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #928
 1300 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #929
 942 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #930
 819 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #931
 843 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #932
 1075 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #933
 973 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 ## qimeilagaodi
 #961
 886 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #962
 936 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #963
 800 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #964
 1195 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #965
 1071 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #966
 809 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #967
 919 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #968
 1283 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #969
 1067 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #970
 1288 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #971
 1233 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #972
 1136 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #973
 1108 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #974
 835 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #975
 864 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #976
 1242 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #977
 1414 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #978
 1341 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #979
 1030 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #980
 890 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #981
 1251 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #982
 1024 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #983
 930 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1232
 1359 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1233
 1462 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1234
 1385 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 ## dongxingzhilu
 #1130
 1584 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1131
 2194 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1132
 1358 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1133
 1463 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1134
 1784 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1135
 2059 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1136
 1509 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1137
 1137 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1138
 2084 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1139
 2060 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1140
 1984 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1141
 1705 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1142
 1638 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1143
 1826 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1144
 1902 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1145
 1634 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1146
 1718 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1147
 1894 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1148
 1719 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1149
 1832 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1150
 1620 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1151
 1426 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1152
 1758 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1153
 1856 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1154
 2241 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1409
 2057 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1410
 2291 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1411
 2210 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1412
 1918 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1413
 1746 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1414
 2007 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1415
 2135 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1416
 2161 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1417
 1886 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1511
 2333 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1512
 2528 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1513
 2171 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1514
 1974 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1515
 2334 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1516
 2116 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1517
 2520 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }
 #1518
 2665 = {
-	culture = hundunemo
-	religion = chaos_emo
+	culture = chaos_daemon
+	religion = chaos_daemon
 	holding = tribal_holding
 }

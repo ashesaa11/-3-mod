@@ -1,4 +1,4 @@
-﻿fuhuai = {
+﻿clan_pestilens = {
 	color = {
 		213
 		24
@@ -6,8 +6,8 @@
 	}
 	created = 843.1.1
 	ethos = ethos_bellicose
-	heritage = heritage_shuren
-	language = language_shuren
+	heritage = heritage_skaven
+	language = language_skaven
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {
@@ -50,7 +50,7 @@
 	}
 }
 
-shikuli = {
+clan_skryre = {
 	color = {
 		213
 		24
@@ -58,8 +58,8 @@ shikuli = {
 	}
 	created = 843.1.1
 	ethos = ethos_stoic
-	heritage = heritage_shuren
-	language = language_shuren
+	heritage = heritage_skaven
+	language = language_skaven
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {

@@ -1,4 +1,4 @@
-﻿# gaomao_religion = {
+﻿# gork_mork_religion = {
 # 	family = rf_dark
 # 	doctrine = pagan_hostility_doctrine
 
@@ -223,7 +223,7 @@
 # 	}
 
 # 	faiths = {
-# 		gaomao = {
+# 		gork_mork = {
 # 			color = { 0.8 0.3 0.3 }
 # 			icon = yumaism
 # 			reformed_icon = yumaism_reformed

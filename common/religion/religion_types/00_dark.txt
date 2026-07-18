@@ -225,11 +225,11 @@
 	}
 
 	faiths = {
-		washaneishi = {
+		wsoran = {
 			color = { 0.1 0.7 1.0 }
 			icon = rabbinism
 
-			holy_site = washaneishi_1
+			holy_site = wsoran_1
 
 			#Halakha authority
 			doctrine = temple_authority_rabbinic_doctrine
@@ -245,11 +245,11 @@
 			doctrine = doctrine_no_head # Rabbinism is highly decentralised, leaving all decisions down to the individual Rabbis. A religious head is very antithetical to their doctrine.
 		}
 
-		dajiaoshu = {
+		great_horned_rat = {
 			color = { 0.1 0.3 0.7 }
 			icon = karaism
 
-			holy_site = dajiaoshu_1
+			holy_site = great_horned_rat_1
 
 			#Halakha authority
 			doctrine = temple_authority_toric_doctrine

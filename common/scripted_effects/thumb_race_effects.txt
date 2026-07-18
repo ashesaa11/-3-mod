@@ -92,7 +92,7 @@ set_race_effect = {
 # 	$CHARACTER$ = {
 # 		# if = {
 # 		# 	limit = {
-# 		# 		has_culture = culture:empireman
+# 		# 		has_culture = culture:empire
 # 		# 	}
 # 		# 	add_character_flag = race_human
 # 		# }
@@ -130,7 +130,7 @@ set_race_effect = {
 copy_race_effect = {
 	$CHARACTER$ = {
 		if = {
-			limit = { has_culture = culture:empireman }
+			limit = { has_culture = culture:empire }
 			set_race_effect = { RACE = creature_empirehuman }
 		}
 		if = {
@@ -142,7 +142,7 @@ copy_race_effect = {
 			set_race_effect = { RACE = creature_tzeentch }
 		}
 		if = {
-			limit = { has_culture = culture:bloodsucker }
+			limit = { has_culture = culture:vampire }
 			set_race_effect = { RACE = creature_bloodsucker }
 		}
 		if = {
@@ -158,35 +158,35 @@ copy_race_effect = {
 			set_race_effect = { RACE = creature_beastman }
 		}
 		if = {
-			limit = { has_culture = culture:jisilifu }
+			limit = { has_culture = culture:kislev }
 			set_race_effect = { RACE = creature_jisilifu }
 		}
 		if = {
-			limit = { has_culture = culture:nuosikahuman }
+			limit = { has_culture = culture:norscan }
 			set_race_effect = { RACE = creature_nuosikahuman }
 		}
 		if = {
-			limit = { has_culture = culture:nuosikajumo }
+			limit = { has_culture = culture:norscan_troll }
 			set_race_effect = { RACE = creature_nuosikajumo }
 		}
 		if = {
-			limit = { has_culture = culture:batuoniya }
+			limit = { has_culture = culture:bretonnia }
 			set_race_effect = { RACE = creature_batuoniya }
 		}
 		if = {
-			limit = { has_culture = culture:airen }
+			limit = { has_culture = culture:dwarf }
 			set_race_effect = { RACE = creature_airen }
 		}
 		if = {
-			limit = { has_culture = culture:shikuli }
+			limit = { has_culture = culture:clan_skryre }
 			set_race_effect = { RACE = creature_shuren }
 		}
 		if = {
-			limit = { has_culture = culture:fuhuai }
+			limit = { has_culture = culture:clan_pestilens }
 			set_race_effect = { RACE = creature_shuren }
 		}
 		if = {
-			limit = { has_culture = culture:nanfangwangguo }
+			limit = { has_culture = culture:southern_realms }
 			set_race_effect = { RACE = creature_nanfangwangguo }
 		}
 	}

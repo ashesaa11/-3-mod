@@ -1,4 +1,4 @@
-﻿empireman = {
+﻿empire = {
 		color = {21.0 24.0 256.0}
 		created = 843.1.1
 		ethos = ethos_courtly
@@ -34,13 +34,13 @@
 			25 = caucasian_dark_hair
 		}
 }
-batuoniya = {
+bretonnia = {
 	color = french
 	created = 862.1.1
 	
 	ethos = ethos_courtly
 	heritage = heritage_human
-	language = language_batuoniya
+	language = language_bretonnia
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {
@@ -63,12 +63,12 @@ batuoniya = {
 		35 = caucasian_dark_hair
 	}	
 }
-jisilifu = {
+kislev = {
 	color = russian
 	
 	ethos = ethos_communal
 	heritage = heritage_human
-	language = language_jisilifu
+	language = language_kislev
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {
@@ -91,14 +91,14 @@ jisilifu = {
 		10 = slavic_northern_dark_hair
 	}
 }
-nanfangwangguo = {
+southern_realms = {
 	color = castilian
 	created = 800.1.1
 	parents = { visigothic }
 
 	ethos = ethos_communal
 	heritage = heritage_human
-	language = language_nanfangwangguo
+	language = language_southern_realms
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {

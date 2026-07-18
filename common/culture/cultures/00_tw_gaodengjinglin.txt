@@ -1,11 +1,11 @@
-﻿gaodengjinglin = {
+﻿high_elves = {
 	color = { 210 43 23 }
 	created = 1000.1.1
 	parents = { norse }
 	
 	ethos = ethos_communal
-	heritage = heritage_gaodengjinglin
-	language = language_gaodengjinglin
+	heritage = heritage_high_elves
+	language = language_high_elves
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {

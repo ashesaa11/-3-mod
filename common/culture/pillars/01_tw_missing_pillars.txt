@@ -1,59 +1,59 @@
 ﻿# Missing heritage/language pillars for mod cultures
-heritage_gaodengjinglin = {
+heritage_high_elves = {
 	type = heritage
 	is_shown = {
 		heritage_is_shown_trigger = {
-			HERITAGE = heritage_gaodengjinglin
+			HERITAGE = heritage_high_elves
 		}
 	}
 	audio_parameter = european
 }
 
-heritage_gumuwang = {
+heritage_tomb_kings = {
 	type = heritage
 	is_shown = {
 		heritage_is_shown_trigger = {
-			HERITAGE = heritage_gumuwang
+			HERITAGE = heritage_tomb_kings
 		}
 	}
 	audio_parameter = european
 }
 
-heritage_heianjinglin = {
+heritage_dark_elves = {
 	type = heritage
 	is_shown = {
 		heritage_is_shown_trigger = {
-			HERITAGE = heritage_heianjinglin
+			HERITAGE = heritage_dark_elves
 		}
 	}
 	audio_parameter = european
 }
 
-heritage_xixueguihaiang = {
+heritage_vampire_coast = {
 	type = heritage
 	is_shown = {
 		heritage_is_shown_trigger = {
-			HERITAGE = heritage_xixueguihaiang
+			HERITAGE = heritage_vampire_coast
 		}
 	}
 	audio_parameter = european
 }
 
-heritage_xiyiren = {
+heritage_lizardmen = {
 	type = heritage
 	is_shown = {
 		heritage_is_shown_trigger = {
-			HERITAGE = heritage_xiyiren
+			HERITAGE = heritage_lizardmen
 		}
 	}
 	audio_parameter = european
 }
 
-language_gaodengjinglin = {
+language_high_elves = {
 	type = language
 	is_shown = {
 		language_is_shown_trigger = {
-			LANGUAGE = language_gaodengjinglin
+			LANGUAGE = language_high_elves
 		}
 	}
 	ai_will_do = {
@@ -61,11 +61,11 @@ language_gaodengjinglin = {
 	}
 }
 
-language_gumuwang = {
+language_tomb_kings = {
 	type = language
 	is_shown = {
 		language_is_shown_trigger = {
-			LANGUAGE = language_gumuwang
+			LANGUAGE = language_tomb_kings
 		}
 	}
 	ai_will_do = {
@@ -73,11 +73,11 @@ language_gumuwang = {
 	}
 }
 
-language_heianjinglin = {
+language_dark_elves = {
 	type = language
 	is_shown = {
 		language_is_shown_trigger = {
-			LANGUAGE = language_heianjinglin
+			LANGUAGE = language_dark_elves
 		}
 	}
 	ai_will_do = {
@@ -85,11 +85,11 @@ language_heianjinglin = {
 	}
 }
 
-language_xixueguihaiang = {
+language_vampire_coast = {
 	type = language
 	is_shown = {
 		language_is_shown_trigger = {
-			LANGUAGE = language_xixueguihaiang
+			LANGUAGE = language_vampire_coast
 		}
 	}
 	ai_will_do = {
@@ -97,11 +97,11 @@ language_xixueguihaiang = {
 	}
 }
 
-language_xiyiren = {
+language_lizardmen = {
 	type = language
 	is_shown = {
 		language_is_shown_trigger = {
-			LANGUAGE = language_xiyiren
+			LANGUAGE = language_lizardmen
 		}
 	}
 	ai_will_do = {

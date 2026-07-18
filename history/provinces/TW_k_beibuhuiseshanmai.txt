@@ -1,376 +1,376 @@
-### beibuhuiseshanmai
+﻿### beibuhuiseshanmai
 ## jianfengaikou
 #1849
 3172 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1850
 3210 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1851
 3015 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1852
 2921 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1907
 3173 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1908
 3059 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1909
 3211 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1910
 3253 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 ## beishijiebianyuanshanmai
 #1599
 2962 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1600
 2376 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1601
 2274 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1602
 2842 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1603
 2562 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1604
 2481 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1605
 2975 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1606
 2597 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1607
 2948 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1608
 2327 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1643
 2658 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1644
 2486 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1645
 2841 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1646
 2587 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1647
 2430 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1648
 2588 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1267
 2055 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1268
 1468 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1269
 1972 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1270
 1900 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1271
 2406 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1272
 1916 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1273
 1626 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1274
 1491 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1275
 1713 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1276
 1958 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1277
 1593 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1278
 1495 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1279
 2186 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1280
 1803 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1281
 2480 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1282
 1643 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1283
 2273 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 ## geluomaidenishanmai
 #956
 908 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #957
 854 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #958
 770 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #959
 762 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #960
 940 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1045
 1154 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1046
 1105 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1047
 1231 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1048
 985 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1166
 1560 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1167
 1279 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1168
 1339 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1169
 1437 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1170
 1329 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1171
 1684 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1172
 1559 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1173
 1451 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1345
 1745 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1346
 1599 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1347
 1757 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }
 #1348
 1793 = {
 	culture = orcs
-	religion = gaomao
+	religion = gork_mork
 	holding = tribal_holding
 }

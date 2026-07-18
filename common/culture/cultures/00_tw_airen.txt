@@ -1,11 +1,11 @@
-﻿airen = {
+﻿dwarf = {
 	color = { 210 150 23 }
 	created = 1000.1.1
 	parents = { norse }
 	
 	ethos = ethos_communal
-	heritage = heritage_airen
-	language = language_airen
+	heritage = heritage_dwarf
+	language = language_dwarf
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {

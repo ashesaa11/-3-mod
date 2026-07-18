@@ -1,11 +1,11 @@
-﻿xixueguihaiang = {
+﻿vampire_coast = {
 	color = { 14 23 23 }
 	created = 1000.1.1
 	parents = { norse }
 	
 	ethos = ethos_communal
-	heritage = heritage_xixueguihaiang
-	language = language_xixueguihaiang
+	heritage = heritage_vampire_coast
+	language = language_vampire_coast
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {

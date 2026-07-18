@@ -1,214 +1,214 @@
-### aisitaliyak
+﻿### aisitaliyak
 ## yilanashanmai
 #2834
 6150 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #2835
 6172 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #2836
 6265 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #2837
 6279 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #2944
 6568 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #2945
 6515 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #2946
 6514 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #2947
 6682 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 ## aisitaliya
 #3017
 6981 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3018
 6924 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3019
 6758 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3020
 7035 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3026
 6950 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3027
 6812 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3028
 7000 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3008
 6707 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3009
 6857 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3010
 6851 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3011
 6650 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3105
 7076 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3126
 7116 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3127
 7130 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3102
 7032 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #607
 7083 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3082
 6982 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3088
 7013 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3104
 7058 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #3087
 7007 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 ## kuweizaoze
 #2862
 6655 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #2863
 6353 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #2864
 6525 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #2865
 6539 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #2866
 6387 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #2867
 6175 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }
 #2868
 6319 = {
-	culture = nanfangwangguo
-	religion = nanfangzhuguo
+	culture = southern_realms
+	religion = southern_pantheon
 	holding = castle_holding
 }

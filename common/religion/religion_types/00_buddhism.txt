@@ -780,7 +780,7 @@
 		}
 	
 
-		gumuwang_nihekala = {
+		nehekhara = {
 			color = { 0.8 0.4 0.0 }
 			icon = buddhism
 

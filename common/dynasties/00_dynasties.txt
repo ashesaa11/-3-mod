@@ -16034,7 +16034,7 @@ tangut_liang = {
 
 2004005 = {
 	name = "dynn_Mucel"
-	culture = anglo_saxon
+	culture = empire
 }
 
 2004006 = {
@@ -18735,7 +18735,7 @@ bedouindyn015 = {
 1062254 = {
 	prefix = "dynnp_von"
 	name = "dynn_Rees"
-	culture = saxon
+	culture = empire
 }
 52 = {
 	prefix = "dynnp_von"
@@ -18953,7 +18953,7 @@ bedouindyn015 = {
 1062189 = {
 	prefix = "dynnp_von"
 	name = "dynn_Kleve"
-	culture = franconian
+	culture = empire
 }
 257 = {
 	name = "dynn_Ludowinger"
@@ -19062,7 +19062,7 @@ bedouindyn015 = {
 1062187 = {
 	prefix = "dynnp_von"
 	name = "dynn_Saarbrucken"
-	culture = franconian
+	culture = empire
 }
 256 = {
 	prefix = "dynnp_von"
@@ -19280,30 +19280,30 @@ bedouindyn015 = {
 }
 1062190 = {
 	name = "dynn_Commercy"
-	culture = franconian
+	culture = empire
 }
 1062191 = {
 	name = "dynn_Broyes_Commercy"
-	culture = franconian
+	culture = empire
 }
 1062248 = {
 	prefix = "dynnp_von"
 	name = "dynn_Brodswinden"
-	culture = franconian
+	culture = empire
 }
 1062255 = {
 	prefix = "dynnp_von"
 	name = "dynn_Cleve"
-	culture = franconian
+	culture = empire
 }
 1062256 = {
 	prefix = "dynnp_von"
 	name = "dynn_Pont"
-	culture = franconian
+	culture = empire
 }
 1064000 = {
 	name = "dynn_Meginhardi"
-	culture = franconian
+	culture = empire
 }
 653 = {
 	prefix = "dynnp_von"
@@ -20588,12 +20588,12 @@ sami_kittali = {
 
 norse_roden = { #Fictional dynasty for Rurik's family.
 	name = "dynn_Roden"
-	culture = norse
+	culture = empire
 }
 
 easteregg_andriamasinavalona = { # Andriamasinavalona, Ancestral Royal Family of Madagascar (I can trace it to Andriamasinavalona, King of Imerina during 1675-1710) 
 	name = "dynn_andriamasinavalona"
-	culture = norwegian
+	culture = empire
 	motto = "dynn_andriamasinavalona_motto"
 }
 

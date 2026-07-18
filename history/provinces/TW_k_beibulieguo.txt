@@ -1,883 +1,883 @@
-### beibulieguo
+﻿### beibulieguo
 ## muzhaouxianag
 #3243
 7799 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3244
 7713 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3245
 7651 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3246
 7812 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3247
 7633 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3248
 7756 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3249
 7631 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3250
 7907 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3251
 7679 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3204
 7571 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3205
 7703 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3206
 7702 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3207
 7654 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3208
 7595 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3209
 7687 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3210
 7828 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3211
 7836 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3212
 7646 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3213
 7600 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3214
 7634 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3215
 7781 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3178
 7596 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3179
 7452 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3180
 7628 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3181
 7483 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3182
 7552 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3183
 7732 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3184
 7707 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3185
 7674 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3186
 7608 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3187
 7610 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 ## emozhiji
 #3272
 7933 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3273
 8007 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3274
 7745 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3275
 8074 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3276
 7886 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3277
 7695 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3278
 7845 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3279
 7869 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3234
 7655 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3235
 7831 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3236
 8063 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3237
 8182 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3238
 7919 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3239
 7978 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3240
 7846 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3241
 7638 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3242
 7727 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3265
 7790 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3266
 7909 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3267
 7705 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3268
 7801 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3269
 7994 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 ## huosirenhuaiken
 #3348
 8050 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3349
 7882 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3350
 7895 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3351
 8085 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3352
 8002 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #555
 7471 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #417
 7612 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #313
 7629 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #562
 7715 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #592
 7805 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #110
 7980 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #501
 8044 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #197
 7985 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #325
 8220 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #227
 8116 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #469
 8156 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #193
 8071 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #297
 8235 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #397
 8302 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #325
 8220 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #74
 8279 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3369
 7979 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3370
 8102 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3371
 8286 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3372
 8043 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3373
 8198 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 ## wangzhezhidi
 #3321
 8223 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3322
 8011 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3323
 8244 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3324
 8144 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3325
 8255 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3326
 7897 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3327
 8166 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3328
 8051 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3329
 8076 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3381
 8214 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3382
 8164 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3383
 8052 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3384
 8006 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3385
 8207 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3330
 7932 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3331
 8077 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3332
 7943 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3333
 8040 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3334
 7937 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3335
 7884 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3336
 7916 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 ## nanshijiebianyuanshanmai
 #3463
 8510 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3464
 8465 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3465
 8358 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3466
 8457 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3467
 8402 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3468
 8322 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3469
 8416 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3500
 8532 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3501
 8615 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3502
 8696 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3503
 8575 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3504
 8670 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3505
 8498 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3366
 7960 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3361
 8138 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3363
 8134 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3368
 8086 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3362
 8261 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3367
 8278 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3364
 8318 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3365
 8394 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 ## yeshouguodu
 #3453
 8380 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3454
 8421 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3455
 8245 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3456
 8373 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3457
 8555 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3458
 8341 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3459
 8372 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3460
 8488 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3461
 8346 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3462
 8466 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3506
 8586 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3507
 8756 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3508
 8664 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3509
 8579 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3510
 8669 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3511
 8597 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3512
 8682 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3513
 8731 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3514
 8472 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3515
 8637 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #3516
 8724 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #351
 8511 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #83
 8563 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #157
 8576 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }
 #440
 8603 = {
-	culture = gumuwang
-	religion = gumuwang_nihekala
+	culture = tomb_kings
+	religion = nehekhara
 	holding = castle_holding
 }

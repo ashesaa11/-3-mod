@@ -48,7 +48,7 @@ tank = {#蒸汽坦克
 	}
 
 	can_recruit = {
-		has_culture = culture:empireman
+		has_culture = culture:empire
 	}
 
 	buy_cost = { gold = 700 }
@@ -90,7 +90,7 @@ swordsmen = {#帝国剑士
 	}
 
 	can_recruit = {
-		has_culture = culture:empireman
+		has_culture = culture:empire
 	}
 
 	buy_cost = { gold = 30 }
@@ -131,7 +131,7 @@ grailknight = {#圣杯骑士
 	}
 
 	can_recruit = {
-		has_culture = culture:batuoniya
+		has_culture = culture:bretonnia
 	}
 
 	buy_cost = { gold = 800  piety = 300}
@@ -175,7 +175,7 @@ bloodknights = {#血骑士
 	}
 
 	can_recruit = {
-		has_culture = culture:bloodsucker
+		has_culture = culture:vampire
 	}
 
 	buy_cost = { gold = 800 }
@@ -269,8 +269,8 @@ nuosikawarriors = {#诺斯卡勇士
 
 	can_recruit = {
 		OR = {
-			has_culture = culture:nuosikajumo
-			has_culture = culture:nuosikahuman
+			has_culture = culture:norscan_troll
+			has_culture = culture:norscan
 		}
 		# valid_for_maa_trigger = { PARAMETER = unlock_maa_chaoswarriors }
 	}
@@ -303,7 +303,7 @@ graveguard = {#荒坟守卫
 	}
 
 	can_recruit = {
-		has_culture = culture:bloodsucker
+		has_culture = culture:vampire
 		# valid_for_maa_trigger = { PARAMETER = unlock_maa_chaoswarriors }
 	}
 
@@ -367,7 +367,7 @@ ironbreakers = {#碎铁勇士
 	}
 
 	can_recruit = {
-		has_culture = culture:airen
+		has_culture = culture:dwarf
 		# valid_for_maa_trigger = { PARAMETER = unlock_maa_chaoswarriors }
 	}
 
@@ -406,8 +406,8 @@ skavenslaver = {#奴隶鼠
 
 	can_recruit = {
 		OR = {
-			has_culture = culture:fuhuai
-			has_culture = culture:shikuli
+			has_culture = culture:clan_pestilens
+			has_culture = culture:clan_skryre
 		}
 	}
 
@@ -472,7 +472,7 @@ gesa = {#披甲哥萨
 	}
 
 	can_recruit = {
-		has_culture = culture:jisilifu
+		has_culture = culture:kislev
 		# valid_for_maa_trigger = { PARAMETER = unlock_maa_chaoswarriors }
 	}
 

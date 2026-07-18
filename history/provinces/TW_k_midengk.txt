@@ -1,415 +1,415 @@
-### midengk
+﻿### midengk
 ## midengling
 #1756
 2928 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1757
 2857 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1758
 2858 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1759
 2795 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1760
 2972 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1761
 2770 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1762
 2938 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1533
 2403 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1534
 2575 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1535
 2122 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1536
 2494 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1537
 2463 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1538
 2516 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1539
 2709 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1540
 2361 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1541
 2374 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1542
 2477 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1477
 2131 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1478
 2082 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1479
 2231 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1480
 2039 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1481
 1931 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1498
 2033 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1499
 2250 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1500
 2006 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1610
 2298 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1611
 2554 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1612
 2396 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 ## nuodengling
 #1263
 1629 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1264
 1374 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1265
 1505 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1266
 1736 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1223
 1523 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1224
 1653 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1225
 1390 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1226
 1302 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1227
 1776 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1228
 1614 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1229
 1370 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1230
 1748 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 ## laolunluolunsenlin
 #1376
 1850 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1377
 1877 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1378
 1706 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 ## huokeling
 #1455
 2198 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1456
 2002 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1457
 2237 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1458
 2182 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1459
 1982 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1400
 1983 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1401
 1879 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1402
 1716 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 ## zhongbushanmai
 #1356
 1777 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1357
 1688 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1358
 1615 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1359
 1878 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1360
 1670 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1361
 1851 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 ## aositeling
 #1217
 1566 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1218
 1384 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1219
 1351 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1220
 1321 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1221
 1596 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1222
 1403 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1294
 1737 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1295
 1443 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1296
 1421 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1297
 1590 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }
 #1298
 1641 = {
-	culture = empireman
-	religion = uric
+	culture = empire
+	religion = ulric
 	holding = castle_holding
 }

@@ -180,25 +180,25 @@ english_vaux = {
 franconian_abenberg = {
 	prefix = "dynnp_von"
 	name = "dynn_Abenberg"
-	culture = franconian
+	culture = empire
 }
 
 franconian_durn = {
 	prefix = "dynnp_von"
 	name = "dynn_Durn"
-	culture = franconian
+	culture = empire
 }
 
 franconian_sternberg = {
 	prefix = "dynnp_von"
 	name = "dynn_Sternberg"
-	culture = franconian
+	culture = empire
 }
 
 franconian_wartha = {
 	prefix = "dynnp_von"
 	name = "dynn_Wartha"
-	culture = franconian
+	culture = empire
 }
 
 # French
@@ -206,13 +206,13 @@ franconian_wartha = {
 french_challant = {
 	prefix = "dynnp_de"
 	name = "dynn_Challant"
-	culture = french
+	culture = empire
 }
 
 french_neuville = {
 	prefix = "dynnp_de"
 	name = "dynn_Neuville"
-	culture = french
+	culture = empire
 }
 
 # Frisian
@@ -360,39 +360,39 @@ hungarian_turul = {
 
 italian_bandinelli = {
 	name = "dynn_Bandinelli"
-	culture = italian
+	culture = empire
 }
 
 italian_barbolani = {
 	name = "dynn_Barbolani"
-	culture = italian
+	culture = empire
 }
 
 italian_cavalcanti = {
 	prefix = "dynnp_dei"
 	name = "dynn_Cavalcanti"
-	culture = italian
+	culture = empire
 }
 
 italian_monaldeschi = {
 	name = "dynn_Monaldeschi"
-	culture = italian
+	culture = empire
 }
 
 italian_piccolomini = {
 	name = "dynn_Piccolomini"
-	culture = italian
+	culture = empire
 }
 
 italian_porcari = {
 	name = "dynn_Porcari"
-	culture = italian
+	culture = empire
 }
 
 italian_salerno = {
 	prefix = "dynnp_da"
 	name = "dynn_Salerno"
-	culture = italian
+	culture = empire
 }
 
 # Kannauji
@@ -482,32 +482,32 @@ norman_mohac = {
 
 norwegian_fluga = {
 	name = "dynn_Fluga"
-	culture = norwegian
+	culture = empire
 }
 
 norwegian_hit = {
 	name = "dynn_Hit"
-	culture = norwegian
+	culture = empire
 }
 
 norwegian_kongsbror = {
 	name = "dynn_Kongsbror"
-	culture = norwegian
+	culture = empire
 }
 
 norwegian_kula = {
 	name = "dynn_Kula"
-	culture = norwegian
+	culture = empire
 }
 
 norwegian_smattauga = {
 	name = "dynn_Smattauga"
-	culture = norwegian
+	culture = empire
 }
 
 norwegian_snak = {
 	name = "dynn_Snak"
-	culture = norwegian
+	culture = empire
 }
 
 # Occitan
@@ -533,12 +533,12 @@ occitan_saint_amand = {
 
 polish_gryfita = {
 	name = "dynn_Gryfita"
-	culture = polish
+	culture = empire
 }
 
 polish_pala = {
 	name = "dynn_Pala"
-	culture = polish
+	culture = empire
 }
 
 # Prussian
@@ -553,25 +553,25 @@ prussian_skalauti = {
 saxon_blankenburg = {
 	prefix = "dynnp_von"
 	name = "dynn_Blankenburg"
-	culture = saxon
+	culture = empire
 }
 
 saxon_dannenberg = {
 	prefix = "dynnp_von"
 	name = "dynn_Dannenberg"
-	culture = saxon
+	culture = empire
 }
 
 saxon_everstein = {
 	prefix = "dynnp_von"
 	name = "dynn_Everstein"
-	culture = saxon
+	culture = empire
 }
 
 saxon_seeburg = {
 	prefix = "dynnp_von"
 	name = "dynn_Seeburg"
-	culture = saxon
+	culture = empire
 }
 
 # Sinhala

@@ -1,11 +1,11 @@
-﻿gumuwang = {
+﻿tomb_kings = {
 	color = { 23 150 255 }
 	created = 1000.1.1
 	parents = { norse }
 	
 	ethos = ethos_communal
-	heritage = heritage_gumuwang
-	language = language_gumuwang
+	heritage = heritage_tomb_kings
+	language = language_tomb_kings
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {

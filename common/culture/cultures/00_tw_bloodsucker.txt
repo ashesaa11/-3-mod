@@ -1,9 +1,9 @@
-﻿bloodsucker = {
+﻿vampire = {
 		color = {123.0 23.0 34.3}
 		created = 843.1.1
 		ethos = ethos_bellicose
-		heritage = heritage_bloodsucker
-		language = language_bloodsucker
+		heritage = heritage_vampire
+		language = language_vampire
 		martial_custom = martial_custom_male_only
 		head_determination = head_determination_domain
 		traditions = {

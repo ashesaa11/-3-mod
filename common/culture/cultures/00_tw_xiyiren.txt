@@ -1,11 +1,11 @@
-﻿xiyiren = {
+﻿lizardmen = {
 	color = { 14 23 134 }
 	created = 1000.1.1
 	parents = { norse }
 	
 	ethos = ethos_communal
-	heritage = heritage_xiyiren
-	language = language_xiyiren
+	heritage = heritage_lizardmen
+	language = language_lizardmen
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {
