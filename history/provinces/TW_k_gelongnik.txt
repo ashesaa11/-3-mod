@@ -1,0 +1,354 @@
+### gelongnik
+## gelongni
+#1575
+2449 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1576
+2532 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1577
+2603 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1578
+2656 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1579
+2366 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1580
+2595 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1581
+2236 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1582
+2573 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1583
+2197 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1584
+2265 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1585
+2330 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1765
+2677 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1766
+2936 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1767
+2838 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1768
+2937 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1568
+2169 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+## niangnisihaiang
+#1880
+3707 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1881
+3262 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1882
+3039 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1883
+3345 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1884
+3671 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1885
+3222 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2133
+3795 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2134
+3931 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2135
+3741 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2136
+3794 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+## yadengsenlin
+#1876
+3105 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1877
+3556 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1878
+3206 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1879
+3582 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1941
+3557 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1942
+3632 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1943
+3270 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#1944
+3207 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+## bunienniehe
+#2186
+4163 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2187
+4100 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2188
+4271 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2189
+4606 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2190
+4556 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2191
+3910 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2390
+4717 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2391
+4990 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2392
+4628 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2393
+4805 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+## basituonie
+#2159
+3948 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2160
+3873 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2161
+4370 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2162
+4204 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2163
+5048 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2164
+4324 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2165
+4659 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2166
+4957 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2167
+4722 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2168
+3825 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2169
+4502 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2170
+4479 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2171
+4242 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2172
+4017 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}

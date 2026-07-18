@@ -1,0 +1,219 @@
+### xierwaniya
+## beixierwaniya
+#1996
+3966 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1997
+4101 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1998
+3643 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1999
+3675 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2000
+3306 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2001
+3758 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1931
+3655 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1932
+3307 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1933
+3142 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1855
+2931 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1856
+3097 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1857
+3132 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+## nanxierwaniya
+#2284
+4217 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2285
+4165 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2286
+4251 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2287
+4504 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2063
+3618 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2064
+4020 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2065
+3877 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2066
+3566 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2067
+4144 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1994
+3272 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1995
+3481 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1916
+4130 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1917
+3505 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1918
+3109 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1919
+4109 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1920
+3460 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1921
+3394 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#1922
+3863 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2288
+4347 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2289
+4310 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2290
+4545 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2291
+4546 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2292
+4524 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2293
+4421 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}

@@ -1,0 +1,213 @@
+### nanbuhuiseshanmaiwangguo
+## nanbuhuiseshanmai
+#2175
+4665 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2176
+4164 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2177
+4155 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2178
+4063 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2179
+3898 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2394
+4937 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2395
+4620 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2396
+4787 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2397
+4682 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2398
+4508 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2399
+5236 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2500
+5300 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2501
+5307 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2502
+5110 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2503
+5635 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2504
+5085 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+## shandidongku
+#2633
+5731 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2634
+6139 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2635
+5851 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2636
+5582 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2637
+6044 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2638
+5979 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2639
+5576 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2640
+5730 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2641
+6315 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2642
+6049 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2643
+5869 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2644
+6031 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2645
+6202 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2646
+5843 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2647
+6303 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2940
+6894 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2941
+6440 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2942
+6596 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}
+#2943
+6747 = {
+	culture = airen
+	religion = airenxianzhu
+	holding = castle_holding
+}

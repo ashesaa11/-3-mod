@@ -1,0 +1,190 @@
+### ruikek
+## ruikeling
+#1925
+3695 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1926
+3189 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1927
+3477 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1928
+3280 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1929
+3295 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#2132
+3807 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1911
+3443 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1912
+3190 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1913
+3529 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1914
+3238 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1915
+3087 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#2009
+3783 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#2010
+3420 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#2011
+3832 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#2012
+3962 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+## wuboruikeyaosai
+#2158
+4090 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+## sitier
+#2020
+3767 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#2021
+3751 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#2022
+3385 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#2023
+3696 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#2024
+3466 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1935
+3540 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1936
+3337 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1937
+3589 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1938
+3408 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1939
+3815 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1940
+3171 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1866
+3182 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1867
+3167 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1868
+2982 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1869
+3265 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}

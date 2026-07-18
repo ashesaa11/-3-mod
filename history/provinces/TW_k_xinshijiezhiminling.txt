@@ -1,0 +1,200 @@
+### xinshijiezhiminling
+## liedaoxin
+#3656
+9202 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#3644
+9125 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#3626
+8969 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#3620
+8906 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#3642
+9047 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#3629
+9020 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#3645
+9150 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#3627
+9030 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#3628
+8980 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#3625
+8961 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#3619
+8896 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#3611
+8881 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#99
+8869 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#399
+8871 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#307
+8835 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#428
+9095 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#506
+9108 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#432
+9084 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#356
+9135 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#346
+9072 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#203
+9010 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#505
+8977 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#488
+9085 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#104
+8994 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#609
+8918 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#611
+8901 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#122
+8953 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#144
+9054 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#462
+9021 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#295
+9110 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#335
+9229 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#81
+9234 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#385
+9251 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}

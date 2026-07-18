@@ -1,0 +1,34 @@
+﻿woodelves = {
+		color = { 26.0 32.0 41.0 }
+		created = 843.1.1
+		ethos = ethos_stoic
+		heritage = heritage_woodelves
+		language = language_woodelves
+		martial_custom = martial_custom_male_only
+		head_determination = head_determination_domain
+		traditions = {
+			tradition_ruling_caste
+			tradition_religious_patronage
+		}
+		name_list = name_list_saxon
+		coa_gfx = {
+			german_group_coa_gfx
+			western_coa_gfx
+		}
+		building_gfx = {
+			western_building_gfx
+		}
+		clothing_gfx = {
+			
+			western_clothing_gfx
+		}
+		unit_gfx = {
+			western_unit_gfx
+		}
+		ethnicities = {
+			25 = caucasian_blond
+			15 = caucasian_ginger
+			35 = caucasian_brown_hair
+			25 = caucasian_dark_hair
+		}
+}

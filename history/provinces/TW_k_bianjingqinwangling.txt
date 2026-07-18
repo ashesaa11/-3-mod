@@ -1,0 +1,201 @@
+### bianjingqinwangling
+## xibianjingqinwangling
+#2774
+5970 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2775
+6249 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2776
+5788 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2777
+6240 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2778
+6050 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2779
+5947 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2780
+6211 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2924
+6586 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2925
+6388 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2926
+6379 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2927
+6389 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2928
+6708 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2929
+6908 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#3021
+6748 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#3022
+6907 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#3023
+7091 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#3024
+6906 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#3025
+7141 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#3103
+7052 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+## dongbianjingqinwangling
+#2648
+5688 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2649
+5642 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2650
+5480 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2651
+5689 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2652
+5775 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2653
+6051 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2654
+5732 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2655
+5852 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2656
+5531 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2657
+5945 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2508
+5328 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2509
+5301 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2510
+5327 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}
+#2511
+5121 = {
+	culture = nanfangwangguo
+	religion = nanfangzhuguo
+	holding = castle_holding
+}

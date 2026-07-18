@@ -1,0 +1,620 @@
+﻿####zhongbushirenmowangguo
+###shirenmowangguo
+
+##yuangujurenzhidi
+d_yuangujurenzhidi = {
+  2696.1.1 = {
+    holder = 1000121
+    liege = 0
+  }
+}
+c_1859 = {
+  2696.1.1 = {
+    holder = 1001831
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1860 = {
+  2696.1.1 = {
+    holder = 1001832
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1861 = {
+  2696.1.1 = {
+    holder = 1001833
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1862 = {
+  2696.1.1 = {
+    holder = 1001834
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1863 = {
+  2696.1.1 = {
+    holder = 1001835
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1864 = {
+  2696.1.1 = {
+    holder = 1001836
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1890 = {
+  2696.1.1 = {
+    holder = 1001837
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1891 = {
+  2696.1.1 = {
+    holder = 1001838
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1892 = {
+  2696.1.1 = {
+    holder = 1001839
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1893 = {
+  2696.1.1 = {
+    holder = 1000121
+    liege = 0
+  }
+}
+c_1894 = {
+  2696.1.1 = {
+    holder = 1001840
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1895 = {
+  2696.1.1 = {
+    holder = 1001841
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1896 = {
+  2696.1.1 = {
+    holder = 1001842
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1897 = {
+  2696.1.1 = {
+    holder = 1001843
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1898 = {
+  2696.1.1 = {
+    holder = 1000121
+    liege = 0
+  }
+}
+c_1899 = {
+  2696.1.1 = {
+    holder = 1001844
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1900 = {
+  2696.1.1 = {
+    holder = 1000121
+    liege = 0
+  }
+}
+c_1901 = {
+  2696.1.1 = {
+    holder = 1001845
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1902 = {
+  2696.1.1 = {
+    holder = 1001846
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1903 = {
+  2696.1.1 = {
+    holder = 1001847
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1904 = {
+  2696.1.1 = {
+    holder = 1001848
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1905 = {
+  2696.1.1 = {
+    holder = 1001849
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1906 = {
+  2696.1.1 = {
+    holder = 1001850
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1862 = {
+  2696.1.1 = {
+    holder = 1001851
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1863 = {
+  2696.1.1 = {
+    holder = 1001852
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1864 = {
+  2696.1.1 = {
+    holder = 1001853
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1860 = {
+  2696.1.1 = {
+    holder = 1001854
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1859 = {
+  2696.1.1 = {
+    holder = 1001855
+    liege = d_yuangujurenzhidi
+  }
+}
+c_1861 = {
+  2696.1.1 = {
+    holder = 1001856
+    liege = d_yuangujurenzhidi
+  }
+}
+
+##baiguzhilu
+d_baiguzhilu = {
+  2696.1.1 = {
+    holder = 1000122
+    liege = 0
+  }
+}
+c_1972 = {
+  2696.1.1 = {
+    holder = 1001857
+    liege = d_baiguzhilu
+  }
+}
+c_1973 = {
+  2696.1.1 = {
+    holder = 1001858
+    liege = d_baiguzhilu
+  }
+}
+c_1974 = {
+  2696.1.1 = {
+    holder = 1001859
+    liege = d_baiguzhilu
+  }
+}
+c_1975 = {
+  2696.1.1 = {
+    holder = 1001860
+    liege = d_baiguzhilu
+  }
+}
+c_1976 = {
+  2696.1.1 = {
+    holder = 1000122
+    liege = 0
+  }
+}
+c_1977 = {
+  2696.1.1 = {
+    holder = 1001861
+    liege = d_baiguzhilu
+  }
+}
+c_1978 = {
+  2696.1.1 = {
+    holder = 1001862
+    liege = d_baiguzhilu
+  }
+}
+c_1979 = {
+  2696.1.1 = {
+    holder = 1001863
+    liege = d_baiguzhilu
+  }
+}
+c_1980 = {
+  2696.1.1 = {
+    holder = 1001864
+    liege = d_baiguzhilu
+  }
+}
+c_1981 = {
+  2696.1.1 = {
+    holder = 1001865
+    liege = d_baiguzhilu
+  }
+}
+c_1982 = {
+  2696.1.1 = {
+    holder = 1001866
+    liege = d_baiguzhilu
+  }
+}
+c_1983 = {
+  2696.1.1 = {
+    holder = 1001867
+    liege = d_baiguzhilu
+  }
+}
+c_1984 = {
+  2696.1.1 = {
+    holder = 1001868
+    liege = d_baiguzhilu
+  }
+}
+c_1985 = {
+  2696.1.1 = {
+    holder = 1001869
+    liege = d_baiguzhilu
+  }
+}
+c_1986 = {
+  2696.1.1 = {
+    holder = 1001870
+    liege = d_baiguzhilu
+  }
+}
+c_1987 = {
+  2696.1.1 = {
+    holder = 1001871
+    liege = d_baiguzhilu
+  }
+}
+c_1988 = {
+  2696.1.1 = {
+    holder = 1001872
+    liege = d_baiguzhilu
+  }
+}
+c_1989 = {
+  2696.1.1 = {
+    holder = 1001873
+    liege = d_baiguzhilu
+  }
+}
+c_1990 = {
+  2696.1.1 = {
+    holder = 1001874
+    liege = d_baiguzhilu
+  }
+}
+c_1991 = {
+  2696.1.1 = {
+    holder = 1001875
+    liege = d_baiguzhilu
+  }
+}
+c_1992 = {
+  2696.1.1 = {
+    holder = 1001876
+    liege = d_baiguzhilu
+  }
+}
+c_1993 = {
+  2696.1.1 = {
+    holder = 1001877
+    liege = d_baiguzhilu
+  }
+}
+c_2353 = {
+  2696.1.1 = {
+    holder = 1000122
+    liege = 0
+  }
+}
+c_2354 = {
+  2696.1.1 = {
+    holder = 1001878
+    liege = d_baiguzhilu
+  }
+}
+c_2355 = {
+  2696.1.1 = {
+    holder = 1001879
+    liege = d_baiguzhilu
+  }
+}
+c_2356 = {
+  2696.1.1 = {
+    holder = 1001880
+    liege = d_baiguzhilu
+  }
+}
+c_2357 = {
+  2696.1.1 = {
+    holder = 1001881
+    liege = d_baiguzhilu
+  }
+}
+c_2358 = {
+  2696.1.1 = {
+    holder = 1001882
+    liege = d_baiguzhilu
+  }
+}
+c_2359 = {
+  2696.1.1 = {
+    holder = 1001883
+    liege = d_baiguzhilu
+  }
+}
+c_2360 = {
+  2696.1.1 = {
+    holder = 1001884
+    liege = d_baiguzhilu
+  }
+}
+c_2361 = {
+  2696.1.1 = {
+    holder = 1001885
+    liege = d_baiguzhilu
+  }
+}
+c_2362 = {
+  2696.1.1 = {
+    holder = 1001886
+    liege = d_baiguzhilu
+  }
+}
+c_2363 = {
+  2696.1.1 = {
+    holder = 1001887
+    liege = d_baiguzhilu
+  }
+}
+c_2364 = {
+  2696.1.1 = {
+    holder = 1000122
+    liege = 0
+  }
+}
+c_2365 = {
+  2696.1.1 = {
+    holder = 1001888
+    liege = d_baiguzhilu
+  }
+}
+c_2366 = {
+  2696.1.1 = {
+    holder = 1001889
+    liege = d_baiguzhilu
+  }
+}
+c_2367 = {
+  2696.1.1 = {
+    holder = 1001890
+    liege = d_baiguzhilu
+  }
+}
+c_2368 = {
+  2696.1.1 = {
+    holder = 1001891
+    liege = d_baiguzhilu
+  }
+}
+c_2369 = {
+  2696.1.1 = {
+    holder = 1001892
+    liege = d_baiguzhilu
+  }
+}
+c_2370 = {
+  2696.1.1 = {
+    holder = 1001893
+    liege = d_baiguzhilu
+  }
+}
+c_2371 = {
+  2696.1.1 = {
+    holder = 1001894
+    liege = d_baiguzhilu
+  }
+}
+c_2372 = {
+  2696.1.1 = {
+    holder = 1001895
+    liege = d_baiguzhilu
+  }
+}
+c_2373 = {
+  2696.1.1 = {
+    holder = 1001896
+    liege = d_baiguzhilu
+  }
+}
+c_2374 = {
+  2696.1.1 = {
+    holder = 1001897
+    liege = d_baiguzhilu
+  }
+}
+c_2375 = {
+  2696.1.1 = {
+    holder = 1001898
+    liege = d_baiguzhilu
+  }
+}
+c_2376 = {
+  2696.1.1 = {
+    holder = 1001899
+    liege = d_baiguzhilu
+  }
+}
+c_2377 = {
+  2696.1.1 = {
+    holder = 1001900
+    liege = d_baiguzhilu
+  }
+}
+c_2378 = {
+  2696.1.1 = {
+    holder = 1001901
+    liege = d_baiguzhilu
+  }
+}
+c_2379 = {
+  2696.1.1 = {
+    holder = 1001902
+    liege = d_baiguzhilu
+  }
+}
+
+##aitongshanmai
+d_aitongshanmai = {
+  2696.1.1 = {
+    holder = 1000123
+    liege = 0
+  }
+}
+c_2302 = {
+  2696.1.1 = {
+    holder = 1001903
+    liege = d_aitongshanmai
+  }
+}
+c_2312 = {
+  2696.1.1 = {
+    holder = 1001904
+    liege = d_aitongshanmai
+  }
+}
+c_2321 = {
+  2696.1.1 = {
+    holder = 1001905
+    liege = d_aitongshanmai
+  }
+}
+c_2328 = {
+  2696.1.1 = {
+    holder = 1001906
+    liege = d_aitongshanmai
+  }
+}
+c_2349 = {
+  2696.1.1 = {
+    holder = 1001907
+    liege = d_aitongshanmai
+  }
+}
+c_2348 = {
+  2696.1.1 = {
+    holder = 1001908
+    liege = d_aitongshanmai
+  }
+}
+c_2327 = {
+  2696.1.1 = {
+    holder = 1000123
+    liege = 0
+  }
+}
+c_2350 = {
+  2696.1.1 = {
+    holder = 1001909
+    liege = d_aitongshanmai
+  }
+}
+c_2324 = {
+  2696.1.1 = {
+    holder = 1001910
+    liege = d_aitongshanmai
+  }
+}
+c_2307 = {
+  2696.1.1 = {
+    holder = 1001911
+    liege = d_aitongshanmai
+  }
+}
+c_2324 = {
+  2696.1.1 = {
+    holder = 1001912
+    liege = d_aitongshanmai
+  }
+}
+c_2326 = {
+  2696.1.1 = {
+    holder = 1001913
+    liege = d_aitongshanmai
+  }
+}
+c_2340 = {
+  2696.1.1 = {
+    holder = 1001914
+    liege = d_aitongshanmai
+  }
+}
+c_2345 = {
+  2696.1.1 = {
+    holder = 1000123
+    liege = 0
+  }
+}
+c_2311 = {
+  2696.1.1 = {
+    holder = 1001915
+    liege = d_aitongshanmai
+  }
+}
+c_2308 = {
+  2696.1.1 = {
+    holder = 1001916
+    liege = d_aitongshanmai
+  }
+}
+c_2306 = {
+  2696.1.1 = {
+    holder = 1001917
+    liege = d_aitongshanmai
+  }
+}
+c_2318 = {
+  2696.1.1 = {
+    holder = 1001918
+    liege = d_aitongshanmai
+  }
+}
+c_2325 = {
+  2696.1.1 = {
+    holder = 1000123
+    liege = 0
+  }
+}
+c_2339 = {
+  2696.1.1 = {
+    holder = 1001919
+    liege = d_aitongshanmai
+  }
+}
+c_2338 = {
+  2696.1.1 = {
+    holder = 1001920
+    liege = d_aitongshanmai
+  }
+}

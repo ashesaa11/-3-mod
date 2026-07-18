@@ -1,0 +1,11 @@
+﻿##################################################
+# Misc Decision Modifiers
+
+form_cumbria_decision_house_modifier = {
+	icon = social_positive
+	cumbrian_opinion = 10
+}
+restore_carthage_house_modifier = {
+	icon = county_modifier_development_positive
+}
+

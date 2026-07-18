@@ -1,0 +1,28 @@
+﻿####aosuan
+###zanchuanfenchangk
+
+##zanchuanfenchangk
+d_zanchuanfenchangk = {
+  2696.1.1 = {
+    holder = 1000200
+    liege = 0
+  }
+}
+c_2968 = {
+  2696.1.1 = {
+    holder = 1000200
+    liege = 0
+  }
+}
+c_2969 = {
+  2696.1.1 = {
+    holder = 1000200
+    liege = 0
+  }
+}
+c_2970 = {
+  2696.1.1 = {
+    holder = 1000200
+    liege = 0
+  }
+}

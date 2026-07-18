@@ -1,0 +1,304 @@
+### jumowangguo
+## jurenzhixiangshanmai
+#828
+480 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#829
+635 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#830
+559 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#831
+694 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#832
+642 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#875
+839 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#876
+623 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#877
+739 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#878
+795 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#879
+734 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#943
+814 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#944
+949 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#945
+765 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#946
+731 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#947
+879 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#948
+822 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#949
+1090 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#950
+823 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#908
+668 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+## jumoshanmai
+#850
+720 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#851
+568 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#852
+545 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#834
+657 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#835
+629 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#836
+713 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#837
+505 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#838
+632 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#839
+650 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#840
+724 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#841
+542 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#842
+750 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#952
+821 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#953
+837 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#954
+767 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#955
+749 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+## diyushanmai
+#694
+251 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#695
+235 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#696
+295 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#762
+311 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#763
+421 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#764
+441 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#765
+372 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#766
+451 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#776
+365 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#777
+323 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#778
+392 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#779
+341 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#795
+446 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#796
+467 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}
+#797
+414 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = castle_holding
+}

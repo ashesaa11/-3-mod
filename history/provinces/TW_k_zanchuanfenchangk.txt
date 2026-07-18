@@ -1,0 +1,20 @@
+### zanchuanfenchangk
+## zanchuanfenchangk
+#2968
+6553 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2969
+6734 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}
+#2970
+6606 = {
+	culture = bloodsucker
+	religion = washaneishi
+	holding = castle_holding
+}

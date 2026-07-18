@@ -1,0 +1,552 @@
+### beifaanyulin
+## ailamazhaozhe
+#3137
+7322 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3138
+7211 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3139
+7192 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3140
+7367 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3141
+7242 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3142
+7279 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3171
+7377 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3188
+7417 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3128
+7180 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#316
+7203 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#503
+7342 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3171
+7377 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#503
+7342 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+## ruxingconglin
+#3173
+7402 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3174
+7387 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3175
+7473 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3176
+7476 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#571
+7556 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3201
+7516 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3202
+7512 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3203
+7635 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#63
+7451 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#204
+7418 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#62
+7565 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#350
+7555 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+## lvwuyulin
+#3189
+7493 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3190
+7721 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3191
+7802 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3192
+7664 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3193
+7523 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3194
+7665 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3195
+7547 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3196
+7435 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3197
+7738 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3198
+7690 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3199
+7485 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3219
+7620 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#587
+7590 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#570
+7653 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#343
+7806 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+## koujishangu
+#3220
+7673 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3221
+7797 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3222
+8180 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3223
+8157 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3224
+7639 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3225
+8123 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3226
+7924 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3227
+7952 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3228
+8065 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3229
+7675 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3230
+7623 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3231
+7733 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3232
+8045 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3233
+7939 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3432
+8169 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3433
+8327 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3434
+8269 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3423
+8260 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3424
+8186 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3425
+8100 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3426
+8187 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3427
+8312 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3280
+7870 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3281
+7975 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3282
+7785 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3283
+7898 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3284
+7866 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3285
+7903 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3286
+7957 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3287
+7706 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+## shirenyuzhaozhe
+#3252
+7842 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3253
+7798 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3254
+7751 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3255
+7794 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3256
+7656 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3257
+7710 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3258
+7641 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3259
+7764 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3216
+7566 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3292
+7746 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3293
+8022 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3294
+7976 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3295
+7904 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3296
+7913 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3297
+7822 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3298
+7965 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3299
+7839 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3300
+7759 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#3289
+7717 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#608
+7747 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}
+#219
+7648 = {
+	culture = xiyiren
+	religion = gusheng
+	holding = tribal_holding
+}

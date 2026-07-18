@@ -1,0 +1,114 @@
+﻿####batuoniya
+###aisuoluolun
+
+##shidaixiangshu
+d_shidaixiangshu = {
+  2696.1.1 = {
+    holder = 1000008
+    liege = 0
+  }
+}
+c_2621 = {
+  2696.1.1 = {
+    holder = 1000008
+    liege = 0
+  }
+}
+
+##junwanglin
+d_junwanglin = {
+  2696.1.1 = {
+    holder = 1000009
+    liege = 0
+  }
+}
+c_2723 = {
+  2696.1.1 = {
+    holder = 1000009
+    liege = 0
+  }
+}
+c_2724 = {
+  2696.1.1 = {
+    holder = 1000009
+    liege = 0
+  }
+}
+
+##waertiezeng
+d_waertiezeng = {
+  2696.1.1 = {
+    holder = 1000010
+    liege = 0
+  }
+}
+c_2440 = {
+  2696.1.1 = {
+    holder = 1000010
+    liege = 0
+  }
+}
+c_2441 = {
+  2696.1.1 = {
+    holder = 1000257
+    liege = d_waertiezeng
+  }
+}
+c_2442 = {
+  2696.1.1 = {
+    holder = 1000010
+    liege = 0
+  }
+}
+c_2443 = {
+  2696.1.1 = {
+    holder = 1000010
+    liege = 0
+  }
+}
+c_2444 = {
+  2696.1.1 = {
+    holder = 1000258
+    liege = d_waertiezeng
+  }
+}
+
+##liushuigong
+d_liushuigong = {
+  2696.1.1 = {
+    holder = 1000011
+    liege = 0
+  }
+}
+c_2438 = {
+  2696.1.1 = {
+    holder = 1000011
+    liege = 0
+  }
+}
+c_2439 = {
+  2696.1.1 = {
+    holder = 1000011
+    liege = 0
+  }
+}
+
+##fenduoyanting
+d_fenduoyanting = {
+  2696.1.1 = {
+    holder = 1000012
+    liege = 0
+  }
+}
+c_2505 = {
+  2696.1.1 = {
+    holder = 1000012
+    liege = 0
+  }
+}
+c_2506 = {
+  2696.1.1 = {
+    holder = 1000012
+    liege = 0
+  }
+}

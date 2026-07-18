@@ -1,0 +1,6 @@
+﻿NJominiMap = {
+	WORLD_EXTENTS_X = 8192
+	WORLD_EXTENTS_Y = 51
+	WORLD_EXTENTS_Z = 4096
+	WATERLEVEL = 3.8 ### 0.06 in 0-1, 19 in 0-255, use 11% HSB in Photoshop
+}

@@ -1,0 +1,570 @@
+### zhongbuwngguo
+## awalong
+#2241
+4176 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2242
+4126 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2243
+4125 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2244
+4088 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2245
+4346 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2144
+4259 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2145
+4139 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2146
+3990 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2147
+3958 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2148
+4127 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2149
+3792 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2150
+4089 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2151
+4248 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2152
+4028 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2153
+4291 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+## ailiang
+#2278
+4616 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2279
+4202 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2280
+4605 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2281
+4369 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2282
+4446 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2283
+4696 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+## yitaien
+#355
+5325 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#156
+5483 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#302
+5522 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#463
+5597 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#98
+5876 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#175
+5785 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#302
+5522 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#288
+5859 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#452
+5714 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#182
+5803 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#618
+5439 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#267
+5495 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#103
+5652 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#542
+5747 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+## safurui
+#2518
+5350 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2519
+5203 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2520
+5242 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2521
+5215 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2522
+5404 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2144
+4259 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2151
+4248 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2150
+4089 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#145
+4117 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#273
+4162 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#73
+4108 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#80
+4506 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#202
+4468 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#242
+4594 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#210
+4762 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#89
+4874 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#423
+5022 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#507
+5023 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2521
+5215 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2520
+5242 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2518
+5350 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2522
+5404 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+## menwei
+#2199
+5123 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2200
+4701 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2201
+5299 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2202
+4257 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2203
+5038 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2204
+5146 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2205
+5138 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2206
+4873 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2207
+4554 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2208
+4542 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2209
+5145 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2210
+4541 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2211
+4846 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2212
+4925 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2213
+4695 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2214
+4694 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2215
+3927 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2216
+5021 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2217
+5108 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2218
+4636 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2219
+5202 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2220
+5241 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2229
+3957 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2230
+4391 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2231
+4345 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2232
+4200 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2140
+3765 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2141
+3855 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2142
+4014 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2143
+3854 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2046
+3830 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2047
+3642 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2048
+3947 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2049
+3791 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2050
+3682 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2051
+3641 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}
+#2052
+3492 = {
+	culture = gaodengjinglin
+	religion = asuyan
+	holding = castle_holding
+}

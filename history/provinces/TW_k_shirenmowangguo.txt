@@ -1,0 +1,598 @@
+### shirenmowangguo
+## yuangujurenzhidi
+#1859
+3366 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1860
+3375 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1861
+3678 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1862
+2952 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1863
+3041 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1864
+3214 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1890
+3469 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1891
+3193 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1892
+3978 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1893
+3646 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1894
+3257 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1895
+3625 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1896
+3880 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1897
+4246 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1898
+3509 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1899
+3468 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1900
+3848 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1901
+3401 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1902
+3052 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1903
+4173 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1904
+3508 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1905
+3799 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1906
+4134 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1862
+2952 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1863
+3041 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1864
+3214 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1860
+3375 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1859
+3366 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1861
+3678 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+## baiguzhilu
+#1972
+4278 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1973
+3994 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1974
+3623 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1975
+3324 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1976
+4050 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1977
+3712 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1978
+3744 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1979
+4104 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1980
+4267 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1981
+3894 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1982
+3506 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1983
+3733 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1984
+4328 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1985
+4496 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1986
+3323 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1987
+3866 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1988
+4095 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1989
+3993 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1990
+4372 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1991
+3422 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1992
+4077 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#1993
+3388 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2353
+4410 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2354
+4579 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2355
+5143 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2356
+5623 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2357
+5526 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2358
+4770 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2359
+4909 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2360
+4287 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2361
+4653 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2362
+5266 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2363
+4510 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2364
+5461 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2365
+4475 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2366
+5219 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2367
+5002 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2368
+4396 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2369
+5013 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2370
+5334 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2371
+5881 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2372
+5579 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2373
+5180 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2374
+5077 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2375
+4643 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2376
+5171 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2377
+5767 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2378
+5631 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2379
+4383 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+## aitongshanmai
+#2302
+4724 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2312
+4831 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2321
+4548 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2328
+5093 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2349
+5057 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2348
+4441 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2327
+4422 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2350
+4365 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2324
+4754 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2307
+4667 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2324
+4754 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2326
+5067 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2340
+5177 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2345
+5170 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2311
+5031 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2308
+4811 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2306
+5115 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2318
+4852 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2325
+5275 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2339
+5259 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}
+#2338
+4799 = {
+	culture = shirenmo
+	religion = sigma
+	holding = tribal_holding
+}

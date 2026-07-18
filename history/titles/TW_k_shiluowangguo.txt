@@ -1,0 +1,230 @@
+﻿####nanmeidiguo
+###shiluowangguo
+
+##kaochenpingyuan
+d_kaochenpingyuan = {
+  2696.1.1 = {
+    holder = 1000179
+    liege = 0
+  }
+}
+c_489 = {
+  2696.1.1 = {
+    holder = 1000179
+    liege = 0
+  }
+}
+c_205 = {
+  2696.1.1 = {
+    holder = 1003022
+    liege = d_kaochenpingyuan
+  }
+}
+c_303 = {
+  2696.1.1 = {
+    holder = 1000179
+    liege = 0
+  }
+}
+c_92 = {
+  2696.1.1 = {
+    holder = 1003023
+    liege = d_kaochenpingyuan
+  }
+}
+c_601 = {
+  2696.1.1 = {
+    holder = 1003024
+    liege = d_kaochenpingyuan
+  }
+}
+c_566 = {
+  2696.1.1 = {
+    holder = 1003025
+    liege = d_kaochenpingyuan
+  }
+}
+c_359 = {
+  2696.1.1 = {
+    holder = 1003026
+    liege = d_kaochenpingyuan
+  }
+}
+c_178 = {
+  2696.1.1 = {
+    holder = 1003027
+    liege = d_kaochenpingyuan
+  }
+}
+c_394 = {
+  2696.1.1 = {
+    holder = 1003028
+    liege = d_kaochenpingyuan
+  }
+}
+c_386 = {
+  2696.1.1 = {
+    holder = 1000179
+    liege = 0
+  }
+}
+c_515 = {
+  2696.1.1 = {
+    holder = 1003029
+    liege = d_kaochenpingyuan
+  }
+}
+c_386 = {
+  2696.1.1 = {
+    holder = 1000179
+    liege = 0
+  }
+}
+c_486 = {
+  2696.1.1 = {
+    holder = 1003030
+    liege = d_kaochenpingyuan
+  }
+}
+c_475 = {
+  2696.1.1 = {
+    holder = 1003031
+    liege = d_kaochenpingyuan
+  }
+}
+c_314 = {
+  2696.1.1 = {
+    holder = 1003032
+    liege = d_kaochenpingyuan
+  }
+}
+c_451 = {
+  2696.1.1 = {
+    holder = 1003033
+    liege = d_kaochenpingyuan
+  }
+}
+c_363 = {
+  2696.1.1 = {
+    holder = 1003034
+    liege = d_kaochenpingyuan
+  }
+}
+c_558 = {
+  2696.1.1 = {
+    holder = 1003035
+    liege = d_kaochenpingyuan
+  }
+}
+
+##yeshenlinlu
+d_yeshenlinlu = {
+  2696.1.1 = {
+    holder = 1000180
+    liege = 0
+  }
+}
+c_3650 = {
+  2696.1.1 = {
+    holder = 1003036
+    liege = d_yeshenlinlu
+  }
+}
+c_3651 = {
+  2696.1.1 = {
+    holder = 1003037
+    liege = d_yeshenlinlu
+  }
+}
+c_3652 = {
+  2696.1.1 = {
+    holder = 1000180
+    liege = 0
+  }
+}
+c_3653 = {
+  2696.1.1 = {
+    holder = 1003038
+    liege = d_yeshenlinlu
+  }
+}
+c_380 = {
+  2696.1.1 = {
+    holder = 1003039
+    liege = d_yeshenlinlu
+  }
+}
+c_140 = {
+  2696.1.1 = {
+    holder = 1000180
+    liege = 0
+  }
+}
+c_123 = {
+  2696.1.1 = {
+    holder = 1000180
+    liege = 0
+  }
+}
+c_600 = {
+  2696.1.1 = {
+    holder = 1000180
+    liege = 0
+  }
+}
+
+##posuiqundao
+d_posuiqundao = {
+  2696.1.1 = {
+    holder = 1000181
+    liege = 0
+  }
+}
+c_3654 = {
+  2696.1.1 = {
+    holder = 1000181
+    liege = 0
+  }
+}
+c_3655 = {
+  2696.1.1 = {
+    holder = 1000181
+    liege = 0
+  }
+}
+c_3658 = {
+  2696.1.1 = {
+    holder = 1003040
+    liege = d_posuiqundao
+  }
+}
+c_3657 = {
+  2696.1.1 = {
+    holder = 1000181
+    liege = 0
+  }
+}
+c_225 = {
+  2696.1.1 = {
+    holder = 1003041
+    liege = d_posuiqundao
+  }
+}
+c_444 = {
+  2696.1.1 = {
+    holder = 1003042
+    liege = d_posuiqundao
+  }
+}
+c_276 = {
+  2696.1.1 = {
+    holder = 1003043
+    liege = d_posuiqundao
+  }
+}
+c_240 = {
+  2696.1.1 = {
+    holder = 1003044
+    liege = d_posuiqundao
+  }
+}

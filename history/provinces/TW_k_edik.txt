@@ -1,0 +1,467 @@
+### edik
+## nanedi
+#577
+6987 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#493
+6174 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#112
+7126 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#116
+9389 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#615
+7198 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#329
+7216 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#389
+7193 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#492
+7207 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#534
+7232 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#514
+7318 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#195
+7350 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#201
+7381 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#561
+7467 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#277
+7414 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#527
+7456 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#464
+7557 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#209
+7477 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#256
+7536 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#569
+7607 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#315
+7570 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#95
+7562 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#495
+7551 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#416
+7112 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#212
+7128 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#494
+7135 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+## dongedi
+#3041
+6914 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3042
+7053 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3043
+7041 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3044
+7104 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3045
+7175 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3046
+7153 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3047
+7084 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3048
+6844 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3049
+6959 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3050
+6818 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+## duanya
+#3060
+7300 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3061
+7054 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3062
+7194 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3063
+7085 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3064
+7154 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3065
+7109 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3066
+6882 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3067
+7123 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3068
+7222 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3069
+7016 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3070
+7142 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3200
+7453 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3173
+7402 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3174
+7387 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3175
+7473 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3176
+7476 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#571
+7556 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#190
+7093 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#115
+7102 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#421
+7280 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#167
+7246 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#243
+7352 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3200
+7453 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+## dushuihe
+#3129
+7324 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3130
+7314 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3131
+7359 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3132
+7166 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3133
+7364 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3134
+7276 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3135
+7205 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#3136
+7233 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#482
+7295 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#333
+7384 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#579
+7382 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#474
+7530 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#125
+7398 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#138
+7438 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#281
+7450 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#512
+7558 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#143
+7597 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#71
+7505 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}
+#291
+7372 = {
+	culture = orcs
+	religion = gaomao
+	holding = castle_holding
+}

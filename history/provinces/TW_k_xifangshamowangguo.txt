@@ -1,0 +1,454 @@
+### xifangshamowangguo
+## bintiehaian
+#843
+519 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#844
+502 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#845
+572 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#833
+462 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#857
+625 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#895
+923 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#896
+825 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#897
+626 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#898
+726 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#951
+737 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#991
+922 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#992
+797 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1027
+974 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1107
+1110 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1108
+1109 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1085
+1014 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1086
+1031 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1087
+1427 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1088
+1253 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1089
+1440 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1090
+1235 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1091
+1325 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1155
+1211 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1205
+1263 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1231
+1323 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1284
+1392 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1293
+1416 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+## hongshashamo
+#1316
+1779 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1317
+1787 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1318
+1511 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1319
+1786 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1320
+1720 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1321
+1543 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1322
+1542 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1482
+2303 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1483
+2098 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1484
+2279 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1485
+1947 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1486
+2099 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1487
+2268 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1488
+1991 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1613
+2544 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1614
+2943 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1615
+3030 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1616
+2411 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1617
+2844 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1618
+3123 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1619
+2371 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1620
+2801 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1654
+2521 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1655
+2438 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1609
+2278 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1362
+1622 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1497
+1939 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1519
+2008 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1754
+2688 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1853
+2969 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1854
+3006 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1930
+3137 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+## tieshashamo
+#1963
+3465 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1964
+3244 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1965
+3314 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1966
+3562 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1967
+3563 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1968
+3738 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#2041
+4097 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#2042
+4466 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#2043
+3774 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#2044
+3489 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#2045
+3837 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1870
+3454 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1871
+3103 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1872
+2998 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1873
+3021 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}
+#1874
+3219 = {
+	culture = heianjinglin
+	religion = kaien
+	holding = castle_holding
+}

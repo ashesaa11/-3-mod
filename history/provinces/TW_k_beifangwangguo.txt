@@ -1,0 +1,509 @@
+### beifangwangguo
+## nagefalishanmai
+#853
+679 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#854
+700 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#855
+599 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#856
+567 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#780
+428 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#781
+429 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#782
+344 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#783
+405 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#784
+490 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#785
+627 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#786
+550 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#787
+445 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#788
+628 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#789
+535 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#790
+465 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+## diyudingfengshanmai
+#792
+444 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#793
+417 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#794
+395 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#705
+337 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#706
+364 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#707
+316 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#708
+530 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#709
+288 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#710
+404 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#711
+332 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#712
+333 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#713
+309 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+## wanahaimushanmai
+#813
+693 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#814
+562 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#815
+712 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#816
+608 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#817
+723 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#818
+897 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#819
+482 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#820
+709 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#821
+558 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#822
+450 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#823
+927 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#824
+574 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#825
+641 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#826
+678 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#827
+727 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#984
+994 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#985
+953 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#986
+865 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#987
+947 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#988
+790 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#989
+866 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#990
+967 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1049
+993 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1050
+1363 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1051
+1226 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1052
+1174 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1053
+1383 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1054
+1350 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1055
+1132 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1056
+1373 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1057
+1038 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1058
+1119 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1059
+1054 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1060
+995 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1061
+1083 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1062
+1308 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#874
+584 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+## bingyashanmai
+#1206
+1503 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1207
+1504 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1208
+1344 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1209
+1420 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1042
+1073 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1043
+1261 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#1044
+982 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#909
+777 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#910
+764 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#911
+1145 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#912
+845 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#913
+910 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#914
+820 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#915
+786 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#916
+1006 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#917
+730 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#918
+867 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#919
+763 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#920
+1019 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}
+#921
+892 = {
+	culture = nuosikahuman
+	religion = nuosika
+	holding = tribal_holding
+}

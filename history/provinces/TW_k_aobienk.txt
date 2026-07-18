@@ -1,0 +1,56 @@
+### aobienk
+## aobien
+#1215
+1290 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#1216
+1522 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#1311
+1588 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#1312
+1710 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#1313
+1502 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#1314
+1623 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#1315
+1906 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#1351
+1883 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#1422
+1798 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}

@@ -1,0 +1,111 @@
+﻿# Missing heritage/language pillars for mod cultures
+heritage_gaodengjinglin = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_gaodengjinglin
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_gumuwang = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_gumuwang
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_heianjinglin = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_heianjinglin
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_xixueguihaiang = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_xixueguihaiang
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_xiyiren = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_xiyiren
+		}
+	}
+	audio_parameter = european
+}
+
+language_gaodengjinglin = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_gaodengjinglin
+		}
+	}
+	ai_will_do = {
+		value = 10
+	}
+}
+
+language_gumuwang = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_gumuwang
+		}
+	}
+	ai_will_do = {
+		value = 10
+	}
+}
+
+language_heianjinglin = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_heianjinglin
+		}
+	}
+	ai_will_do = {
+		value = 10
+	}
+}
+
+language_xixueguihaiang = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_xixueguihaiang
+		}
+	}
+	ai_will_do = {
+		value = 10
+	}
+}
+
+language_xiyiren = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_xiyiren
+		}
+	}
+	ai_will_do = {
+		value = 10
+	}
+}
+

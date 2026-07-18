@@ -1,0 +1,78 @@
+### aisuoluolun
+## shidaixiangshu
+#2621
+5498 = {
+	culture = woodelves
+	religion = aisuoluolun
+	holding = tribal_holding
+}
+## junwanglin
+#2723
+5613 = {
+	culture = woodelves
+	religion = aisuoluolun
+	holding = tribal_holding
+}
+#2724
+5687 = {
+	culture = woodelves
+	religion = aisuoluolun
+	holding = tribal_holding
+}
+## waertiezeng
+#2440
+5575 = {
+	culture = woodelves
+	religion = aisuoluolun
+	holding = tribal_holding
+}
+#2441
+5332 = {
+	culture = woodelves
+	religion = aisuoluolun
+	holding = tribal_holding
+}
+#2442
+4807 = {
+	culture = woodelves
+	religion = aisuoluolun
+	holding = tribal_holding
+}
+#2443
+5105 = {
+	culture = woodelves
+	religion = aisuoluolun
+	holding = tribal_holding
+}
+#2444
+5580 = {
+	culture = woodelves
+	religion = aisuoluolun
+	holding = tribal_holding
+}
+## liushuigong
+#2438
+4964 = {
+	culture = woodelves
+	religion = aisuoluolun
+	holding = tribal_holding
+}
+#2439
+4728 = {
+	culture = woodelves
+	religion = aisuoluolun
+	holding = tribal_holding
+}
+## fenduoyanting
+#2505
+5280 = {
+	culture = woodelves
+	religion = aisuoluolun
+	holding = tribal_holding
+}
+#2506
+5148 = {
+	culture = woodelves
+	religion = aisuoluolun
+	holding = tribal_holding
+}

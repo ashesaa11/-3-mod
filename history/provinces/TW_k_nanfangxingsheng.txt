@@ -1,0 +1,189 @@
+### nanfangxingsheng
+## wusikehe
+#1323
+1892 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1324
+1597 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1325
+1524 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1326
+1553 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1327
+1810 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1328
+1717 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1329
+1825 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1330
+1679 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+## nanfangzhou
+#1302
+1489 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1303
+1770 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1304
+1580 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1305
+1837 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1306
+1782 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1307
+1822 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1308
+1631 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1309
+1592 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1310
+1532 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1445
+2040 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1446
+1871 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1447
+2315 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1448
+1880 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1449
+2124 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1450
+1970 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1501
+2178 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1502
+2141 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1503
+2260 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1504
+2018 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1423
+2053 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1424
+1853 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1425
+1971 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}
+#1426
+1881 = {
+	culture = jisilifu
+	religion = wuersong
+	holding = castle_holding
+}

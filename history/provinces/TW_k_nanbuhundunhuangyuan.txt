@@ -1,0 +1,683 @@
+### nanbuhundunhuangyuan
+## binghuopingyuan
+#3691
+9277 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3692
+9357 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3693
+9303 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3694
+9323 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3695
+9281 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3696
+9414 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#418
+9412 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#259
+9354 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#521
+9398 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#473
+9310 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#581
+9372 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#543
+9341 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#327
+9294 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#392
+9338 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#373
+9384 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#330
+9300 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#559
+9344 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#116
+9389 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3691
+9277 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3693
+9303 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3694
+9323 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3692
+9357 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3696
+9414 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3695
+9281 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+## nanbuhuangyuan
+#3681
+9284 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3682
+9289 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3683
+9271 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3684
+9311 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3685
+9268 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3686
+9331 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3687
+9346 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3688
+9258 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3689
+9400 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3690
+9270 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3659
+9261 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3660
+9373 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3661
+9269 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3662
+9256 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3663
+9306 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3664
+9399 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3665
+9312 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3666
+9244 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3667
+9378 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3668
+9243 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#409
+9253 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#617
+9241 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#393
+9240 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#481
+9247 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#613
+9264 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#616
+9265 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#544
+9262 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#484
+9296 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#625
+9291 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#236
+9325 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#379
+9319 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#552
+9381 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+## wudibingchuan
+#3708
+9393 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3709
+9374 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3710
+9403 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3711
+9329 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3669
+9279 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3670
+9365 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3671
+9307 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3672
+9332 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3673
+9318 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3674
+9410 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3675
+9288 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3676
+9259 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3677
+9313 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3678
+9411 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3679
+9274 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3680
+9368 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#487
+9297 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#532
+9304 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#253
+9337 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#208
+9369 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#278
+9355 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#387
+9402 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#626
+9375 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#470
+9333 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#557
+9362 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#280
+9356 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#58
+9417 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#239
+9421 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3708
+9393 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3709
+9374 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3711
+9329 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3710
+9403 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+## emolin
+#3697
+9395 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3698
+9290 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3699
+9340 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3700
+9409 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3701
+9308 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3702
+9322 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3703
+9405 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3704
+9324 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3705
+9397 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3706
+9334 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#3707
+9420 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#525
+9315 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#366
+9272 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#322
+9282 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#326
+9326 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#164
+9316 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#362
+9317 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#286
+9394 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#605
+9293 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#614
+9366 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#72
+9367 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#300
+9408 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#563
+9407 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#612
+9416 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}
+#286
+9394 = {
+	culture = hundunemo
+	religion = chaos_emo
+	holding = tribal_holding
+}

@@ -1,0 +1,484 @@
+### weidongliesheng
+## haoyuelin
+#2246
+4517 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2247
+4944 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2248
+4785 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2249
+4255 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2250
+4679 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2251
+4894 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2252
+4654 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2253
+4784 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2254
+4343 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2255
+4540 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2256
+4426 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2257
+4384 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2258
+4881 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2259
+4318 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2260
+4194 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2261
+4570 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2262
+4550 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2263
+4602 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2264
+4219 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2265
+4330 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2266
+4562 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2267
+4182 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2268
+4477 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2269
+5055 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2270
+5199 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2271
+4147 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2272
+4669 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2273
+4662 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2274
+4952 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2275
+5337 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2276
+4757 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2277
+4732 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2446
+5059 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2447
+4932 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2448
+5183 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2449
+5182 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2450
+5133 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2451
+4833 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2452
+4976 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+## tianhu
+#2608
+5428 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2609
+5355 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2610
+5470 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2611
+5434 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2544
+5727 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2545
+5504 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2546
+5393 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2547
+5365 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2548
+5519 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2549
+5297 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#2550
+5693 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+## yujiangsanjiaozhou
+#390
+4888 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#169
+4912 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#431
+4986 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#402
+5016 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#148
+5221 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#61
+5240 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#211
+5249 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#415
+5298 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#590
+5378 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#457
+5277 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#154
+5420 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#415
+5298 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#183
+5444 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#500
+5823 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#241
+5538 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#270
+5650 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#457
+5277 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#166
+5602 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#410
+5744 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#97
+548 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#270
+5650 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#516
+5563 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#510
+5839 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#97
+548 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#446
+5825 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#584
+5942 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#147
+5978 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#159
+5995 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#68
+6218 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}
+#537
+6232 = {
+	culture = zhendan
+	religion = longdiyuehou
+	holding = castle_holding
+}

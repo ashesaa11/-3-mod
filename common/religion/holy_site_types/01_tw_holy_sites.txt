@@ -1,0 +1,12 @@
+﻿# Mod-specific holy site definitions (placeholder counties)
+airenxianzhu_1 = { county = c_1 }
+aisuoluolun_1 = { county = c_2 }
+chaos_beastman_1 = { county = c_3 }
+chaos_nurgle_1 = { county = c_4 }
+gaomao_1 = { county = c_5 }
+hushenxiannv_1 = { county = c_6 }
+nanfangzhuguo_1 = { county = c_7 }
+nuosika_1 = { county = c_8 }
+sigma_1 = { county = c_9 }
+uric_1 = { county = c_10 }
+wuersong_1 = { county = c_11 }

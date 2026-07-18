@@ -1,0 +1,117 @@
+### westk
+## weisite
+#1418
+1994 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1419
+2063 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1420
+1767 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1421
+2211 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1621
+2429 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1622
+2893 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1623
+2538 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1624
+2622 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1625
+2341 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1626
+2708 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1786
+2971 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1787
+2689 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+## miwuqiuling
+#1331
+1789 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1332
+1743 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1333
+1571 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1451
+1995 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1452
+2176 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1453
+1924 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}
+#1454
+2010 = {
+	culture = empireman
+	religion = sigma
+	holding = castle_holding
+}

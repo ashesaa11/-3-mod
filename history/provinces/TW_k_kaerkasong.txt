@@ -1,0 +1,142 @@
+### kaerkasong
+## kaerkasong
+#2487
+5447 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2488
+5424 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2489
+5140 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2490
+5118 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2491
+5568 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2492
+5212 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2623
+5927 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2624
+5773 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2625
+5715 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2626
+5988 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2627
+5524 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2628
+5455 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2629
+6038 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2630
+5629 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2631
+5884 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2632
+5935 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+## xialong
+#2478
+5124 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2479
+4972 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2480
+5039 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2481
+5357 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+## keweiluo
+#2421
+4739 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2422
+4836 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
+#2423
+4607 = {
+	culture = batuoniya
+	religion = hushenxiannv
+	holding = castle_holding
+}
