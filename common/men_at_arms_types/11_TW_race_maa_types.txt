@@ -1,0 +1,386 @@
+# TW race Men-at-Arms. Each is gated by has_culture on its race culture.
+# Loc: tw_men_at_arm_l_simp_chinese.yml
+
+tw_orc_boyz = {
+	type = heavy_infantry
+	damage = 25
+	toughness = 30
+	pursuit = 8
+	screen = 10
+	terrain_bonus = {
+		plains = { damage = 5 }
+		hills = { damage = 5 toughness = 3 }
+	}
+	counters = { skirmishers = 1 }
+	can_recruit = { has_culture = culture:orcs }
+	buy_cost = { gold = 120 }
+	low_maintenance_cost = { gold = 1 }
+	high_maintenance_cost = { gold = 3 }
+	provision_cost = 7
+	stack = 100
+	ai_quality = { value = 80 }
+	icon = heavy_infantry
+}
+
+tw_dwarf_warriors = {
+	type = heavy_infantry
+	damage = 22
+	toughness = 40
+	pursuit = 4
+	screen = 14
+	terrain_bonus = {
+		mountains = { damage = 8 toughness = 8 }
+		hills = { damage = 5 toughness = 5 }
+	}
+	counters = { heavy_cavalry = 1 }
+	can_recruit = { has_culture = culture:dwarf }
+	buy_cost = { gold = 140 }
+	low_maintenance_cost = { gold = 1 }
+	high_maintenance_cost = { gold = 3 }
+	provision_cost = 7
+	stack = 100
+	ai_quality = { value = 80 }
+	icon = heavy_infantry
+}
+
+tw_plague_monks = {
+	type = skirmishers
+	damage = 20
+	toughness = 18
+	pursuit = 14
+	screen = 12
+	counters = { heavy_infantry = 1 }
+	can_recruit = { has_culture = culture:clan_pestilens }
+	buy_cost = { gold = 110 }
+	low_maintenance_cost = { gold = 1 }
+	high_maintenance_cost = { gold = 3 }
+	provision_cost = 3
+	stack = 100
+	ai_quality = { value = 80 }
+	icon = light_footmen
+}
+
+tw_warpfire_throwers = {
+	type = archers
+	damage = 45
+	toughness = 12
+	pursuit = 2
+	screen = 6
+	counters = { heavy_infantry = 1 }
+	can_recruit = { has_culture = culture:clan_skryre }
+	buy_cost = { gold = 200 }
+	low_maintenance_cost = { gold = 2 }
+	high_maintenance_cost = { gold = 5 }
+	provision_cost = 12
+	stack = 50
+	ai_quality = { value = 90 }
+	icon = archers
+}
+
+tw_plaguebearers = {
+	type = heavy_infantry
+	damage = 30
+	toughness = 45
+	pursuit = 2
+	screen = 12
+	counters = { skirmishers = 1 }
+	can_recruit = { has_culture = culture:nurgle }
+	buy_cost = { gold = 180 }
+	low_maintenance_cost = { gold = 2 }
+	high_maintenance_cost = { gold = 4 }
+	provision_cost = 12
+	stack = 50
+	ai_quality = { value = 90 }
+	icon = heavy_infantry
+}
+
+tw_horrors = {
+	type = archers
+	damage = 38
+	toughness = 20
+	pursuit = 4
+	screen = 8
+	counters = { pikemen = 1 }
+	can_recruit = { has_culture = culture:tzeentch }
+	buy_cost = { gold = 170 }
+	low_maintenance_cost = { gold = 2 }
+	high_maintenance_cost = { gold = 4 }
+	provision_cost = 12
+	stack = 50
+	ai_quality = { value = 90 }
+	icon = archers
+}
+
+tw_bloodletters = {
+	type = heavy_infantry
+	damage = 42
+	toughness = 28
+	pursuit = 10
+	screen = 6
+	counters = { heavy_infantry = 1 }
+	can_recruit = { has_culture = culture:khorne }
+	buy_cost = { gold = 180 }
+	low_maintenance_cost = { gold = 2 }
+	high_maintenance_cost = { gold = 4 }
+	provision_cost = 12
+	stack = 50
+	ai_quality = { value = 90 }
+	icon = heavy_infantry
+}
+
+tw_daemonettes = {
+	type = skirmishers
+	damage = 30
+	toughness = 20
+	pursuit = 20
+	screen = 10
+	counters = { pikemen = 1 }
+	can_recruit = { has_culture = culture:slaanesh }
+	buy_cost = { gold = 170 }
+	low_maintenance_cost = { gold = 2 }
+	high_maintenance_cost = { gold = 4 }
+	provision_cost = 12
+	stack = 50
+	ai_quality = { value = 90 }
+	icon = light_footmen
+}
+
+tw_chaos_dwarf_warriors = {
+	type = heavy_infantry
+	damage = 28
+	toughness = 38
+	pursuit = 4
+	screen = 12
+	terrain_bonus = {
+		mountains = { damage = 6 toughness = 6 }
+	}
+	counters = { heavy_cavalry = 1 }
+	can_recruit = { has_culture = culture:chaos_dwarf }
+	buy_cost = { gold = 150 }
+	low_maintenance_cost = { gold = 1 }
+	high_maintenance_cost = { gold = 3 }
+	provision_cost = 7
+	stack = 100
+	ai_quality = { value = 80 }
+	icon = heavy_infantry
+}
+
+tw_daemonspawn = {
+	type = heavy_infantry
+	damage = 40
+	toughness = 35
+	pursuit = 8
+	screen = 8
+	counters = { skirmishers = 1 }
+	can_recruit = { has_culture = culture:chaos_daemon }
+	buy_cost = { gold = 190 }
+	low_maintenance_cost = { gold = 2 }
+	high_maintenance_cost = { gold = 4 }
+	provision_cost = 12
+	stack = 50
+	ai_quality = { value = 90 }
+	icon = heavy_infantry
+}
+
+tw_gors = {
+	type = skirmishers
+	damage = 18
+	toughness = 16
+	pursuit = 12
+	screen = 14
+	terrain_bonus = {
+		forest = { damage = 6 toughness = 4 }
+	}
+	counters = { light_cavalry = 1 }
+	can_recruit = { has_culture = culture:beastman }
+	buy_cost = { gold = 100 }
+	low_maintenance_cost = { gold = 1 }
+	high_maintenance_cost = { gold = 2 }
+	provision_cost = 3
+	stack = 100
+	ai_quality = { value = 80 }
+	icon = light_footmen
+}
+
+tw_deck_gunners = {
+	type = archers
+	damage = 40
+	toughness = 14
+	pursuit = 2
+	screen = 6
+	counters = { heavy_infantry = 1 }
+	can_recruit = { has_culture = culture:vampire_coast }
+	buy_cost = { gold = 160 }
+	low_maintenance_cost = { gold = 2 }
+	high_maintenance_cost = { gold = 4 }
+	provision_cost = 7
+	stack = 100
+	ai_quality = { value = 85 }
+	icon = archers
+}
+
+tw_tomb_guard = {
+	type = heavy_infantry
+	damage = 27
+	toughness = 36
+	pursuit = 4
+	screen = 12
+	terrain_bonus = {
+		desert = { damage = 6 toughness = 6 }
+	}
+	counters = { heavy_cavalry = 1 }
+	can_recruit = { has_culture = culture:tomb_kings }
+	buy_cost = { gold = 140 }
+	low_maintenance_cost = { gold = 1 }
+	high_maintenance_cost = { gold = 3 }
+	provision_cost = 7
+	stack = 100
+	ai_quality = { value = 80 }
+	icon = heavy_infantry
+}
+
+tw_spearelves = {
+	type = pikemen
+	damage = 24
+	toughness = 22
+	pursuit = 6
+	screen = 10
+	counters = { light_cavalry = 1 heavy_cavalry = 1 }
+	can_recruit = { has_culture = culture:high_elves }
+	buy_cost = { gold = 130 }
+	low_maintenance_cost = { gold = 1 }
+	high_maintenance_cost = { gold = 3 }
+	provision_cost = 7
+	stack = 100
+	ai_quality = { value = 80 }
+	icon = pikemen
+}
+
+tw_shades = {
+	type = skirmishers
+	damage = 26
+	toughness = 18
+	pursuit = 18
+	screen = 10
+	counters = { archers = 1 }
+	can_recruit = { has_culture = culture:dark_elves }
+	buy_cost = { gold = 140 }
+	low_maintenance_cost = { gold = 1 }
+	high_maintenance_cost = { gold = 3 }
+	provision_cost = 7
+	stack = 100
+	ai_quality = { value = 80 }
+	icon = light_footmen
+}
+
+tw_glade_guard = {
+	type = archers
+	damage = 34
+	toughness = 12
+	pursuit = 6
+	screen = 6
+	terrain_bonus = {
+		forest = { damage = 8 toughness = 4 }
+	}
+	counters = { skirmishers = 1 }
+	can_recruit = { has_culture = culture:woodelves }
+	buy_cost = { gold = 140 }
+	low_maintenance_cost = { gold = 1 }
+	high_maintenance_cost = { gold = 3 }
+	provision_cost = 7
+	stack = 100
+	ai_quality = { value = 85 }
+	icon = archers
+}
+
+tw_saurus = {
+	type = heavy_infantry
+	damage = 32
+	toughness = 38
+	pursuit = 6
+	screen = 10
+	terrain_bonus = {
+		jungle = { damage = 8 toughness = 8 }
+	}
+	counters = { skirmishers = 1 }
+	can_recruit = { has_culture = culture:lizardmen }
+	buy_cost = { gold = 160 }
+	low_maintenance_cost = { gold = 1 }
+	high_maintenance_cost = { gold = 3 }
+	provision_cost = 7
+	stack = 100
+	ai_quality = { value = 85 }
+	icon = heavy_infantry
+}
+
+tw_ogre_bulls = {
+	type = heavy_infantry
+	damage = 45
+	toughness = 40
+	pursuit = 8
+	screen = 4
+	counters = { pikemen = 1 }
+	can_recruit = { has_culture = culture:ogre }
+	buy_cost = { gold = 200 }
+	low_maintenance_cost = { gold = 2 }
+	high_maintenance_cost = { gold = 5 }
+	provision_cost = 12
+	stack = 50
+	ai_quality = { value = 90 }
+	icon = heavy_infantry
+}
+
+tw_jade_warriors = {
+	type = heavy_infantry
+	damage = 24
+	toughness = 30
+	pursuit = 6
+	screen = 12
+	counters = { skirmishers = 1 }
+	can_recruit = { has_culture = culture:cathay }
+	buy_cost = { gold = 130 }
+	low_maintenance_cost = { gold = 1 }
+	high_maintenance_cost = { gold = 3 }
+	provision_cost = 7
+	stack = 100
+	ai_quality = { value = 80 }
+	icon = heavy_infantry
+}
+
+tw_kossars = {
+	type = archers
+	damage = 22
+	toughness = 18
+	pursuit = 6
+	screen = 8
+	winter_bonus = {
+		normal_winter = { damage = 4 toughness = 4 }
+		harsh_winter = { damage = 6 toughness = 6 }
+	}
+	counters = { skirmishers = 1 }
+	can_recruit = { has_culture = culture:kislev }
+	buy_cost = { gold = 110 }
+	low_maintenance_cost = { gold = 1 }
+	high_maintenance_cost = { gold = 3 }
+	provision_cost = 7
+	stack = 100
+	ai_quality = { value = 80 }
+	icon = archers
+}
+
+tw_pikemen = {
+	type = pikemen
+	damage = 20
+	toughness = 24
+	pursuit = 4
+	screen = 12
+	counters = { light_cavalry = 1 heavy_cavalry = 1 }
+	can_recruit = { has_culture = culture:southern_realms }
+	buy_cost = { gold = 100 }
+	low_maintenance_cost = { gold = 1 }
+	high_maintenance_cost = { gold = 2 }
+	provision_cost = 7
+	stack = 100
+	ai_quality = { value = 80 }
+	icon = pikemen
+}

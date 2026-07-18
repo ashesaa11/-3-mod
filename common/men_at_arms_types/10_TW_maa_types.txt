@@ -255,7 +255,7 @@ nurglelords = {#大不净者
 	icon = nurglelords
 }
 
-nuosikawarriors = {#诺斯卡勇士
+norscan_warriors = {#诺斯卡勇士
 	type = heavy_infantry
 
 	damage = 70
@@ -287,7 +287,7 @@ nuosikawarriors = {#诺斯卡勇士
 		value = culture_ai_weight_heavy_infantry
 		add = counter_synergy_ai_weight_heavy_infantry
 	}
-	icon = nuosikawarriors
+	icon = norscan_warriors
 }
 
 graveguard = {#荒坟守卫

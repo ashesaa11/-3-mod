@@ -143,7 +143,7 @@ copy_race_effect = {
 		}
 		if = {
 			limit = { has_culture = culture:vampire }
-			set_race_effect = { RACE = creature_bloodsucker }
+			set_race_effect = { RACE = creature_vampire }
 		}
 		if = {
 			limit = { has_culture = culture:woodelves }
@@ -159,38 +159,81 @@ copy_race_effect = {
 		}
 		if = {
 			limit = { has_culture = culture:kislev }
-			set_race_effect = { RACE = creature_jisilifu }
+			set_race_effect = { RACE = creature_kislev }
 		}
 		if = {
 			limit = { has_culture = culture:norscan }
-			set_race_effect = { RACE = creature_nuosikahuman }
+			set_race_effect = { RACE = creature_norscan }
 		}
 		if = {
 			limit = { has_culture = culture:norscan_troll }
-			set_race_effect = { RACE = creature_nuosikajumo }
+			set_race_effect = { RACE = creature_norscan_troll }
 		}
 		if = {
 			limit = { has_culture = culture:bretonnia }
-			set_race_effect = { RACE = creature_batuoniya }
+			set_race_effect = { RACE = creature_bretonnia }
 		}
 		if = {
 			limit = { has_culture = culture:dwarf }
-			set_race_effect = { RACE = creature_airen }
+			set_race_effect = { RACE = creature_dwarf }
 		}
 		if = {
 			limit = { has_culture = culture:clan_skryre }
-			set_race_effect = { RACE = creature_shuren }
+			set_race_effect = { RACE = creature_skaven }
 		}
 		if = {
 			limit = { has_culture = culture:clan_pestilens }
-			set_race_effect = { RACE = creature_shuren }
+			set_race_effect = { RACE = creature_skaven }
 		}
 		if = {
 			limit = { has_culture = culture:southern_realms }
-			set_race_effect = { RACE = creature_nanfangwangguo }
+			set_race_effect = { RACE = creature_southern_realms }
+		}
+		if = {
+			limit = { has_culture = culture:cathay }
+			set_race_effect = { RACE = creature_cathay }
+		}
+		if = {
+			limit = { has_culture = culture:high_elves }
+			set_race_effect = { RACE = creature_high_elves }
+		}
+		if = {
+			limit = { has_culture = culture:dark_elves }
+			set_race_effect = { RACE = creature_dark_elves }
+		}
+		if = {
+			limit = { has_culture = culture:tomb_kings }
+			set_race_effect = { RACE = creature_tomb_kings }
+		}
+		if = {
+			limit = { has_culture = culture:vampire_coast }
+			set_race_effect = { RACE = creature_vampire_coast }
+		}
+		if = {
+			limit = { has_culture = culture:khorne }
+			set_race_effect = { RACE = creature_khorne }
+		}
+		if = {
+			limit = { has_culture = culture:slaanesh }
+			set_race_effect = { RACE = creature_slaanesh }
+		}
+		if = {
+			limit = { has_culture = culture:chaos_dwarf }
+			set_race_effect = { RACE = creature_chaos_dwarf }
+		}
+		if = {
+			limit = { has_culture = culture:chaos_daemon }
+			set_race_effect = { RACE = creature_chaos_daemon }
+		}
+		if = {
+			limit = { has_culture = culture:ogre }
+			set_race_effect = { RACE = creature_ogre }
+		}
+		if = {
+			limit = { has_culture = culture:lizardmen }
+			set_race_effect = { RACE = creature_lizardmen }
 		}
 	}
-	# 添加更多文化与种族对应
 }
 
 

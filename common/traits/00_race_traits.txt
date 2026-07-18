@@ -2,7 +2,7 @@
 	# opposites = {
 	# 	creature_nurgle
 	# 	creature_nurgle
-	# 	creature_bloodsucker
+	# 	creature_vampire
 	# 	creature_beastman
 	# 	creature_orcs
 	# }
@@ -87,7 +87,7 @@ creature_tzeentch = {
 	# ai_energy = 20
 }
 
-creature_bloodsucker = {
+creature_vampire = {
 	# opposites = {
 	# 	creature_empirehuman
 	# 	creature_nurgle
@@ -118,7 +118,7 @@ creature_woodelves = {
 	# opposites = {
 	# 	creature_nurgle
 	# 	creature_nurgle
-	# 	creature_bloodsucker
+	# 	creature_vampire
 	# 	creature_beastman
 	# 	creature_orcs
 	# }
@@ -147,7 +147,7 @@ creature_woodelves = {
 
 creature_beastman = {
 	# opposites = {
-	# 	creature_bloodsucker
+	# 	creature_vampire
 	# 	creature_woodelves
 	# 	creature_empirehuman
 	# }
@@ -177,7 +177,7 @@ creature_orcs = {
 	# 	creature_empirehuman
 	# 	creature_nurgle
 	# 	creature_nurgle
-	# 	creature_bloodsucker
+	# 	creature_vampire
 	# 	creature_woodelves
 	# 	creature_beastman
 	# }
@@ -200,11 +200,11 @@ creature_orcs = {
 	# ai_energy = 20
 }
 
-creature_shuren = {
+creature_skaven = {
 	# opposites = {
 	# 	creature_empirehuman
 	# }
-	inheritance = 2
+	stewardship = 2
 	monthly_lifestyle_xp_gain_mult = 0.1
 	health = 0.1
 	
@@ -222,10 +222,10 @@ creature_shuren = {
 	# ai_energy = 20
 }
 
-creature_airen = {
+creature_dwarf = {
 	# opposites = {
 	# 	creature_nurgle
-	# 	creature_bloodsucker
+	# 	creature_vampire
 	# 	creature_woodelves
 	# 	creature_beastman
 	# }
@@ -247,10 +247,10 @@ creature_airen = {
 	# ai_energy = 20
 }
 
-creature_jisilifu = {
+creature_kislev = {
 	# opposites = {
 	# 	creature_nurgle
-	# 	creature_bloodsucker
+	# 	creature_vampire
 	# 	creature_beastman
 	# }
 	prowess = 1
@@ -270,10 +270,10 @@ creature_jisilifu = {
 	# ai_energy = 20
 }
 
-creature_nuosikahuman = {
+creature_norscan = {
 	# opposites = {
 	# 	creature_empirehuman
-	# 	creature_bloodsucker
+	# 	creature_vampire
 	# 	creature_woodelves
 	# }
 	prowess = 3
@@ -293,7 +293,7 @@ creature_nuosikahuman = {
 	# ai_energy = 20
 }
 
-creature_nuosikajumo = {
+creature_norscan_troll = {
 	# opposites = {
 	# 	creature_empirehuman
 	# 	creature_woodelves
@@ -316,7 +316,7 @@ creature_nuosikajumo = {
 	# ai_energy = 20
 }
 
-creature_batuoniya = {
+creature_bretonnia = {
 	# opposites = {
 	# 	creature_beastman
 	# }
@@ -339,9 +339,9 @@ creature_batuoniya = {
 	# ai_energy = 20
 }
 
-creature_nanfangwangguo = {
+creature_southern_realms = {
 	# opposites = {
-	# 	creature_nuosikahuman
+	# 	creature_norscan
 	# }
 	# prowess = 10
 	# monthly_lifestyle_xp_gain_mult = -0.5
@@ -358,4 +358,153 @@ creature_nanfangwangguo = {
 	ruler_designer_cost = 0
 
 	# ai_energy = 20
+}
+creature_cathay = {
+	stewardship = 1
+	learning = 1
+	monthly_lifestyle_xp_gain_mult = 0.1
+	inherit_chance = 100
+	parent_inheritance_sex = male
+	group = race
+	flag = race_trait
+	ruler_designer_cost = 0
+	desc = trait_creature_cathay_desc
+}
+
+creature_high_elves = {
+	martial = 2
+	learning = 2
+	prowess = 2
+	monthly_lifestyle_xp_gain_mult = -1.2
+	immortal = yes
+	set_immortal_age = 30
+	inherit_chance = 100
+	parent_inheritance_sex = male
+	group = race
+	flag = race_trait
+	ruler_designer_cost = 0
+	desc = trait_creature_high_elves_desc
+}
+
+creature_dark_elves = {
+	martial = 2
+	intrigue = 3
+	prowess = 2
+	monthly_lifestyle_xp_gain_mult = -1.2
+	immortal = yes
+	set_immortal_age = 30
+	inherit_chance = 100
+	parent_inheritance_sex = male
+	group = race
+	flag = race_trait
+	ruler_designer_cost = 0
+	desc = trait_creature_dark_elves_desc
+}
+
+creature_tomb_kings = {
+	prowess = 4
+	health = 1
+	monthly_lifestyle_xp_gain_mult = -1
+	immortal = yes
+	set_immortal_age = 30
+	inherit_chance = 100
+	parent_inheritance_sex = male
+	group = race
+	flag = race_trait
+	ruler_designer_cost = 0
+	desc = trait_creature_tomb_kings_desc
+}
+
+creature_vampire_coast = {
+	prowess = 3
+	intrigue = 2
+	monthly_lifestyle_xp_gain_mult = -1
+	immortal = yes
+	set_immortal_age = 30
+	inherit_chance = 100
+	parent_inheritance_sex = male
+	group = race
+	flag = race_trait
+	ruler_designer_cost = 0
+	desc = trait_creature_vampire_coast_desc
+}
+
+creature_khorne = {
+	prowess = 8
+	martial = 3
+	monthly_lifestyle_xp_gain_mult = -1
+	immortal = yes
+	set_immortal_age = 30
+	inherit_chance = 100
+	parent_inheritance_sex = male
+	group = race
+	flag = race_trait
+	ruler_designer_cost = 0
+	desc = trait_creature_khorne_desc
+}
+
+creature_slaanesh = {
+	intrigue = 5
+	diplomacy = 2
+	monthly_lifestyle_xp_gain_mult = -1
+	immortal = yes
+	set_immortal_age = 30
+	inherit_chance = 100
+	parent_inheritance_sex = male
+	group = race
+	flag = race_trait
+	ruler_designer_cost = 0
+	desc = trait_creature_slaanesh_desc
+}
+
+creature_chaos_dwarf = {
+	stewardship = 3
+	prowess = 3
+	health = 1.5
+	monthly_lifestyle_xp_gain_mult = -0.7
+	inherit_chance = 100
+	parent_inheritance_sex = male
+	group = race
+	flag = race_trait
+	ruler_designer_cost = 0
+	desc = trait_creature_chaos_dwarf_desc
+}
+
+creature_chaos_daemon = {
+	prowess = 6
+	monthly_lifestyle_xp_gain_mult = -1
+	immortal = yes
+	set_immortal_age = 30
+	inherit_chance = 100
+	parent_inheritance_sex = male
+	group = race
+	flag = race_trait
+	ruler_designer_cost = 0
+	desc = trait_creature_chaos_daemon_desc
+}
+
+creature_ogre = {
+	prowess = 9
+	stewardship = -2
+	health = 1.5
+	monthly_lifestyle_xp_gain_mult = -0.6
+	inherit_chance = 100
+	parent_inheritance_sex = male
+	group = race
+	flag = race_trait
+	ruler_designer_cost = 0
+	desc = trait_creature_ogre_desc
+}
+
+creature_lizardmen = {
+	prowess = 6
+	diplomacy = -1
+	health = 1
+	monthly_lifestyle_xp_gain_mult = -0.8
+	inherit_chance = 100
+	parent_inheritance_sex = male
+	group = race
+	flag = race_trait
+	ruler_designer_cost = 0
+	desc = trait_creature_lizardmen_desc
 }
