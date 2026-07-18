@@ -1737,3 +1737,111 @@ c_3348 = {
 		liege = d_siliezhidi
 	}
 }
+k_south_chaos_wastes = {
+	2696.1.1 = {
+		holder = 3000070
+		liege = e_chaos_wastes
+	}
+}
+d_binghuopingyuan = {
+	2696.1.1 = {
+		holder = 3000070
+		liege = k_south_chaos_wastes
+	}
+}
+d_southern_wastes = {
+	2696.1.1 = {
+		holder = 1000183
+		liege = k_south_chaos_wastes
+	}
+}
+d_wudibingchuan = {
+	2696.1.1 = {
+		holder = 1000184
+		liege = k_south_chaos_wastes
+	}
+}
+d_demon_forest = {
+	2696.1.1 = {
+		holder = 1000185
+		liege = k_south_chaos_wastes
+	}
+}
+c_3691 = {
+	2696.1.1 = {
+		holder = 3000070
+		liege = d_binghuopingyuan
+	}
+}
+k_south_gray_mts_kingdom = {
+	2696.1.1 = {
+		holder = 3000071
+		liege = e_worlds_edge_mts
+	}
+}
+d_south_gray_mts = {
+	2696.1.1 = {
+		holder = 3000071
+		liege = k_south_gray_mts_kingdom
+	}
+}
+d_underway_caverns = {
+	2696.1.1 = {
+		holder = 1000022
+		liege = k_south_gray_mts_kingdom
+	}
+}
+c_2175 = {
+	2696.1.1 = {
+		holder = 3000071
+		liege = d_south_gray_mts
+	}
+}
+k_north_gray_mts_kingdom = {
+	2696.1.1 = {
+		holder = 3000072
+		liege = e_worlds_edge_mts
+	}
+}
+d_gunthar_mine = {
+	2696.1.1 = {
+		holder = 3000072
+		liege = k_north_gray_mts_kingdom
+	}
+}
+d_north_gray_mts = {
+	2696.1.1 = {
+		holder = 1000020
+		liege = k_north_gray_mts_kingdom
+	}
+}
+c_1812 = {
+	2696.1.1 = {
+		holder = 3000072
+		liege = d_gunthar_mine
+	}
+}
+k_western_kingdom = {
+	2696.1.1 = {
+		holder = 3000073
+		liege = e_ulthuan
+	}
+}
+d_tyrion_locke = {
+	2696.1.1 = {
+		holder = 3000073
+		liege = k_western_kingdom
+	}
+}
+d_caledor = {
+	2696.1.1 = {
+		holder = 1000188
+		liege = k_western_kingdom
+	}
+}
+c_2486 = {
+	2696.1.1 = {
+		holder = 3000073
+		liege = d_tyrion_locke
+	}
+}

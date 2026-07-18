@@ -255,3 +255,23 @@
 	name = "Sehenesmet"
 	culture = tomb_kings
 }
+2300070 = {
+	name = "Belakor"
+	culture = chaos_daemon
+}
+
+2300071 = {
+	name = "Alrik"
+	culture = dwarf
+}
+
+2300072 = {
+	name = "Kazador"
+	culture = dwarf
+}
+
+2300073 = {
+	name = "Eltharion"
+	culture = high_elves
+}
+

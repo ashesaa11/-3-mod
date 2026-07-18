@@ -1319,3 +1319,82 @@
 		birth = yes
 	}
 }
+
+3000070 = {
+	name = belakor
+	dynasty = 2300070
+	religion = chaos_undivided
+	culture = chaos_daemon
+	martial = 14
+	diplomacy = 8
+	intrigue = 13
+	stewardship = 6
+	learning = 12
+	prowess = 15
+	trait = creature_chaos_daemon
+	trait = deceitful
+	trait = ambitious
+	trait = wrathful
+	1000.1.1 = {
+		birth = yes
+	}
+}
+
+3000071 = {
+	name = alrik
+	dynasty = 2300071
+	religion = ancestor_gods
+	culture = dwarf
+	martial = 11
+	diplomacy = 7
+	intrigue = 5
+	stewardship = 8
+	learning = 6
+	prowess = 11
+	trait = creature_dwarf
+	trait = brave
+	trait = stubborn
+	trait = just
+	2500.1.1 = {
+		birth = yes
+	}
+}
+
+3000072 = {
+	name = kazador
+	dynasty = 2300072
+	religion = ancestor_gods
+	culture = dwarf
+	martial = 10
+	diplomacy = 5
+	intrigue = 4
+	stewardship = 7
+	learning = 5
+	prowess = 12
+	trait = creature_dwarf
+	trait = wrathful
+	trait = stubborn
+	2500.1.1 = {
+		birth = yes
+	}
+}
+
+3000073 = {
+	name = eltharion
+	dynasty = 2300073
+	religion = asuryan
+	culture = high_elves
+	martial = 13
+	diplomacy = 8
+	intrigue = 6
+	stewardship = 6
+	learning = 7
+	prowess = 13
+	trait = creature_high_elves
+	trait = brave
+	trait = just
+	trait = diligent
+	2300.1.1 = {
+		birth = yes
+	}
+}
