@@ -479,7 +479,7 @@
 	prowess = 9
 	trait = creature_orcs
 	trait = deceitful
-	trait = cruel
+	trait = sadistic
 	2655.1.1 = {
 		birth = yes
 	}
@@ -574,7 +574,7 @@
 	learning = 3
 	prowess = 14
 	trait = creature_norscan_troll
-	trait = cruel
+	trait = sadistic
 	trait = gluttonous
 	2400.1.1 = {
 		birth = yes
@@ -655,7 +655,7 @@
 	trait = creature_chaos_daemon
 	trait = arrogant
 	trait = lustful
-	trait = cruel
+	trait = sadistic
 	2650.1.1 = {
 		birth = yes
 	}
@@ -692,7 +692,7 @@
 	learning = 7
 	prowess = 10
 	trait = creature_chaos_dwarf
-	trait = cruel
+	trait = sadistic
 	trait = diligent
 	2500.1.1 = {
 		birth = yes
@@ -894,7 +894,7 @@
 	learning = 7
 	prowess = 13
 	trait = creature_vampire
-	trait = cruel
+	trait = sadistic
 	trait = arrogant
 	trait = brave
 	1800.1.1 = {
@@ -1094,7 +1094,7 @@
 	prowess = 15
 	trait = creature_chaos_daemon
 	trait = wrathful
-	trait = cruel
+	trait = sadistic
 	1500.1.1 = {
 		birth = yes
 	}
@@ -1137,7 +1137,7 @@
 	learning = 8
 	prowess = 12
 	trait = creature_nurgle
-	trait = cruel
+	trait = sadistic
 	trait = zealous
 	2640.1.1 = {
 		birth = yes
