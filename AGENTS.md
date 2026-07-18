@@ -1,0 +1,123 @@
+# AGENTS.md — CK3 1.19 Mod 开发指导
+
+本文档是给 AI agent 阅读的开发约束和指导。修改 mod 前**必须先读本文档**。每次踩坑后**必须更新本文档**。
+
+## 项目概述
+
+CK3 战锤奇幻全面转换 mod，从 ThumbWar（1.17）迁移到 CK3 1.19 兼容版本。
+
+- **工作区**: `C:\Users\Lenovo\Documents\Paradox Interactive\Crusader Kings III\mod\thumbawar1.9_2`
+- **原 mod（只读参考）**: `C:\Users\Lenovo\Documents\Paradox Interactive\Crusader Kings III\mod\ThumbWar`
+- **旧版参考**: `D:\大学\College\Twar4`（Twar4）, Twar2 (Steam workshop ID: 3552666370)
+- **沙盒模板**: Steam workshop ID: 3733797942（1.19 地图沙盒，作为基础模板）
+- **Vanilla 游戏**: `D:\Steam\steamapps\common\Crusader Kings III`
+- **Git**: https://github.com/ashesaa11/Thumbwar_mod, 分支 `1.19-migration`
+- **进度文档**: `MIGRATION_PROGRESS.md`（详细的迁移进度和映射表）
+
+## ⚠️ 核心约束（必须遵守）
+
+### 1. replace_path 机制
+**这是最重要的概念，不理解这个就会反复踩坑。**
+
+- `replace_path` 定义在 `.mod` 和 `descriptor.mod` 两个文件中，**必须保持完全一致**
+- 有 `replace_path` 的目录：vanilla 数据被**完全替换**，只加载 mod 文件
+- 没有 `replace_path` 的目录：vanilla 数据和 mod 数据**合并加载**
+- **踩坑记录**：replace_path 丢失过多次（原因不明，可能是文件被覆盖），导致 vanilla 数据和 mod 数据混合加载引发崩溃。**每次修改文件后都要检查 replace_path 是否完整**
+- 添加新模块时，必须**同时更新** `.mod` 和 `descriptor.mod` 的 replace_path
+
+当前 replace_path 列表（20条）:
+```
+common/bookmark_portraits, common/bookmarks,
+common/religion/religions, common/religion/doctrine_types,
+common/religion/holy_site_types, common/religion/religion_family_types,
+common/religion/religion_types, common/landed_titles,
+common/culture, common/modifiers, common/dynasties,
+common/dynasty_houses, common/province_terrain,
+history/characters, history/provinces, history/province_mappings,
+history/titles, gfx/map/map_object_data/generated,
+gfx/map/map_object_data, map_data
+```
+
+### 2. 本地化文件格式
+- 所有 `.yml` 文件**必须**使用 **UTF-8 BOM** 编码（文件头 `EF BB BF`）
+- 文件首行必须是 `l_simp_chinese:` 或 `l_english:`，**不能有任何前导空格**
+- 使用 Python 读写时必须指定 `encoding='utf-8-sig'`
+- **踩坑记录**：`thumb_name_l_simp_chinese.yml` 第 28 行 `l_simp_chinese:` 前有多余空格，导致引擎无法正确解析整个文件
+
+### 3. 头衔 Key 命名规范
+- **已完成重命名**：帝国(e_)、王国(k_)、公国(d_) 的 key 已从拼音改为英文战锤名称
+- **伯爵领和男爵领**：使用数字 key（c_1~c_3698, b_1~b_9412），无需改名
+- 新增头衔时：帝国/王国/公国用英文战锤名称，伯爵领/男爵领用数字 ID
+- 详细映射表见 `MIGRATION_PROGRESS.md`
+
+### 4. 1.19 版本技术变化
+- **Terrain mask 分辨率**: 从 8192×4096 → **9216×4608**（必须缩放，否则闪退）
+- **Terrain 目录结构**: mask PNG 从 `terrain/` 根目录移到 `terrain/masks/`
+- **新增 `masks_gen/`**: 自动生成的过渡层 mask，使用沙盒原版即可
+- **landed_titles 格式**: 仍然是嵌套结构（e_ > k_ > d_ > c_ > b_），最大深度 7 层
+- **男爵领**: 1.19 的 vanilla landed_titles 仍然包含男爵领定义
+
+### 5. 地图定位文件（Locators）
+- 7 个定位文件: building, combat, siege, stack, special_building, other_stack, player_stack
+- 坐标从 `provinces.png` 计算: `x_game = pixel_x, z_game = pixel_y`
+- 海洋省份优先使用 Twar2 原始坐标（部分有），其余用 provinces.png 中心坐标
+- 4 个海洋省份 (9424, 9473, 9483, 9493) 在地图上无像素，无法定位
+
+### 6. 修改前必须检查
+- **永远不要一次性批量迁移所有文件**。逐个模块迁移，每次迁移后让用户验证
+- 修改 `.mod` 或 `descriptor.mod` 后，检查 replace_path 是否完整
+- 修改本地化文件后，检查 BOM 和 header 格式
+- 批量替换 key 时，按 key 长度从长到短排序，避免部分匹配
+
+## 踩坑记录
+
+### 崩溃排查流程
+1. 先检查 `crashes/` 目录最新崩溃的 `exception.txt`，记录崩溃地址
+2. 读 `logs/error.log` 的前 30 行和按来源统计的错误分布
+3. **相同崩溃地址 = 相同原因**，不同地址 = 不同原因
+4. 错误数量不是关键——117K 错误可能不崩溃，8K 错误可能崩溃
+5. 重点关注新增的错误类型，而不是总数
+
+### 已知踩坑
+| 问题 | 原因 | 解决方案 |
+|---|---|---|
+| 地图编辑器闪退 | terrain mask 分辨率不匹配 | 缩放到 9216×4608 |
+| 117K 错误 + 崩溃 | replace_path 丢失，vanilla 数据混入 | 恢复 .mod 和 descriptor.mod 的 replace_path |
+| landed_title_template.cpp:206 "color2" | ThumbWar landed_titles 与 1.19 格式不兼容 | 已用沙盒 landed_titles 替代 |
+| localization_reader.cpp:483 | yml 文件 header 有前导空格 | 删除 `l_simp_chinese:` 前的空格 |
+| dynasty_template.cpp:60 | 王朝缺少本地化 key | 在 localization 中添加 `dyn_placeholder` |
+| gameobjectlocators.cpp:263 (18943) | 定位器错误 | 沙盒原版也有，不影响运行 |
+| 另一个 mod 的错误混入 | 同时加载了多个 mod | 让用户确认只加载本 mod 测试 |
+| Twar2 8个目录导致崩溃 | 不确定是文件本身还是 replace_path 丢失 | 已重新迁移，replace_path 补全后正常 |
+| bash heredoc 超长脚本 | 脚本太长导致 syntax error | 写入 .py 文件再执行 |
+| 非 mask 文件放入 masks/ | colormap.dds/flatmap.dds 放错目录 | 移到正确的 terrain/ 或 flat_maps/ |
+
+### 不要做的事
+- **不要猜测崩溃原因**——必须读 error.log 和 crash dump
+- **不要一次性复制所有文件**——逐个模块迁移并验证
+- **不要修改 vanilla 游戏文件**——所有修改在 mod 目录内
+- **不要删除 `.info` 文件**——它们是 CK3 的 schema 文档
+- **不要在 bash heredoc 中写超长 Python 脚本**——写入 .py 文件再执行
+- **不要把非 mask 文件放入 `masks/` 目录**（如 colormap.dds, flatmap.dds）
+- **不要忽略 replace_path 的同步更新**——`.mod` 和 `descriptor.mod` 必须一致
+
+## 诊断路径
+
+1. **Error log**: `C:\Users\Lenovo\Documents\Paradox Interactive\Crusader Kings III\logs\error.log`
+2. **Crash dumps**: `C:\Users\Lenovo\Documents\Paradox Interactive\Crusader Kings III\crashes\`
+3. **Setup log**: `C:\Users\Lenovo\Documents\Paradox Interactive\Crusader Kings III\logs\setup.log`
+4. **Vanilla 参考**: `D:\Steam\steamapps\common\Crusader Kings III\game\`
+
+## 当前状态
+
+- **剧本日期**: 2696.1.1
+- **CK3 版本**: 1.19.0.6
+- **Git 分支**: `1.19-migration`
+- **详细进度**: 见 `MIGRATION_PROGRESS.md`
+
+## 维护要求
+
+- 每次发现新的踩坑点，**必须更新本文档的踩坑记录**
+- 每次完成模块迁移，**必须更新 `MIGRATION_PROGRESS.md`**
+- 每次修改 replace_path，**必须同时更新 `.mod` 和 `descriptor.mod`**
+- 本文档和 `MIGRATION_PROGRESS.md` 是活文档，需要持续维护
