@@ -270,5 +270,23 @@ replace_path="map_data"
 - 文化与信仰可共用一个 loc key（chaos_daemon），同名时只需定义一次
 
 ## 验证记录
-- 每阶段完成后启动 CK3 正常模式，3 分钟进程不崩溃 = 通过（共 6 轮，全部通过）
-- 唯一一次崩溃：测试 `name = "旁支"` 中文王朝名（已回退并记录踩坑）
+- 每阶段完成后启动 CK3 正常模式，3 分钟进程不崩溃 = 通过
+- 已知间歇性加载崩溃（地址 0x...FB76E7）：早于本次开发存在，重启即可，非数据问题
+
+---
+
+## 宗教修复（2026-07-19，commit 84369ac）
+- **角色宗教曾整体错误**（chaos_undivided 为生成默认值，3,252 个角色中招）——与角色文化同款 bug
+- 修复链：头衔→de jure 伯爵领→省份宗教，3,173 个角色重分配（khaine/asuryan/nehekhara/cathayan_pantheon/old_ones…）
+- 新增 `great_maw` 大胃神信仰（食人魔）+ 圣地 c_1859；修 310 个省份宗教（ogre→great_maw, chaos_dwarf→chaos_undivided）
+- 米登领 empire+ulric 属 lore 正确，保留
+
+## End Times 角色部署（2026-07-19，commit 8b249a6, 7ef3e18）
+- **41 个 lore 君主**执掌 k_/e_ 头衔并带 liege 链：卡尔·弗兰茨（皇帝）、劳恩、卡塔琳、芬努巴、马雷基斯、索格瑞姆、格里姆格、塞特拉、乌弗瑞克、格雷瑟斯、阿克恩、泽坦、马兹达蒙迪、纳加什（k_nagash_izar）等
+- **19 个 lore 英雄**作为廷臣（employer=君主）：盖尔特、沃克玛、泰格里斯、弗拉德、格罗姆布林登、阿克汉、柯烈克、格洛特金、克罗卡等
+- 君主同时持有首都公国+伯爵领；其余公国保留生成角色为封臣（liege=k_）
+- 61 个新王朝（ASCII 名）；60 个角色中英双语本地化
+- 部署结构：`history/characters/zzz_lore_characters.txt`、`history/titles/zz_lore_kings.txt`、`common/dynasties/02_lore_dynasties.txt`、`gen_lore_rulers.py`（可重复生成）
+- trait 修正：cruel（CK2 残留，CK3 无效）→ sadistic
+- **未部署**：鼠人（clan_pestilens/clan_skryre 文化无任何省份，无领土可给）、南方诸国/殖民领等次要势力（保持生成角色）、东境/南境等 14 个 k_ 仍架空
+- 496 个无头衔角色仍为 bretonnia+sigmar（家眷类，后续处理）

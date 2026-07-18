@@ -100,6 +100,8 @@ gfx/map/map_object_data, map_data
 | **王朝 name 用非 ASCII 字符直接闪退** | `name = "旁支"`（中文）写入 dynasty 定义导致加载时 EXCEPTION_ACCESS_VIOLATION | dynasty name 只用 ASCII；中文名走本地化 yml |
 | dynasty "Missing name" 警告 | 占位王朝 name = "dyn_placeholder"（key 形态）在模板解析期无法解析 | 装饰性警告，王朝定义保持 ASCII 字面量即可 |
 | trait "group but no level set" 警告 | group=race/pepole 无 level 字段，引擎自动 unset | 删除 group 行；种族判定用 `has_trait_with_flag = race_trait`（has_trait=组名 无效） |
+| **间歇性加载崩溃 0x...FB76E7** | 脚本系统评估 vanilla 触发器阶段偶发 ACCESS_VIOLATION（同一地址），早于本次开发即存在；多数启动正常 | 无数据层修复手段，重新启动即可；属已知引擎级不稳定 |
+| "not a valid trait" 错误 | 使用了 CK3 不存在的 trait key（如 cruel 是 CK2 残留） | 对照 vanilla trait 表，用 sadistic/callous 等有效 key |
 
 ### 不要做的事
 - **不要猜测崩溃原因**——必须读 error.log 和 crash dump
