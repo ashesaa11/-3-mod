@@ -345,9 +345,6 @@ handpicked_faithful_high_maint_cost = @[heavy_infantry_high_maint_cost * 0.75]
 
 
  ###TW
- tank_recruitment_cost = @[heavy_cavalry_recruitment_cost * 5.3]
- tank_low_maint_cost = @[heavy_cavalry_low_maint_cost * 5.3]
- tank_high_maint_cost = @[heavy_cavalry_high_maint_cost * 5.3]
  
  ##############
 # AI Weights #

@@ -11,7 +11,6 @@
 	# health = 0.5
 
 	
-	group = race
 
 	flag = ruler_designer_human
 	flag = mammal_class
@@ -43,7 +42,6 @@ creature_nurgle = {
 	
 	inherit_chance = 100
 	parent_inheritance_sex = male
-    group = race
 
 
 	flag = ruler_designer_nurgle
@@ -73,7 +71,6 @@ creature_tzeentch = {
 	
 	inherit_chance = 100
 	parent_inheritance_sex = male
-    group = race
 
 	flag = race_trait
 
@@ -101,7 +98,6 @@ creature_vampire = {
 	
 	inherit_chance = 100
 	parent_inheritance_sex = male
-    group = race
 
 	flag = race_trait
 
@@ -132,7 +128,6 @@ creature_woodelves = {
 	
 	inherit_chance = 100
 	parent_inheritance_sex = male
-    group = race
 
 	flag = race_trait
 
@@ -159,7 +154,6 @@ creature_beastman = {
 	
 	inherit_chance = 100
 	parent_inheritance_sex = male
-    group = race
 
 	flag = race_trait
 	
@@ -187,7 +181,6 @@ creature_orcs = {
 	
 	inherit_chance = 100
 	parent_inheritance_sex = male
-    group = race
 
 	flag = race_trait
 
@@ -210,7 +203,6 @@ creature_skaven = {
 	
 	inherit_chance = 100
 	parent_inheritance_sex = male
-    group = race
 
 	flag = race_trait
 
@@ -235,7 +227,6 @@ creature_dwarf = {
 	
 	inherit_chance = 100
 	parent_inheritance_sex = male
-    group = race
 
 	flag = race_trait
 
@@ -258,7 +249,6 @@ creature_kislev = {
 	
 	inherit_chance = 100
 	parent_inheritance_sex = male
-    group = race
 
 	flag = race_trait
 
@@ -281,7 +271,6 @@ creature_norscan = {
 	
 	inherit_chance = 100
 	parent_inheritance_sex = male
-    group = race
 
 	flag = race_trait
 
@@ -304,7 +293,6 @@ creature_norscan_troll = {
 	
 	inherit_chance = 100
 	parent_inheritance_sex = male
-    group = race
 
 	flag = race_trait
 
@@ -328,7 +316,6 @@ creature_bretonnia = {
 	
 	inherit_chance = 100
 	parent_inheritance_sex = male
-    group = race
 
 	flag = race_trait
 
@@ -349,7 +336,6 @@ creature_southern_realms = {
 	
 	inherit_chance = 100
 	parent_inheritance_sex = male
-    group = race
 
 	flag = race_trait
 
@@ -365,7 +351,6 @@ creature_cathay = {
 	monthly_lifestyle_xp_gain_mult = 0.1
 	inherit_chance = 100
 	parent_inheritance_sex = male
-	group = race
 	flag = race_trait
 	ruler_designer_cost = 0
 	desc = trait_creature_cathay_desc
@@ -380,7 +365,6 @@ creature_high_elves = {
 	set_immortal_age = 30
 	inherit_chance = 100
 	parent_inheritance_sex = male
-	group = race
 	flag = race_trait
 	ruler_designer_cost = 0
 	desc = trait_creature_high_elves_desc
@@ -395,7 +379,6 @@ creature_dark_elves = {
 	set_immortal_age = 30
 	inherit_chance = 100
 	parent_inheritance_sex = male
-	group = race
 	flag = race_trait
 	ruler_designer_cost = 0
 	desc = trait_creature_dark_elves_desc
@@ -409,7 +392,6 @@ creature_tomb_kings = {
 	set_immortal_age = 30
 	inherit_chance = 100
 	parent_inheritance_sex = male
-	group = race
 	flag = race_trait
 	ruler_designer_cost = 0
 	desc = trait_creature_tomb_kings_desc
@@ -423,7 +405,6 @@ creature_vampire_coast = {
 	set_immortal_age = 30
 	inherit_chance = 100
 	parent_inheritance_sex = male
-	group = race
 	flag = race_trait
 	ruler_designer_cost = 0
 	desc = trait_creature_vampire_coast_desc
@@ -437,7 +418,6 @@ creature_khorne = {
 	set_immortal_age = 30
 	inherit_chance = 100
 	parent_inheritance_sex = male
-	group = race
 	flag = race_trait
 	ruler_designer_cost = 0
 	desc = trait_creature_khorne_desc
@@ -451,7 +431,6 @@ creature_slaanesh = {
 	set_immortal_age = 30
 	inherit_chance = 100
 	parent_inheritance_sex = male
-	group = race
 	flag = race_trait
 	ruler_designer_cost = 0
 	desc = trait_creature_slaanesh_desc
@@ -464,7 +443,6 @@ creature_chaos_dwarf = {
 	monthly_lifestyle_xp_gain_mult = -0.7
 	inherit_chance = 100
 	parent_inheritance_sex = male
-	group = race
 	flag = race_trait
 	ruler_designer_cost = 0
 	desc = trait_creature_chaos_dwarf_desc
@@ -477,7 +455,6 @@ creature_chaos_daemon = {
 	set_immortal_age = 30
 	inherit_chance = 100
 	parent_inheritance_sex = male
-	group = race
 	flag = race_trait
 	ruler_designer_cost = 0
 	desc = trait_creature_chaos_daemon_desc
@@ -490,7 +467,6 @@ creature_ogre = {
 	monthly_lifestyle_xp_gain_mult = -0.6
 	inherit_chance = 100
 	parent_inheritance_sex = male
-	group = race
 	flag = race_trait
 	ruler_designer_cost = 0
 	desc = trait_creature_ogre_desc
@@ -503,7 +479,6 @@ creature_lizardmen = {
 	monthly_lifestyle_xp_gain_mult = -0.8
 	inherit_chance = 100
 	parent_inheritance_sex = male
-	group = race
 	flag = race_trait
 	ruler_designer_cost = 0
 	desc = trait_creature_lizardmen_desc
