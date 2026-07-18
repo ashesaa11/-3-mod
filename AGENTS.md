@@ -97,6 +97,9 @@ gfx/map/map_object_data, map_data
 | religions/ 与 religion_types/ 重复 | 旧版 religions/（1.17 格式）与新母本同时被 replace_path | 阶段 0 已删 religions/，1.19 只用 religion_types/ |
 | vanilla 拷贝文件拼接重复 | 00_language.txt 等内容被复制了两遍（2x 行数） | dedup_scan.py 扫描去重 |
 | replace_path 屏蔽 vanilla 子目录 | common/culture 的 traditions/name_lists 被整体屏蔽但文化仍在引用 | 把 vanilla 对应文件复制进 mod 补齐 |
+| **王朝 name 用非 ASCII 字符直接闪退** | `name = "旁支"`（中文）写入 dynasty 定义导致加载时 EXCEPTION_ACCESS_VIOLATION | dynasty name 只用 ASCII；中文名走本地化 yml |
+| dynasty "Missing name" 警告 | 占位王朝 name = "dyn_placeholder"（key 形态）在模板解析期无法解析 | 装饰性警告，王朝定义保持 ASCII 字面量即可 |
+| trait "group but no level set" 警告 | group=race/pepole 无 level 字段，引擎自动 unset | 删除 group 行；种族判定用 `has_trait_with_flag = race_trait`（has_trait=组名 无效） |
 
 ### 不要做的事
 - **不要猜测崩溃原因**——必须读 error.log 和 crash dump
@@ -108,6 +111,7 @@ gfx/map/map_object_data, map_data
 - **不要忽略 replace_path 的同步更新**——`.mod` 和 `descriptor.mod` 必须一致
 - **不要用 `^` 锚定 grep 查文件第 1 行的 key**——UTF-8 BOM 会遮挡行首，导致漏匹配（用非锚定匹配或先读文件确认）
 - **不要重建 `common/religion/religions/` 目录**——已废弃，1.19 只用 `religion_types/`
+- **不要在数据定义文件（dynasty/trait/头衔等）里直接写中文等非 ASCII 文本**——王朝名写中文会直接闪退；显示文本一律走本地化 yml
 
 ## 诊断路径
 

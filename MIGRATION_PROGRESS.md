@@ -225,4 +225,50 @@ replace_path="map_data"
 | ref_check.py | replace_path 目录交叉引用完整性检查 |
 | dedup_scan.py | 文件内重复块扫描与去重 |
 | rename_keys.py | key 批量重命名（左边界防护+最长优先） |
-| check_refs.py / compare_blocks.py / remove_blocks.py / fix_refs.py / fix2.py | 一次性修复脚本（留档） |
+| char_culture_fix.py | 角色文化按省份文化重分配 |
+| assign_traditions.py | 种族传统注入文化定义 |
+| gen_english_loc.py | 英文本地化生成 |
+| check_refs.py / compare_blocks.py / remove_blocks.py / fix_refs.py / fix2.py / fix_traits.py / add_tradition_loc.py / fix_holy_sites.py / remove_dead_faiths.py | 一次性修复脚本（留档） |
+
+---
+
+## 阶段 1 文化宗教完善（2026-07-19，commit 5732f95）
+- 删除 17 个 `*r` 占位信仰（00_chaos.txt 内无引用无本地化的死定义）
+- 新增 23 个种族传统（09_TW_race_traditions.txt，含 unlock_maa_tw_* 参数）+ 简中名称/描述
+- 26 个文化全部注入对应种族传统（首位槽，上限 6）
+- 13 个 TW 圣地从占位 county 改为 lore 合理位置（sigmar→c_1925 瑞克领、ulric→c_1756 米登领、ancestor_gods→c_2424 世界边缘山脉、lady_of_the_lake→c_1575 卡尔卡松…）
+
+## 阶段 2 角色文化修复（2026-07-19，commit 2c295d3）
+- **3,259 个角色的 culture 从生成默认 bretonnia 按"头衔→de jure 伯爵领→省份文化"链重新分配**
+- 分布：chaos_daemon 644, lizardmen 473, cathay 421, dark_elves 233, tomb_kings 231, ogre 200, empire 189, high_elves 171, orcs 163, dwarf 145, norscan 117…
+- 496 个无头衔角色（家眷/未登场）仍为 bretonnia，后续处理
+
+## 阶段 3 种族 traits + MAA（2026-07-19，commit 2692341, ae08b00, e80c7f6）
+- 种族 trait 补齐至 24 个（新增 cathay/high_elves/dark_elves/tomb_kings/vampire_coast/khorne/slaanesh/chaos_dwarf/chaos_daemon/ogre/lizardmen），key 统一英文化；copy_race_effect 覆盖全部 26 文化
+- 修复非法修饰符 `inheritance = 2`→`stewardship = 2`（creature_skaven）
+- 删除无效 `group = race/pepole` 行（引擎本就 unset）；`has_trait = race`→`has_trait_with_flag = race_trait`（2 处，真正生效）
+- 新增 21 个种族 MAA（11_TW_race_maa_types.txt，has_culture 门控）；与已有 13 个 MAA 去重（删除重复的 tw_grave_guard/tw_marauders）；nuosikawarriors→norscan_warriors
+- 删除重复/损坏的 tank_* script value
+
+## 阶段 5 英文本地化（2026-07-19，commit a6f7c08, 8e9ff12）
+- 新增 localization/english/tw_core_l_english.yml：26 文化、25 信仰/宗教组、31 pillar 名、25 传统（含描述）、34 MAA（含 flavor）、25 种族 trait、13 圣地名
+- 简中补 13 个圣地名；chaos_daemon loc key 去重（文化与信仰共用）
+- dyn_placeholder 本地化补回（简中"无名家系"）
+
+## 已知残留 warning（不影响运行，后续可选处理）
+| 来源 | 数量 | 说明 |
+|---|---|---|
+| gameobjectlocators.cpp:263 | 18,943 | 沙盒原版固有（4 个海洋省份无像素） |
+| title_links.cpp:214 | 12,790 | vanilla 文件引用 vanilla 头衔（h_china/e_deccan 等），TC mod 无法避免 |
+| dynasty_template.cpp:60 | 3,819 | 占位王朝 name 解析期警告，装饰性 |
+| history.cpp:644 | 2,974 | vanilla 残留引用 character:33922，mod 文件内无此引用 |
+| holy_site_type.cpp:66 | 326 | vanilla 圣地引用 vanilla county（c_jerusalem 等不存在于本图），vanilla 信仰本图无信徒，宗教重构时处理 |
+
+## 踩坑新增（阶段 1-5）
+- **dynasty `name` 写中文等非 ASCII 字符 → 加载时 EXCEPTION_ACCESS_VIOLATION 闪退**；显示名必须走本地化 yml
+- trait `group = xxx` 无 level → 引擎 unset；种族判定用 `has_trait_with_flag = race_trait`
+- 文化与信仰可共用一个 loc key（chaos_daemon），同名时只需定义一次
+
+## 验证记录
+- 每阶段完成后启动 CK3 正常模式，3 分钟进程不崩溃 = 通过（共 6 轮，全部通过）
+- 唯一一次崩溃：测试 `name = "旁支"` 中文王朝名（已回退并记录踩坑）
