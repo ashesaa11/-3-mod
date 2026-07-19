@@ -138,8 +138,8 @@ gfx/map/map_object_data, map_data
 
 - **剧本日期**: 2696.1.1
 - **CK3 版本**: 1.19.0.6
-- **Git 分支**: `1.19-migration`
-- **详细进度**: 见 `MIGRATION_PROGRESS.md`
+- **Git 分支**: `1.19-migration`（主线，End Times 可玩）；`duchy-split`（公国拆分实验，效果不佳保留待调优，勿合并）
+- **详细进度**: 见 `MIGRATION_PROGRESS.md`（**新对话先读末尾"📌 当前状态快照"章节**）
 
 ## 维护要求
 
