@@ -1,0 +1,25 @@
+# Warhammer Fantasy Dynasty Legacy Tracks for ThumbWar mod
+
+tw_waaagh_legacy_track = {
+}
+
+tw_grail_legacy_track = {
+}
+
+tw_grudge_legacy_track = {
+}
+
+tw_necromancy_legacy_track = {
+}
+
+tw_warpstone_legacy_track = {
+}
+
+tw_chaos_legacy_track = {
+}
+
+tw_harmony_legacy_track = {
+}
+
+tw_blood_legacy_track = {
+}

@@ -1,0 +1,250 @@
+# Warhammer Fantasy Dynasty Perks for ThumbWar mod
+
+# === WAAAGH! Legacy ===
+tw_waaagh_legacy_1 = {
+	legacy = tw_waaagh_legacy_track
+
+	character_modifier = {
+		name = tw_waaagh_legacy_1_modifier
+		levy_size = 0.1
+		raid_speed = 0.2
+	}
+}
+
+tw_waaagh_legacy_2 = {
+	legacy = tw_waaagh_legacy_track
+
+	character_modifier = {
+		name = tw_waaagh_legacy_2_modifier
+		prowess = 2
+		enemy_hard_casualty_modifier = 0.1
+	}
+}
+
+tw_waaagh_legacy_3 = {
+	legacy = tw_waaagh_legacy_track
+
+	character_modifier = {
+		name = tw_waaagh_legacy_3_modifier
+		levy_reinforcement_rate = 0.3
+		men_at_arms_maintenance = -0.1
+	}
+}
+
+# === Grail Legacy ===
+tw_grail_legacy_1 = {
+	legacy = tw_grail_legacy_track
+
+	character_modifier = {
+		name = tw_grail_legacy_1_modifier
+		monthly_piety = 0.5
+		knight_effectiveness_mult = 0.1
+	}
+}
+
+tw_grail_legacy_2 = {
+	legacy = tw_grail_legacy_track
+
+	character_modifier = {
+		name = tw_grail_legacy_2_modifier
+		prowess = 3
+		clergy_opinion = 10
+	}
+}
+
+tw_grail_legacy_3 = {
+	legacy = tw_grail_legacy_track
+
+	character_modifier = {
+		name = tw_grail_legacy_3_modifier
+		health = 0.5
+		monthly_prestige = 1
+	}
+}
+
+# === Grudge Legacy ===
+tw_grudge_legacy_1 = {
+	legacy = tw_grudge_legacy_track
+
+	character_modifier = {
+		name = tw_grudge_legacy_1_modifier
+		prowess = 2
+		defender_advantage = 3
+	}
+}
+
+tw_grudge_legacy_2 = {
+	legacy = tw_grudge_legacy_track
+
+	character_modifier = {
+		name = tw_grudge_legacy_2_modifier
+		build_speed = -0.15
+		build_gold_cost = -0.1
+	}
+}
+
+tw_grudge_legacy_3 = {
+	legacy = tw_grudge_legacy_track
+
+	character_modifier = {
+		name = tw_grudge_legacy_3_modifier
+		levy_size = 0.15
+		fort_level = 1
+	}
+}
+
+# === Necromancy Legacy ===
+tw_necromancy_legacy_1 = {
+	legacy = tw_necromancy_legacy_track
+
+	character_modifier = {
+		name = tw_necromancy_legacy_1_modifier
+		levy_reinforcement_rate = 0.2
+		monthly_piety = 0.3
+	}
+}
+
+tw_necromancy_legacy_2 = {
+	legacy = tw_necromancy_legacy_track
+
+	character_modifier = {
+		name = tw_necromancy_legacy_2_modifier
+		learning = 2
+		levy_size = 0.1
+	}
+}
+
+tw_necromancy_legacy_3 = {
+	legacy = tw_necromancy_legacy_track
+
+	character_modifier = {
+		name = tw_necromancy_legacy_3_modifier
+		dread_baseline_add = 15
+		enemy_hard_casualty_modifier = 0.1
+	}
+}
+
+# === Warpstone Legacy ===
+tw_warpstone_legacy_1 = {
+	legacy = tw_warpstone_legacy_track
+
+	character_modifier = {
+		name = tw_warpstone_legacy_1_modifier
+		monthly_gold = 1
+		intrigue = 2
+	}
+}
+
+tw_warpstone_legacy_2 = {
+	legacy = tw_warpstone_legacy_track
+
+	character_modifier = {
+		name = tw_warpstone_legacy_2_modifier
+		scheme_power = 10
+		hostile_scheme_power_add = 10
+	}
+}
+
+tw_warpstone_legacy_3 = {
+	legacy = tw_warpstone_legacy_track
+
+	character_modifier = {
+		name = tw_warpstone_legacy_3_modifier
+		development_growth = 0.2
+		monthly_income = 2
+	}
+}
+
+# === Chaos Legacy ===
+tw_chaos_legacy_1 = {
+	legacy = tw_chaos_legacy_track
+
+	character_modifier = {
+		name = tw_chaos_legacy_1_modifier
+		prowess = 3
+		dread_baseline_add = 10
+	}
+}
+
+tw_chaos_legacy_2 = {
+	legacy = tw_chaos_legacy_track
+
+	character_modifier = {
+		name = tw_chaos_legacy_2_modifier
+		enemy_hard_casualty_modifier = 0.15
+		advantage = 3
+	}
+}
+
+tw_chaos_legacy_3 = {
+	legacy = tw_chaos_legacy_track
+
+	character_modifier = {
+		name = tw_chaos_legacy_3_modifier
+		levy_size = 0.2
+		dread_gain_mult = 0.3
+	}
+}
+
+# === Harmony Legacy (Cathay) ===
+tw_harmony_legacy_1 = {
+	legacy = tw_harmony_legacy_track
+
+	character_modifier = {
+		name = tw_harmony_legacy_1_modifier
+		learning = 2
+		development_growth = 0.1
+	}
+}
+
+tw_harmony_legacy_2 = {
+	legacy = tw_harmony_legacy_track
+
+	character_modifier = {
+		name = tw_harmony_legacy_2_modifier
+		defender_advantage = 4
+		build_speed = -0.1
+	}
+}
+
+tw_harmony_legacy_3 = {
+	legacy = tw_harmony_legacy_track
+
+	character_modifier = {
+		name = tw_harmony_legacy_3_modifier
+		diplomacy = 2
+		vassal_opinion = 5
+		monthly_prestige = 1
+	}
+}
+
+# === Blood Legacy (Khorne) ===
+tw_blood_legacy_1 = {
+	legacy = tw_blood_legacy_track
+
+	character_modifier = {
+		name = tw_blood_legacy_1_modifier
+		prowess = 4
+		enemy_hard_casualty_modifier = 0.1
+	}
+}
+
+tw_blood_legacy_2 = {
+	legacy = tw_blood_legacy_track
+
+	character_modifier = {
+		name = tw_blood_legacy_2_modifier
+		advantage = 4
+		knight_effectiveness_mult = 0.15
+	}
+}
+
+tw_blood_legacy_3 = {
+	legacy = tw_blood_legacy_track
+
+	character_modifier = {
+		name = tw_blood_legacy_3_modifier
+		dread_baseline_add = 20
+		prowess = 3
+	}
+}
