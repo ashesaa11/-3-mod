@@ -1,0 +1,199 @@
+# Warhammer Fantasy Personality & Lifestyle Traits for ThumbWar mod
+
+# === Personality Traits (Warhammer-specific) ===
+
+tw_waaagh_leader = {
+	personality = yes
+	martial = 3
+	prowess = 3
+	diplomacy = -2
+	learning = -2
+
+	flag = personality_trait
+
+	desc = tw_waaagh_leader_desc
+}
+
+tw_grail_pure = {
+	personality = yes
+	piety_level_impact = 1
+	prowess = 2
+	diplomacy = 2
+	intrigue = -2
+
+	flag = personality_trait
+
+	desc = tw_grail_pure_desc
+}
+
+tw_grudgekeeper = {
+	personality = yes
+	martial = 2
+	diplomacy = -1
+	prowess = 2
+	monthly_prestige = 0.5
+
+	flag = personality_trait
+
+	desc = tw_grudgekeeper_desc
+}
+
+tw_chaos_touched = {
+	personality = yes
+	prowess = 3
+	learning = 2
+	health = -0.5
+	monthly_piety = -0.5
+
+	flag = personality_trait
+
+	desc = tw_chaos_touched_desc
+}
+
+tw_necromancer_mind = {
+	personality = yes
+	learning = 4
+	intrigue = 2
+	diplomacy = -3
+	clergy_opinion = -10
+
+	flag = personality_trait
+
+	desc = tw_necromancer_mind_desc
+}
+
+tw_skaven_cunning = {
+	personality = yes
+	intrigue = 4
+	learning = 2
+	diplomacy = -2
+	general_opinion = -10
+
+	flag = personality_trait
+
+	desc = tw_skaven_cunning_desc
+}
+
+tw_elf_pride = {
+	personality = yes
+	diplomacy = 2
+	prowess = 2
+	learning = 1
+	vassal_opinion = -5
+
+	flag = personality_trait
+
+	desc = tw_elf_pride_desc
+}
+
+tw_norscan_fury = {
+	personality = yes
+	prowess = 5
+	martial = 2
+	diplomacy = -3
+	learning = -2
+
+	flag = personality_trait
+
+	desc = tw_norscan_fury_desc
+}
+
+tw_cathay_discipline = {
+	personality = yes
+	learning = 3
+	martial = 2
+	diplomacy = 1
+	stewardship = 1
+
+	flag = personality_trait
+
+	desc = tw_cathay_discipline_desc
+}
+
+tw_ogre_appetite = {
+	personality = yes
+	prowess = 4
+	health = 1
+	learning = -3
+	diplomacy = -1
+
+	flag = personality_trait
+
+	desc = tw_ogre_appetite_desc
+}
+
+# === Lifestyle Traits (Warhammer-specific) ===
+
+tw_beasthunter = {
+	lifestyle = yes
+	prowess = 4
+	martial = 2
+	monthly_lifestyle_xp_gain_mult = 0.1
+
+	desc = tw_beasthunter_desc
+}
+
+tw_runesmith = {
+	lifestyle = yes
+	learning = 3
+	stewardship = 2
+	build_speed = -0.1
+
+	desc = tw_runesmith_desc
+}
+
+tw_plague_doctor = {
+	lifestyle = yes
+	learning = 3
+	health = 1
+	general_opinion = -5
+
+	desc = tw_plague_doctor_desc
+}
+
+tw_shadow_dancer = {
+	lifestyle = yes
+	intrigue = 4
+	prowess = 2
+	scheme_power = 10
+
+	desc = tw_shadow_dancer_desc
+}
+
+tw_blood_knight = {
+	lifestyle = yes
+	prowess = 6
+	martial = 3
+	diplomacy = -2
+	dread_baseline_add = 10
+
+	desc = tw_blood_knight_desc
+}
+
+tw_sea_raider = {
+	lifestyle = yes
+	martial = 3
+	prowess = 2
+	raid_speed = 0.3
+	naval_movement_speed_mult = 0.2
+
+	desc = tw_sea_raider_desc
+}
+
+tw_loremaster = {
+	lifestyle = yes
+	learning = 5
+	monthly_prestige = 1
+	culture_conversion_speed = 0.15
+
+	desc = tw_loremaster_desc
+}
+
+tw_warden_of_the_bastion = {
+	lifestyle = yes
+	martial = 3
+	defender_advantage = 5
+	fort_level = 1
+
+	desc = tw_warden_of_the_bastion_desc
+}
