@@ -1,277 +1,277 @@
 ﻿# lore dynasties
 2300001 = {
-	name = "Franz"
+	name = "dynn_Franz"
 	culture = empire
 }
 2300002 = {
-	name = "Todbringer"
+	name = "dynn_Todbringer"
 	culture = empire
 }
 2300003 = {
-	name = "Feuerbach"
+	name = "dynn_Feuerbach"
 	culture = empire
 }
 2300004 = {
-	name = "von Liebwitz"
+	name = "dynn_von_Liebwitz"
 	culture = empire
 }
 2300005 = {
-	name = "Gausser"
+	name = "dynn_Gausser"
 	culture = empire
 }
 2300006 = {
-	name = "von Carstein"
+	name = "dynn_von_Carstein"
 	culture = vampire
 }
 2300007 = {
-	name = "Leoncoeur"
+	name = "dynn_Leoncoeur"
 	culture = bretonnia
 }
 2300008 = {
-	name = "Huebald"
+	name = "dynn_Huebald"
 	culture = bretonnia
 }
 2300009 = {
-	name = "Orion"
+	name = "dynn_Orion"
 	culture = woodelves
 }
 2300010 = {
-	name = "Bokha"
+	name = "dynn_Bokha"
 	culture = kislev
 }
 2300011 = {
-	name = "Pavlov"
+	name = "dynn_Pavlov"
 	culture = kislev
 }
 2300012 = {
-	name = "Dragon"
+	name = "dynn_Dragon"
 	culture = cathay
 }
 2300013 = {
-	name = "Dragon"
+	name = "dynn_Dragon"
 	culture = cathay
 }
 2300014 = {
-	name = "Dragon"
+	name = "dynn_Dragon"
 	culture = cathay
 }
 2300015 = {
-	name = "Seafarer"
+	name = "dynn_Seafarer"
 	culture = high_elves
 }
 2300016 = {
-	name = "Aenarion"
+	name = "dynn_Aenarion"
 	culture = high_elves
 }
 2300017 = {
-	name = "Avelorn"
+	name = "dynn_Avelorn"
 	culture = high_elves
 }
 2300018 = {
-	name = "Anar"
+	name = "dynn_Anar"
 	culture = high_elves
 }
 2300019 = {
-	name = "Aenarion"
+	name = "dynn_Aenarion"
 	culture = dark_elves
 }
 2300020 = {
-	name = "Aenarion"
+	name = "dynn_Aenarion"
 	culture = dark_elves
 }
 2300021 = {
-	name = "Hellebron"
+	name = "dynn_Hellebron"
 	culture = dark_elves
 }
 2300022 = {
-	name = "Grudgebearer"
+	name = "dynn_Grudgebearer"
 	culture = dwarf
 }
 2300023 = {
-	name = "Ironfist"
+	name = "dynn_Ironfist"
 	culture = dwarf
 }
 2300024 = {
-	name = "Ironhide"
+	name = "dynn_Ironhide"
 	culture = orcs
 }
 2300025 = {
-	name = "Skarsnik"
+	name = "dynn_Skarsnik"
 	culture = orcs
 }
 2300026 = {
-	name = "Wurrzag"
+	name = "dynn_Wurrzag"
 	culture = orcs
 }
 2300027 = {
-	name = "Settra"
+	name = "dynn_Settra"
 	culture = tomb_kings
 }
 2300028 = {
-	name = "Khalida"
+	name = "dynn_Khalida"
 	culture = tomb_kings
 }
 2300029 = {
-	name = "Wulfrik"
+	name = "dynn_Wulfrik"
 	culture = norscan
 }
 2300030 = {
-	name = "Throgg"
+	name = "dynn_Throgg"
 	culture = norscan_troll
 }
 2300031 = {
-	name = "Goldtooth"
+	name = "dynn_Goldtooth"
 	culture = ogre
 }
 2300032 = {
-	name = "Nagash"
+	name = "dynn_Nagash"
 	culture = tomb_kings
 }
 2300033 = {
-	name = "Archaon"
+	name = "dynn_Archaon"
 	culture = chaos_daemon
 }
 2300034 = {
-	name = "Sigvald"
+	name = "dynn_Sigvald"
 	culture = chaos_daemon
 }
 2300035 = {
-	name = "Valkia"
+	name = "dynn_Valkia"
 	culture = chaos_daemon
 }
 2300036 = {
-	name = "Zhatan"
+	name = "dynn_Zhatan"
 	culture = chaos_dwarf
 }
 2300037 = {
-	name = "Drazhoath"
+	name = "dynn_Drazhoath"
 	culture = chaos_dwarf
 }
 2300038 = {
-	name = "Mazdamundi"
+	name = "dynn_Mazdamundi"
 	culture = lizardmen
 }
 2300039 = {
-	name = "Kroq-Gar"
+	name = "dynn_Kroq_Gar"
 	culture = lizardmen
 }
 2300040 = {
-	name = "Tehenhauin"
+	name = "dynn_Tehenhauin"
 	culture = lizardmen
 }
 2300041 = {
-	name = "Nakai"
+	name = "dynn_Nakai"
 	culture = lizardmen
 }
 2300042 = {
-	name = "Gelt"
+	name = "dynn_Gelt"
 	culture = empire
 }
 2300043 = {
-	name = "Volkmar"
+	name = "dynn_Volkmar"
 	culture = empire
 }
 2300044 = {
-	name = "von Draken"
+	name = "dynn_von_Draken"
 	culture = empire
 }
 2300045 = {
-	name = "Wulfhart"
+	name = "dynn_Wulfhart"
 	culture = empire
 }
 2300046 = {
-	name = "von Carstein"
+	name = "dynn_von_Carstein"
 	culture = vampire
 }
 2300047 = {
-	name = "Aenarion"
+	name = "dynn_Aenarion"
 	culture = high_elves
 }
 2300048 = {
-	name = "Ariel"
+	name = "dynn_Ariel"
 	culture = woodelves
 }
 2300049 = {
-	name = "Grombrindal"
+	name = "dynn_Grombrindal"
 	culture = dwarf
 }
 2300050 = {
-	name = "Ironhammer"
+	name = "dynn_Ironhammer"
 	culture = dwarf
 }
 2300051 = {
-	name = "Ironbrow"
+	name = "dynn_Ironbrow"
 	culture = dwarf
 }
 2300052 = {
-	name = "Arkhan"
+	name = "dynn_Arkhan"
 	culture = tomb_kings
 }
 2300053 = {
-	name = "Khatep"
+	name = "dynn_Khatep"
 	culture = tomb_kings
 }
 2300054 = {
-	name = "Skrag"
+	name = "dynn_Skrag"
 	culture = ogre
 }
 2300055 = {
-	name = "Kholek"
+	name = "dynn_Kholek"
 	culture = chaos_daemon
 }
 2300056 = {
-	name = "Festus"
+	name = "dynn_Festus"
 	culture = nurgle
 }
 2300057 = {
-	name = "Glottkin"
+	name = "dynn_Glottkin"
 	culture = nurgle
 }
 2300058 = {
-	name = "Kroak"
+	name = "dynn_Kroak"
 	culture = lizardmen
 }
 2300059 = {
-	name = "Gor-Rok"
+	name = "dynn_Gor_Rok"
 	culture = lizardmen
 }
 2300060 = {
-	name = "Oxyotl"
+	name = "dynn_Oxyotl"
 	culture = lizardmen
 }
 2300064 = {
-	name = "Harkon"
+	name = "dynn_Harkon"
 	culture = vampire_coast
 }
 2300065 = {
-	name = "One-Eye"
+	name = "dynn_One_Eye"
 	culture = beastman
 }
 2300068 = {
-	name = "Tiktaq'to"
+	name = "dynn_Tiktaq_to"
 	culture = lizardmen
 }
 2300069 = {
-	name = "Sehenesmet"
+	name = "dynn_Sehenesmet"
 	culture = tomb_kings
 }
 2300070 = {
-	name = "Belakor"
+	name = "dynn_Belakor"
 	culture = chaos_daemon
 }
 
 2300071 = {
-	name = "Alrik"
+	name = "dynn_Alrik"
 	culture = dwarf
 }
 
 2300072 = {
-	name = "Kazador"
+	name = "dynn_Kazador"
 	culture = dwarf
 }
 
 2300073 = {
-	name = "Eltharion"
+	name = "dynn_Eltharion"
 	culture = high_elves
 }
 

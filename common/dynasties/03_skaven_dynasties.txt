@@ -1,12 +1,12 @@
 ﻿2300061 = {
-	name = "Clan Skryre"
+	name = "dynn_Clan_Skryre"
 	culture = clan_skryre
 }
 2300062 = {
-	name = "Clan Pestilens"
+	name = "dynn_Clan_Pestilens"
 	culture = clan_pestilens
 }
 2300063 = {
-	name = "Grey Seers"
+	name = "dynn_Grey_Seers"
 	culture = clan_skryre
 }
