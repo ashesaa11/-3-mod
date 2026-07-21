@@ -146,3 +146,36 @@ tw_merchant_favor = {
 	development_growth = 0.2
 	build_gold_cost = -0.1
 }
+
+tw_fortified_borders = {
+	icon = martial_positive
+	fort_level = 2
+	defender_advantage = 5
+	levy_size = 0.1
+}
+
+tw_trade_expansion = {
+	icon = prestige_positive
+	monthly_gold = 2
+	development_growth = 0.15
+}
+
+tw_military_reform = {
+	icon = martial_positive
+	levy_size = 0.15
+	men_at_arms_maintenance = -0.1
+	knight_effectiveness_mult = 0.1
+}
+
+tw_religious_patron = {
+	icon = prestige_positive
+	monthly_piety = 1.5
+	clergy_opinion = 10
+}
+
+tw_infrastructure_boost = {
+	icon = prestige_positive
+	development_growth = 0.3
+	monthly_income = 2
+	build_speed = -0.2
+}

@@ -1,0 +1,36 @@
+﻿l_simp_chinese:
+ TW_STRATEGY.100.t:0 "边境防御"
+ TW_STRATEGY.100.desc:0 "你的边境面临着潜在威胁。邻国的军队在边界集结，斥候报告了可疑的调动。是时候加强防御了。"
+ TW_STRATEGY.100.a:0 "投入资金，修筑要塞。"
+ TW_STRATEGY.100.b:0 "展示武力，威慑敌人。"
+
+ TW_STRATEGY.200.t:0 "贸易扩张"
+ TW_STRATEGY.200.desc:0 "你的管家提出了一个雄心勃勃的计划——开辟新的贸易路线，连接远方的市场。这将需要大量投资，但回报也将是丰厚的。"
+ TW_STRATEGY.200.a:0 "投资贸易路线。"
+ TW_STRATEGY.200.b:0 "先提升管理能力。"
+
+ TW_STRATEGY.300.t:0 "军事改革"
+ TW_STRATEGY.300.desc:0 "你的军队需要现代化改革。新的训练方法、更好的装备、更严格的纪律——这些都需要投入，但将打造一支无敌的军队。"
+ TW_STRATEGY.300.a:0 "全面推行改革。"
+ TW_STRATEGY.300.b:0 "逐步改进，不要冒进。"
+
+ TW_STRATEGY.400.t:0 "外交峰会"
+ TW_STRATEGY.400.desc:0 "你召集了周边诸国的统治者举行峰会。这是展示你的外交才能、建立联盟、解决争端的绝佳机会。"
+ TW_STRATEGY.400.a:0 "以魅力和智慧征服他们。"
+ TW_STRATEGY.400.b:0 "以利益换取合作。"
+
+ TW_STRATEGY.500.t:0 "宗教赞助"
+ TW_STRATEGY.500.desc:0 "你的信仰需要你的支持。修建神殿、资助祭司、举办宗教庆典——这些都将巩固你在信徒心中的地位。"
+ TW_STRATEGY.500.a:0 "大力赞助宗教事业。"
+ TW_STRATEGY.500.b:0 "适度支持即可。"
+
+ TW_STRATEGY.600.t:0 "基础设施建设"
+ TW_STRATEGY.600.desc:0 "你的领地需要更好的道路、桥梁和灌溉系统。这些基础设施将大幅提升领地的生产力和人民的生活水平。"
+ TW_STRATEGY.600.a:0 "大规模投资建设。"
+ TW_STRATEGY.600.b:0 "先培养管理人才。"
+
+ tw_fortified_borders:0 "边境要塞"
+ tw_trade_expansion:0 "贸易扩张"
+ tw_military_reform:0 "军事改革"
+ tw_religious_patron:0 "宗教赞助者"
+ tw_infrastructure_boost:0 "基础设施改善"
