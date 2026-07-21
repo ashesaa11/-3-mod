@@ -288,7 +288,7 @@
   # 布尔克哈德·祖·蒂芬瓦尔德
   Burkhard_zu_Tiefenwald: "布尔克哈德·祖·蒂芬瓦尔德"
   # 贝伦瓦尔德
-  Bärenwald: "贝伦瓦尔德"
+  Barenwald: "贝伦瓦尔德"
   # 尚蒂伊
   Chantilly: "尚蒂伊"
   # 舍瓦列
@@ -338,7 +338,7 @@
   # 德·波尔多
   de_Bordeaux: "德·波尔多"
   # 德·贝伦瓦尔德
-  de_Bärenwald: "德·贝伦瓦尔德"
+  de_Barenwald: "德·贝伦瓦尔德"
   # 德·尚蒂伊
   de_Chantilly: "德·尚蒂伊"
   # 德·舍瓦列
@@ -358,7 +358,7 @@
   # 德·杜朗
   de_Durand: "德·杜朗"
   # 德·代默费尔斯
-  de_Dämmerfels: "德·代默费尔斯"
+  de_Dammerfels: "德·代默费尔斯"
   # 德·埃伯费尔斯
   de_Eberfels: "德·埃伯费尔斯"
   # 德·埃伯海姆
@@ -368,7 +368,7 @@
   # 德·艾森瑙
   de_Eisenau: "德·艾森瑙"
   # 德·艾森布吕克
-  de_Eisenbrück: "德·艾森布吕克"
+  de_Eisenbruck: "德·艾森布吕克"
   # 德·艾森富特
   de_Eisenfurt: "德·艾森富特"
   # 德·艾森海姆
@@ -436,7 +436,7 @@
   # 德·拉文斯贝格
   de_Ravensberg: "德·拉文斯贝格"
   # 德·里维埃尔
-  de_Rivière: "德·里维埃尔"
+  de_Riviere: "德·里维埃尔"
   # 德·罗什福尔
   de_Rochefort: "德·罗什福尔"
   # 德·罗森瓦尔德
@@ -490,7 +490,7 @@
   # 德特列夫·冯·阿申瓦尔德
   Detlef_von_Aschenwald: "德特列夫·冯·阿申瓦尔德"
   # 德特列夫·冯·代默费尔斯
-  Detlef_von_Dämmerfels: "德特列夫·冯·代默费尔斯"
+  Detlef_von_Dammerfels: "德特列夫·冯·代默费尔斯"
   # 德特列夫·冯·艾森瓦尔德
   Detlef_von_Eisenwald: "德特列夫·冯·艾森瓦尔德"
   # 德特列夫·祖·霍恩堡
@@ -500,7 +500,7 @@
   # 迪特里希·阿申费尔斯
   Dietrich_Aschenfels: "迪特里希·阿申费尔斯"
   # 迪特里希·德·里维埃尔
-  Dietrich_de_Rivière: "迪特里希·德·里维埃尔"
+  Dietrich_de_Riviere: "迪特里希·德·里维埃尔"
   # 迪特里希·德·坦嫩瓦尔德
   Dietrich_de_Tannenwald: "迪特里希·德·坦嫩瓦尔德"
   # 迪特里希·冯·里昂内
@@ -558,7 +558,7 @@
   # 杜朗
   Durand: "杜朗"
   # 代默费尔斯
-  Dämmerfels: "代默费尔斯"
+  Dammerfels: "代默费尔斯"
   # 埃伯费尔斯
   Eberfels: "埃伯费尔斯"
   # 埃伯哈德
@@ -568,7 +568,7 @@
   # 埃伯哈德·芬斯特巴赫
   Eberhard_Finsterbach: "埃伯哈德·芬斯特巴赫"
   # 埃伯哈德·冯·艾森布吕克
-  Eberhard_von_Eisenbrück: "埃伯哈德·冯·艾森布吕克"
+  Eberhard_von_Eisenbruck: "埃伯哈德·冯·艾森布吕克"
   # 埃伯哈德·冯·瓦隆
   Eberhard_von_Vallon: "埃伯哈德·冯·瓦隆"
   # 埃伯哈德·祖·科尼格绍
@@ -632,7 +632,7 @@
   # 艾森巴特
   Eisenbart: "艾森巴特"
   # 艾森布吕克
-  Eisenbrück: "艾森布吕克"
+  Eisenbruck: "艾森布吕克"
   # 艾森福斯特
   Eisenfaust: "艾森福斯特"
   # 艾森富特
@@ -688,7 +688,7 @@
   # 埃米尔·德·蒙特克莱尔
   Emil_de_Montclair: "埃米尔·德·蒙特克莱尔"
   # 埃米尔·德·里维埃尔
-  Emil_de_Rivière: "埃米尔·德·里维埃尔"
+  Emil_de_Riviere: "埃米尔·德·里维埃尔"
   # 埃米尔·法尔肯鲁夫
   Emil_Falkenruf: "埃米尔·法尔肯鲁夫"
   # 埃米尔·格劳施韦特
@@ -862,13 +862,13 @@
   # 格奥尔格·冯·贝恩施泰因
   Georg_von_Bernstein: "格奥尔格·冯·贝恩施泰因"
   # 格奥尔格·冯·贝伦瓦尔德
-  Georg_von_Bärenwald: "格奥尔格·冯·贝伦瓦尔德"
+  Georg_von_Barenwald: "格奥尔格·冯·贝伦瓦尔德"
   # 格奥尔格·冯·埃伯瓦尔德
   Georg_von_Eberwald: "格奥尔格·冯·埃伯瓦尔德"
   # 格奥尔格·祖·东布雷
   Georg_zu_Dombrey: "格奥尔格·祖·东布雷"
   # 格奥尔格·祖·代默费尔斯
-  Georg_zu_Dämmerfels: "格奥尔格·祖·代默费尔斯"
+  Georg_zu_Dammerfels: "格奥尔格·祖·代默费尔斯"
   # 格奥尔格·祖·霍赫多夫
   Georg_zu_Hochdorf: "格奥尔格·祖·霍赫多夫"
   # 格奥尔格·祖·施内施图姆
@@ -890,9 +890,9 @@
   # 格罗尔德
   Gerold: "格罗尔德"
   # 格罗尔德·德·贝伦瓦尔德
-  Gerold_de_Bärenwald: "格罗尔德·德·贝伦瓦尔德"
+  Gerold_de_Barenwald: "格罗尔德·德·贝伦瓦尔德"
   # 格罗尔德·德·艾森布吕克
-  Gerold_de_Eisenbrück: "格罗尔德·德·艾森布吕克"
+  Gerold_de_Eisenbruck: "格罗尔德·德·艾森布吕克"
   # 格罗尔德·德·艾森塔尔
   Gerold_de_Eisental: "格罗尔德·德·艾森塔尔"
   # 格罗尔德·德·里昂内
@@ -936,7 +936,7 @@
   # 戈特弗里德·冯·劳赫多夫
   Gottfried_von_Rauchdorf: "戈特弗里德·冯·劳赫多夫"
   # 戈特弗里德·冯·里维埃尔
-  Gottfried_von_Rivière: "戈特弗里德·冯·里维埃尔"
+  Gottfried_von_Riviere: "戈特弗里德·冯·里维埃尔"
   # 戈特弗里德·祖·法尔肯海因
   Gottfried_zu_Falkenhayn: "戈特弗里德·祖·法尔肯海因"
   # 戈特弗里德·祖·维森海姆
@@ -966,7 +966,7 @@
   # 君特·德·蒙茹瓦
   Gunther_de_Montjoie: "君特·德·蒙茹瓦"
   # 君特·德·里维埃尔
-  Gunther_de_Rivière: "君特·德·里维埃尔"
+  Gunther_de_Riviere: "君特·德·里维埃尔"
   # 君特·敦克尔贝格
   Gunther_Dunkelberg: "君特·敦克尔贝格"
   # 君特·法尔肯鲁夫
@@ -1048,11 +1048,11 @@
   # 哈拉尔德·德·布鲁特多夫
   Harald_de_Blutdorf: "哈拉尔德·德·布鲁特多夫"
   # 哈拉尔德·德·艾森布吕克
-  Harald_de_Eisenbrück: "哈拉尔德·德·艾森布吕克"
+  Harald_de_Eisenbruck: "哈拉尔德·德·艾森布吕克"
   # 哈拉尔德·德·拉本费尔斯
   Harald_de_Rabenfels: "哈拉尔德·德·拉本费尔斯"
   # 哈拉尔德·德·里维埃尔
-  Harald_de_Rivière: "哈拉尔德·德·里维埃尔"
+  Harald_de_Riviere: "哈拉尔德·德·里维埃尔"
   # 哈拉尔德·多恩希尔德
   Harald_Dornschild: "哈拉尔德·多恩希尔德"
   # 哈拉尔德·冯·格劳帕斯
@@ -1064,7 +1064,7 @@
   # 哈拉尔德·祖·格赖芬瓦尔德
   Harald_zu_Greifenwald: "哈拉尔德·祖·格赖芬瓦尔德"
   # 哈拉尔德·祖·里维埃尔
-  Harald_zu_Rivière: "哈拉尔德·祖·里维埃尔"
+  Harald_zu_Riviere: "哈拉尔德·祖·里维埃尔"
   # 哈拉尔德·祖·维森海姆
   Harald_zu_Wissenheim: "哈拉尔德·祖·维森海姆"
   # 哈特穆特
@@ -1100,7 +1100,7 @@
   # 海因马尔·贝恩瓦尔德
   Heinmar_Bernwald: "海因马尔·贝恩瓦尔德"
   # 海因马尔·冯·代默费尔斯
-  Heinmar_von_Dämmerfels: "海因马尔·冯·代默费尔斯"
+  Heinmar_von_Dammerfels: "海因马尔·冯·代默费尔斯"
   # 海因马尔·祖·埃伯费尔斯
   Heinmar_zu_Eberfels: "海因马尔·祖·埃伯费尔斯"
   # 海因马尔·祖·艾森海姆
@@ -1136,7 +1136,7 @@
   # 海因茨·祖·布鲁特多夫
   Heinz_zu_Blutdorf: "海因茨·祖·布鲁特多夫"
   # 海因茨·祖·艾森布吕克
-  Heinz_zu_Eisenbrück: "海因茨·祖·艾森布吕克"
+  Heinz_zu_Eisenbruck: "海因茨·祖·艾森布吕克"
   # 海因茨·祖·霍赫瓦赫特
   Heinz_zu_Hochwacht: "海因茨·祖·霍赫瓦赫特"
   # 海因茨·祖·纳赫特贝格
@@ -1152,7 +1152,7 @@
   # 海因茨里克·德·波尔多
   Heinzrik_de_Bordeaux: "海因茨里克·德·波尔多"
   # 海因茨里克·德·贝伦瓦尔德
-  Heinzrik_de_Bärenwald: "海因茨里克·德·贝伦瓦尔德"
+  Heinzrik_de_Barenwald: "海因茨里克·德·贝伦瓦尔德"
   # 海因茨里克·德·艾森霍夫
   Heinzrik_de_Eisenhof: "海因茨里克·德·艾森霍夫"
   # 海因茨里克·德·霍赫多夫
@@ -1168,7 +1168,7 @@
   # 海因茨里克·霍赫施特恩
   Heinzrik_Hochstern: "海因茨里克·霍赫施特恩"
   # 海因茨里克·冯·代默费尔斯
-  Heinzrik_von_Dämmerfels: "海因茨里克·冯·代默费尔斯"
+  Heinzrik_von_Dammerfels: "海因茨里克·冯·代默费尔斯"
   # 海因茨里克·冯·格赖芬富特
   Heinzrik_von_Greifenfurt: "海因茨里克·冯·格赖芬富特"
   # 海因茨里克·祖·阿图瓦
@@ -1182,7 +1182,7 @@
   # 海伦娜
   Helena: "海伦娜"
   # 海伦娜·德·代默费尔斯
-  Helena_de_Dämmerfels: "海伦娜·德·代默费尔斯"
+  Helena_de_Dammerfels: "海伦娜·德·代默费尔斯"
   # 海伦娜·德·丰肯海姆
   Helena_de_Funkenheim: "海伦娜·德·丰肯海姆"
   # 海伦娜·霍赫施特恩
@@ -1208,7 +1208,7 @@
   # 赫尔曼·德·坦嫩瓦尔德
   Hermann_de_Tannenwald: "赫尔曼·德·坦嫩瓦尔德"
   # 赫尔曼·祖·艾森布吕克
-  Hermann_zu_Eisenbrück: "赫尔曼·祖·艾森布吕克"
+  Hermann_zu_Eisenbruck: "赫尔曼·祖·艾森布吕克"
   # 赫尔曼·祖·努瓦尔蒙
   Hermann_zu_Noiremont: "赫尔曼·祖·努瓦尔蒙"
   # 赫尔曼·祖·诺德瓦赫特
@@ -1424,23 +1424,23 @@
   # 卡塔琳娜·德·阿图瓦
   Katarina_de_Artois: "卡塔琳娜·德·阿图瓦"
   # 卡塔琳娜·德·贝伦瓦尔德
-  Katarina_de_Bärenwald: "卡塔琳娜·德·贝伦瓦尔德"
+  Katarina_de_Barenwald: "卡塔琳娜·德·贝伦瓦尔德"
   # 卡塔琳娜·德·多尔嫩瓦尔德
   Katarina_de_Dornenwald: "卡塔琳娜·德·多尔嫩瓦尔德"
   # 卡塔琳娜·德·代默费尔斯
-  Katarina_de_Dämmerfels: "卡塔琳娜·德·代默费尔斯"
+  Katarina_de_Dammerfels: "卡塔琳娜·德·代默费尔斯"
   # 卡塔琳娜·埃伯黑尔姆
   Katarina_Eberhelm: "卡塔琳娜·埃伯黑尔姆"
   # 卡塔琳娜·芬斯特巴赫
   Katarina_Finsterbach: "卡塔琳娜·芬斯特巴赫"
   # 卡塔琳娜·冯·贝伦瓦尔德
-  Katarina_von_Bärenwald: "卡塔琳娜·冯·贝伦瓦尔德"
+  Katarina_von_Barenwald: "卡塔琳娜·冯·贝伦瓦尔德"
   # 卡塔琳娜·冯·施泰因瓦赫特
   Katarina_von_Steinwacht: "卡塔琳娜·冯·施泰因瓦赫特"
   # 卡塔琳娜·沃尔夫哈特
   Katarina_Wolfhardt: "卡塔琳娜·沃尔夫哈特"
   # 卡塔琳娜·祖·贝伦瓦尔德
-  Katarina_zu_Bärenwald: "卡塔琳娜·祖·贝伦瓦尔德"
+  Katarina_zu_Barenwald: "卡塔琳娜·祖·贝伦瓦尔德"
   # 卡塔琳娜·祖·施瓦尔茨奥
   Katarina_zu_Schwarzau: "卡塔琳娜·祖·施瓦尔茨奥"
   # 克劳斯
@@ -1488,7 +1488,7 @@
   # 康拉德·冯·蒙茹瓦
   Konrad_von_Montjoie: "康拉德·冯·蒙茹瓦"
   # 康拉德·冯·里维埃尔
-  Konrad_von_Rivière: "康拉德·冯·里维埃尔"
+  Konrad_von_Riviere: "康拉德·冯·里维埃尔"
   # 康拉德·祖·敦克尔施泰因
   Konrad_zu_Dunkelstein: "康拉德·祖·敦克尔施泰因"
   # 克里格斯曼
@@ -1532,7 +1532,7 @@
   # 库诺·里特马克
   Kuno_Rittermark: "库诺·里特马克"
   # 库诺·冯·里维埃尔
-  Kuno_von_Rivière: "库诺·冯·里维埃尔"
+  Kuno_von_Riviere: "库诺·冯·里维埃尔"
   # 库诺·冯·施瓦尔茨费尔斯
   Kuno_von_Schwarzfels: "库诺·冯·施瓦尔茨费尔斯"
   # 库诺·沃尔夫哈特
@@ -1586,7 +1586,7 @@
   # 莱奥波德·祖·蒙福尔
   Leopold_zu_Montfort: "莱奥波德·祖·蒙福尔"
   # 莱奥波德·祖·里维埃尔
-  Leopold_zu_Rivière: "莱奥波德·祖·里维埃尔"
+  Leopold_zu_Riviere: "莱奥波德·祖·里维埃尔"
   # 莉泽洛特
   Liselotte: "莉泽洛特"
   # 莉泽洛特·德·贝恩施泰因
@@ -1656,7 +1656,7 @@
   # 玛格达·冯·舍瓦列
   Magda_von_Chevalier: "玛格达·冯·舍瓦列"
   # 玛格达·冯·艾森布吕克
-  Magda_von_Eisenbrück: "玛格达·冯·艾森布吕克"
+  Magda_von_Eisenbruck: "玛格达·冯·艾森布吕克"
   # 玛格达·冯·哈默塔尔
   Magda_von_Hammerthal: "玛格达·冯·哈默塔尔"
   # 玛格达·冯·施瓦尔茨巴赫
@@ -1670,7 +1670,7 @@
   # 马格努斯
   Magnus: "马格努斯"
   # 马格努斯·德·里维埃尔
-  Magnus_de_Rivière: "马格努斯·德·里维埃尔"
+  Magnus_de_Riviere: "马格努斯·德·里维埃尔"
   # 马格努斯·德·施图姆费尔斯
   Magnus_de_Sturmfels: "马格努斯·德·施图姆费尔斯"
   # 马格努斯·德·托滕瓦尔德
@@ -1742,7 +1742,7 @@
   # 马库斯·霍赫施特恩
   Markus_Hochstern: "马库斯·霍赫施特恩"
   # 马库斯·冯·艾森布吕克
-  Markus_von_Eisenbrück: "马库斯·冯·艾森布吕克"
+  Markus_von_Eisenbruck: "马库斯·冯·艾森布吕克"
   # 马库斯·冯·艾森富特
   Markus_von_Eisenfurt: "马库斯·冯·艾森富特"
   # 马库斯·冯·施泰因瓦赫特
@@ -1906,7 +1906,7 @@
   # 奥斯卡·里特马克
   Oskar_Rittermark: "奥斯卡·里特马克"
   # 奥斯卡·冯·代默费尔斯
-  Oskar_von_Dämmerfels: "奥斯卡·冯·代默费尔斯"
+  Oskar_von_Dammerfels: "奥斯卡·冯·代默费尔斯"
   # 奥斯卡·冯·埃伯瓦尔德
   Oskar_von_Eberwald: "奥斯卡·冯·埃伯瓦尔德"
   # 奥斯卡·冯·艾森塔尔
@@ -2056,7 +2056,7 @@
   # 里特马克
   Rittermark: "里特马克"
   # 里维埃尔
-  Rivière: "里维埃尔"
+  Riviere: "里维埃尔"
   # 罗什福尔
   Rochefort: "罗什福尔"
   # 罗莎蒙德
@@ -2080,7 +2080,7 @@
   # 罗莎蒙德·冯·施泰因瓦赫特
   Rosamund_von_Steinwacht: "罗莎蒙德·冯·施泰因瓦赫特"
   # 罗莎蒙德·祖·贝伦瓦尔德
-  Rosamund_zu_Bärenwald: "罗莎蒙德·祖·贝伦瓦尔德"
+  Rosamund_zu_Barenwald: "罗莎蒙德·祖·贝伦瓦尔德"
   # 罗莎蒙德·祖·维森海姆
   Rosamund_zu_Wissenheim: "罗莎蒙德·祖·维森海姆"
   # 罗森瓦尔德
@@ -2120,13 +2120,13 @@
   # 鲁普雷希特·冯·多恩海姆
   Ruprecht_von_Dornheim: "鲁普雷希特·冯·多恩海姆"
   # 鲁普雷希特·祖·艾森布吕克
-  Ruprecht_zu_Eisenbrück: "鲁普雷希特·祖·艾森布吕克"
+  Ruprecht_zu_Eisenbruck: "鲁普雷希特·祖·艾森布吕克"
   # 萨比娜
   Sabina: "萨比娜"
   # 萨比娜·布鲁特曼
   Sabina_Blutmann: "萨比娜·布鲁特曼"
   # 萨比娜·德·贝伦瓦尔德
-  Sabina_de_Bärenwald: "萨比娜·德·贝伦瓦尔德"
+  Sabina_de_Barenwald: "萨比娜·德·贝伦瓦尔德"
   # 萨比娜·德·敦克尔施泰因
   Sabina_de_Dunkelstein: "萨比娜·德·敦克尔施泰因"
   # 萨比娜·施韦特纳
@@ -2192,7 +2192,7 @@
   # 齐格弗里德·德·埃伯费尔斯
   Siegfried_de_Eberfels: "齐格弗里德·德·埃伯费尔斯"
   # 齐格弗里德·德·艾森布吕克
-  Siegfried_de_Eisenbrück: "齐格弗里德·德·艾森布吕克"
+  Siegfried_de_Eisenbruck: "齐格弗里德·德·艾森布吕克"
   # 齐格弗里德·敦克尔贝格
   Siegfried_Dunkelberg: "齐格弗里德·敦克尔贝格"
   # 齐格弗里德·艾森巴特
@@ -2200,7 +2200,7 @@
   # 齐格弗里德·纳赫特贝格
   Siegfried_Nachtberg: "齐格弗里德·纳赫特贝格"
   # 齐格弗里德·冯·艾森布吕克
-  Siegfried_von_Eisenbrück: "齐格弗里德·冯·艾森布吕克"
+  Siegfried_von_Eisenbruck: "齐格弗里德·冯·艾森布吕克"
   # 齐格弗里德·冯·格劳霍夫
   Siegfried_von_Grauhof: "齐格弗里德·冯·格劳霍夫"
   # 齐格弗里德·冯·哈默塔尔
@@ -2492,7 +2492,7 @@
   # 维克托·祖·舍瓦列
   Viktor_zu_Chevalier: "维克托·祖·舍瓦列"
   # 维克托·祖·代默费尔斯
-  Viktor_zu_Dämmerfels: "维克托·祖·代默费尔斯"
+  Viktor_zu_Dammerfels: "维克托·祖·代默费尔斯"
   # 福格尔海姆
   Vogelheim: "福格尔海姆"
   # 福尔克
@@ -2536,7 +2536,7 @@
   # 冯·波尔多
   von_Bordeaux: "冯·波尔多"
   # 冯·贝伦瓦尔德
-  von_Bärenwald: "冯·贝伦瓦尔德"
+  von_Barenwald: "冯·贝伦瓦尔德"
   # 冯·尚蒂伊
   von_Chantilly: "冯·尚蒂伊"
   # 冯·舍瓦列
@@ -2558,7 +2558,7 @@
   # 冯·杜朗
   von_Durand: "冯·杜朗"
   # 冯·代默费尔斯
-  von_Dämmerfels: "冯·代默费尔斯"
+  von_Dammerfels: "冯·代默费尔斯"
   # 冯·埃伯费尔斯
   von_Eberfels: "冯·埃伯费尔斯"
   # 冯·埃伯海姆
@@ -2566,7 +2566,7 @@
   # 冯·埃伯瓦尔德
   von_Eberwald: "冯·埃伯瓦尔德"
   # 冯·艾森布吕克
-  von_Eisenbrück: "冯·艾森布吕克"
+  von_Eisenbruck: "冯·艾森布吕克"
   # 冯·艾森富特
   von_Eisenfurt: "冯·艾森富特"
   # 冯·艾森海姆
@@ -2634,7 +2634,7 @@
   # 冯·莱因多夫
   von_Rheindorf: "冯·莱因多夫"
   # 冯·里维埃尔
-  von_Rivière: "冯·里维埃尔"
+  von_Riviere: "冯·里维埃尔"
   # 冯·罗什福尔
   von_Rochefort: "冯·罗什福尔"
   # 冯·罗森瓦尔德
@@ -2776,7 +2776,7 @@
   # 沃尔夫冈·冯·霍赫多夫
   Wolfgang_von_Hochdorf: "沃尔夫冈·冯·霍赫多夫"
   # 沃尔夫冈·冯·里维埃尔
-  Wolfgang_von_Rivière: "沃尔夫冈·冯·里维埃尔"
+  Wolfgang_von_Riviere: "沃尔夫冈·冯·里维埃尔"
   # 沃尔夫冈·祖·阿尔滕堡
   Wolfgang_zu_Altenburg: "沃尔夫冈·祖·阿尔滕堡"
   # 沃尔夫冈·祖·纳赫特贝格
@@ -2810,7 +2810,7 @@
   # 祖·波尔多
   zu_Bordeaux: "祖·波尔多"
   # 祖·贝伦瓦尔德
-  zu_Bärenwald: "祖·贝伦瓦尔德"
+  zu_Barenwald: "祖·贝伦瓦尔德"
   # 祖·尚蒂伊
   zu_Chantilly: "祖·尚蒂伊"
   # 祖·舍瓦列
@@ -2832,7 +2832,7 @@
   # 祖·杜朗
   zu_Durand: "祖·杜朗"
   # 祖·代默费尔斯
-  zu_Dämmerfels: "祖·代默费尔斯"
+  zu_Dammerfels: "祖·代默费尔斯"
   # 祖·埃伯费尔斯
   zu_Eberfels: "祖·埃伯费尔斯"
   # 祖·埃伯海姆
@@ -2842,7 +2842,7 @@
   # 祖·艾森瑙
   zu_Eisenau: "祖·艾森瑙"
   # 祖·艾森布吕克
-  zu_Eisenbrück: "祖·艾森布吕克"
+  zu_Eisenbruck: "祖·艾森布吕克"
   # 祖·艾森富特
   zu_Eisenfurt: "祖·艾森富特"
   # 祖·艾森海姆
@@ -2914,7 +2914,7 @@
   # 祖·莱因多夫
   zu_Rheindorf: "祖·莱因多夫"
   # 祖·里维埃尔
-  zu_Rivière: "祖·里维埃尔"
+  zu_Riviere: "祖·里维埃尔"
   # 祖·罗什福尔
   zu_Rochefort: "祖·罗什福尔"
   # 祖·罗森瓦尔德

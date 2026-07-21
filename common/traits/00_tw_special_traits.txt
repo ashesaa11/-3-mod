@@ -1,0 +1,14 @@
+# Warhammer Fantasy special traits for ThumbWar mod
+
+tw_grail_knight = {
+	prowess = 8
+	martial = 2
+	monthly_piety = 1
+	knight_effectiveness_mult = 0.2
+
+	flag = race_trait
+
+	desc = tw_grail_knight_desc
+
+	ruler_designer_cost = 50
+}

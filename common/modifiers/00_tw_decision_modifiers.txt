@@ -1,0 +1,105 @@
+# Warhammer Fantasy modifiers for ThumbWar decisions
+
+tw_waaagh_frenzy = {
+	icon = martial_positive
+	prowess = 5
+	levy_size = 0.3
+	raid_speed = 0.5
+	enemy_hard_casualty_modifier = 0.2
+}
+
+tw_grail_knight_blessing = {
+	icon = prestige_positive
+	prowess = 8
+	knight_effectiveness_mult = 0.3
+	monthly_piety = 2
+}
+
+tw_blood_god_favor = {
+	icon = martial_positive
+	prowess = 10
+	enemy_hard_casualty_modifier = 0.3
+	dread_baseline_add = 30
+}
+
+tw_nurgle_blessing = {
+	icon = health_positive
+	health = 2
+	hostile_raid_time_mult = 0.5
+	enemy_hard_casualty_modifier = 0.15
+	dread_baseline_add = 20
+}
+
+tw_tzeentch_scheming = {
+	icon = intrigue_positive
+	intrigue = 5
+	scheme_power = 20
+	hostile_scheme_power_add = 15
+}
+
+tw_necromantic_surge = {
+	icon = martial_positive
+	levy_size = 0.4
+	levy_reinforcement_rate = 0.5
+	monthly_piety = -1
+}
+
+tw_under_empire = {
+	icon = intrigue_positive
+	intrigue = 4
+	scheme_resistance_add = 20
+	monthly_gold = 3
+}
+
+tw_emperor_crowned = {
+	icon = prestige_positive
+	diplomacy = 3
+	martial = 2
+	vassal_opinion = 10
+	monthly_prestige = 3
+}
+
+tw_great_awakening = {
+	icon = martial_positive
+	levy_size = 0.5
+	levy_reinforcement_rate = 0.3
+	monthly_piety = 2
+}
+
+tw_harmony_restored = {
+	icon = learning_positive
+	learning = 4
+	development_growth = 0.3
+	monthly_prestige = 2
+	build_speed = -0.2
+}
+
+# Event modifiers
+
+tw_grudge_unsettled = {
+	icon = martial_negative
+	prowess = 3
+	diplomacy = -2
+	monthly_prestige = 1
+}
+
+tw_chaos_corruption_county = {
+	icon = health_negative
+	monthly_income = -1
+	levy_size = -0.1
+	development_growth = -0.1
+}
+
+tw_hoeth_wisdom = {
+	icon = learning_positive
+	learning = 3
+	monthly_prestige = 1
+	culture_conversion_speed = 0.1
+}
+
+tw_ancient_power = {
+	icon = prestige_positive
+	prowess = 4
+	dread_baseline_add = 15
+	monthly_piety = 2
+}
