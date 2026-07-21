@@ -211,3 +211,10 @@ tw_everchosen_ambition = {
 	dread_baseline_add = 25
 	enemy_hard_casualty_modifier = 0.15
 }
+
+tw_sacred_relic_keeper = {
+	icon = prestige_positive
+	monthly_piety = 2
+	monthly_prestige = 1
+	clergy_opinion = 15
+}
