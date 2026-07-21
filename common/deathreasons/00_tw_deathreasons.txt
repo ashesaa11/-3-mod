@@ -1,0 +1,70 @@
+# Warhammer Fantasy Death Reasons for ThumbWar mod
+
+death_waaagh = {
+	icon = "death_battle.dds"
+	public_knowledge = yes
+}
+
+death_grail_quest = {
+	icon = "death_natural.dds"
+	public_knowledge = yes
+}
+
+death_blood_sacrifice = {
+	icon = "death_murder.dds"
+	public_knowledge = yes
+}
+
+death_nurgle_plague = {
+	icon = "death_disease.dds"
+	public_knowledge = yes
+}
+
+death_warpstone = {
+	icon = "death_disease.dds"
+}
+
+death_necromancy = {
+	icon = "death_unknown.dds"
+}
+
+death_chaos_corruption = {
+	icon = "death_disease.dds"
+}
+
+death_skaven_assassin = {
+	icon = "death_murder.dds"
+	public_knowledge = yes
+}
+
+death_vampire_bite = {
+	icon = "death_murder.dds"
+	public_knowledge = yes
+}
+
+death_tzeentch_scheme = {
+	icon = "death_unknown.dds"
+}
+
+death_slaanesh_temptation = {
+	icon = "death_natural.dds"
+}
+
+death_khorne_arena = {
+	icon = "death_battle.dds"
+	public_knowledge = yes
+}
+
+death_tomb_curse = {
+	icon = "death_unknown.dds"
+}
+
+death_dragon_fire = {
+	icon = "death_battle.dds"
+	public_knowledge = yes
+}
+
+death_beastman_raid = {
+	icon = "death_battle.dds"
+	public_knowledge = yes
+}
