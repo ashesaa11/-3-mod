@@ -1,0 +1,33 @@
+﻿l_simp_chinese:
+ TW_MILITARY.100.t:0 "老将退役"
+ TW_MILITARY.100.desc:0 "你的一位老将请求退役。他跟随你征战多年，立下了赫赫战功。他的经验和智慧是军队的宝贵财富。"
+ TW_MILITARY.100.a:0 "授予他荣誉，让他安享晚年。"
+ TW_MILITARY.100.b:0 "让他担任军事顾问。"
+
+ TW_MILITARY.200.t:0 "新武器设计"
+ TW_MILITARY.200.desc:0 "你的工程师提出了一种新武器的设计方案。这种武器将大幅提升你军队的战斗力，但需要投入资金进行研发。"
+ TW_MILITARY.200.a:0 "投资研发新武器！"
+ TW_MILITARY.200.b:0 "先提升工程学识。"
+
+ TW_MILITARY.300.t:0 "雇佣兵提议"
+ TW_MILITARY.300.desc:0 "一支雇佣兵公司向你提出了服务提议。他们经验丰富，装备精良，只要付出足够的金币，他们就能为你而战。"
+ TW_MILITARY.300.a:0 "雇佣他们！"
+ TW_MILITARY.300.b:0 "我们不需要雇佣兵。"
+
+ TW_MILITARY.400.t:0 "军事比武"
+ TW_MILITARY.400.desc:0 "你的领地即将举办一场军事比武大会。来自四面八方的勇士将在这里一较高下。这将是一个展示武力的好机会。"
+ TW_MILITARY.400.a:0 "大力赞助比武大会！"
+ TW_MILITARY.400.b:0 "简单举办即可。"
+
+ TW_MILITARY.500.t:0 "边境要塞"
+ TW_MILITARY.500.desc:0 "你的边境面临潜在威胁。修建一座要塞将大幅提升防御能力，但需要大量资金。"
+ TW_MILITARY.500.a:0 "修筑要塞！"
+ TW_MILITARY.500.b:0 "先提升军事才能。"
+
+ TW_MILITARY.600.t:0 "战争英雄归来"
+ TW_MILITARY.600.desc:0 "一位战争英雄从远方归来。他的事迹传遍了整个领地，百姓们夹道欢迎。他的归来将大幅提升你的威望。"
+ TW_MILITARY.600.a:0 "隆重欢迎，授予荣誉！"
+ TW_MILITARY.600.b:0 "让他分享战争的智慧。"
+
+ tw_weapon_innovation:0 "武器创新"
+ tw_border_fortress:0 "边境要塞"
