@@ -1,0 +1,213 @@
+namespace = TW_SCHEMES
+
+# TW_SCHEMES.100 - Assassination plot foiled
+TW_SCHEMES.100 = {
+	type = character_event
+	title = TW_SCHEMES.100.t
+	desc = TW_SCHEMES.100.desc
+	theme = intrigue
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		intrigue >= 8
+		NOT = { has_character_flag = tw_assassination_foiled_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_assassination_foiled_fired
+	}
+
+	option = {
+		name = TW_SCHEMES.100.a
+		add_dread = 20
+		add_prestige = 150
+	}
+
+	option = {
+		name = TW_SCHEMES.100.b
+		add_intrigue_skill = 1
+		add_gold = 50
+	}
+}
+
+# TW_SCHEMES.200 - Blackmail opportunity
+TW_SCHEMES.200 = {
+	type = character_event
+	title = TW_SCHEMES.200.t
+	desc = TW_SCHEMES.200.desc
+	theme = intrigue
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		intrigue >= 10
+		any_vassal = { is_ai = yes }
+		NOT = { has_character_flag = tw_blackmail_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.6
+	}
+
+	immediate = {
+		set_character_flag = tw_blackmail_fired
+	}
+
+	option = {
+		name = TW_SCHEMES.200.a
+		add_dread = 15
+		add_gold = 100
+	}
+
+	option = {
+		name = TW_SCHEMES.200.b
+		add_intrigue_skill = 1
+		add_prestige = 50
+	}
+}
+
+# TW_SCHEMES.300 - Spy captured
+TW_SCHEMES.300 = {
+	type = character_event
+	title = TW_SCHEMES.300.t
+	desc = TW_SCHEMES.300.desc
+	theme = intrigue
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { has_character_flag = tw_spy_captured_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_spy_captured_fired
+	}
+
+	option = {
+		name = TW_SCHEMES.300.a
+		add_dread = 10
+		add_prestige = 100
+	}
+
+	option = {
+		name = TW_SCHEMES.300.b
+		add_intrigue_skill = 1
+		add_gold = 50
+	}
+}
+
+# TW_SCHEMES.400 - Secret society invitation
+TW_SCHEMES.400 = {
+	type = character_event
+	title = TW_SCHEMES.400.t
+	desc = TW_SCHEMES.400.desc
+	theme = intrigue
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		intrigue >= 8
+		NOT = { has_character_flag = tw_secret_society_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.4
+	}
+
+	immediate = {
+		set_character_flag = tw_secret_society_fired
+	}
+
+	option = {
+		name = TW_SCHEMES.400.a
+		add_character_modifier = {
+			modifier = tw_secret_society_member
+			years = 15
+		}
+		add_intrigue_skill = 1
+	}
+
+	option = {
+		name = TW_SCHEMES.400.b
+		add_prestige = 100
+		add_piety = 50
+	}
+}
+
+# TW_SCHEMES.500 - Poison discovered
+TW_SCHEMES.500 = {
+	type = character_event
+	title = TW_SCHEMES.500.t
+	desc = TW_SCHEMES.500.desc
+	theme = intrigue
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { has_character_flag = tw_poison_discovered_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.4
+	}
+
+	immediate = {
+		set_character_flag = tw_poison_discovered_fired
+	}
+
+	option = {
+		name = TW_SCHEMES.500.a
+		add_dread = 15
+		add_prestige = 100
+	}
+
+	option = {
+		name = TW_SCHEMES.500.b
+		add_learning_skill = 1
+		add_piety = 50
+	}
+}
+
+# TW_SCHEMES.600 - Double agent
+TW_SCHEMES.600 = {
+	type = character_event
+	title = TW_SCHEMES.600.t
+	desc = TW_SCHEMES.600.desc
+	theme = intrigue
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		intrigue >= 12
+		NOT = { has_character_flag = tw_double_agent_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.4
+	}
+
+	immediate = {
+		set_character_flag = tw_double_agent_fired
+	}
+
+	option = {
+		name = TW_SCHEMES.600.a
+		add_intrigue_skill = 2
+		add_dread = 10
+	}
+
+	option = {
+		name = TW_SCHEMES.600.b
+		add_gold = 100
+		add_prestige = 50
+	}
+}

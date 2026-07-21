@@ -265,3 +265,11 @@ tw_border_fortress = {
 	defender_advantage = 8
 	garrison_size = 0.3
 }
+
+tw_secret_society_member = {
+	icon = intrigue_positive
+	intrigue = 2
+	scheme_power = 10
+	hostile_scheme_power_add = 10
+	scheme_resistance_add = 15
+}
