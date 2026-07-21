@@ -139,3 +139,10 @@ tw_spy_network = {
 	hostile_scheme_power_add = 10
 	scheme_resistance_add = 10
 }
+
+tw_merchant_favor = {
+	icon = prestige_positive
+	monthly_gold = 3
+	development_growth = 0.2
+	build_gold_cost = -0.1
+}
