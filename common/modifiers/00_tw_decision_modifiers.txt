@@ -273,3 +273,17 @@ tw_secret_society_member = {
 	hostile_scheme_power_add = 10
 	scheme_resistance_add = 15
 }
+
+tw_grand_library = {
+	icon = learning_positive
+	learning = 3
+	monthly_lifestyle_xp_gain_mult = 0.2
+	culture_conversion_speed = 0.1
+}
+
+tw_arts_patron = {
+	icon = prestige_positive
+	monthly_prestige = 2
+	diplomacy = 1
+	general_opinion = 5
+}

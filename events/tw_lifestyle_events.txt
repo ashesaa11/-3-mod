@@ -1,0 +1,219 @@
+namespace = TW_LIFESTYLE
+
+# TW_LIFESTYLE.100 - Hunting expedition
+TW_LIFESTYLE.100 = {
+	type = character_event
+	title = TW_LIFESTYLE.100.t
+	desc = TW_LIFESTYLE.100.desc
+	theme = nature
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		prowess >= 8
+		NOT = { has_character_flag = tw_hunting_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.7
+	}
+
+	immediate = {
+		set_character_flag = tw_hunting_fired
+	}
+
+	option = {
+		name = TW_LIFESTYLE.100.a
+		add_prowess = 1
+		add_prestige = 100
+		add_stress = -15
+	}
+
+	option = {
+		name = TW_LIFESTYLE.100.b
+		add_stress = -20
+		add_prestige = 50
+	}
+}
+
+# TW_LIFESTYLE.200 - Grand library
+TW_LIFESTYLE.200 = {
+	type = character_event
+	title = TW_LIFESTYLE.200.t
+	desc = TW_LIFESTYLE.200.desc
+	theme = learning
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		learning >= 10
+		gold >= 100
+		NOT = { has_character_flag = tw_library_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.6
+	}
+
+	immediate = {
+		set_character_flag = tw_library_fired
+	}
+
+	option = {
+		name = TW_LIFESTYLE.200.a
+		add_gold = -100
+		add_character_modifier = {
+			modifier = tw_grand_library
+			years = 15
+		}
+	}
+
+	option = {
+		name = TW_LIFESTYLE.200.b
+		add_learning_skill = 1
+	}
+}
+
+# TW_LIFESTYLE.300 - Patron of the arts
+TW_LIFESTYLE.300 = {
+	type = character_event
+	title = TW_LIFESTYLE.300.t
+	desc = TW_LIFESTYLE.300.desc
+	theme = diplomacy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		diplomacy >= 10
+		gold >= 75
+		NOT = { has_character_flag = tw_arts_patron_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.6
+	}
+
+	immediate = {
+		set_character_flag = tw_arts_patron_fired
+	}
+
+	option = {
+		name = TW_LIFESTYLE.300.a
+		add_gold = -75
+		add_prestige = 200
+		add_character_modifier = {
+			modifier = tw_arts_patron
+			years = 10
+		}
+	}
+
+	option = {
+		name = TW_LIFESTYLE.300.b
+		add_prestige = 100
+	}
+}
+
+# TW_LIFESTYLE.400 - Stewardship training
+TW_LIFESTYLE.400 = {
+	type = character_event
+	title = TW_LIFESTYLE.400.t
+	desc = TW_LIFESTYLE.400.desc
+	theme = economy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		stewardship >= 8
+		NOT = { has_character_flag = tw_stewardship_training_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.6
+	}
+
+	immediate = {
+		set_character_flag = tw_stewardship_training_fired
+	}
+
+	option = {
+		name = TW_LIFESTYLE.400.a
+		add_stewardship_skill = 1
+		add_gold = 50
+	}
+
+	option = {
+		name = TW_LIFESTYLE.400.b
+		add_stewardship_skill = 2
+		add_gold = -50
+	}
+}
+
+# TW_LIFESTYLE.500 - Martial training
+TW_LIFESTYLE.500 = {
+	type = character_event
+	title = TW_LIFESTYLE.500.t
+	desc = TW_LIFESTYLE.500.desc
+	theme = war
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		martial >= 8
+		NOT = { has_character_flag = tw_martial_training_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.6
+	}
+
+	immediate = {
+		set_character_flag = tw_martial_training_fired
+	}
+
+	option = {
+		name = TW_LIFESTYLE.500.a
+		add_martial_skill = 1
+		add_prowess = 1
+	}
+
+	option = {
+		name = TW_LIFESTYLE.500.b
+		add_martial_skill = 2
+		add_stress = 10
+	}
+}
+
+# TW_LIFESTYLE.600 - Intrigue training
+TW_LIFESTYLE.600 = {
+	type = character_event
+	title = TW_LIFESTYLE.600.t
+	desc = TW_LIFESTYLE.600.desc
+	theme = intrigue
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		intrigue >= 8
+		NOT = { has_character_flag = tw_intrigue_training_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.6
+	}
+
+	immediate = {
+		set_character_flag = tw_intrigue_training_fired
+	}
+
+	option = {
+		name = TW_LIFESTYLE.600.a
+		add_intrigue_skill = 1
+		add_dread = 5
+	}
+
+	option = {
+		name = TW_LIFESTYLE.600.b
+		add_intrigue_skill = 2
+		add_piety = -20
+	}
+}
