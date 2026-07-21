@@ -287,3 +287,11 @@ tw_arts_patron = {
 	diplomacy = 1
 	general_opinion = 5
 }
+
+tw_final_stand_prep = {
+	icon = martial_positive
+	defender_advantage = 10
+	fort_level = 2
+	levy_size = 0.2
+	dread_baseline_add = 10
+}

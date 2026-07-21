@@ -1,0 +1,32 @@
+﻿l_simp_chinese:
+ TW_ENDTIMES.100.t:0 "混沌裂隙"
+ TW_ENDTIMES.100.desc:0 "天空裂开了一道缝隙，混沌的能量从中倾泻而下。大地在颤抖，空气在燃烧。终末之时的征兆已经出现。"
+ TW_ENDTIMES.100.a:0 "集结军队，准备迎战混沌！"
+ TW_ENDTIMES.100.b:0 "向诸神祈祷，寻求庇护。"
+
+ TW_ENDTIMES.200.t:0 "鼠人暴动"
+ TW_ENDTIMES.200.desc:0 "你的领地地下传来了异响。鼠人从隧道中涌出，攻击你的城镇和村庄。地下帝国的总攻已经开始了。"
+ TW_ENDTIMES.200.a:0 "集结军队，消灭鼠人！"
+ TW_ENDTIMES.200.b:0 "封锁隧道，切断他们的退路。"
+
+ TW_ENDTIMES.300.t:0 "亡灵复苏"
+ TW_ENDTIMES.300.desc:0 "墓地的泥土开始松动，亡者从沉睡中醒来。骷髅和僵尸在你的领地中游荡，寻找着生者的血肉。"
+ TW_ENDTIMES.300.a:0 "以信仰之力净化亡灵！"
+ TW_ENDTIMES.300.b:0 "用武力消灭他们！"
+
+ TW_ENDTIMES.400.t:0 "黑暗预兆"
+ TW_ENDTIMES.400.desc:0 "天空中出现了不祥的征兆——血红的月亮、双头的彗星、倒飞的鸟群。祭司们说这是终末之时的预兆。"
+ TW_ENDTIMES.400.a:0 "加强信仰，安抚民心。"
+ TW_ENDTIMES.400.b:0 "利用恐惧，巩固权力。"
+
+ TW_ENDTIMES.500.t:0 "对抗黑暗的联盟"
+ TW_ENDTIMES.500.desc:0 "面对终末之时的威胁，你的邻国提出了结盟的提议。只有团结所有秩序的力量，才能对抗混沌的入侵。"
+ TW_ENDTIMES.500.a:0 "接受联盟，共同抗敌！"
+ TW_ENDTIMES.500.b:0 "先加强自身实力。"
+
+ TW_ENDTIMES.600.t:0 "最终防线"
+ TW_ENDTIMES.600.desc:0 "终末之时的阴影越来越近。你必须做好准备，迎接最终的决战。这将是一场决定世界命运的战争。"
+ TW_ENDTIMES.600.a:0 "全面备战，修筑防线！"
+ TW_ENDTIMES.600.b:0 "亲自训练军队，提升战力。"
+
+ tw_final_stand_prep:0 "最终防线准备"
