@@ -131,3 +131,11 @@ tw_raid_season = {
 	levy_size = 0.1
 	monthly_gold = 2
 }
+
+tw_spy_network = {
+	icon = intrigue_positive
+	intrigue = 3
+	scheme_power = 15
+	hostile_scheme_power_add = 10
+	scheme_resistance_add = 10
+}
