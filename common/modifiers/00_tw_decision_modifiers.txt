@@ -110,3 +110,10 @@ tw_ice_magic = {
 	prowess = 2
 	monthly_piety = 1
 }
+
+tw_ladys_blessing_county = {
+	icon = prestige_positive
+	monthly_income = 2
+	levy_size = 0.1
+	development_growth = 0.2
+}
