@@ -244,3 +244,10 @@ tw_new_roads = {
 	monthly_income = 2
 	levy_reinforcement_rate = 0.2
 }
+
+tw_dynasty_pride = {
+	icon = prestige_positive
+	monthly_prestige = 2
+	monthly_dynasty_prestige_mult = 0.1
+	vassal_opinion = 5
+}
