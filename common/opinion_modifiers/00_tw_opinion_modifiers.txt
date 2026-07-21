@@ -1,0 +1,116 @@
+# Warhammer Fantasy Opinion Modifiers for ThumbWar mod
+
+# Racial hatred opinions
+tw_hates_greenskins = {
+	opinion = -30
+	decaying = no
+}
+
+tw_hates_undead = {
+	opinion = -30
+	decaying = no
+}
+
+tw_hates_chaos = {
+	opinion = -40
+	decaying = no
+}
+
+tw_hates_skaven = {
+	opinion = -30
+	decaying = no
+}
+
+tw_hates_elves = {
+	opinion = -20
+	decaying = no
+}
+
+tw_hates_dwarfs = {
+	opinion = -20
+	decaying = no
+}
+
+# Faction-specific opinions
+tw_grail_vow_honor = {
+	opinion = 20
+	decaying = yes
+	monthly_change = -0.5
+}
+
+tw_waaagh_ally = {
+	opinion = 15
+	decaying = yes
+	monthly_change = -0.3
+}
+
+tw_grudge_recorded = {
+	opinion = -50
+	decaying = no
+}
+
+tw_grudge_settled = {
+	opinion = 20
+	decaying = yes
+	monthly_change = -0.2
+}
+
+tw_blood_tithe = {
+	opinion = -25
+	decaying = yes
+	monthly_change = -0.5
+}
+
+tw_nurgle_blessing_shared = {
+	opinion = 15
+	decaying = yes
+	monthly_change = -0.3
+}
+
+tw_tzeentch_betrayal = {
+	opinion = -40
+	decaying = yes
+	monthly_change = -0.5
+}
+
+tw_vampire_thrall = {
+	opinion = 30
+	decaying = no
+}
+
+tw_skaven_backstab = {
+	opinion = -35
+	decaying = yes
+	monthly_change = -0.5
+}
+
+tw_chaos_corruption_feared = {
+	opinion = -20
+	decaying = yes
+	monthly_change = -0.3
+}
+
+tw_empire_loyalty = {
+	opinion = 25
+	decaying = no
+}
+
+tw_bretonnia_fealty = {
+	opinion = 20
+	decaying = no
+}
+
+tw_dwarf_kinship = {
+	opinion = 20
+	decaying = no
+}
+
+tw_elf_arrogance = {
+	opinion = -10
+	decaying = no
+}
+
+tw_tomb_kings_ancient_pact = {
+	opinion = 15
+	decaying = no
+}
