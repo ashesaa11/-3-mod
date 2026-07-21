@@ -1,0 +1,228 @@
+namespace = TW_ECONOMY
+
+# TW_ECONOMY.100 - Mining boom
+TW_ECONOMY.100 = {
+	type = character_event
+	title = TW_ECONOMY.100.t
+	desc = TW_ECONOMY.100.desc
+	theme = economy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		stewardship >= 8
+		NOT = { has_character_flag = tw_mining_boom_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.8
+	}
+
+	immediate = {
+		set_character_flag = tw_mining_boom_fired
+	}
+
+	option = {
+		name = TW_ECONOMY.100.a
+		add_gold = 200
+		add_prestige = 50
+	}
+
+	option = {
+		name = TW_ECONOMY.100.b
+		add_character_modifier = {
+			modifier = tw_mining_rights
+			years = 10
+		}
+	}
+}
+
+# TW_ECONOMY.200 - Trade fair
+TW_ECONOMY.200 = {
+	type = character_event
+	title = TW_ECONOMY.200.t
+	desc = TW_ECONOMY.200.desc
+	theme = economy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		gold >= 75
+		NOT = { has_character_flag = tw_trade_fair_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.8
+	}
+
+	immediate = {
+		set_character_flag = tw_trade_fair_fired
+	}
+
+	option = {
+		name = TW_ECONOMY.200.a
+		add_gold = -75
+		add_character_modifier = {
+			modifier = tw_trade_fair_host
+			years = 5
+		}
+		add_prestige = 100
+	}
+
+	option = {
+		name = TW_ECONOMY.200.b
+		add_gold = 50
+	}
+}
+
+# TW_ECONOMY.300 - Famine threat
+TW_ECONOMY.300 = {
+	type = character_event
+	title = TW_ECONOMY.300.t
+	desc = TW_ECONOMY.300.desc
+	theme = economy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { has_character_flag = tw_famine_threat_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_famine_threat_fired
+	}
+
+	option = {
+		name = TW_ECONOMY.300.a
+		add_gold = -100
+		add_prestige = 100
+		every_vassal = {
+			limit = { is_ai = yes }
+			add_opinion = {
+				target = root
+				opinion = 10
+			}
+		}
+	}
+
+	option = {
+		name = TW_ECONOMY.300.b
+		add_prestige = -100
+		add_dread = 10
+	}
+}
+
+# TW_ECONOMY.400 - Artisan guild petition
+TW_ECONOMY.400 = {
+	type = character_event
+	title = TW_ECONOMY.400.t
+	desc = TW_ECONOMY.400.desc
+	theme = economy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		stewardship >= 6
+		NOT = { has_character_flag = tw_artisan_guild_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.7
+	}
+
+	immediate = {
+		set_character_flag = tw_artisan_guild_fired
+	}
+
+	option = {
+		name = TW_ECONOMY.400.a
+		add_gold = -50
+		add_character_modifier = {
+			modifier = tw_artisan_patron
+			years = 10
+		}
+	}
+
+	option = {
+		name = TW_ECONOMY.400.b
+		add_stewardship_skill = 1
+	}
+}
+
+# TW_ECONOMY.500 - Smugglers caught
+TW_ECONOMY.500 = {
+	type = character_event
+	title = TW_ECONOMY.500.t
+	desc = TW_ECONOMY.500.desc
+	theme = intrigue
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { has_character_flag = tw_smugglers_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.6
+	}
+
+	immediate = {
+		set_character_flag = tw_smugglers_fired
+	}
+
+	option = {
+		name = TW_ECONOMY.500.a
+		add_gold = 100
+		add_dread = 10
+	}
+
+	option = {
+		name = TW_ECONOMY.500.b
+		add_intrigue_skill = 1
+		add_gold = 50
+	}
+}
+
+# TW_ECONOMY.600 - Road construction
+TW_ECONOMY.600 = {
+	type = character_event
+	title = TW_ECONOMY.600.t
+	desc = TW_ECONOMY.600.desc
+	theme = economy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		gold >= 120
+		stewardship >= 8
+		NOT = { has_character_flag = tw_road_construction_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.7
+	}
+
+	immediate = {
+		set_character_flag = tw_road_construction_fired
+	}
+
+	option = {
+		name = TW_ECONOMY.600.a
+		add_gold = -120
+		capital_county = {
+			add_county_modifier = {
+				modifier = tw_new_roads
+				years = 15
+			}
+		}
+	}
+
+	option = {
+		name = TW_ECONOMY.600.b
+		add_stewardship_skill = 1
+	}
+}

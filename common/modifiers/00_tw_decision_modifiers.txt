@@ -218,3 +218,29 @@ tw_sacred_relic_keeper = {
 	monthly_prestige = 1
 	clergy_opinion = 15
 }
+
+tw_mining_rights = {
+	icon = prestige_positive
+	monthly_gold = 3
+	development_growth = 0.1
+}
+
+tw_trade_fair_host = {
+	icon = prestige_positive
+	monthly_gold = 2
+	monthly_prestige = 1
+}
+
+tw_artisan_patron = {
+	icon = prestige_positive
+	build_speed = -0.15
+	build_gold_cost = -0.1
+	monthly_income = 1
+}
+
+tw_new_roads = {
+	icon = prestige_positive
+	development_growth = 0.25
+	monthly_income = 2
+	levy_reinforcement_rate = 0.2
+}

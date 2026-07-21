@@ -1,0 +1,35 @@
+﻿l_simp_chinese:
+ TW_ECONOMY.100.t:0 "矿业繁荣"
+ TW_ECONOMY.100.desc:0 "你的领地发现了丰富的矿脉！矿工们日夜不停地开采，金银铜铁源源不断地运出。这是一笔巨大的财富。"
+ TW_ECONOMY.100.a:0 "立即开采，充实国库！"
+ TW_ECONOMY.100.b:0 "建立长期采矿权。"
+
+ TW_ECONOMY.200.t:0 "贸易集市"
+ TW_ECONOMY.200.desc:0 "你的领地即将举办一场大型贸易集市。来自四面八方的商人将带来各种奇珍异宝。这将是一个展示你领地繁荣的好机会。"
+ TW_ECONOMY.200.a:0 "大力赞助集市！"
+ TW_ECONOMY.200.b:0 "收取摊位费就好。"
+
+ TW_ECONOMY.300.t:0 "饥荒威胁"
+ TW_ECONOMY.300.desc:0 "今年的收成不好，你的领地面临饥荒的威胁。百姓们饥肠辘辘，如果不采取行动，可能会引发暴动。"
+ TW_ECONOMY.300.a:0 "开仓放粮，救济百姓。"
+ TW_ECONOMY.300.b:0 "让他们自己想办法。"
+
+ TW_ECONOMY.400.t:0 "工匠公会请愿"
+ TW_ECONOMY.400.desc:0 "你的领地中的工匠公会联合向你请愿，请求赞助和保护。他们承诺，如果得到支持，将为你生产更精良的 goods。"
+ TW_ECONOMY.400.a:0 "赞助工匠公会。"
+ TW_ECONOMY.400.b:0 "先提升自己的管理能力。"
+
+ TW_ECONOMY.500.t:0 "走私犯落网"
+ TW_ECONOMY.500.desc:0 "你的卫兵抓获了一群走私犯。他们携带着大量违禁品和未缴税的货物。你可以没收他们的财产，或者...利用他们。"
+ TW_ECONOMY.500.a:0 "没收财产，以儆效尤！"
+ TW_ECONOMY.500.b:0 "让他们为你效力。"
+
+ TW_ECONOMY.600.t:0 "道路建设"
+ TW_ECONOMY.600.desc:0 "你的管家建议修建新的道路网络，连接领地内的各个城镇。这将大幅提升贸易效率和军队调动速度。"
+ TW_ECONOMY.600.a:0 "投资修建道路。"
+ TW_ECONOMY.600.b:0 "先培养工程人才。"
+
+ tw_mining_rights:0 "采矿权"
+ tw_trade_fair_host:0 "贸易集市主办者"
+ tw_artisan_patron:0 "工匠赞助者"
+ tw_new_roads:0 "新道路网络"
