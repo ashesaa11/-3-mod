@@ -103,3 +103,10 @@ tw_ancient_power = {
 	dread_baseline_add = 15
 	monthly_piety = 2
 }
+
+tw_ice_magic = {
+	icon = learning_positive
+	learning = 2
+	prowess = 2
+	monthly_piety = 1
+}
