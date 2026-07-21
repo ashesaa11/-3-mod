@@ -109,3 +109,69 @@ language_lizardmen = {
 	}
 }
 
+heritage_bretonnia = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_bretonnia
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_cathay = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_cathay
+		}
+	}
+	audio_parameter = asian
+}
+
+heritage_ogre = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_ogre
+		}
+	}
+	audio_parameter = european
+}
+
+language_bretonnia = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_bretonnia
+		}
+	}
+	ai_will_do = {
+		value = 10
+	}
+}
+
+language_cathay = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_cathay
+		}
+	}
+	ai_will_do = {
+		value = 10
+	}
+}
+
+language_ogre = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_ogre
+		}
+	}
+	ai_will_do = {
+		value = 10
+	}
+}
+
