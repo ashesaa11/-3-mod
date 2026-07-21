@@ -1,0 +1,306 @@
+namespace = TW_LEGENDS
+
+# TW_LEGENDS.100 - The legend of Sigmar's hammer
+TW_LEGENDS.100 = {
+	type = character_event
+	title = TW_LEGENDS.100.t
+	desc = TW_LEGENDS.100.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		culture = { has_cultural_pillar = heritage_empire }
+		is_ruler = yes
+		piety_level >= 2
+		NOT = { has_character_flag = tw_sigmar_hammer_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_sigmar_hammer_fired
+	}
+
+	option = {
+		name = TW_LEGENDS.100.a
+		add_piety = 300
+		add_prestige = 200
+		add_prowess = 2
+	}
+
+	option = {
+		name = TW_LEGENDS.100.b
+		add_learning_skill = 2
+		add_piety = 200
+	}
+}
+
+# TW_LEGENDS.200 - The Grail Chapel vision
+TW_LEGENDS.200 = {
+	type = character_event
+	title = TW_LEGENDS.200.t
+	desc = TW_LEGENDS.200.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		culture = { has_cultural_pillar = heritage_bretonnia }
+		is_ruler = yes
+		piety_level >= 3
+		NOT = { has_character_flag = tw_grail_vision_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_grail_vision_fired
+	}
+
+	option = {
+		name = TW_LEGENDS.200.a
+		add_piety = 500
+		add_prowess = 3
+		add_character_modifier = {
+			modifier = tw_grail_blessed
+			years = 15
+		}
+	}
+
+	option = {
+		name = TW_LEGENDS.200.b
+		add_prestige = 300
+		add_diplomacy_skill = 2
+	}
+}
+
+# TW_LEGENDS.300 - The Book of Grudges entry
+TW_LEGENDS.300 = {
+	type = character_event
+	title = TW_LEGENDS.300.t
+	desc = TW_LEGENDS.300.desc
+	theme = crown
+	left_portrait = root
+
+	trigger = {
+		culture = { has_cultural_pillar = heritage_dwarf }
+		is_ruler = yes
+		NOT = { has_character_flag = tw_grudge_entry_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.8
+	}
+
+	immediate = {
+		set_character_flag = tw_grudge_entry_fired
+	}
+
+	option = {
+		name = TW_LEGENDS.300.a
+		add_prestige = 300
+		add_prowess = 2
+		add_dread = 10
+	}
+
+	option = {
+		name = TW_LEGENDS.300.b
+		add_diplomacy_skill = 1
+		add_prestige = 100
+	}
+}
+
+# TW_LEGENDS.400 - The Great WAAAGH! prophecy
+TW_LEGENDS.400 = {
+	type = character_event
+	title = TW_LEGENDS.400.t
+	desc = TW_LEGENDS.400.desc
+	theme = war
+	left_portrait = root
+
+	trigger = {
+		culture = { has_cultural_pillar = heritage_orcs }
+		is_ruler = yes
+		prestige_level >= 3
+		NOT = { has_character_flag = tw_waaagh_prophecy_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_waaagh_prophecy_fired
+	}
+
+	option = {
+		name = TW_LEGENDS.400.a
+		add_prestige = 500
+		add_character_modifier = {
+			modifier = tw_waaagh_prophet
+			years = 10
+		}
+	}
+
+	option = {
+		name = TW_LEGENDS.400.b
+		add_martial_skill = 2
+		add_prowess = 2
+	}
+}
+
+# TW_LEGENDS.500 - The Phoenix King's legacy
+TW_LEGENDS.500 = {
+	type = character_event
+	title = TW_LEGENDS.500.t
+	desc = TW_LEGENDS.500.desc
+	theme = learning
+	left_portrait = root
+
+	trigger = {
+		culture = { has_cultural_pillar = heritage_high_elves }
+		is_ruler = yes
+		learning >= 12
+		NOT = { has_character_flag = tw_phoenix_legacy_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_phoenix_legacy_fired
+	}
+
+	option = {
+		name = TW_LEGENDS.500.a
+		add_learning_skill = 2
+		add_prestige = 300
+		add_piety = 200
+	}
+
+	option = {
+		name = TW_LEGENDS.500.b
+		add_diplomacy_skill = 2
+		add_prestige = 200
+	}
+}
+
+# TW_LEGENDS.600 - The Witch King's curse
+TW_LEGENDS.600 = {
+	type = character_event
+	title = TW_LEGENDS.600.t
+	desc = TW_LEGENDS.600.desc
+	theme = intrigue
+	left_portrait = root
+
+	trigger = {
+		culture = { has_cultural_pillar = heritage_dark_elves }
+		is_ruler = yes
+		intrigue >= 12
+		NOT = { has_character_flag = tw_witch_king_curse_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_witch_king_curse_fired
+	}
+
+	option = {
+		name = TW_LEGENDS.600.a
+		add_intrigue_skill = 2
+		add_dread = 20
+		add_prowess = 2
+	}
+
+	option = {
+		name = TW_LEGENDS.600.b
+		add_prestige = 300
+		add_gold = 150
+	}
+}
+
+# TW_LEGENDS.700 - The Dragon Emperor's mandate
+TW_LEGENDS.700 = {
+	type = character_event
+	title = TW_LEGENDS.700.t
+	desc = TW_LEGENDS.700.desc
+	theme = crown
+	left_portrait = root
+
+	trigger = {
+		culture = { has_cultural_pillar = heritage_cathay }
+		is_ruler = yes
+		highest_held_title_tier >= tier_kingdom
+		NOT = { has_character_flag = tw_dragon_mandate_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_dragon_mandate_fired
+	}
+
+	option = {
+		name = TW_LEGENDS.700.a
+		add_prestige = 500
+		add_character_modifier = {
+			modifier = tw_dragon_mandate
+			years = 20
+		}
+	}
+
+	option = {
+		name = TW_LEGENDS.700.b
+		add_learning_skill = 2
+		add_stewardship_skill = 2
+	}
+}
+
+# TW_LEGENDS.800 - The Everchosen's shadow
+TW_LEGENDS.800 = {
+	type = character_event
+	title = TW_LEGENDS.800.t
+	desc = TW_LEGENDS.800.desc
+	theme = war
+	left_portrait = root
+
+	trigger = {
+		faith = { religion_tag = chaos_religion }
+		is_ruler = yes
+		prestige_level >= 3
+		NOT = { has_character_flag = tw_everchosen_shadow_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_everchosen_shadow_fired
+	}
+
+	option = {
+		name = TW_LEGENDS.800.a
+		add_prowess = 3
+		add_dread = 30
+		add_character_modifier = {
+			modifier = tw_everchosen_ambition
+			years = 15
+		}
+	}
+
+	option = {
+		name = TW_LEGENDS.800.b
+		add_martial_skill = 2
+		add_prestige = 300
+	}
+}

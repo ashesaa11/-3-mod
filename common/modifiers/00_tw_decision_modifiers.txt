@@ -179,3 +179,35 @@ tw_infrastructure_boost = {
 	monthly_income = 2
 	build_speed = -0.2
 }
+
+tw_grail_blessed = {
+	icon = prestige_positive
+	prowess = 5
+	monthly_piety = 2
+	knight_effectiveness_mult = 0.2
+	health = 1
+}
+
+tw_waaagh_prophet = {
+	icon = martial_positive
+	prowess = 4
+	levy_size = 0.2
+	raid_speed = 0.3
+	dread_baseline_add = 15
+}
+
+tw_dragon_mandate = {
+	icon = prestige_positive
+	diplomacy = 3
+	stewardship = 2
+	vassal_opinion = 10
+	monthly_prestige = 2
+}
+
+tw_everchosen_ambition = {
+	icon = martial_positive
+	prowess = 5
+	martial = 3
+	dread_baseline_add = 25
+	enemy_hard_casualty_modifier = 0.15
+}
