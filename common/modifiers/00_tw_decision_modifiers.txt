@@ -117,3 +117,17 @@ tw_ladys_blessing_county = {
 	levy_size = 0.1
 	development_growth = 0.2
 }
+
+tw_engineering_progress = {
+	icon = learning_positive
+	development_growth = 0.3
+	build_speed = -0.15
+	monthly_income = 1
+}
+
+tw_raid_season = {
+	icon = martial_positive
+	raid_speed = 0.4
+	levy_size = 0.1
+	monthly_gold = 2
+}
