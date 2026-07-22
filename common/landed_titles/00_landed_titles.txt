@@ -596,7 +596,7 @@
     }
 }
 
-e_empire_of_man = {
+e_southern_realms = {
     color = { 2 225 209 }
     k_estalia = {
         color = { 59 131 193 }
