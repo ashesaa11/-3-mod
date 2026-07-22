@@ -4,7 +4,7 @@
  TW_SCHEMES.100.a:0 "将刺客一网打尽，公开处决！"
  TW_SCHEMES.100.b:0 "秘密审讯，挖出幕后主使。"
 
- TW_SCHEMES.200.t:0 " blackmail 的机会"
+ TW_SCHEMES.200.t:0 " 勒索 的机会"
  TW_SCHEMES.200.desc:0 "你的密探发现了一位封臣的秘密——一个足以毁掉他声誉的丑闻。你可以利用这个秘密来巩固你的权力。"
  TW_SCHEMES.200.a:0 "利用这个秘密！"
  TW_SCHEMES.200.b:0 "暂时按兵不动。"
