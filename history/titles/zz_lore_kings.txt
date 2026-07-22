@@ -1631,13 +1631,13 @@ c_3542 = {
 }
 k_north_lush_kingdom = {
 	2696.1.1 = {
-		holder = 3000068
+		holder = 3000021
 		liege = e_lustria
 	}
 }
 d_titan_peaks = {
 	2696.1.1 = {
-		holder = 3000068
+		holder = 3000021
 		liege = k_north_lush_kingdom
 	}
 }
@@ -2003,5 +2003,12 @@ k_border_princes = {
 	2696.1.1 = {
 		holder = 1000015
 		liege = e_southern_realms
+	}
+}
+
+# Gray Mountains empire holder
+e_gray_mountains = {
+	2696.1.1 = {
+		holder = 3000072
 	}
 }
