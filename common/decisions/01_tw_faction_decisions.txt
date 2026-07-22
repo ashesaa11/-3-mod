@@ -1,0 +1,580 @@
+# Additional faction-specific decisions for underrepresented factions
+
+# === Dwarf - Grudge Settlement ===
+tw_settle_grudge_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 60
+		kingdom = 60
+		empire = 60
+	}
+	desc = tw_settle_grudge_decision_desc
+
+	is_shown = {
+		culture = { has_cultural_pillar = heritage_dwarf }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_settle_grudge_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { has_cultural_pillar = heritage_dwarf }
+		prestige_level >= 2
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+		is_at_war = yes
+	}
+
+	cost = {
+		prestige = 300
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_settle_grudge_decision
+		}
+		add_character_modifier = {
+			modifier = tw_grudge_settled
+			years = 10
+		}
+		add_prestige = 500
+		add_dread = 20
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 80
+	}
+}
+
+# === High Elves - Phoenix Court ===
+tw_phoenix_court_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 60
+		kingdom = 60
+		empire = 60
+	}
+	desc = tw_phoenix_court_decision_desc
+
+	is_shown = {
+		culture = { has_cultural_pillar = heritage_high_elves }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_phoenix_court_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { has_cultural_pillar = heritage_high_elves }
+		prestige_level >= 3
+		learning >= 10
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+	}
+
+	cost = {
+		prestige = 400
+		piety = 200
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_phoenix_court_decision
+		}
+		add_character_modifier = {
+			modifier = tw_phoenix_court
+			years = 15
+		}
+		add_learning_skill = 2
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 70
+	}
+}
+
+# === Dark Elves - Khaine's Blessing ===
+tw_khaine_blessing_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 60
+		kingdom = 60
+		empire = 60
+	}
+	desc = tw_khaine_blessing_decision_desc
+
+	is_shown = {
+		culture = { has_cultural_pillar = heritage_dark_elves }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_khaine_blessing_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { has_cultural_pillar = heritage_dark_elves }
+		piety_level >= 2
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+	}
+
+	cost = {
+		piety = 400
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_khaine_blessing_decision
+		}
+		add_character_modifier = {
+			modifier = tw_khaine_blessed
+			years = 10
+		}
+		add_dread = 30
+		add_prowess = 3
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 85
+	}
+}
+
+# === Norscan - Raiding Season ===
+tw_norscan_raid_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 60
+		kingdom = 60
+		empire = 60
+	}
+	desc = tw_norscan_raid_decision_desc
+
+	is_shown = {
+		culture = { has_cultural_pillar = heritage_norscan }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_norscan_raid_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { has_cultural_pillar = heritage_norscan }
+		prestige_level >= 2
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+		is_at_war = no
+	}
+
+	cost = {
+		prestige = 200
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_norscan_raid_decision
+		}
+		add_character_modifier = {
+			modifier = tw_raid_season
+			years = 5
+		}
+		add_gold = 200
+		add_prestige = 300
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 90
+	}
+}
+
+# === Ogre - Great Feast ===
+tw_ogre_feast_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 60
+		kingdom = 60
+		empire = 60
+	}
+	desc = tw_ogre_feast_decision_desc
+
+	is_shown = {
+		culture = { has_cultural_pillar = heritage_ogre }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_ogre_feast_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { has_cultural_pillar = heritage_ogre }
+		gold >= 200
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+	}
+
+	cost = {
+		gold = 200
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_ogre_feast_decision
+		}
+		add_character_modifier = {
+			modifier = tw_great_feast
+			years = 5
+		}
+		add_prestige = 300
+		every_vassal = {
+			limit = { culture = { has_cultural_pillar = heritage_ogre } }
+			add_opinion = {
+				target = root
+				opinion = 20
+			}
+		}
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 75
+	}
+}
+
+# === Lizardmen - Great Plan ===
+tw_great_plan_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 60
+		kingdom = 60
+		empire = 60
+	}
+	desc = tw_great_plan_decision_desc
+
+	is_shown = {
+		culture = { has_cultural_pillar = heritage_lizardmen }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_great_plan_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { has_cultural_pillar = heritage_lizardmen }
+		learning >= 12
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+	}
+
+	cost = {
+		piety = 300
+		prestige = 200
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_great_plan_decision
+		}
+		add_character_modifier = {
+			modifier = tw_great_plan_active
+			years = 15
+		}
+		add_learning_skill = 2
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 70
+	}
+}
+
+# === Beastman - Herd Gathering ===
+tw_beastman_herd_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 60
+		kingdom = 60
+		empire = 60
+	}
+	desc = tw_beastman_herd_decision_desc
+
+	is_shown = {
+		culture = { has_cultural_pillar = heritage_beastman }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_beastman_herd_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { has_cultural_pillar = heritage_beastman }
+		prestige_level >= 2
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+	}
+
+	cost = {
+		prestige = 200
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_beastman_herd_decision
+		}
+		add_character_modifier = {
+			modifier = tw_herd_gathered
+			years = 5
+		}
+		add_levy_size = 0.2
+		add_prestige = 200
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 85
+	}
+}
+
+# === Vampire Coast - Plunder the Seas ===
+tw_vampire_coast_plunder_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 60
+		kingdom = 60
+		empire = 60
+	}
+	desc = tw_vampire_coast_plunder_decision_desc
+
+	is_shown = {
+		culture = { has_cultural_pillar = heritage_vampire_coast }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_vampire_coast_plunder_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { has_cultural_pillar = heritage_vampire_coast }
+		prestige_level >= 2
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+	}
+
+	cost = {
+		prestige = 200
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_vampire_coast_plunder_decision
+		}
+		add_character_modifier = {
+			modifier = tw_sea_plunder
+			years = 5
+		}
+		add_gold = 250
+		add_dread = 20
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 85
+	}
+}
+
+# === Kislev - Ice Court Summoning ===
+tw_kislev_ice_court_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 60
+		kingdom = 60
+		empire = 60
+	}
+	desc = tw_kislev_ice_court_decision_desc
+
+	is_shown = {
+		culture = { has_cultural_pillar = heritage_kislev }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_kislev_ice_court_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { has_cultural_pillar = heritage_kislev }
+		piety_level >= 2
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+	}
+
+	cost = {
+		piety = 300
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_kislev_ice_court_decision
+		}
+		add_character_modifier = {
+			modifier = tw_ice_court_blessing
+			years = 10
+		}
+		add_piety = 200
+		add_prestige = 200
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 75
+	}
+}
+
+# === Wood Elves - Forest Council ===
+tw_woodelf_council_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 60
+		kingdom = 60
+		empire = 60
+	}
+	desc = tw_woodelf_council_decision_desc
+
+	is_shown = {
+		culture = { has_cultural_pillar = heritage_woodelves }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_woodelf_council_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { has_cultural_pillar = heritage_woodelves }
+		prestige_level >= 2
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+	}
+
+	cost = {
+		prestige = 200
+		piety = 100
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_woodelf_council_decision
+		}
+		add_character_modifier = {
+			modifier = tw_forest_council
+			years = 10
+		}
+		add_prestige = 200
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 70
+	}
+}

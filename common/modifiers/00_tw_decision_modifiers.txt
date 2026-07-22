@@ -295,3 +295,68 @@ tw_final_stand_prep = {
 	levy_size = 0.2
 	dread_baseline_add = 10
 }
+
+# Faction decision modifiers
+
+tw_grudge_settled = {
+	icon = martial_positive
+	prowess = 3
+	dread_baseline_add = 15
+	monthly_prestige = 2
+}
+
+tw_phoenix_court = {
+	icon = learning_positive
+	learning = 3
+	monthly_prestige = 2
+	culture_conversion_speed = 0.15
+}
+
+tw_khaine_blessed = {
+	icon = martial_positive
+	prowess = 5
+	dread_baseline_add = 20
+	enemy_hard_casualty_modifier = 0.1
+}
+
+tw_great_feast = {
+	icon = prestige_positive
+	levy_size = 0.15
+	monthly_prestige = 1
+	general_opinion = 10
+}
+
+tw_great_plan_active = {
+	icon = learning_positive
+	learning = 3
+	development_growth = 0.2
+	monthly_piety = 2
+}
+
+tw_herd_gathered = {
+	icon = martial_positive
+	levy_size = 0.2
+	raid_speed = 0.3
+	prowess = 2
+}
+
+tw_sea_plunder = {
+	icon = prestige_positive
+	monthly_gold = 3
+	raid_speed = 0.4
+	dread_baseline_add = 10
+}
+
+tw_ice_court_blessing = {
+	icon = prestige_positive
+	piety_level_impact = 1
+	monthly_piety = 2
+	defender_advantage = 5
+}
+
+tw_forest_council = {
+	icon = prestige_positive
+	diplomacy = 2
+	monthly_prestige = 1
+	vassal_opinion = 10
+}
