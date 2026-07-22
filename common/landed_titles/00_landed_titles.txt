@@ -1330,7 +1330,7 @@ e_gray_mountains = {
 
 e_worlds_edge_mts = {
     color = { 46 216 126 }
-    k_nanbuheiseshanmai = {
+    k_southern_black_mts = {
         color = { 221 76 164 }
         d_silver_road = {
             color = { 200 170 39 }
@@ -20895,7 +20895,7 @@ e_ulthuan = {
             }
         }
     }
-    k_beibuwangguo = {
+    k_northern_ulthuan = {
         color = { 53 64 181 }
         d_nagarythe = {
             color = { 194 142 120 }
