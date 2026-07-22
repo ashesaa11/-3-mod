@@ -643,7 +643,7 @@ d_kumu_forest = {
 }
 d_ancient_path = {
 	2696.1.1 = {
-		holder = 1000146
+		holder = 1002518
 		liege = k_wastelands
 	}
 }
@@ -655,7 +655,7 @@ d_xianequnfeng = {
 }
 d_gangtieaiqiu = {
 	2696.1.1 = {
-		holder = 1000148
+		holder = 1002517
 		liege = k_wastelands
 	}
 }
@@ -1130,7 +1130,7 @@ d_long_tusk_road = {
 }
 d_guntansanjiaozhou = {
 	2696.1.1 = {
-		holder = 1000125
+		holder = 1001160
 		liege = k_nagash_izar
 	}
 }
@@ -1649,7 +1649,7 @@ d_qilianghaian = {
 }
 d_huibaihaian = {
 	2696.1.1 = {
-		holder = 1000161
+		holder = 1002516
 		liege = k_north_lush_kingdom
 	}
 }
@@ -1661,7 +1661,7 @@ d_lusiqiyadixia = {
 }
 d_dixiahaiang = {
 	2696.1.1 = {
-		holder = 1000163
+		holder = 1002515
 		liege = k_north_lush_kingdom
 	}
 }
