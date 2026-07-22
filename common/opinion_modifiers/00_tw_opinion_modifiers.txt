@@ -114,3 +114,111 @@ tw_tomb_kings_ancient_pact = {
 	opinion = 15
 	decaying = no
 }
+
+# Additional faction interaction opinion modifiers
+
+tw_hates_beastmen = {
+	opinion = -30
+	decaying = no
+}
+
+tw_hates_norscan = {
+	opinion = -25
+	decaying = no
+}
+
+tw_hates_ogres = {
+	opinion = -15
+	decaying = no
+}
+
+tw_hates_lizardmen = {
+	opinion = -20
+	decaying = no
+}
+
+tw_hates_vampires = {
+	opinion = -30
+	decaying = no
+}
+
+tw_hates_dark_elves = {
+	opinion = -30
+	decaying = no
+}
+
+tw_hates_high_elves = {
+	opinion = -15
+	decaying = no
+}
+
+tw_hates_tomb_kings = {
+	opinion = -20
+	decaying = no
+}
+
+tw_hates_cathay = {
+	opinion = -10
+	decaying = no
+}
+
+tw_hates_kislev = {
+	opinion = -10
+	decaying = no
+}
+
+tw_dwarf_grudge_respect = {
+	opinion = 15
+	decaying = yes
+	monthly_change = -0.2
+}
+
+tw_elf_ancient_alliance = {
+	opinion = 20
+	decaying = no
+}
+
+tw_empire_solidarity = {
+	opinion = 15
+	decaying = no
+}
+
+tw_bretonnia_chivalry = {
+	opinion = 15
+	decaying = no
+}
+
+tw_chaos_favor = {
+	opinion = 20
+	decaying = yes
+	monthly_change = -0.3
+}
+
+tw_skaven_fear = {
+	opinion = -20
+	decaying = yes
+	monthly_change = -0.2
+}
+
+tw_vampire_dread = {
+	opinion = -25
+	decaying = yes
+	monthly_change = -0.3
+}
+
+tw_beastman_hatred = {
+	opinion = -30
+	decaying = no
+}
+
+tw_norscan_respect = {
+	opinion = 10
+	decaying = yes
+	monthly_change = -0.1
+}
+
+tw_ogre_hunger = {
+	opinion = -10
+	decaying = yes
+	monthly_change = -0.1
+}
