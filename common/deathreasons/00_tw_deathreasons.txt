@@ -68,3 +68,65 @@ death_beastman_raid = {
 	icon = "death_battle.dds"
 	public_knowledge = yes
 }
+
+# Additional faction-specific death reasons
+
+death_ice_court = {
+	icon = "death_natural.dds"
+}
+
+death_great_maw = {
+	icon = "death_natural.dds"
+}
+
+death_old_ones = {
+	icon = "death_unknown.dds"
+}
+
+death_forest_spirit = {
+	icon = "death_natural.dds"
+}
+
+death_dwarf_grudge = {
+	icon = "death_battle.dds"
+}
+
+death_kislev_winter = {
+	icon = "death_natural.dds"
+}
+
+death_cathay_harmony = {
+	icon = "death_natural.dds"
+}
+
+death_ogre_feast = {
+	icon = "death_natural.dds"
+}
+
+death_lizardmen_plan = {
+	icon = "death_unknown.dds"
+}
+
+death_woodelf_arrow = {
+	icon = "death_battle.dds"
+}
+
+death_high_elf_magic = {
+	icon = "death_unknown.dds"
+}
+
+death_dark_elf_sacrifice = {
+	icon = "death_murder.dds"
+}
+
+death_norscan_raid = {
+	icon = "death_battle.dds"
+}
+
+death_vampire_coast_drowning = {
+	icon = "death_natural.dds"
+}
+
+death_chaos_dwarf_forge = {
+	icon = "death_natural.dds"
+}
