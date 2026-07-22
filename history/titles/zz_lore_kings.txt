@@ -1845,3 +1845,138 @@ c_2486 = {
 		liege = d_tyrion_locke
 	}
 }
+
+# Lore hero title assignments ( End Times 2696.1.1)
+
+d_uborik_fortress = {
+	2696.1.1 = {
+		holder = 3000042
+		liege = k_reikland
+	}
+}
+
+d_loren_forest = {
+	2696.1.1 = {
+		holder = 3000043
+		liege = k_middenland
+	}
+}
+
+d_aveheim = {
+	2696.1.1 = {
+		holder = 3000044
+		liege = k_wissenland
+	}
+}
+
+d_mist_hills = {
+	2696.1.1 = {
+		holder = 3000045
+		liege = k_western_marches
+	}
+}
+
+d_south_sylvania = {
+	2696.1.1 = {
+		holder = 3000046
+		liege = k_sylvania
+	}
+}
+
+d_nagarythe = {
+	2696.1.1 = {
+		holder = 3000018
+		liege = k_northern_ulthuan
+	}
+}
+
+d_avalon = {
+	2696.1.1 = {
+		holder = 3000047
+		liege = k_central_kingdom
+	}
+}
+
+d_oak_of_ages = {
+	2696.1.1 = {
+		holder = 3000048
+		liege = k_loren
+	}
+}
+
+d_silver_road = {
+	2696.1.1 = {
+		holder = 3000049
+		liege = k_southern_black_mts
+	}
+}
+
+d_peak_pass = {
+	2696.1.1 = {
+		holder = 3000050
+		liege = k_north_gray_mts
+	}
+}
+
+d_grom_mts = {
+	2696.1.1 = {
+		holder = 3000051
+		liege = k_north_gray_mts
+	}
+}
+
+d_south_worlds_edge = {
+	2696.1.1 = {
+		holder = 3000052
+		liege = k_northern_realms
+	}
+}
+
+d_dayoumingsanjiaozhou = {
+	2696.1.1 = {
+		holder = 3000053
+		liege = k_southern_realms
+	}
+}
+
+d_ancient_giant_land = {
+	2696.1.1 = {
+		holder = 3000054
+		liege = k_ogre_kingdoms
+	}
+}
+
+d_xuezhao = {
+	2696.1.1 = {
+		holder = 3000055
+		liege = k_central_wastes
+	}
+}
+
+d_shattered_realm = {
+	2696.1.1 = {
+		holder = 3000056
+		liege = k_western_wastes
+	}
+}
+
+d_north_chaos_wastes = {
+	2696.1.1 = {
+		holder = 3000057
+		liege = k_western_wastes
+	}
+}
+
+d_elama_summoners = {
+	2696.1.1 = {
+		holder = 3000058
+		liege = k_northern_forests
+	}
+}
+
+d_haiguiqundao = {
+	2696.1.1 = {
+		holder = 3000059
+		liege = k_central_lush_kingdom
+	}
+}
