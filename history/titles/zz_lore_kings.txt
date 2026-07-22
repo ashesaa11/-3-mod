@@ -576,7 +576,7 @@ c_2062 = {
 		liege = d_kesikui
 	}
 }
-k_beibuwangguo = {
+k_northern_ulthuan = {
 	2696.1.1 = {
 		holder = 3000017
 		liege = e_ulthuan
@@ -585,19 +585,19 @@ k_beibuwangguo = {
 d_nagarythe = {
 	2696.1.1 = {
 		holder = 3000017
-		liege = k_beibuwangguo
+		liege = k_northern_ulthuan
 	}
 }
 d_kaienshengdian = {
 	2696.1.1 = {
 		holder = 1000190
-		liege = k_beibuwangguo
+		liege = k_northern_ulthuan
 	}
 }
 d_charuis = {
 	2696.1.1 = {
 		holder = 1000191
-		liege = k_beibuwangguo
+		liege = k_northern_ulthuan
 	}
 }
 c_1959 = {
@@ -754,7 +754,7 @@ e_worlds_edge_mts = {
 		holder = 3000022
 	}
 }
-k_nanbuheiseshanmai = {
+k_southern_black_mts = {
 	2696.1.1 = {
 		holder = 3000022
 		liege = 0
@@ -763,25 +763,25 @@ k_nanbuheiseshanmai = {
 d_silver_road = {
 	2696.1.1 = {
 		holder = 3000022
-		liege = k_nanbuheiseshanmai
+		liege = k_southern_black_mts
 	}
 }
 d_black_mts_duchy = {
 	2696.1.1 = {
 		holder = 1000024
-		liege = k_nanbuheiseshanmai
+		liege = k_southern_black_mts
 	}
 }
 d_blackwater = {
 	2696.1.1 = {
 		holder = 1000025
-		liege = k_nanbuheiseshanmai
+		liege = k_southern_black_mts
 	}
 }
 d_thunder_valley = {
 	2696.1.1 = {
 		holder = 1000026
-		liege = k_nanbuheiseshanmai
+		liege = k_southern_black_mts
 	}
 }
 c_2424 = {
@@ -1583,7 +1583,7 @@ c_2551 = {
 }
 k_south_lush_kingdom = {
 	2696.1.1 = {
-		holder = 3000059
+		holder = 3000053
 		liege = e_lustria
 	}
 }
@@ -1978,5 +1978,30 @@ d_haiguiqundao = {
 	2696.1.1 = {
 		holder = 3000059
 		liege = k_central_lush_kingdom
+	}
+}
+
+# Southern Realms (human) title assignments
+e_southern_realms = {
+	2696.1.1 = {
+		holder = 1000013
+	}
+}
+k_estalia = {
+	2696.1.1 = {
+		holder = 1000013
+		liege = e_southern_realms
+	}
+}
+k_tilea = {
+	2696.1.1 = {
+		holder = 1000014
+		liege = e_southern_realms
+	}
+}
+k_border_princes = {
+	2696.1.1 = {
+		holder = 1000015
+		liege = e_southern_realms
 	}
 }

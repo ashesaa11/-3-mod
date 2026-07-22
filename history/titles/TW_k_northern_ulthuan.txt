@@ -1,5 +1,5 @@
 ﻿####aosuan
-###beibuwangguo
+###northern_ulthuan
 
 ##najiaruisi
 d_nagarythe = {

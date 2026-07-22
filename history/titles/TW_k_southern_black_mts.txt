@@ -1,5 +1,5 @@
 ﻿####heiseshanmaie
-###nanbuheiseshanmai
+###southern_black_mts
 
 ##baiyinzhilu
 d_silver_road = {
