@@ -1,0 +1,32 @@
+### Generated history for k_ship_graveyard (e_ulthuan)
+## culture=high_elves, religion=asuryan
+
+6594 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+6642 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+6643 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+6697 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+6735 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}

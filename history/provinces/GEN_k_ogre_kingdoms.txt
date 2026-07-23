@@ -1,0 +1,956 @@
+### Generated history for k_ogre_kingdoms (e_ogre_kingdoms)
+## culture=ogre, religion=great_maw
+
+2966 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+2977 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3027 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3036 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3121 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3122 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3133 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3161 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3226 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3240 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3256 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3267 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3275 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3276 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3285 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3309 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3332 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3340 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3341 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3349 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3350 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3361 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3382 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3383 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3423 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3424 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3445 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3446 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3485 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3507 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3518 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3532 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3542 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3569 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3570 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3585 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3610 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3611 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3624 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3637 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3700 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3705 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3713 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3714 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3743 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3745 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3787 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3817 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3818 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3828 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3847 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3893 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3900 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3901 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3936 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3937 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3952 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3963 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3969 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+3977 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4005 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4021 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4034 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4066 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4067 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4096 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4105 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4121 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4133 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4172 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4191 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4192 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4210 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4226 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4234 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4235 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4236 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4245 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4254 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4266 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4317 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4329 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4339 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4340 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4364 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4366 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4373 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4423 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4442 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4459 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4465 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4474 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4480 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4481 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4482 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4495 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4527 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4538 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4578 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4586 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4601 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4623 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4644 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4668 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4687 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4688 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4689 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4699 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4709 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4718 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4743 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4744 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4753 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4768 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4769 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4782 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4783 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4832 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4853 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4868 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4880 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4908 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4910 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4920 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4921 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4929 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4940 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4941 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4959 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4984 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+4993 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5032 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5042 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5068 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5094 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5129 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5130 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5131 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5178 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5179 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5198 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5205 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5218 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5220 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5237 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5260 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5302 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5314 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5323 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5363 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5388 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5392 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5425 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5481 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5595 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5653 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5724 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5782 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}
+
+5888 = {
+	culture = ogre
+	religion = great_maw
+	holding = tribal_holding
+}

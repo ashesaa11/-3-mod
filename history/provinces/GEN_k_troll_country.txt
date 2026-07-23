@@ -1,0 +1,464 @@
+### Generated history for k_troll_country (e_norsca)
+## culture=norscan, religion=dark_gods
+
+236 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+256 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+296 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+300 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+317 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+338 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+352 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+356 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+376 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+377 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+397 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+409 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+459 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+466 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+483 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+498 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+510 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+511 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+515 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+520 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+546 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+549 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+551 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+552 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+555 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+570 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+576 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+582 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+586 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+588 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+600 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+605 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+609 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+622 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+624 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+637 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+638 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+649 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+655 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+664 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+667 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+681 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+682 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+688 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+703 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+706 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+714 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+721 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+728 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+743 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+751 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+754 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+761 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+768 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+779 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+780 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+787 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+788 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+791 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+799 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+801 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+802 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+803 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+815 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+827 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+833 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+834 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+838 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+848 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+858 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+860 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+870 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+888 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+970 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+976 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1022 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1044 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}

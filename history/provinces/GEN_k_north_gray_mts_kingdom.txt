@@ -1,0 +1,122 @@
+### Generated history for k_north_gray_mts_kingdom (e_gray_mountains)
+## culture=dwarf, religion=ancestor_gods
+
+2762 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2863 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3024 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3106 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3188 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3321 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3370 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3458 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3527 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3558 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3565 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3729 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3782 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3796 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3814 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3874 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3922 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3923 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3972 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+4030 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}

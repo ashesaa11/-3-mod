@@ -1,0 +1,812 @@
+### Generated history for k_northern_forests (e_lustria)
+## culture=lizardmen, religion=old_ones
+
+7133 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7170 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7177 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7189 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7230 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7234 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7273 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7278 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7291 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7298 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7309 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7310 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7358 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7362 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7378 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7379 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7386 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7388 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7394 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7409 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7410 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7413 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7424 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7449 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7455 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7462 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7470 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7474 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7475 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7496 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7500 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7503 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7507 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7515 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7520 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7525 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7529 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7545 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7572 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7578 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7579 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7580 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7583 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7591 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7592 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7599 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7601 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7602 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7606 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7613 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7621 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7622 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7625 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7630 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7636 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7642 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7644 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7658 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7661 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7666 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7678 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7691 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7692 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7696 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7699 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7700 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7708 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7709 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7711 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7722 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7723 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7724 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7729 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7748 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7750 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7763 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7768 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7769 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7780 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7784 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7786 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7791 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7807 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7811 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7821 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7832 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7841 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7844 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7847 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7854 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7855 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7862 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7863 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7871 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7872 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7888 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7892 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7899 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7900 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7912 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7920 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7925 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7928 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7934 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7951 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7964 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7966 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7972 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7981 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7986 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7987 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7995 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+7996 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8003 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8008 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8014 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8037 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8039 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8053 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8058 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8078 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8088 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8103 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8110 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8117 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8129 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8185 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8212 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8216 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8231 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8240 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8265 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8281 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8307 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+
+8316 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}

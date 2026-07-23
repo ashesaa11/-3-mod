@@ -1,0 +1,248 @@
+### Generated history for k_carcassonne (None)
+## culture=bretonnia, religion=lady_of_the_lake
+
+4658 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+4704 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+4806 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+4936 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+4949 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5009 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5010 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5062 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5104 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5168 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5189 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5190 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5279 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5291 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5305 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5306 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5320 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5398 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5446 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5466 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5478 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5497 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5540 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5603 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5612 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5641 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5677 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5700 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5772 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5795 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5804 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5832 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5861 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5877 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5891 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5910 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5936 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5965 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+5987 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+6001 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+
+6116 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}

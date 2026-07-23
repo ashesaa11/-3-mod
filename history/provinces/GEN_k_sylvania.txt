@@ -1,0 +1,326 @@
+### Generated history for k_sylvania (e_the_empire)
+## culture=empire, religion=sigmar
+
+2947 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+2991 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3025 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3034 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3067 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3168 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3199 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3250 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3266 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3283 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3322 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3358 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3381 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3392 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3393 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3461 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3498 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3514 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3550 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3608 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3619 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3656 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3687 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3711 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3752 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3753 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3784 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3785 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3808 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3816 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3862 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3876 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+3892 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4003 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4004 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4019 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4047 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4048 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4074 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4171 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4179 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4187 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4207 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4252 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4274 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4309 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4336 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4355 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4395 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4464 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4472 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4640 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4660 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+
+4698 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}

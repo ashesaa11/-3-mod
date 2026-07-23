@@ -1,0 +1,260 @@
+### Generated history for k_western_kingdom (e_ulthuan)
+## culture=high_elves, religion=asuryan
+
+3982 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+4138 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+4214 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+4230 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+4300 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+4352 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+4455 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+4529 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+4530 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+4584 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+4635 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+4702 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+4713 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+4737 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+4815 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+4871 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+4904 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+4916 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5006 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5020 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5037 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5046 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5074 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5080 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5091 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5161 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5201 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5214 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5234 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5273 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5289 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5349 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5356 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5397 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5412 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5494 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5513 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5572 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5591 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5673 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5802 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5866 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+
+5894 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}

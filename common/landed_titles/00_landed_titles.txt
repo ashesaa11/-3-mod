@@ -870,8 +870,6 @@ e_southern_realms = {
                 b_7312 = { province = 7312 }
                 b_7349 = { province = 7349 }
             }
-            c_252 = {
-                color = { 214 167 22 }
                 b_7261 = { province = 7261 }
                 b_7287 = { province = 7287 }
                 b_7371 = { province = 7371 }
@@ -1496,16 +1494,10 @@ e_worlds_edge_mts = {
                 color = { 224 159 201 }
                 b_5150 = { province = 5150 }
             }
-            c_2648 = {
-                color = { 15 223 32 }
                 b_5688 = { province = 5688 }
             }
-            c_2649 = {
-                color = { 71 39 171 }
                 b_5642 = { province = 5642 }
             }
-            c_2650 = {
-                color = { 219 185 218 }
                 b_5480 = { province = 5480 }
             }
         }
@@ -6778,8 +6770,6 @@ e_badlands = {
                 b_7373 = { province = 7373 }
                 b_7325 = { province = 7325 }
             }
-            c_3200 = {
-                color = { 96 206 138 }
                 b_7453 = { province = 7453 }
             }
         }
@@ -7617,8 +7607,6 @@ e_nehekhara = {
                 b_8302 = { province = 8302 }
                 b_8264 = { province = 8264 }
             }
-            c_325 = {
-                color = { 14 109 31 }
                 b_8220 = { province = 8220 }
                 b_8118 = { province = 8118 }
                 b_8315 = { province = 8315 }
@@ -8367,32 +8355,22 @@ e_nehekhara = {
         color = { 248 244 79 }
         d_siliezhidi = {
             color = { 123 38 92 }
-            c_3348 = {
-                color = { 174 62 123 }
                 b_8050 = { province = 8050 }
                 b_8001 = { province = 8001 }
                 b_7973 = { province = 7973 }
             }
-            c_3349 = {
-                color = { 0 245 132 }
                 b_7882 = { province = 7882 }
                 b_7946 = { province = 7946 }
                 b_7931 = { province = 7931 }
             }
-            c_3350 = {
-                color = { 175 255 142 }
                 b_7895 = { province = 7895 }
                 b_7955 = { province = 7955 }
                 b_7902 = { province = 7902 }
             }
-            c_3351 = {
-                color = { 248 118 26 }
                 b_8085 = { province = 8085 }
                 b_8115 = { province = 8115 }
                 b_8070 = { province = 8070 }
             }
-            c_3352 = {
-                color = { 154 127 107 }
                 b_8002 = { province = 8002 }
             }
             c_3301 = {
@@ -9232,34 +9210,22 @@ e_nehekhara = {
                 b_8967 = { province = 8967 }
                 b_8941 = { province = 8941 }
             }
-            c_3609 = {
-                color = { 188 139 44 }
                 b_8863 = { province = 8863 }
             }
-            c_3605 = {
-                color = { 217 123 207 }
                 b_8924 = { province = 8924 }
                 b_8880 = { province = 8880 }
                 b_8923 = { province = 8923 }
                 b_8860 = { province = 8860 }
             }
-            c_3610 = {
-                color = { 196 204 187 }
                 b_8967 = { province = 8967 }
                 b_8941 = { province = 8941 }
             }
-            c_3606 = {
-                color = { 241 85 64 }
                 b_8974 = { province = 8974 }
                 b_9008 = { province = 9008 }
                 b_8937 = { province = 8937 }
             }
-            c_3607 = {
-                color = { 156 146 112 }
                 b_8999 = { province = 8999 }
             }
-            c_3608 = {
-                color = { 13 27 95 }
                 b_9009 = { province = 9009 }
             }
             c_279 = {
@@ -9512,8 +9478,6 @@ e_chaos_wastes = {
                 b_400 = { province = 400 }
                 b_528 = { province = 528 }
             }
-            c_899 = {
-                color = { 196 24 178 }
                 b_621 = { province = 621 }
             }
             c_79 = {
@@ -11623,8 +11587,6 @@ e_chaos_wastes = {
                 b_2956 = { province = 2956 }
                 b_2800 = { province = 2800 }
             }
-            c_549 = {
-                color = { 213 67 83 }
                 b_2911 = { province = 2911 }
                 b_2757 = { province = 2757 }
                 b_3094 = { province = 3094 }
@@ -11792,41 +11754,29 @@ e_ogre_kingdoms = {
                 color = { 172 148 120 }
                 b_4134 = { province = 4134 }
             }
-            c_1862 = {
-                color = { 235 227 184 }
                 b_2952 = { province = 2952 }
                 b_3036 = { province = 3036 }
                 b_2966 = { province = 2966 }
             }
-            c_1863 = {
-                color = { 171 116 26 }
                 b_3041 = { province = 3041 }
                 b_2977 = { province = 2977 }
                 b_3122 = { province = 3122 }
             }
-            c_1864 = {
-                color = { 39 78 46 }
                 b_3214 = { province = 3214 }
                 b_3121 = { province = 3121 }
                 b_3161 = { province = 3161 }
                 b_3027 = { province = 3027 }
             }
-            c_1860 = {
-                color = { 232 140 19 }
                 b_3375 = { province = 3375 }
                 b_3507 = { province = 3507 }
                 b_3276 = { province = 3276 }
                 b_3383 = { province = 3383 }
             }
-            c_1859 = {
-                color = { 138 93 176 }
                 b_3366 = { province = 3366 }
                 b_3240 = { province = 3240 }
                 b_3332 = { province = 3332 }
                 b_3485 = { province = 3485 }
             }
-            c_1861 = {
-                color = { 41 228 184 }
                 b_3678 = { province = 3678 }
             }
         }
@@ -12178,8 +12128,6 @@ e_ogre_kingdoms = {
                 b_4481 = { province = 4481 }
                 b_4783 = { province = 4783 }
             }
-            c_2324 = {
-                color = { 84 78 247 }
                 b_4754 = { province = 4754 }
                 b_4687 = { province = 4687 }
                 b_4668 = { province = 4668 }
@@ -12761,8 +12709,6 @@ e_ogre_kingdoms = {
                 b_6860 = { province = 6860 }
                 b_6861 = { province = 6861 }
             }
-            c_479 = {
-                color = { 63 0 46 }
                 b_6741 = { province = 6741 }
                 b_6765 = { province = 6765 }
                 b_6622 = { province = 6622 }
@@ -13373,8 +13319,6 @@ e_cathay = {
                 b_3851 = { province = 3851 }
                 b_3659 = { province = 3659 }
             }
-            c_170 = {
-                color = { 43 82 99 }
                 b_3917 = { province = 3917 }
                 b_3702 = { province = 3702 }
                 b_3652 = { province = 3652 }
@@ -13975,8 +13919,6 @@ e_cathay = {
                 b_5346 = { province = 5346 }
                 b_5511 = { province = 5511 }
             }
-            c_415 = {
-                color = { 231 160 29 }
                 b_5298 = { province = 5298 }
                 b_5452 = { province = 5452 }
                 b_5421 = { province = 5421 }
@@ -14006,8 +13948,6 @@ e_cathay = {
                 b_5752 = { province = 5752 }
                 b_5520 = { province = 5520 }
             }
-            c_457 = {
-                color = { 82 21 160 }
                 b_5277 = { province = 5277 }
                 b_5379 = { province = 5379 }
             }
@@ -14031,8 +13971,6 @@ e_cathay = {
                 b_5769 = { province = 5769 }
                 b_5649 = { province = 5649 }
             }
-            c_270 = {
-                color = { 170 142 166 }
                 b_5650 = { province = 5650 }
                 b_5752 = { province = 5752 }
                 b_5520 = { province = 5520 }
@@ -14048,8 +13986,6 @@ e_cathay = {
                 b_6007 = { province = 6007 }
                 b_6076 = { province = 6076 }
             }
-            c_97 = {
-                color = { 16 75 124 }
                 b_548 = { province = 548 }
                 b_5792 = { province = 5792 }
                 b_5824 = { province = 5824 }
@@ -14842,131 +14778,87 @@ e_cathay = {
         color = { 34 119 11 }
         d_tiantingheyuan = {
             color = { 85 69 167 }
-            c_2551 = {
-                color = { 90 70 163 }
                 b_5902 = { province = 5902 }
                 b_5768 = { province = 5768 }
                 b_5963 = { province = 5963 }
             }
-            c_2552 = {
-                color = { 183 90 11 }
                 b_5469 = { province = 5469 }
                 b_5527 = { province = 5527 }
                 b_5589 = { province = 5589 }
             }
-            c_2553 = {
-                color = { 20 108 78 }
                 b_5561 = { province = 5561 }
                 b_5638 = { province = 5638 }
                 b_5806 = { province = 5806 }
             }
-            c_2554 = {
-                color = { 220 102 25 }
                 b_5845 = { province = 5845 }
                 b_5864 = { province = 5864 }
                 b_5977 = { province = 5977 }
             }
-            c_2555 = {
-                color = { 65 227 11 }
                 b_5750 = { province = 5750 }
                 b_5799 = { province = 5799 }
                 b_5681 = { province = 5681 }
                 b_5660 = { province = 5660 }
             }
-            c_2556 = {
-                color = { 172 228 177 }
                 b_5914 = { province = 5914 }
                 b_6034 = { province = 6034 }
                 b_5939 = { province = 5939 }
             }
-            c_2557 = {
-                color = { 66 143 188 }
                 b_6168 = { province = 6168 }
                 b_6019 = { province = 6019 }
                 b_6245 = { province = 6245 }
                 b_6119 = { province = 6119 }
             }
-            c_2558 = {
-                color = { 149 98 66 }
                 b_6184 = { province = 6184 }
                 b_6114 = { province = 6114 }
                 b_6339 = { province = 6339 }
                 b_6121 = { province = 6121 }
             }
-            c_2559 = {
-                color = { 143 33 12 }
                 b_6254 = { province = 6254 }
                 b_6262 = { province = 6262 }
                 b_6308 = { province = 6308 }
                 b_6359 = { province = 6359 }
             }
-            c_2560 = {
-                color = { 176 238 131 }
                 b_6169 = { province = 6169 }
                 b_6246 = { province = 6246 }
                 b_6214 = { province = 6214 }
             }
-            c_2561 = {
-                color = { 155 250 67 }
                 b_5510 = { province = 5510 }
                 b_5377 = { province = 5377 }
                 b_5419 = { province = 5419 }
             }
-            c_2562 = {
-                color = { 108 95 5 }
                 b_6276 = { province = 6276 }
                 b_6374 = { province = 6374 }
                 b_6286 = { province = 6286 }
                 b_6292 = { province = 6292 }
             }
-            c_2563 = {
-                color = { 222 115 37 }
                 b_6375 = { province = 6375 }
             }
-            c_2564 = {
-                color = { 215 176 179 }
                 b_6087 = { province = 6087 }
                 b_5969 = { province = 5969 }
                 b_6073 = { province = 6073 }
             }
-            c_2565 = {
-                color = { 74 194 89 }
                 b_5682 = { province = 5682 }
                 b_5528 = { province = 5528 }
                 b_5761 = { province = 5761 }
             }
-            c_2566 = {
-                color = { 171 190 4 }
                 b_6142 = { province = 6142 }
             }
-            c_2567 = {
-                color = { 244 197 173 }
                 b_5336 = { province = 5336 }
                 b_5296 = { province = 5296 }
                 b_5324 = { province = 5324 }
             }
-            c_2568 = {
-                color = { 37 24 46 }
                 b_5596 = { province = 5596 }
             }
-            c_2569 = {
-                color = { 243 3 19 }
                 b_6096 = { province = 6096 }
                 b_6028 = { province = 6028 }
                 b_5933 = { province = 5933 }
                 b_6066 = { province = 6066 }
             }
-            c_2570 = {
-                color = { 238 35 30 }
                 b_6005 = { province = 6005 }
                 b_6120 = { province = 6120 }
             }
-            c_2571 = {
-                color = { 84 23 107 }
                 b_5749 = { province = 5749 }
             }
-            c_2572 = {
-                color = { 16 98 131 }
                 b_6079 = { province = 6079 }
             }
             c_2781 = {
@@ -15224,8 +15116,6 @@ e_cathay = {
                 b_6264 = { province = 6264 }
                 b_6178 = { province = 6178 }
             }
-            c_493 = {
-                color = { 247 52 47 }
                 b_6174 = { province = 6174 }
                 b_6325 = { province = 6325 }
                 b_6452 = { province = 6452 }
@@ -15370,8 +15260,6 @@ e_cathay = {
                 color = { 126 223 114 }
                 b_7006 = { province = 7006 }
             }
-            c_3125 = {
-                color = { 114 228 160 }
                 b_7111 = { province = 7111 }
             }
             c_497 = {
@@ -15400,8 +15288,6 @@ e_cathay = {
                 b_6386 = { province = 6386 }
                 b_6464 = { province = 6464 }
             }
-            c_68 = {
-                color = { 71 239 81 }
                 b_6218 = { province = 6218 }
                 b_6369 = { province = 6369 }
                 b_6179 = { province = 6179 }
@@ -15419,26 +15305,18 @@ e_cathay = {
                 b_6313 = { province = 6313 }
                 b_6255 = { province = 6255 }
             }
-            c_107 = {
-                color = { 127 107 171 }
                 b_6208 = { province = 6208 }
                 b_6264 = { province = 6264 }
                 b_6178 = { province = 6178 }
             }
-            c_272 = {
-                color = { 44 189 135 }
                 b_6225 = { province = 6225 }
                 b_6067 = { province = 6067 }
                 b_6326 = { province = 6326 }
             }
-            c_510 = {
-                color = { 245 141 2 }
                 b_5839 = { province = 5839 }
                 b_6007 = { province = 6007 }
                 b_6076 = { province = 6076 }
             }
-            c_2739 = {
-                color = { 121 13 244 }
                 b_5986 = { province = 5986 }
             }
             c_84 = {
@@ -16581,8 +16459,6 @@ e_naggaroth = {
                 b_1640 = { province = 1640 }
                 b_1603 = { province = 1603 }
             }
-            c_1351 = {
-                color = { 53 42 103 }
                 b_1883 = { province = 1883 }
                 b_1849 = { province = 1849 }
             }
@@ -17691,8 +17567,6 @@ e_naggaroth = {
                 b_5003 = { province = 5003 }
                 b_4954 = { province = 4954 }
             }
-            c_179 = {
-                color = { 66 72 191 }
                 b_4859 = { province = 4859 }
                 b_4774 = { province = 4774 }
                 b_4657 = { province = 4657 }
@@ -17708,8 +17582,6 @@ e_naggaroth = {
                 color = { 236 216 74 }
                 b_4795 = { province = 4795 }
             }
-            c_179 = {
-                color = { 29 174 19 }
                 b_4859 = { province = 4859 }
                 b_4774 = { province = 4774 }
                 b_4657 = { province = 4657 }
@@ -17718,8 +17590,6 @@ e_naggaroth = {
                 color = { 252 127 123 }
                 b_4860 = { province = 4860 }
             }
-            c_181 = {
-                color = { 187 176 212 }
                 b_4914 = { province = 4914 }
                 b_4979 = { province = 4979 }
                 b_4760 = { province = 4760 }
@@ -17737,46 +17607,30 @@ e_naggaroth = {
                 b_5101 = { province = 5101 }
                 b_5210 = { province = 5210 }
             }
-            c_2513 = {
-                color = { 181 128 250 }
                 b_5136 = { province = 5136 }
                 b_5160 = { province = 5160 }
                 b_5227 = { province = 5227 }
             }
-            c_2516 = {
-                color = { 165 249 209 }
                 b_5268 = { province = 5268 }
             }
-            c_2515 = {
-                color = { 124 125 127 }
                 b_5252 = { province = 5252 }
             }
-            c_2514 = {
-                color = { 125 162 94 }
                 b_5475 = { province = 5475 }
                 b_5318 = { province = 5318 }
                 b_5564 = { province = 5564 }
                 b_5553 = { province = 5553 }
             }
-            c_2517 = {
-                color = { 108 171 174 }
                 b_5436 = { province = 5436 }
             }
-            c_2482 = {
-                color = { 90 119 65 }
                 b_5102 = { province = 5102 }
                 b_4961 = { province = 4961 }
                 b_5186 = { province = 5186 }
             }
-            c_2483 = {
-                color = { 42 87 46 }
                 b_4980 = { province = 4980 }
                 b_5036 = { province = 5036 }
                 b_5018 = { province = 5018 }
                 b_5137 = { province = 5137 }
             }
-            c_2484 = {
-                color = { 0 245 127 }
                 b_5223 = { province = 5223 }
             }
             c_312 = {
@@ -18187,19 +18041,13 @@ e_naggaroth = {
                 color = { 45 42 233 }
                 b_6294 = { province = 6294 }
             }
-            c_2922 = {
-                color = { 133 42 133 }
                 b_6423 = { province = 6423 }
                 b_6418 = { province = 6418 }
                 b_6335 = { province = 6335 }
             }
-            c_2923 = {
-                color = { 150 142 181 }
                 b_6604 = { province = 6604 }
                 b_6489 = { province = 6489 }
             }
-            c_2921 = {
-                color = { 54 237 176 }
                 b_6618 = { province = 6618 }
                 b_6603 = { province = 6603 }
                 b_6566 = { province = 6566 }
@@ -18459,8 +18307,6 @@ e_naggaroth = {
                 b_7029 = { province = 7029 }
                 b_7030 = { province = 7030 }
             }
-            c_620 = {
-                color = { 48 244 103 }
                 b_7031 = { province = 7031 }
             }
         }
@@ -18535,13 +18381,9 @@ e_lustria = {
                 b_7424 = { province = 7424 }
                 b_7462 = { province = 7462 }
             }
-            c_3171 = {
-                color = { 179 135 140 }
                 b_7377 = { province = 7377 }
                 b_7362 = { province = 7362 }
             }
-            c_503 = {
-                color = { 183 208 208 }
                 b_7342 = { province = 7342 }
                 b_7386 = { province = 7386 }
                 b_7424 = { province = 7424 }
@@ -18550,29 +18392,19 @@ e_lustria = {
         }
         d_ruxingconglin = {
             color = { 148 142 15 }
-            c_3173 = {
-                color = { 251 136 22 }
                 b_7402 = { province = 7402 }
                 b_7474 = { province = 7474 }
             }
-            c_3174 = {
-                color = { 206 158 154 }
                 b_7387 = { province = 7387 }
                 b_7378 = { province = 7378 }
                 b_7379 = { province = 7379 }
             }
-            c_3175 = {
-                color = { 17 229 247 }
                 b_7473 = { province = 7473 }
                 b_7410 = { province = 7410 }
                 b_7455 = { province = 7455 }
             }
-            c_3176 = {
-                color = { 40 87 121 }
                 b_7476 = { province = 7476 }
             }
-            c_571 = {
-                color = { 164 77 146 }
                 b_7556 = { province = 7556 }
             }
             c_3201 = {
@@ -19157,8 +18989,6 @@ e_lustria = {
                 b_8455 = { province = 8455 }
                 b_8410 = { province = 8410 }
             }
-            c_3494 = {
-                color = { 84 92 110 }
                 b_8384 = { province = 8384 }
             }
         }
@@ -19869,8 +19699,6 @@ e_lustria = {
                 b_9004 = { province = 9004 }
                 b_9014 = { province = 9014 }
             }
-            c_386 = {
-                color = { 124 4 90 }
                 b_9031 = { province = 9031 }
                 b_9058 = { province = 9058 }
                 b_8995 = { province = 8995 }
@@ -20091,38 +19919,24 @@ e_south_chaos_wastes = {
                 color = { 184 220 3 }
                 b_9344 = { province = 9344 }
             }
-            c_116 = {
-                color = { 99 217 109 }
                 b_9389 = { province = 9389 }
                 b_9385 = { province = 9385 }
                 b_9404 = { province = 9404 }
             }
-            c_3691 = {
-                color = { 171 116 17 }
                 b_9277 = { province = 9277 }
                 b_9276 = { province = 9276 }
             }
-            c_3693 = {
-                color = { 58 142 230 }
                 b_9303 = { province = 9303 }
             }
-            c_3694 = {
-                color = { 151 108 19 }
                 b_9323 = { province = 9323 }
             }
-            c_3692 = {
-                color = { 170 22 187 }
                 b_9357 = { province = 9357 }
                 b_9386 = { province = 9386 }
                 b_9390 = { province = 9390 }
                 b_9348 = { province = 9348 }
             }
-            c_3696 = {
-                color = { 40 207 58 }
                 b_9414 = { province = 9414 }
             }
-            c_3695 = {
-                color = { 84 8 219 }
                 b_9281 = { province = 9281 }
                 b_9301 = { province = 9301 }
                 b_9336 = { province = 9336 }
@@ -20401,22 +20215,14 @@ e_south_chaos_wastes = {
                 b_9387 = { province = 9387 }
                 b_9413 = { province = 9413 }
             }
-            c_3708 = {
-                color = { 113 210 144 }
                 b_9393 = { province = 9393 }
             }
-            c_3709 = {
-                color = { 36 179 11 }
                 b_9374 = { province = 9374 }
                 b_9379 = { province = 9379 }
                 b_9350 = { province = 9350 }
             }
-            c_3711 = {
-                color = { 15 108 106 }
                 b_9329 = { province = 9329 }
             }
-            c_3710 = {
-                color = { 13 129 218 }
                 b_9403 = { province = 9403 }
                 b_9352 = { province = 9352 }
                 b_9347 = { province = 9347 }
@@ -20518,8 +20324,6 @@ e_south_chaos_wastes = {
                 b_9283 = { province = 9283 }
                 b_9287 = { province = 9287 }
             }
-            c_286 = {
-                color = { 26 140 70 }
                 b_9394 = { province = 9394 }
             }
             c_605 = {
@@ -20552,8 +20356,6 @@ e_south_chaos_wastes = {
                 color = { 249 113 26 }
                 b_9416 = { province = 9416 }
             }
-            c_286 = {
-                color = { 72 119 28 }
                 b_9394 = { province = 9394 }
             }
         }
@@ -20816,8 +20618,6 @@ e_ulthuan = {
                 b_5201 = { province = 5201 }
                 b_5074 = { province = 5074 }
             }
-            c_2217 = {
-                color = { 141 246 190 }
                 b_5108 = { province = 5108 }
                 b_5037 = { province = 5037 }
                 b_5006 = { province = 5006 }
@@ -21173,8 +20973,6 @@ e_ulthuan = {
                 color = { 124 197 51 }
                 b_3247 = { province = 3247 }
             }
-            c_2062 = {
-                color = { 152 205 34 }
                 b_3581 = { province = 3581 }
                 b_3555 = { province = 3555 }
             }
@@ -21195,8 +20993,6 @@ e_ulthuan = {
                 b_3930 = { province = 3930 }
                 b_3889 = { province = 3889 }
             }
-            c_471 = {
-                color = { 196 126 85 }
                 b_3871 = { province = 3871 }
                 b_4016 = { province = 4016 }
                 b_3960 = { province = 3960 }
@@ -21261,8 +21057,6 @@ e_ulthuan = {
                 b_5414 = { province = 5414 }
                 b_5211 = { province = 5211 }
             }
-            c_340 = {
-                color = { 194 201 117 }
                 b_4128 = { province = 4128 }
                 b_4358 = { province = 4358 }
                 b_4071 = { province = 4071 }
@@ -21309,8 +21103,6 @@ e_ulthuan = {
                 b_5008 = { province = 5008 }
                 b_4627 = { province = 4627 }
             }
-            c_533 = {
-                color = { 206 45 246 }
                 b_4889 = { province = 4889 }
                 b_4926 = { province = 4926 }
                 b_4763 = { province = 4763 }
@@ -21348,8 +21140,6 @@ e_ulthuan = {
                 b_4996 = { province = 4996 }
                 b_4956 = { province = 4956 }
             }
-            c_165 = {
-                color = { 205 238 17 }
                 b_4826 = { province = 4826 }
                 b_4716 = { province = 4716 }
                 b_5008 = { province = 5008 }
@@ -21398,8 +21188,6 @@ e_ulthuan = {
                 b_5369 = { province = 5369 }
                 b_5465 = { province = 5465 }
             }
-            c_2622 = {
-                color = { 184 223 94 }
                 b_5454 = { province = 5454 }
                 b_5414 = { province = 5414 }
                 b_5211 = { province = 5211 }
@@ -21452,8 +21240,6 @@ e_ulthuan = {
                 b_5698 = { province = 5698 }
                 b_5476 = { province = 5476 }
             }
-            c_103 = {
-                color = { 137 220 65 }
                 b_5652 = { province = 5652 }
                 b_5574 = { province = 5574 }
                 b_5770 = { province = 5770 }
@@ -21485,19 +21271,13 @@ e_ulthuan = {
                 b_5699 = { province = 5699 }
                 b_5860 = { province = 5860 }
             }
-            c_2773 = {
-                color = { 213 115 173 }
                 b_5786 = { province = 5786 }
                 b_5819 = { province = 5819 }
             }
-            c_526 = {
-                color = { 48 161 94 }
                 b_5628 = { province = 5628 }
                 b_5720 = { province = 5720 }
                 b_5755 = { province = 5755 }
             }
-            c_222 = {
-                color = { 3 98 169 }
                 b_5765 = { province = 5765 }
                 b_5699 = { province = 5699 }
                 b_5860 = { province = 5860 }
@@ -21697,8 +21477,6 @@ e_ulthuan = {
                 b_5567 = { province = 5567 }
                 b_5674 = { province = 5674 }
             }
-            c_463 = {
-                color = { 123 165 43 }
                 b_5597 = { province = 5597 }
                 b_5651 = { province = 5651 }
                 b_5713 = { province = 5713 }
@@ -21716,8 +21494,6 @@ e_ulthuan = {
                 b_5697 = { province = 5697 }
                 b_5634 = { province = 5634 }
             }
-            c_302 = {
-                color = { 213 204 89 }
                 b_5522 = { province = 5522 }
                 b_5567 = { province = 5567 }
                 b_5674 = { province = 5674 }
@@ -21753,8 +21529,6 @@ e_ulthuan = {
                 b_5617 = { province = 5617 }
                 b_5496 = { province = 5496 }
             }
-            c_103 = {
-                color = { 190 122 83 }
                 b_5652 = { province = 5652 }
                 b_5574 = { province = 5574 }
                 b_5770 = { province = 5770 }
@@ -21795,18 +21569,12 @@ e_ulthuan = {
                 color = { 42 171 198 }
                 b_5404 = { province = 5404 }
             }
-            c_2144 = {
-                color = { 131 120 4 }
                 b_4259 = { province = 4259 }
                 b_4353 = { province = 4353 }
                 b_4354 = { province = 4354 }
             }
-            c_2151 = {
-                color = { 203 65 227 }
                 b_4248 = { province = 4248 }
             }
-            c_2150 = {
-                color = { 120 238 134 }
                 b_4089 = { province = 4089 }
             }
             c_145 = {
@@ -21840,8 +21608,6 @@ e_ulthuan = {
                 b_4436 = { province = 4436 }
                 b_4404 = { province = 4404 }
             }
-            c_242 = {
-                color = { 49 46 133 }
                 b_4594 = { province = 4594 }
                 b_4462 = { province = 4462 }
                 b_4703 = { province = 4703 }
@@ -21871,24 +21637,16 @@ e_ulthuan = {
                 b_5023 = { province = 5023 }
                 b_5117 = { province = 5117 }
             }
-            c_2521 = {
-                color = { 168 155 172 }
                 b_5215 = { province = 5215 }
                 b_5147 = { province = 5147 }
             }
-            c_2520 = {
-                color = { 206 61 172 }
                 b_5242 = { province = 5242 }
             }
-            c_2518 = {
-                color = { 144 166 172 }
                 b_5350 = { province = 5350 }
                 b_5368 = { province = 5368 }
                 b_5262 = { province = 5262 }
                 b_5390 = { province = 5390 }
             }
-            c_2522 = {
-                color = { 24 28 224 }
                 b_5404 = { province = 5404 }
             }
         }

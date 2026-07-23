@@ -635,8 +635,8 @@
 }
 #286
 9394 = {
-	culture = chaos_daemon
-	religion = chaos_daemon
+	culture = tomb_kings
+	religion = nehekhara
 	holding = tribal_holding
 }
 #605
@@ -677,7 +677,7 @@
 }
 #286
 9394 = {
-	culture = chaos_daemon
-	religion = chaos_daemon
+	culture = tomb_kings
+	religion = nehekhara
 	holding = tribal_holding
 }

@@ -1,0 +1,512 @@
+### Generated history for k_southern_realms (e_nehekhara)
+## culture=tomb_kings, religion=nehekhara
+
+8054 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8061 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8095 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8096 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8097 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8143 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8150 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8160 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8219 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8222 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8254 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8266 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8267 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8273 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8289 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8310 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8313 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8321 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8361 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8366 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8383 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8392 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8397 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8400 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8406 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8417 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8418 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8424 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8425 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8431 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8440 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8446 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8453 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8461 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8462 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8463 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8464 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8476 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8481 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8483 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8485 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8486 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8495 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8503 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8520 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8521 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8522 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8525 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8536 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8537 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8544 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8546 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8559 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8562 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8566 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8569 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8572 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8583 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8612 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8624 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8626 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8627 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8631 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8672 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8678 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8680 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8747 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8748 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8749 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8754 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8755 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8768 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8774 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8775 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8777 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8784 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8789 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8796 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8797 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8809 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8824 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8830 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8849 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8864 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}
+
+8900 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = castle_holding
+}

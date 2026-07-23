@@ -1,0 +1,110 @@
+### Generated history for k_albion (e_norsca)
+## culture=norscan, religion=dark_gods
+
+1401 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1402 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1441 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1537 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1545 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1587 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1595 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1618 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1651 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1658 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1659 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1711 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1731 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1788 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1807 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1814 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1815 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}
+
+1874 = {
+	culture = norscan
+	religion = dark_gods
+	holding = tribal_holding
+}

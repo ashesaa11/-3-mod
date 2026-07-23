@@ -1,0 +1,134 @@
+### Generated history for k_border_princes (e_southern_realms)
+## culture=southern_realms, religion=southern_pantheon
+
+5229 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+5429 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+5490 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+5549 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+5630 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+5636 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+5733 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+5878 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+5921 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+5944 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+6082 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+6098 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+6144 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+6287 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+6371 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+6481 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+6547 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+6630 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+6737 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+7025 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+7071 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+
+7171 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
