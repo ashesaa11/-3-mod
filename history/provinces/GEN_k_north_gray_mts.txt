@@ -172,7 +172,7 @@
 1616 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 1632 = {
@@ -196,7 +196,7 @@
 1661 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 1662 = {
@@ -256,7 +256,7 @@
 1901 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 1927 = {
@@ -334,7 +334,7 @@
 2215 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 2220 = {
@@ -472,7 +472,7 @@
 2745 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 2805 = {
@@ -484,7 +484,7 @@
 2813 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 2849 = {
@@ -496,7 +496,7 @@
 2915 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 2920 = {

@@ -208,7 +208,7 @@
 6661 = {
 	culture = orcs
 	religion = gork_mork
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 6699 = {
@@ -268,7 +268,7 @@
 6895 = {
 	culture = orcs
 	religion = gork_mork
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 6909 = {
@@ -286,7 +286,7 @@
 6933 = {
 	culture = orcs
 	religion = gork_mork
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 6938 = {

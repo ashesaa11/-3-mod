@@ -4,143 +4,143 @@
 4750 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4796 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = city_holding
 }
 
 4861 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4862 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = city_holding
 }
 
 4878 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4917 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = city_holding
 }
 
 4982 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = city_holding
 }
 
 5011 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5075 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = city_holding
 }
 
 5106 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = city_holding
 }
 
 5243 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = city_holding
 }
 
 5256 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = city_holding
 }
 
 5358 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = city_holding
 }
 
 5359 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = city_holding
 }
 
 5380 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5440 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = city_holding
 }
 
 5467 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5484 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5489 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = city_holding
 }
 
 5541 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5581 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5618 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = city_holding
 }
 
 5662 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = city_holding
 }
 
 5678 = {
 	culture = woodelves
 	religion = athel_loren
-	holding = castle_holding
+	holding = city_holding
 }

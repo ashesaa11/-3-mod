@@ -76,7 +76,7 @@
 1944 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = city_holding
 }
 
 1973 = {
@@ -88,7 +88,7 @@
 1989 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = temple_holding
 }
 
 2028 = {
@@ -262,13 +262,13 @@
 2487 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = city_holding
 }
 
 2488 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = city_holding
 }
 
 2489 = {
@@ -316,7 +316,7 @@
 2590 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = temple_holding
 }
 
 2591 = {
@@ -376,13 +376,13 @@
 2652 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = city_holding
 }
 
 2660 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = temple_holding
 }
 
 2684 = {
@@ -472,7 +472,7 @@
 2798 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = city_holding
 }
 
 2807 = {
@@ -502,7 +502,7 @@
 2826 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = city_holding
 }
 
 2827 = {
@@ -520,7 +520,7 @@
 2852 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = city_holding
 }
 
 2853 = {
@@ -556,7 +556,7 @@
 2895 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = temple_holding
 }
 
 2908 = {
@@ -568,7 +568,7 @@
 2916 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = city_holding
 }
 
 2917 = {
@@ -586,7 +586,7 @@
 2939 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = city_holding
 }
 
 2940 = {
@@ -610,13 +610,13 @@
 2951 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = city_holding
 }
 
 2965 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = city_holding
 }
 
 2976 = {
@@ -628,7 +628,7 @@
 2984 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = city_holding
 }
 
 2985 = {
@@ -964,7 +964,7 @@
 3732 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3754 = {
@@ -1006,13 +1006,13 @@
 3798 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = city_holding
 }
 
 3844 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = city_holding
 }
 
 3845 = {
@@ -1024,7 +1024,7 @@
 3846 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = city_holding
 }
 
 3884 = {
@@ -1042,13 +1042,13 @@
 3951 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = city_holding
 }
 
 3968 = {
 	culture = chaos_dwarf
 	religion = chaos_undivided
-	holding = castle_holding
+	holding = city_holding
 }
 
 3976 = {

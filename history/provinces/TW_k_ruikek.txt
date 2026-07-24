@@ -82,7 +82,7 @@
 3832 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 #2012
 3962 = {

@@ -34,13 +34,13 @@
 5980 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 #2600
 5569 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 #2601
 5508 = {
@@ -70,7 +70,7 @@
 5966 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 #2606
 5592 = {
@@ -215,7 +215,7 @@
 5989 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 #2720
 5896 = {
@@ -269,7 +269,7 @@
 5968 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 ## bafengshan
 #2869
@@ -312,7 +312,7 @@
 6852 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 #2876
 6411 = {
@@ -409,7 +409,7 @@
 6997 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 #3015
 6996 = {

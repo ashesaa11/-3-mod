@@ -34,7 +34,7 @@
 4259 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #2145
 4139 = {
@@ -95,7 +95,7 @@
 4616 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #2279
 4202 = {
@@ -144,13 +144,13 @@
 5522 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #463
 5597 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #98
 5876 = {
@@ -168,7 +168,7 @@
 5522 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #288
 5859 = {
@@ -204,7 +204,7 @@
 5652 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #542
 5747 = {
@@ -235,7 +235,7 @@
 5215 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 #2522
 5404 = {
@@ -247,7 +247,7 @@
 4259 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #2151
 4248 = {
@@ -325,7 +325,7 @@
 5215 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 #2520
 5242 = {
@@ -392,7 +392,7 @@
 4873 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 #2207
 4554 = {
@@ -422,7 +422,7 @@
 4846 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #2212
 4925 = {
@@ -458,7 +458,7 @@
 5108 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #2218
 4636 = {

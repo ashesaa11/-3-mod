@@ -125,7 +125,7 @@
 1880 = {
 	culture = kislev
 	religion = ursun
-	holding = castle_holding
+	holding = city_holding
 }
 #1449
 2124 = {

@@ -10,7 +10,7 @@
 2857 = {
 	culture = empire
 	religion = ulric
-	holding = castle_holding
+	holding = city_holding
 }
 #1758
 2858 = {
@@ -375,7 +375,7 @@
 1596 = {
 	culture = empire
 	religion = ulric
-	holding = castle_holding
+	holding = temple_holding
 }
 #1222
 1403 = {
@@ -405,7 +405,7 @@
 1590 = {
 	culture = empire
 	religion = ulric
-	holding = castle_holding
+	holding = temple_holding
 }
 #1298
 1641 = {

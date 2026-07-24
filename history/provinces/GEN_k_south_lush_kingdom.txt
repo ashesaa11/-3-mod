@@ -94,7 +94,7 @@
 8689 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 
 8690 = {
@@ -154,7 +154,7 @@
 8722 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = temple_holding
 }
 
 8723 = {
@@ -190,7 +190,7 @@
 8745 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 
 8752 = {
@@ -292,7 +292,7 @@
 8813 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = temple_holding
 }
 
 8816 = {
@@ -322,7 +322,7 @@
 8832 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 
 8833 = {
@@ -388,7 +388,7 @@
 8868 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = temple_holding
 }
 
 8870 = {
@@ -412,7 +412,7 @@
 8880 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 
 8886 = {
@@ -424,7 +424,7 @@
 8895 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = temple_holding
 }
 
 8899 = {
@@ -436,7 +436,7 @@
 8902 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = temple_holding
 }
 
 8903 = {
@@ -454,13 +454,13 @@
 8905 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 
 8907 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = temple_holding
 }
 
 8909 = {
@@ -520,13 +520,13 @@
 8933 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = temple_holding
 }
 
 8934 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 
 8936 = {
@@ -556,13 +556,13 @@
 8943 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 
 8944 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 
 8957 = {
@@ -604,7 +604,7 @@
 8984 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 
 8985 = {
@@ -622,13 +622,13 @@
 8989 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = temple_holding
 }
 
 8997 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 
 9007 = {

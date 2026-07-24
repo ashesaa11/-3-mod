@@ -142,7 +142,7 @@
 5975 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 #2613
 5492 = {
@@ -184,7 +184,7 @@
 5887 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = temple_holding
 }
 #2620
 6260 = {
@@ -553,7 +553,7 @@
 7689 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 #3172
 7368 = {
@@ -571,7 +571,7 @@
 6984 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 #3078
 7079 = {

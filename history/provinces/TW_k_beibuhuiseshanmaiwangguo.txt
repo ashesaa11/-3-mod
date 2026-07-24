@@ -28,7 +28,7 @@
 2722 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 ## beibuhuiseshanmai
 #2026
@@ -65,7 +65,7 @@
 3826 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 #2139
 3709 = {

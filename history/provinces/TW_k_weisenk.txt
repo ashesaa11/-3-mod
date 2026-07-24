@@ -46,7 +46,7 @@
 4740 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 ## aiweiling
 #2222
@@ -71,7 +71,7 @@
 3975 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 #2226
 3985 = {

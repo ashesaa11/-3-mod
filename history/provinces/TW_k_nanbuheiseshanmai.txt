@@ -64,7 +64,7 @@
 4907 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 #2437
 4866 = {
@@ -82,7 +82,7 @@
 4900 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 #2468
 5126 = {
@@ -173,7 +173,7 @@
 4965 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 #2464
 5150 = {
@@ -185,19 +185,19 @@
 5688 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 #2649
 5642 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 #2650
 5480 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 ## heishui
 #2430
@@ -216,7 +216,7 @@
 4857 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 #2445
 4809 = {

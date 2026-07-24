@@ -4,1145 +4,1145 @@
 3612 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3809 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 3953 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 3964 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3979 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3995 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4068 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4078 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4079 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4181 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4193 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4227 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4247 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4279 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4341 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4342 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4349 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4424 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4425 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4443 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4476 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4512 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4559 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4580 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4611 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4612 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4645 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4700 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4730 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4731 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4755 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4771 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4812 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4842 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4843 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4844 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4923 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4931 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4951 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4960 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 4968 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5014 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5053 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5058 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5069 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5070 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5071 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5078 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5099 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5112 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5132 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5144 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5156 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5206 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5207 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5213 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5238 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5261 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5284 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5285 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5303 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5315 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5316 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5353 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5376 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5410 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5426 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5450 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5462 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5463 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5487 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5493 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5536 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5637 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5654 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5703 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5725 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5726 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5737 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5742 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5837 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5863 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5901 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5907 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5913 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5924 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 5962 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5999 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6004 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6056 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6086 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6094 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6118 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6129 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6141 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6183 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6199 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6238 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6261 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6274 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6275 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6281 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6307 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6382 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6391 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6437 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6438 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6451 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6477 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6502 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6511 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6520 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6536 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6538 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6544 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6550 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6555 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6575 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6589 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6590 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6591 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6600 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6616 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6627 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6628 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6648 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6689 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6703 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6704 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6705 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6712 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6713 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6731 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6742 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6743 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6756 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6760 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6769 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6791 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6809 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6825 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6826 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6827 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6836 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6837 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6849 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6854 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6862 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6873 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6884 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6920 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6921 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6926 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6961 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6972 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6977 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 7005 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7008 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7027 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7028 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7037 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 7050 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7055 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 7074 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7090 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 7095 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7105 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7119 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7120 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7124 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7140 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7150 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 7162 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7165 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 7169 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 7201 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7208 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7209 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 7263 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 7264 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7265 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7296 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7315 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7335 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 7356 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7361 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 7401 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 7430 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7441 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7463 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7514 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }

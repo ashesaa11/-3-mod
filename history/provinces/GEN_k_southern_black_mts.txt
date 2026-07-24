@@ -4,73 +4,73 @@
 3348 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 3421 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3432 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 3462 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 3515 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 3567 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 3664 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3676 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 3842 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 3933 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3934 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 4225 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 4275 = {
@@ -82,317 +82,317 @@
 4337 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4405 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 4439 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 4457 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4534 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 4568 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 4577 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4610 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 4674 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4676 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4706 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 4741 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 4829 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 4840 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 4848 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 4849 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4864 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 4867 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 4884 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 4906 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4938 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 4966 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4974 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 4999 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5026 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5028 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5029 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5040 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5050 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5064 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5111 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5127 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5141 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5152 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5153 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5169 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5191 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5216 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5225 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5226 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5230 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5231 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5232 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5257 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5270 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5274 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5281 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5338 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5370 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5384 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 
 5407 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5441 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5499 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }

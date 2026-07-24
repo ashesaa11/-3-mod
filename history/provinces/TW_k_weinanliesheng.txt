@@ -4,7 +4,7 @@
 5902 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 #2552
 5469 = {
@@ -106,7 +106,7 @@
 5596 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 #2569
 6096 = {
@@ -142,13 +142,13 @@
 5915 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 #2783
 5951 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 #2784
 5958 = {
@@ -239,13 +239,13 @@
 5934 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 #2731
 5916 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 #2732
 5940 = {
@@ -359,7 +359,7 @@
 6488 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 #2856
 6690 = {
@@ -401,13 +401,13 @@
 6208 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 #493
 6174 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 #498
 6394 = {
@@ -449,7 +449,7 @@
 5652 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 #347
 6750 = {
@@ -485,7 +485,7 @@
 7111 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 #106
 6801 = {
@@ -528,7 +528,7 @@
 6989 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 #3035
 7191 = {
@@ -558,7 +558,7 @@
 7111 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 #497
 6744 = {
@@ -594,7 +594,7 @@
 6218 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 #272
 6225 = {
@@ -612,7 +612,7 @@
 6208 = {
 	culture = cathay
 	religion = cathayan_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 #272
 6225 = {

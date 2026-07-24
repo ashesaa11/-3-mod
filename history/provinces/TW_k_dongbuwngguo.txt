@@ -4,7 +4,7 @@
 3581 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #2080
 3684 = {
@@ -34,13 +34,13 @@
 3581 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #471
 3871 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #519
 3839 = {
@@ -58,7 +58,7 @@
 3871 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #405
 4140 = {
@@ -70,7 +70,7 @@
 4128 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #318
 3670 = {
@@ -119,13 +119,13 @@
 5454 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #340
 4128 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #337
 4379 = {
@@ -161,7 +161,7 @@
 4826 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #533
 4889 = {
@@ -203,7 +203,7 @@
 4826 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #129
 5007 = {
@@ -251,14 +251,14 @@
 5454 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 ## nanyiruisi
 #2773
 5786 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #2790
 5919 = {
@@ -282,7 +282,7 @@
 5998 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #2787
 6104 = {
@@ -312,7 +312,7 @@
 5652 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #360
 5764 = {
@@ -324,7 +324,7 @@
 5548 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #526
 5628 = {
@@ -342,7 +342,7 @@
 5786 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #526
 5628 = {

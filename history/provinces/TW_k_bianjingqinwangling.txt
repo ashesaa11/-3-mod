@@ -88,7 +88,7 @@
 6907 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 #3023
 7091 = {
@@ -119,25 +119,25 @@
 5688 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 #2649
 5642 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 #2650
 5480 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 #2651
 5689 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 #2652
 5775 = {
@@ -155,13 +155,13 @@
 5732 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 #2655
 5852 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 #2656
 5531 = {
@@ -173,7 +173,7 @@
 5945 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 #2508
 5328 = {

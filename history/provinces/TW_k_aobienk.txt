@@ -46,11 +46,11 @@
 1883 = {
 	culture = chaos_daemon
 	religion = chaos_daemon
-	holding = tribal_holding
+	holding = city_holding
 }
 #1422
 1798 = {
 	culture = chaos_daemon
 	religion = chaos_daemon
-	holding = tribal_holding
+	holding = city_holding
 }

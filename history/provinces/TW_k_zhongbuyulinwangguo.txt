@@ -257,7 +257,7 @@
 8616 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 #3449
 8535 = {
@@ -464,7 +464,7 @@
 7989 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 #3376
 8174 = {

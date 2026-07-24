@@ -4,281 +4,281 @@
 3833 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 3858 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 3924 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 3949 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 3984 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4064 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4073 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4085 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4086 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4091 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4092 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4120 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4143 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4156 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4215 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4224 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4250 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4263 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4264 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4273 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4293 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4308 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4361 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4382 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4392 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4393 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4394 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4429 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4448 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4492 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4509 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4532 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4533 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4544 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4576 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4597 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4630 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4651 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4652 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4683 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4723 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4778 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4818 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4838 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 4991 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 5149 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 
 5360 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }

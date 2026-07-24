@@ -124,7 +124,7 @@
 3692 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3704 = {
@@ -166,7 +166,7 @@
 3852 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = city_holding
 }
 
 3853 = {
@@ -190,7 +190,7 @@
 3905 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = city_holding
 }
 
 3906 = {
@@ -202,7 +202,7 @@
 3907 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3908 = {
@@ -220,7 +220,7 @@
 3956 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = city_holding
 }
 
 3971 = {
@@ -232,7 +232,7 @@
 3980 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3981 = {
@@ -562,7 +562,7 @@
 4692 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4693 = {
@@ -706,7 +706,7 @@
 4978 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = city_holding
 }
 
 4979 = {
@@ -964,7 +964,7 @@
 5590 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5609 = {
@@ -982,7 +982,7 @@
 5616 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = city_holding
 }
 
 5633 = {
@@ -1000,7 +1000,7 @@
 5661 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5694 = {
@@ -1060,7 +1060,7 @@
 5826 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = city_holding
 }
 
 5840 = {
@@ -1078,7 +1078,7 @@
 5883 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5904 = {
@@ -1102,7 +1102,7 @@
 5997 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = city_holding
 }
 
 6008 = {
@@ -1378,7 +1378,7 @@
 6692 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6715 = {
@@ -1396,7 +1396,7 @@
 6745 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = city_holding
 }
 
 6762 = {
@@ -1414,7 +1414,7 @@
 6798 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = city_holding
 }
 
 6803 = {
@@ -1480,7 +1480,7 @@
 6905 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = city_holding
 }
 
 6928 = {
@@ -1504,7 +1504,7 @@
 6980 = {
 	culture = dark_elves
 	religion = khaine
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6986 = {

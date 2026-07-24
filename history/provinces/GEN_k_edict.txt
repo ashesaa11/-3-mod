@@ -22,7 +22,7 @@
 6868 = {
 	culture = orcs
 	religion = gork_mork
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 6896 = {
@@ -40,7 +40,7 @@
 6952 = {
 	culture = orcs
 	religion = gork_mork
-	holding = tribal_holding
+	holding = city_holding
 }
 
 6953 = {
@@ -70,7 +70,7 @@
 6968 = {
 	culture = orcs
 	religion = gork_mork
-	holding = tribal_holding
+	holding = city_holding
 }
 
 7011 = {
@@ -568,7 +568,7 @@
 7487 = {
 	culture = orcs
 	religion = gork_mork
-	holding = tribal_holding
+	holding = city_holding
 }
 
 7489 = {
@@ -610,7 +610,7 @@
 7526 = {
 	culture = orcs
 	religion = gork_mork
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 7531 = {
@@ -652,7 +652,7 @@
 7569 = {
 	culture = orcs
 	religion = gork_mork
-	holding = tribal_holding
+	holding = city_holding
 }
 
 7574 = {
@@ -694,5 +694,5 @@
 7652 = {
 	culture = orcs
 	religion = gork_mork
-	holding = tribal_holding
+	holding = city_holding
 }

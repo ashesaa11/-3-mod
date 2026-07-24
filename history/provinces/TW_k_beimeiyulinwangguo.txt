@@ -10,7 +10,7 @@
 4980 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 #2484
 5223 = {
@@ -82,7 +82,7 @@
 3722 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 #261
 3756 = {
@@ -106,7 +106,7 @@
 3944 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 #282
 4196 = {
@@ -262,7 +262,7 @@
 4980 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 #2484
 5223 = {
@@ -335,7 +335,7 @@
 3740 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 #2033
 4041 = {
@@ -419,7 +419,7 @@
 4915 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 #2409
 4834 = {
@@ -455,7 +455,7 @@
 3945 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 #2061
 3547 = {
@@ -492,7 +492,7 @@
 3918 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 #2183
 4124 = {
@@ -540,7 +540,7 @@
 4590 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 #2406
 4903 = {
@@ -733,13 +733,13 @@
 5808 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 #383
 5943 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 ## dixiahaiang
 #2807
@@ -788,7 +788,7 @@
 5918 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 #520
 5762 = {
@@ -831,13 +831,13 @@
 6965 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 #3005
 6944 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 #3006
 6733 = {
@@ -927,7 +927,7 @@
 6757 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 #551
 6802 = {

@@ -22,7 +22,7 @@
 2907 = {
 	culture = chaos_daemon
 	religion = chaos_daemon
-	holding = tribal_holding
+	holding = temple_holding
 }
 #1383
 1959 = {
@@ -46,13 +46,13 @@
 1965 = {
 	culture = chaos_daemon
 	religion = chaos_daemon
-	holding = tribal_holding
+	holding = city_holding
 }
 #1387
 1893 = {
 	culture = chaos_daemon
 	religion = chaos_daemon
-	holding = tribal_holding
+	holding = temple_holding
 }
 #1388
 2072 = {
@@ -70,7 +70,7 @@
 2661 = {
 	culture = chaos_daemon
 	religion = chaos_daemon
-	holding = tribal_holding
+	holding = temple_holding
 }
 #1391
 2225 = {
@@ -88,7 +88,7 @@
 1966 = {
 	culture = chaos_daemon
 	religion = chaos_daemon
-	holding = tribal_holding
+	holding = temple_holding
 }
 #1394
 1831 = {
@@ -124,7 +124,7 @@
 1943 = {
 	culture = chaos_daemon
 	religion = chaos_daemon
-	holding = tribal_holding
+	holding = city_holding
 }
 #1586
 2421 = {
@@ -523,7 +523,7 @@
 2569 = {
 	culture = chaos_daemon
 	religion = chaos_daemon
-	holding = tribal_holding
+	holding = city_holding
 }
 #1543
 2443 = {
@@ -541,7 +541,7 @@
 3590 = {
 	culture = chaos_daemon
 	religion = chaos_daemon
-	holding = tribal_holding
+	holding = temple_holding
 }
 #1546
 2816 = {
@@ -679,7 +679,7 @@
 2692 = {
 	culture = chaos_daemon
 	religion = chaos_daemon
-	holding = tribal_holding
+	holding = temple_holding
 }
 #1770
 3079 = {

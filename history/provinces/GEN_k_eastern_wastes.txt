@@ -28,19 +28,19 @@
 1846 = {
 	culture = chaos_daemon
 	religion = chaos_undivided
-	holding = tribal_holding
+	holding = city_holding
 }
 
 1847 = {
 	culture = chaos_daemon
 	religion = chaos_undivided
-	holding = tribal_holding
+	holding = city_holding
 }
 
 1895 = {
 	culture = chaos_daemon
 	religion = chaos_undivided
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 1903 = {
@@ -496,7 +496,7 @@
 2740 = {
 	culture = chaos_daemon
 	religion = chaos_undivided
-	holding = tribal_holding
+	holding = city_holding
 }
 
 2752 = {
@@ -514,7 +514,7 @@
 2757 = {
 	culture = chaos_daemon
 	religion = chaos_undivided
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 2800 = {
@@ -556,7 +556,7 @@
 2880 = {
 	culture = chaos_daemon
 	religion = chaos_undivided
-	holding = tribal_holding
+	holding = city_holding
 }
 
 2882 = {
@@ -580,7 +580,7 @@
 2918 = {
 	culture = chaos_daemon
 	religion = chaos_undivided
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 2955 = {
@@ -592,7 +592,7 @@
 2956 = {
 	culture = chaos_daemon
 	religion = chaos_undivided
-	holding = tribal_holding
+	holding = city_holding
 }
 
 2995 = {

@@ -4,125 +4,125 @@
 6302 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6336 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6396 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6496 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6669 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6698 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6753 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6788 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 6867 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 6887 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 7024 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7039 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7148 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 7157 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7181 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 7287 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7305 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7312 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7343 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 
 7349 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }
 
 7371 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = temple_holding
 }

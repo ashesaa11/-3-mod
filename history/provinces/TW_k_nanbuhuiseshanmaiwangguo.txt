@@ -28,7 +28,7 @@
 3898 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 #2394
 4937 = {
@@ -161,7 +161,7 @@
 5869 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 #2644
 6031 = {
@@ -191,7 +191,7 @@
 6894 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = city_holding
 }
 #2941
 6440 = {
@@ -203,7 +203,7 @@
 6596 = {
 	culture = dwarf
 	religion = ancestor_gods
-	holding = castle_holding
+	holding = temple_holding
 }
 #2943
 6747 = {

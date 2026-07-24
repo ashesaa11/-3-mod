@@ -278,7 +278,7 @@
 3873 = {
 	culture = bretonnia
 	religion = lady_of_the_lake
-	holding = castle_holding
+	holding = temple_holding
 }
 #2161
 4370 = {
@@ -320,7 +320,7 @@
 4722 = {
 	culture = bretonnia
 	religion = lady_of_the_lake
-	holding = castle_holding
+	holding = temple_holding
 }
 #2168
 3825 = {

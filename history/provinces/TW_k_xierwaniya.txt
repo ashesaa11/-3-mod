@@ -4,7 +4,7 @@
 3966 = {
 	culture = vampire
 	religion = wsoran
-	holding = castle_holding
+	holding = temple_holding
 }
 #1997
 4101 = {
@@ -16,7 +16,7 @@
 3643 = {
 	culture = vampire
 	religion = wsoran
-	holding = castle_holding
+	holding = temple_holding
 }
 #1999
 3675 = {

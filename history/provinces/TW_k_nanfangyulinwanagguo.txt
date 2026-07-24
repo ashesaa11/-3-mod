@@ -10,7 +10,7 @@
 8951 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 #3590
 8911 = {
@@ -64,7 +64,7 @@
 8798 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 ## huangtongshamo
 #3537
@@ -89,7 +89,7 @@
 8732 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 #3541
 8776 = {
@@ -101,7 +101,7 @@
 8873 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 #3604
 8831 = {
@@ -125,7 +125,7 @@
 8965 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 #3622
 9011 = {
@@ -174,7 +174,7 @@
 8883 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 #3583
 8764 = {
@@ -198,7 +198,7 @@
 8939 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 #3614
 8983 = {
@@ -210,7 +210,7 @@
 8956 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 #3616
 8928 = {
@@ -265,7 +265,7 @@
 8846 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 #324
 8837 = {
@@ -289,7 +289,7 @@
 8757 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 #628
 8714 = {
@@ -325,7 +325,7 @@
 8590 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 #323
 8592 = {

@@ -10,7 +10,7 @@
 7905 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 
 7927 = {
@@ -28,7 +28,7 @@
 7956 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 
 7958 = {
@@ -226,7 +226,7 @@
 8215 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 
 8221 = {
@@ -646,7 +646,7 @@
 8548 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 
 8549 = {

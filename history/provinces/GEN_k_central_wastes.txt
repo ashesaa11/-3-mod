@@ -802,7 +802,7 @@
 1844 = {
 	culture = chaos_daemon
 	religion = chaos_undivided
-	holding = tribal_holding
+	holding = city_holding
 }
 
 1845 = {
@@ -814,7 +814,7 @@
 1873 = {
 	culture = chaos_daemon
 	religion = chaos_undivided
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 1909 = {
@@ -838,25 +838,25 @@
 1933 = {
 	culture = chaos_daemon
 	religion = chaos_undivided
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 1934 = {
 	culture = chaos_daemon
 	religion = chaos_undivided
-	holding = tribal_holding
+	holding = city_holding
 }
 
 1945 = {
 	culture = chaos_daemon
 	religion = chaos_undivided
-	holding = tribal_holding
+	holding = city_holding
 }
 
 1960 = {
 	culture = chaos_daemon
 	religion = chaos_undivided
-	holding = tribal_holding
+	holding = city_holding
 }
 
 1990 = {

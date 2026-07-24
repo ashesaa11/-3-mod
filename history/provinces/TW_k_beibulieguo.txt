@@ -46,7 +46,7 @@
 7907 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = temple_holding
 }
 #3251
 7679 = {
@@ -130,7 +130,7 @@
 7596 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = temple_holding
 }
 #3179
 7452 = {
@@ -160,7 +160,7 @@
 7732 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = temple_holding
 }
 #3184
 7707 = {
@@ -191,7 +191,7 @@
 7933 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = temple_holding
 }
 #3273
 8007 = {
@@ -203,7 +203,7 @@
 7745 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 #3275
 8074 = {
@@ -233,7 +233,7 @@
 7869 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 #3234
 7655 = {
@@ -269,13 +269,13 @@
 7978 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 #3240
 7846 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 #3241
 7638 = {
@@ -336,7 +336,7 @@
 7895 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = temple_holding
 }
 #3351
 8085 = {
@@ -384,7 +384,7 @@
 7980 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = temple_holding
 }
 #501
 8044 = {
@@ -402,7 +402,7 @@
 8220 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = temple_holding
 }
 #227
 8116 = {
@@ -438,7 +438,7 @@
 8220 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = temple_holding
 }
 #74
 8279 = {
@@ -577,7 +577,7 @@
 7943 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 #3333
 8040 = {
@@ -601,7 +601,7 @@
 7916 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 ## nanshijiebianyuanshanmai
 #3463
@@ -686,7 +686,7 @@
 7960 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 #3361
 8138 = {
@@ -777,7 +777,7 @@
 8488 = {
 	culture = tomb_kings
 	religion = nehekhara
-	holding = castle_holding
+	holding = city_holding
 }
 #3461
 8346 = {

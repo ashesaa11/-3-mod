@@ -352,7 +352,7 @@
 7661 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 7666 = {
@@ -376,7 +376,7 @@
 7692 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 7696 = {
@@ -418,7 +418,7 @@
 7722 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 7723 = {
@@ -514,7 +514,7 @@
 7832 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 
 7841 = {
@@ -526,13 +526,13 @@
 7844 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 
 7847 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 
 7854 = {
@@ -592,7 +592,7 @@
 7900 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 
 7912 = {
@@ -622,13 +622,13 @@
 7934 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 
 7951 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = city_holding
 }
 
 7964 = {
@@ -640,7 +640,7 @@
 7966 = {
 	culture = lizardmen
 	religion = old_ones
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 7972 = {

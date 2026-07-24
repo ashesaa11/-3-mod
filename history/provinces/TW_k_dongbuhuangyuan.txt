@@ -112,7 +112,7 @@
 1526 = {
 	culture = chaos_daemon
 	religion = chaos_daemon
-	holding = tribal_holding
+	holding = temple_holding
 }
 #1193
 1565 = {
@@ -226,7 +226,7 @@
 1887 = {
 	culture = chaos_daemon
 	religion = chaos_daemon
-	holding = tribal_holding
+	holding = temple_holding
 }
 #1341
 1555 = {
@@ -275,7 +275,7 @@
 1868 = {
 	culture = chaos_daemon
 	religion = chaos_daemon
-	holding = tribal_holding
+	holding = temple_holding
 }
 #1373
 2254 = {
@@ -395,7 +395,7 @@
 1997 = {
 	culture = chaos_daemon
 	religion = chaos_daemon
-	holding = tribal_holding
+	holding = city_holding
 }
 ## hongtuhuangyuan
 #1521

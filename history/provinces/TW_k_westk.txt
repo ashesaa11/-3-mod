@@ -34,7 +34,7 @@
 2893 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 #1623
 2538 = {
@@ -70,7 +70,7 @@
 2689 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 ## miwuqiuling
 #1331
@@ -107,7 +107,7 @@
 1924 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 #1454
 2010 = {

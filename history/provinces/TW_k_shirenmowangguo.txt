@@ -22,7 +22,7 @@
 2952 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 #1863
 3041 = {
@@ -52,7 +52,7 @@
 3978 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 #1893
 3646 = {
@@ -76,7 +76,7 @@
 3880 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 #1897
 4246 = {
@@ -142,7 +142,7 @@
 2952 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 #1863
 3041 = {
@@ -233,7 +233,7 @@
 3894 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 #1982
 3506 = {
@@ -335,7 +335,7 @@
 5526 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = temple_holding
 }
 #2358
 4770 = {
@@ -443,7 +443,7 @@
 4643 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = temple_holding
 }
 #2376
 5171 = {
@@ -486,7 +486,7 @@
 4548 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 #2328
 5093 = {
@@ -576,7 +576,7 @@
 4852 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 #2325
 5275 = {

@@ -34,7 +34,7 @@
 6945 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 #2974
 6879 = {
@@ -70,7 +70,7 @@
 7261 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }
 #237
 7299 = {
@@ -82,5 +82,5 @@
 7261 = {
 	culture = southern_realms
 	religion = southern_pantheon
-	holding = castle_holding
+	holding = city_holding
 }

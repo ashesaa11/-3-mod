@@ -4,7 +4,7 @@
 2894 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 #1679
 2930 = {
@@ -28,7 +28,7 @@
 2989 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 #1683
 3281 = {
@@ -136,7 +136,7 @@
 1907 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 #1439
 2123 = {
@@ -263,7 +263,7 @@
 2643 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 #1658
 2771 = {
@@ -287,7 +287,7 @@
 2905 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 #1662
 2503 = {

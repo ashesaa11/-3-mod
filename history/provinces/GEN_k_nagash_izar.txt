@@ -154,7 +154,7 @@
 5692 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 5710 = {
@@ -172,7 +172,7 @@
 5722 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 5723 = {
@@ -232,7 +232,7 @@
 5900 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 
 5912 = {
@@ -262,7 +262,7 @@
 5956 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 
 5961 = {
@@ -280,7 +280,7 @@
 5984 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 
 5992 = {
@@ -766,7 +766,7 @@
 6722 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 6730 = {
@@ -778,7 +778,7 @@
 6755 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 
 6765 = {
@@ -820,7 +820,7 @@
 6808 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 
 6823 = {
@@ -838,7 +838,7 @@
 6832 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 
 6833 = {
@@ -850,7 +850,7 @@
 6847 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 
 6848 = {
@@ -874,7 +874,7 @@
 6898 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 
 6903 = {
@@ -898,7 +898,7 @@
 6918 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = temple_holding
 }
 
 6929 = {
@@ -910,19 +910,19 @@
 6943 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 
 6956 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 
 6960 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 
 6970 = {
@@ -940,7 +940,7 @@
 6998 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 
 7003 = {
@@ -1024,7 +1024,7 @@
 7215 = {
 	culture = ogre
 	religion = great_maw
-	holding = tribal_holding
+	holding = city_holding
 }
 
 7217 = {

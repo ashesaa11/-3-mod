@@ -47,7 +47,7 @@
 5488 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #263
 5777 = {
@@ -59,7 +59,7 @@
 5597 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 #173
 5867 = {

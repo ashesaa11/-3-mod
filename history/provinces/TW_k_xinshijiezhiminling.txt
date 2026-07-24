@@ -52,7 +52,7 @@
 8980 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 #3625
 8961 = {
@@ -76,7 +76,7 @@
 8869 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 #399
 8871 = {
@@ -130,7 +130,7 @@
 8977 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 #488
 9085 = {
@@ -148,13 +148,13 @@
 8918 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = temple_holding
 }
 #611
 8901 = {
 	culture = empire
 	religion = sigmar
-	holding = castle_holding
+	holding = city_holding
 }
 #122
 8953 = {

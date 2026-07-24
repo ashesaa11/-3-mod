@@ -4,815 +4,815 @@
 3602 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3683 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3726 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 3775 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3776 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 3777 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3778 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 3779 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 3804 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 3805 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 3811 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3868 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 3869 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3883 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 3909 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3919 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3928 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 3929 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3946 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 3987 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3988 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 3989 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4002 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4013 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4027 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4043 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4044 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4058 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4059 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4060 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4061 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4070 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4084 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4116 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4153 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4160 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4161 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4168 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4177 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4185 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4199 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4201 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4203 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4221 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4258 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4260 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4268 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4269 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4270 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4285 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4290 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4292 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4306 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4314 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4323 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4334 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4353 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4354 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4356 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4357 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4402 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4403 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4404 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4436 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4437 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4445 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4462 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4487 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4516 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4523 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4555 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4565 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4593 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4649 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4672 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4703 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4714 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4715 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4726 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4749 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4775 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4786 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4803 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4816 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4817 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4825 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4872 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4883 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4934 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4955 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4971 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 4981 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 4988 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5081 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5095 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5117 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5139 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5147 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5195 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5224 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5235 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5253 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5262 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5290 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5304 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5326 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5368 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5390 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5413 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5423 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5496 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5554 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5567 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5573 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5574 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5611 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5617 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5634 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5651 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5674 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5675 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5676 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5684 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5685 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5696 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5697 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5707 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5708 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5713 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5763 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5770 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5793 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5794 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5818 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
 
 5848 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = city_holding
 }
 
 5858 = {
 	culture = high_elves
 	religion = asuryan
-	holding = castle_holding
+	holding = temple_holding
 }
