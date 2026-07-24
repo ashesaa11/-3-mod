@@ -418,3 +418,51 @@ tw_border_fortified = {
 	fort_level = 1
 	monthly_gold = -1
 }
+
+# End Times chain modifiers
+
+tw_storm_preparation = {
+	icon = martial_positive
+	martial = 1
+	levy_size = 0.1
+	monthly_prestige = 1
+}
+
+tw_war_council_active = {
+	icon = martial_positive
+	martial = 2
+	advantage = 3
+}
+
+tw_alliance_against_chaos = {
+	icon = prestige_positive
+	diplomacy = 2
+	levy_size = 0.1
+	monthly_prestige = 1
+}
+
+tw_undead_research = {
+	icon = learning_positive
+	learning = 2
+	scheme_power = 5
+}
+
+tw_ward_against_undead = {
+	icon = faith_positive
+	monthly_piety = 1
+	defender_advantage = 3
+	health = 0.5
+}
+
+tw_anti_orc_tactics = {
+	icon = martial_positive
+	martial = 1
+	advantage = 5
+}
+
+tw_elven_unity = {
+	icon = prestige_positive
+	diplomacy = 2
+	monthly_prestige = 2
+	general_opinion = 5
+}
