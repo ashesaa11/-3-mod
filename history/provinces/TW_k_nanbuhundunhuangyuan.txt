@@ -103,47 +103,12 @@
 	holding = tribal_holding
 }
 #116
-9389 = {
-	culture = chaos_daemon
-	religion = chaos_daemon
-	holding = tribal_holding
-}
 #3691
-9277 = {
-	culture = chaos_daemon
-	religion = chaos_daemon
-	holding = tribal_holding
-}
 #3693
-9303 = {
-	culture = chaos_daemon
-	religion = chaos_daemon
-	holding = tribal_holding
-}
 #3694
-9323 = {
-	culture = chaos_daemon
-	religion = chaos_daemon
-	holding = tribal_holding
-}
 #3692
-9357 = {
-	culture = chaos_daemon
-	religion = chaos_daemon
-	holding = tribal_holding
-}
 #3696
-9414 = {
-	culture = chaos_daemon
-	religion = chaos_daemon
-	holding = tribal_holding
-}
 #3695
-9281 = {
-	culture = chaos_daemon
-	religion = chaos_daemon
-	holding = tribal_holding
-}
 ## nanbuhuangyuan
 #3681
 9284 = {
@@ -507,29 +472,9 @@
 	holding = tribal_holding
 }
 #3708
-9393 = {
-	culture = chaos_daemon
-	religion = chaos_daemon
-	holding = tribal_holding
-}
 #3709
-9374 = {
-	culture = chaos_daemon
-	religion = chaos_daemon
-	holding = tribal_holding
-}
 #3711
-9329 = {
-	culture = chaos_daemon
-	religion = chaos_daemon
-	holding = tribal_holding
-}
 #3710
-9403 = {
-	culture = chaos_daemon
-	religion = chaos_daemon
-	holding = tribal_holding
-}
 ## emolin
 #3697
 9395 = {
@@ -676,8 +621,3 @@
 	holding = tribal_holding
 }
 #286
-9394 = {
-	culture = tomb_kings
-	religion = nehekhara
-	holding = tribal_holding
-}

@@ -139,41 +139,11 @@
 	holding = tribal_holding
 }
 #1862
-2952 = {
-	culture = ogre
-	religion = great_maw
-	holding = city_holding
-}
 #1863
-3041 = {
-	culture = ogre
-	religion = great_maw
-	holding = tribal_holding
-}
 #1864
-3214 = {
-	culture = ogre
-	religion = great_maw
-	holding = tribal_holding
-}
 #1860
-3375 = {
-	culture = ogre
-	religion = great_maw
-	holding = tribal_holding
-}
 #1859
-3366 = {
-	culture = ogre
-	religion = great_maw
-	holding = tribal_holding
-}
 #1861
-3678 = {
-	culture = ogre
-	religion = great_maw
-	holding = tribal_holding
-}
 ## baiguzhilu
 #1972
 4278 = {
@@ -531,11 +501,6 @@
 	holding = tribal_holding
 }
 #2324
-4754 = {
-	culture = ogre
-	religion = great_maw
-	holding = tribal_holding
-}
 #2326
 5067 = {
 	culture = ogre

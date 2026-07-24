@@ -321,35 +321,10 @@
 }
 ## huosirenhuaiken
 #3348
-8050 = {
-	culture = tomb_kings
-	religion = nehekhara
-	holding = castle_holding
-}
 #3349
-7882 = {
-	culture = tomb_kings
-	religion = nehekhara
-	holding = castle_holding
-}
 #3350
-7895 = {
-	culture = tomb_kings
-	religion = nehekhara
-	holding = temple_holding
-}
 #3351
-8085 = {
-	culture = tomb_kings
-	religion = nehekhara
-	holding = castle_holding
-}
 #3352
-8002 = {
-	culture = tomb_kings
-	religion = nehekhara
-	holding = castle_holding
-}
 #555
 7471 = {
 	culture = tomb_kings
@@ -435,11 +410,6 @@
 	holding = castle_holding
 }
 #325
-8220 = {
-	culture = tomb_kings
-	religion = nehekhara
-	holding = temple_holding
-}
 #74
 8279 = {
 	culture = tomb_kings

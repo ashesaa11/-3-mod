@@ -175,11 +175,6 @@
 	holding = tribal_holding
 }
 #179
-4859 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #181
 4914 = {
 	culture = lizardmen
@@ -193,11 +188,6 @@
 	holding = tribal_holding
 }
 #179
-4859 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #485
 4860 = {
 	culture = lizardmen
@@ -205,11 +195,6 @@
 	holding = tribal_holding
 }
 #181
-4914 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #102
 5100 = {
 	culture = lizardmen
@@ -223,53 +208,13 @@
 	holding = tribal_holding
 }
 #2513
-5136 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #2516
-5268 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #2515
-5252 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #2514
-5475 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #2517
-5436 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #2482
-5102 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #2483
-4980 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = temple_holding
-}
 #2484
-5223 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #312
 4158 = {
 	culture = lizardmen
@@ -694,23 +639,8 @@
 	holding = tribal_holding
 }
 #2922
-6423 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #2923
-6604 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #2921
-6618 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #320
 5615 = {
 	culture = lizardmen

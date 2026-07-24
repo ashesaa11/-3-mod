@@ -219,11 +219,6 @@
 	holding = castle_holding
 }
 #286
-9394 = {
-	culture = tomb_kings
-	religion = nehekhara
-	holding = castle_holding
-}
 #560
 8611 = {
 	culture = tomb_kings

@@ -531,11 +531,6 @@
 	holding = tribal_holding
 }
 #479
-6741 = {
-	culture = ogre
-	religion = great_maw
-	holding = tribal_holding
-}
 ## julongqundao
 #3288
 7716 = {

@@ -37,11 +37,6 @@
 	holding = tribal_holding
 }
 #899
-621 = {
-	culture = chaos_daemon
-	religion = chaos_daemon
-	holding = tribal_holding
-}
 #79
 408 = {
 	culture = chaos_daemon

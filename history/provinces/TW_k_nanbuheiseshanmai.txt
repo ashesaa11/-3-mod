@@ -182,23 +182,8 @@
 	holding = castle_holding
 }
 #2648
-5688 = {
-	culture = dwarf
-	religion = ancestor_gods
-	holding = city_holding
-}
 #2649
-5642 = {
-	culture = dwarf
-	religion = ancestor_gods
-	holding = temple_holding
-}
 #2650
-5480 = {
-	culture = dwarf
-	religion = ancestor_gods
-	holding = city_holding
-}
 ## heishui
 #2430
 4780 = {

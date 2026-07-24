@@ -285,35 +285,10 @@
 	holding = castle_holding
 }
 #3173
-7402 = {
-	culture = orcs
-	religion = gork_mork
-	holding = castle_holding
-}
 #3174
-7387 = {
-	culture = orcs
-	religion = gork_mork
-	holding = castle_holding
-}
 #3175
-7473 = {
-	culture = orcs
-	religion = gork_mork
-	holding = castle_holding
-}
 #3176
-7476 = {
-	culture = orcs
-	religion = gork_mork
-	holding = castle_holding
-}
 #571
-7556 = {
-	culture = orcs
-	religion = gork_mork
-	holding = castle_holding
-}
 #190
 7093 = {
 	culture = orcs
@@ -345,11 +320,6 @@
 	holding = castle_holding
 }
 #3200
-7453 = {
-	culture = orcs
-	religion = gork_mork
-	holding = castle_holding
-}
 ## dushuihe
 #3129
 7324 = {

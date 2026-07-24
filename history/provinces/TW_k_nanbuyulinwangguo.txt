@@ -448,41 +448,11 @@
 	holding = tribal_holding
 }
 #3609
-8863 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #3605
-8924 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = city_holding
-}
 #3610
-8967 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #3606
-8974 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #3607
-8999 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #3608
-9009 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #279
 8996 = {
 	culture = lizardmen

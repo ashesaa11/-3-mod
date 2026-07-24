@@ -67,11 +67,6 @@
 	holding = tribal_holding
 }
 #386
-9031 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #486
 9055 = {
 	culture = lizardmen

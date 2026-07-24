@@ -573,11 +573,6 @@
 	holding = castle_holding
 }
 #1351
-1883 = {
-	culture = dark_elves
-	religion = khaine
-	holding = city_holding
-}
 #1352
 1859 = {
 	culture = dark_elves

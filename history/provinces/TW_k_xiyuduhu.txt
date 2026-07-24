@@ -368,137 +368,27 @@
 	holding = castle_holding
 }
 #2551
-5902 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = temple_holding
-}
 #2552
-5469 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2553
-5561 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2554
-5845 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2555
-5750 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2556
-5914 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2557
-6168 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2558
-6184 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2559
-6254 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2560
-6169 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2561
-5510 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2562
-6276 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2563
-6375 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2564
-6087 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2565
-5682 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2566
-6142 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2567
-5336 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2568
-5596 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = temple_holding
-}
 #2569
-6096 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2570
-6005 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2571
-5749 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 #2572
-6079 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = castle_holding
-}
 ## tianlilietu
 #2930
 6919 = {

@@ -67,17 +67,7 @@
 	holding = tribal_holding
 }
 #3171
-7377 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 #503
-7342 = {
-	culture = lizardmen
-	religion = old_ones
-	holding = tribal_holding
-}
 ## ruxingconglin
 #3173
 7402 = {

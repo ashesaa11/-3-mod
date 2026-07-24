@@ -454,11 +454,6 @@
 	holding = castle_holding
 }
 #170
-3917 = {
-	culture = cathay
-	religion = cathayan_pantheon
-	holding = city_holding
-}
 #177
 4007 = {
 	culture = cathay

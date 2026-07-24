@@ -79,8 +79,3 @@
 	holding = castle_holding
 }
 #252
-7261 = {
-	culture = southern_realms
-	religion = southern_pantheon
-	holding = city_holding
-}

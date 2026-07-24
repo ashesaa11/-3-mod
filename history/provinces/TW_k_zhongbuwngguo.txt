@@ -147,11 +147,6 @@
 	holding = city_holding
 }
 #463
-5597 = {
-	culture = high_elves
-	religion = asuryan
-	holding = city_holding
-}
 #98
 5876 = {
 	culture = high_elves
@@ -165,11 +160,6 @@
 	holding = castle_holding
 }
 #302
-5522 = {
-	culture = high_elves
-	religion = asuryan
-	holding = city_holding
-}
 #288
 5859 = {
 	culture = high_elves
@@ -201,11 +191,6 @@
 	holding = castle_holding
 }
 #103
-5652 = {
-	culture = high_elves
-	religion = asuryan
-	holding = city_holding
-}
 #542
 5747 = {
 	culture = high_elves
@@ -244,23 +229,8 @@
 	holding = castle_holding
 }
 #2144
-4259 = {
-	culture = high_elves
-	religion = asuryan
-	holding = city_holding
-}
 #2151
-4248 = {
-	culture = high_elves
-	religion = asuryan
-	holding = castle_holding
-}
 #2150
-4089 = {
-	culture = high_elves
-	religion = asuryan
-	holding = castle_holding
-}
 #145
 4117 = {
 	culture = high_elves
@@ -292,11 +262,6 @@
 	holding = castle_holding
 }
 #242
-4594 = {
-	culture = high_elves
-	religion = asuryan
-	holding = castle_holding
-}
 #210
 4762 = {
 	culture = high_elves
@@ -322,29 +287,9 @@
 	holding = castle_holding
 }
 #2521
-5215 = {
-	culture = high_elves
-	religion = asuryan
-	holding = temple_holding
-}
 #2520
-5242 = {
-	culture = high_elves
-	religion = asuryan
-	holding = castle_holding
-}
 #2518
-5350 = {
-	culture = high_elves
-	religion = asuryan
-	holding = castle_holding
-}
 #2522
-5404 = {
-	culture = high_elves
-	religion = asuryan
-	holding = castle_holding
-}
 ## menwei
 #2199
 5123 = {
