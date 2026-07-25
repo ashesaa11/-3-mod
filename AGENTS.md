@@ -76,10 +76,13 @@ gfx/map/map_object_data, map_data
 
 ### 崩溃排查流程
 1. 先检查 `crashes/` 目录最新崩溃的 `exception.txt`，记录崩溃地址
-2. 读 `logs/error.log` 的前 30 行和按来源统计的错误分布
+2. **读崩溃文件夹内的 `logs/game.log`**（不只是全局 error.log），过滤掉已知非阻塞错误，看崩溃前最后出现的错误类型
 3. **相同崩溃地址 = 相同原因**，不同地址 = 不同原因
 4. 错误数量不是关键——117K 错误可能不崩溃，8K 错误可能崩溃
 5. 重点关注新增的错误类型，而不是总数
+6. **用 `git diff --stat <上次能跑的commit>..HEAD` 定位是哪次提交引入的崩溃**，重点看 common/ 下的数据定义改动
+7. 检查数据引用完整性：culture pillars、religion keys、trait keys、landed_titles 层级——凡是定义文件引用了不存在的 key 都可能导致空指针崩溃
+8. 用脚本批量验证：枚举所有 culture 文件引用的 heritage/language pillar，与 pillars/ 下实际定义的 key 做差集
 
 ### 已知踩坑
 | 问题 | 原因 | 解决方案 |
@@ -102,6 +105,28 @@ gfx/map/map_object_data, map_data
 | trait "group but no level set" 警告 | group=race/pepole 无 level 字段，引擎自动 unset | 删除 group 行；种族判定用 `has_trait_with_flag = race_trait`（has_trait=组名 无效） |
 | **间歇性加载崩溃 0x...FB76E7** | 脚本系统评估 vanilla 触发器阶段偶发 ACCESS_VIOLATION（同一地址），早于本次开发即存在；多数启动正常 | 无数据层修复手段，重新启动即可；属已知引擎级不稳定 |
 | "not a valid trait" 错误 | 使用了 CK3 不存在的 trait key（如 cruel 是 CK2 残留） | 对照 vanilla trait 表，用 sadistic/callous 等有效 key |
+| **culture pillar 缺失崩溃 0x...A076E7** | 文化定义引用了不存在的 heritage/language pillar（如 `heritage_cathay`），引擎评估文化触发器时空指针 | 在 `common/culture/pillars/01_tw_missing_pillars.txt` 补齐缺失的 pillar 定义；改文化后必须验证 pillar 引用完整性 |
+| **landed_titles 层级跳级崩溃** | h_（hegemony）直接包含 k_（kingdom），1.19 要求 h_ > e_ > k_ 严格层级 | 在 h_china 下加 e_cathay 帝国做桥接，kingdoms 挂在 e_cathay 下 |
+| **本地化文件缺少语言头崩溃** | yml 文件有 BOM 但缺少 `l_simp_chinese:` 首行，引擎报 "outside of a language" 后崩溃 | 确保每个 yml 文件第一行（BOM 后）是 `l_simp_chinese:` 或 `l_english:`，无前导空格 |
+
+### 已知非阻塞错误（可安全忽略）
+以下错误在 error.log / game.log 中大量出现但**不会导致崩溃**，排查时直接过滤：
+| 错误来源 | 内容 | 说明 |
+|---|---|---|
+| `title_links.cpp:214` | Failed to fetch a valid landed title (e_japan, e_byzantium, c_iwaki 等) | vanilla 脚本触发器引用 mod 中不存在的头衔，~11K 条，不影响运行 |
+| `coat_of_arms_dynamic_definitions.cpp` | Could not find title / must have a pre-scripted coat of arms | vanilla CoA 定义引用不存在的头衔，装饰性 |
+| `geographical_region.cpp:267` | county/duchy defined in region not found | vanilla 地区定义引用 mod 中不存在的头衔 |
+| `event_theme_database.cpp:65` | Theme key economy/health/nature does not exist | TW 事件用了 vanilla 不存在的 theme key，事件仍能触发 |
+| `opinion_modifier.cpp:88` | Decaying modifier should have a duration or monthly_change | TW opinion modifier 缺少衰减参数，不崩溃 |
+| `culture_template.cpp:92/97` | Missing localization for xxx_collective_noun/prefix | 文化缺少集体名词/前缀本地化，显示为 key 但不崩溃 |
+| `culture_template.cpp:317` | Gfx culture doesn't match existing sequence | 文化 gfx 序列不匹配，纯视觉 |
+| `pdx_localize.cpp:279` | Duplicate localization key | 跨文件重复 key，后加载的覆盖前面的，不崩溃 |
+| `pdx_localize.cpp:267` | Localization key hash collision | 极罕见的 key 哈希碰撞，不崩溃 |
+| `jomini_map.cpp:499` / `mapgenerator.cpp:698` | Duplicate ID / Duplicated color for map | 地图数据小问题，不崩溃 |
+| `dynasty_template.cpp:60` | Missing name for dynasty | 占位王朝缺 name，装饰性警告 |
+| `lexer.cpp:306` | File should be in utf8-bom encoding | 非 yml 的 txt 文件缺 BOM，引擎会尝试正常解析 |
+| `casus_belli.cpp` | missing war_name / on_invalidated_desc | CB 缺少描述字段，不崩溃 |
+| `jomini_eventtarget.cpp:692` | Failed to find a valid event target link (counter_synergy_ai_weight_xxx) | vanilla MAA ai_quality 引用不存在的 script value |
 
 ### 不要做的事
 - **不要猜测崩溃原因**——必须读 error.log 和 crash dump

@@ -12915,6 +12915,8 @@ e_ogre_kingdoms = {
 
 h_china = {
     color = { 214 94 129 }
+    e_cathay = {
+        color = { 214 94 129 }
     k_westmark = {
         color = { 51 110 183 }
         d_great_wall = {
@@ -15686,6 +15688,7 @@ h_china = {
                 b_7319 = { province = 7319 }
             }
         }
+    }
     }
 }
 

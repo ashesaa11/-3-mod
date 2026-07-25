@@ -400,6 +400,12 @@ h_china = {
 		holder = 3000012
 	}
 }
+e_cathay = {
+	2696.1.1 = {
+		holder = 3000012
+		liege = h_china
+	}
+}
 k_yue = {
 	2696.1.1 = {
 		holder = 3000012
@@ -433,7 +439,7 @@ c_3051 = {
 k_westmark = {
 	2696.1.1 = {
 		holder = 3000013
-		liege = h_china
+		liege = e_cathay
 	}
 }
 d_great_wall = {
@@ -475,7 +481,7 @@ c_1799 = {
 k_western_protectorate = {
 	2696.1.1 = {
 		holder = 3000014
-		liege = h_china
+		liege = e_cathay
 	}
 }
 d_warpstone_desert = {
@@ -1521,7 +1527,7 @@ c_489 = {
 k_eastmark = {
 	2696.1.1 = {
 		holder = 3000066
-		liege = h_china
+		liege = e_cathay
 	}
 }
 d_bright_moon = {
@@ -1551,25 +1557,25 @@ c_2246 = {
 k_southmark = {
 	2696.1.1 = {
 		holder = 3000067
-		liege = h_china
+		liege = e_cathay
 	}
 }
 d_tiantingheyuan = {
 	2696.1.1 = {
 		holder = 3000067
-		liege = h_china
+		liege = e_cathay
 	}
 }
 d_nongchangpendi = {
 	2696.1.1 = {
 		holder = 1000140
-		liege = h_china
+		liege = e_cathay
 	}
 }
 d_lishan = {
 	2696.1.1 = {
 		holder = 1000141
-		liege = h_china
+		liege = e_cathay
 	}
 }
 c_2551 = {

@@ -10,6 +10,16 @@ heritage_elf = {
 	audio_parameter = european
 }
 
+heritage_cathay = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_cathay
+		}
+	}
+	audio_parameter = mena
+}
+
 heritage_tomb_kings = {
 	type = heritage
 	is_shown = {
@@ -88,6 +98,18 @@ heritage_chaos_dwarf = {
 		}
 	}
 	audio_parameter = european
+}
+
+language_cathay = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_cathay
+		}
+	}
+	ai_will_do = {
+		value = 10
+	}
 }
 
 language_elf = {
