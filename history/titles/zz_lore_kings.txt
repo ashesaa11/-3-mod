@@ -1128,12 +1128,6 @@ d_long_tusk_road = {
 		liege = k_nagash_izar
 	}
 }
-d_guntansanjiaozhou = {
-	2696.1.1 = {
-		holder = 1001160
-		liege = k_nagash_izar
-	}
-}
 d_nagash_country = {
 	2696.1.1 = {
 		holder = 1000126
