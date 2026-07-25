@@ -122,6 +122,9 @@
   language_chaos_dwarf_name: "Chaos Dwarfen"
 
   ############################## Race Traditions
+  heritage_cathay_name: "Cathayan"
+  heritage_cathay_collective_noun: "Cathayans"
+  language_cathay_name: "Cathayan"
   tradition_tw_empire_name: "Imperial Legions"
   tradition_tw_empire_desc: "The tradition of the Empire's standing armies and engineering colleges. Unlocks Steam Tanks and Swordsmen."
   tradition_tw_bretonnia_name: "Chivalry"

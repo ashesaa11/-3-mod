@@ -122,6 +122,9 @@
   language_chaos_dwarf_name: "混沌矮人语"
 
   ##############################战锤种族传统
+  heritage_cathay_name: "震旦"
+  heritage_cathay_collective_noun: "震旦人"
+  language_cathay_name: "震旦语"
   tradition_tw_empire_name: "帝国军团"
   tradition_tw_empire_desc: "帝国常备军与工程学院的传统，解锁蒸汽坦克与帝国剑士。"
   tradition_tw_bretonnia_name: "骑士道"
