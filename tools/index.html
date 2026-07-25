@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>CK3 领地编辑器 - ThumbWar</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Microsoft YaHei', sans-serif; background: #1a1a2e; color: #eee; overflow: hidden; height: 100vh; }
+#app { display: flex; height: 100vh; }
+#sidebar { width: 320px; background: #16213e; border-right: 1px solid #333; display: flex; flex-direction: column; overflow: hidden; }
+#map-container { flex: 1; position: relative; overflow: hidden; }
+#map-canvas { position: absolute; top: 0; left: 0; cursor: crosshair; }
+#overlay-canvas { position: absolute; top: 0; left: 0; pointer-events: none; }
+#selection-canvas { position: absolute; top: 0; left: 0; }
+#minimap { position: absolute; bottom: 10px; right: 10px; width: 200px; height: 100px; border: 2px solid #555; background: #000; cursor: pointer; }
+#minimap-viewport { position: absolute; border: 2px solid #0f0; pointer-events: none; }
+#toolbar { position: absolute; top: 10px; left: 10px; display: flex; gap: 8px; z-index: 10; }
+#toolbar button, #toolbar select { padding: 6px 12px; background: #0f3460; border: 1px solid #555; color: #eee; border-radius: 4px; cursor: pointer; font-size: 13px; }
+#toolbar button:hover { background: #1a5276; }
+#toolbar button.active { background: #e94560; border-color: #e94560; }
+#info-panel { position: absolute; top: 10px; right: 10px; background: rgba(22,33,62,0.95); border: 1px solid #555; border-radius: 6px; padding: 12px; min-width: 250px; max-width: 350px; z-index: 10; display: none; }
+#info-panel h3 { color: #e94560; margin-bottom: 8px; }
+#info-panel .field { margin: 4px 0; font-size: 13px; }
+#info-panel .field label { color: #aaa; }
+#info-panel input, #info-panel select { width: 100%; padding: 4px 8px; background: #0a1628; border: 1px solid #444; color: #eee; border-radius: 3px; margin-top: 2px; }
+#info-panel .btn-row { display: flex; gap: 8px; margin-top: 10px; }
+#info-panel .btn-row button { flex: 1; padding: 6px; border: none; border-radius: 4px; cursor: pointer; }
+#btn-save { background: #27ae60; color: white; }
+#btn-cancel { background: #555; color: white; }
+.sidebar-section { padding: 10px; border-bottom: 1px solid #333; }
+.sidebar-section h3 { font-size: 13px; color: #e94560; margin-bottom: 6px; }
+#search-box { width: 100%; padding: 6px 10px; background: #0a1628; border: 1px solid #444; color: #eee; border-radius: 4px; font-size: 13px; }
+#tree-container { flex: 1; overflow-y: auto; padding: 5px; font-size: 12px; }
+.tree-node { padding: 2px 4px; cursor: pointer; white-space: nowrap; }
+.tree-node:hover { background: #1a5276; }
+.tree-node.selected { background: #e94560; }
+.tree-node .indent { display: inline-block; }
+.tree-empire { color: #f39c12; font-weight: bold; }
+.tree-kingdom { color: #3498db; }
+.tree-duchy { color: #2ecc71; }
+.tree-county { color: #95a5a6; }
+#status-bar { position: absolute; bottom: 0; left: 0; right: 0; height: 24px; background: #0a1628; border-top: 1px solid #333; display: flex; align-items: center; padding: 0 10px; font-size: 11px; color: #888; gap: 20px; }
+#loading { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.9); display: flex; align-items: center; justify-content: center; z-index: 1000; font-size: 18px; }
+</style>
+</head>
+<body>
+<div id="loading">加载中...</div>
+<div id="app">
+  <div id="sidebar">
+    <div class="sidebar-section">
+      <h3>搜索头衔</h3>
+      <input type="text" id="search-box" placeholder="输入key或中文名搜索...">
+    </div>
+    <div class="sidebar-section" style="flex:0 0 auto; max-height: 50vh;">
+      <h3>头衔树</h3>
+      <div id="tree-container"></div>
+    </div>
+  </div>
+  <div id="map-container">
+    <canvas id="map-canvas"></canvas>
+    <canvas id="overlay-canvas"></canvas>
+    <canvas id="selection-canvas"></canvas>
+    <div id="toolbar">
+      <select id="color-level">
+        <option value="duchy">按公国着色</option>
+        <option value="kingdom">按王国着色</option>
+        <option value="empire">按帝国着色</option>
+      </select>
+      <button id="btn-select" class="active" title="点选模式">点选</button>
+      <button id="btn-box" title="框选模式">框选</button>
+      <button id="btn-save-all" title="保存所有修改 (Ctrl+S)">💾 保存</button>
+      <button id="btn-undo" title="撤销 (Ctrl+Z)">↩ 撤销</button>
+    </div>
+    <div id="minimap">
+      <canvas id="minimap-canvas" width="200" height="100"></canvas>
+      <div id="minimap-viewport"></div>
+    </div>
+    <div id="info-panel">
+      <h3 id="info-title">省份信息</h3>
+      <div class="field"><label>省份ID:</label> <span id="info-pid"></span></div>
+      <div class="field"><label>帝国:</label> <select id="info-empire"></select></div>
+      <div class="field"><label>王国:</label> <select id="info-kingdom"></select></div>
+      <div class="field"><label>公国:</label> <select id="info-duchy"></select></div>
+      <div class="field"><label>伯爵领:</label> <select id="info-county"></select></div>
+      <div class="field"><label>中文名:</label> <input type="text" id="info-loc-name"></div>
+      <div class="field"><label>文化:</label> <span id="info-culture"></span></div>
+      <div class="field"><label>宗教:</label> <span id="info-religion"></span></div>
+      <div class="btn-row">
+        <button id="btn-apply">应用修改</button>
+        <button id="btn-cancel">取消</button>
+      </div>
+    </div>
+    <div id="status-bar">
+      <span id="status-zoom">缩放: 100%</span>
+      <span id="status-pos">坐标: -</span>
+      <span id="status-province">省份: -</span>
+      <span id="status-modified">修改: 0</span>
+    </div>
+  </div>
+</div>
+
+<script>
+// === Global State ===
+let RGB_TO_ID = {};
+let HIERARCHY = {};
+let TITLES = {};
+let LOCALIZATION = {};
+let PROVINCE_HISTORY = {};
+let mapImg = null;
+let colorLevel = 'duchy';
+let selectMode = 'click'; // 'click' or 'box'
+let undoStack = [];
+let modifications = {};
+let selectedProvinces = [];
+
+// Map view state
+let viewX = 0, viewY = 0, viewScale = 0.15;
+const MAP_W = 8192, MAP_H = 4096;
+
+// Canvas refs
+let mapCanvas, mapCtx, overlayCanvas, overlayCtx, selCanvas, selCtx;
+let minimapCanvas, minimapCtx;
+
+// Color generation for titles
+let titleColors = {};
+function hashColor(str) {
+    let h = 0;
+    for (let i = 0; i < str.length; i++) h = ((h << 5) - h + str.charCodeAt(i)) | 0;
+    const r = (h & 0xFF0000) >> 16;
+    const g = (h & 0x00FF00) >> 8;
+    const b = h & 0x0000FF;
+    return `rgb(${Math.abs(r)%200+40},${Math.abs(g)%200+40},${Math.abs(b)%200+40})`;
+}
+
+function getTitleColor(key) {
+    if (!titleColors[key]) titleColors[key] = hashColor(key);
+    return titleColors[key];
+}
+
+// === Initialization ===
+async function init() {
+    mapCanvas = document.getElementById('map-canvas');
+    mapCtx = mapCanvas.getContext('2d');
+    overlayCanvas = document.getElementById('overlay-canvas');
+    overlayCtx = overlayCanvas.getContext('2d');
+    selCanvas = document.getElementById('selection-canvas');
+    selCtx = selCanvas.getContext('2d');
+    minimapCanvas = document.getElementById('minimap-canvas');
+    minimapCtx = minimapCanvas.getContext('2d');
+
+    resizeCanvases();
+    window.addEventListener('resize', resizeCanvases);
+
+    // Load data
+    document.getElementById('loading').textContent = '加载定义数据...';
+    const [defRes, hierRes, titlesRes, locRes] = await Promise.all([
+        fetch('/api/definition').then(r => r.json()),
+        fetch('/api/hierarchy').then(r => r.json()),
+        fetch('/api/titles').then(r => r.json()),
+        fetch('/api/localization').then(r => r.json()),
+    ]);
+    RGB_TO_ID = defRes;
+    HIERARCHY = hierRes;
+    TITLES = titlesRes;
+    LOCALIZATION = locRes;
+
+    // Load map image
+    document.getElementById('loading').textContent = '加载地图...';
+    mapImg = new Image();
+    mapImg.onload = () => {
+        document.getElementById('loading').style.display = 'none';
+        drawMinimap();
+        render();
+        buildTree();
+        setupEvents();
+    };
+    mapImg.src = '/api/provinces.png';
+}
+
+function resizeCanvases() {
+    const container = document.getElementById('map-container');
+    const w = container.clientWidth;
+    const h = container.clientHeight - 24; // status bar
+    [mapCanvas, overlayCanvas, selCanvas].forEach(c => { c.width = w; c.height = h; });
+    render();
+}
+
+// === Rendering ===
+function render() {
+    if (!mapImg) return;
+    const w = mapCanvas.width, h = mapCanvas.height;
+    
+    // Clear
+    mapCtx.fillStyle = '#000';
+    mapCtx.fillRect(0, 0, w, h);
+    
+    // Draw map image
+    mapCtx.save();
+    mapCtx.translate(viewX, viewY);
+    mapCtx.scale(viewScale, viewScale);
+    mapCtx.drawImage(mapImg, 0, 0);
+    mapCtx.restore();
+    
+    // Draw color overlay
+    drawOverlay();
+    updateMinimapViewport();
+}
+
+function drawOverlay() {
+    const w = overlayCanvas.width, h = overlayCanvas.height;
+    overlayCtx.clearRect(0, 0, w, h);
+    
+    // Create offscreen canvas for color overlay at low res
+    const scale = 0.25; // Render overlay at 1/4 resolution for performance
+    const ow = Math.floor(MAP_W * scale);
+    const oh = Math.floor(MAP_H * scale);
+    
+    // Use ImageData from the map image at low res
+    const tmpCanvas = document.createElement('canvas');
+    tmpCanvas.width = ow; tmpCanvas.height = oh;
+    const tmpCtx = tmpCanvas.getContext('2d');
+    tmpCtx.drawImage(mapImg, 0, 0, ow, oh);
+    const imgData = tmpCtx.getImageData(0, 0, ow, oh);
+    const pixels = imgData.data;
+    
+    // Create overlay imageData
+    const overlayData = tmpCtx.createImageData(ow, oh);
+    const oPixels = overlayData.data;
+    
+    for (let i = 0; i < pixels.length; i += 4) {
+        const r = pixels[i], g = pixels[i+1], b = pixels[i+2];
+        const key = `${r},${g},${b}`;
+        const pid = RGB_TO_ID[key];
+        if (pid) {
+            const hier = HIERARCHY[pid];
+            if (hier) {
+                const titleKey = hier[colorLevel] || hier['empire'];
+                if (titleKey) {
+                    const color = getTitleColor(titleKey);
+                    const m = color.match(/rgb\((\d+),(\d+),(\d+)\)/);
+                    if (m) {
+                        oPixels[i] = parseInt(m[1]);
+                        oPixels[i+1] = parseInt(m[2]);
+                        oPixels[i+2] = parseInt(m[3]);
+                        oPixels[i+3] = 120; // Semi-transparent
+                    }
+                }
+            }
+        }
+    }
+    
+    tmpCtx.putImageData(overlayData, 0, 0);
+    
+    // Draw overlay scaled to view
+    overlayCtx.save();
+    overlayCtx.translate(viewX, viewY);
+    overlayCtx.scale(viewScale / scale, viewScale / scale);
+    overlayCtx.drawImage(tmpCanvas, 0, 0);
+    overlayCtx.restore();
+}
+
+function drawMinimap() {
+    minimapCtx.fillStyle = '#000';
+    minimapCtx.fillRect(0, 0, 200, 100);
+    minimapCtx.drawImage(mapImg, 0, 0, 200, 100);
+}
+
+function updateMinimapViewport() {
+    const vp = document.getElementById('minimap-viewport');
+    const w = mapCanvas.width, h = mapCanvas.height;
+    const sx = 200 / MAP_W, sy = 100 / MAP_H;
+    const vpX = (-viewX / viewScale) * sx;
+    const vpY = (-viewY / viewScale) * sy;
+    const vpW = (w / viewScale) * sx;
+    const vpH = (h / viewScale) * sy;
+    vp.style.left = vpX + 'px';
+    vp.style.top = vpY + 'px';
+    vp.style.width = vpW + 'px';
+    vp.style.height = vpH + 'px';
+}
+
+// === Interaction ===
+function setupEvents() {
+    const container = document.getElementById('map-container');
+    let isDragging = false, isBoxSelecting = false;
+    let lastX, lastY, boxStartX, boxStartY;
+
+    // Mouse wheel zoom
+    container.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        const rect = mapCanvas.getBoundingClientRect();
+        const mx = e.clientX - rect.left;
+        const my = e.clientY - rect.top;
+        const factor = e.deltaY < 0 ? 1.2 : 0.8;
+        const newScale = Math.max(0.05, Math.min(4, viewScale * factor));
+        viewX = mx - (mx - viewX) * (newScale / viewScale);
+        viewY = my - (my - viewY) * (newScale / viewScale);
+        viewScale = newScale;
+        render();
+        updateStatus();
+    });
+
+    // Mouse down
+    selCanvas.addEventListener('mousedown', (e) => {
+        const rect = selCanvas.getBoundingClientRect();
+        const mx = e.clientX - rect.left;
+        const my = e.clientY - rect.top;
+        
+        if (selectMode === 'box' || e.shiftKey) {
+            isBoxSelecting = true;
+            boxStartX = mx; boxStartY = my;
+        } else {
+            isDragging = true;
+            lastX = mx; lastY = my;
+        }
+    });
+
+    // Mouse move
+    selCanvas.addEventListener('mousemove', (e) => {
+        const rect = selCanvas.getBoundingClientRect();
+        const mx = e.clientX - rect.left;
+        const my = e.clientY - rect.top;
+        
+        if (isDragging) {
+            viewX += mx - lastX;
+            viewY += my - lastY;
+            lastX = mx; lastY = my;
+            render();
+        } else if (isBoxSelecting) {
+            selCtx.clearRect(0, 0, selCanvas.width, selCanvas.height);
+            selCtx.strokeStyle = '#0f0';
+            selCtx.lineWidth = 2;
+            selCtx.setLineDash([5, 5]);
+            selCtx.strokeRect(boxStartX, boxStartY, mx - boxStartX, my - boxStartY);
+            selCtx.setLineDash([]);
+        } else {
+            // Hover - show province info
+            const mapX = Math.floor((mx - viewX) / viewScale);
+            const mapY = Math.floor((my - viewY) / viewScale);
+            updateHover(mapX, mapY);
+        }
+    });
+
+    // Mouse up
+    selCanvas.addEventListener('mouseup', (e) => {
+        const rect = selCanvas.getBoundingClientRect();
+        const mx = e.clientX - rect.left;
+        const my = e.clientY - rect.top;
+        
+        if (isBoxSelecting) {
+            isBoxSelecting = false;
+            selCtx.clearRect(0, 0, selCanvas.width, selCanvas.height);
+            selectProvincesInBox(boxStartX, boxStartY, mx, my);
+        } else if (isDragging && Math.abs(mx - lastX) < 3 && Math.abs(my - lastY) < 3) {
+            // Click - select province
+            const mapX = Math.floor((mx - viewX) / viewScale);
+            const mapY = Math.floor((my - viewY) / viewScale);
+            selectProvinceAt(mapX, mapY);
+        }
+        isDragging = false;
+    });
+
+    // Minimap click
+    document.getElementById('minimap').addEventListener('click', (e) => {
+        const rect = e.target.getBoundingClientRect();
+        const mx = e.clientX - rect.left;
+        const my = e.clientY - rect.top;
+        const mapX = (mx / 200) * MAP_W;
+        const mapY = (my / 100) * MAP_H;
+        viewX = mapCanvas.width / 2 - mapX * viewScale;
+        viewY = mapCanvas.height / 2 - mapY * viewScale;
+        render();
+    });
+
+    // Toolbar
+    document.getElementById('color-level').addEventListener('change', (e) => {
+        colorLevel = e.target.value;
+        render();
+    });
+    document.getElementById('btn-select').addEventListener('click', () => {
+        selectMode = 'click';
+        document.getElementById('btn-select').classList.add('active');
+        document.getElementById('btn-box').classList.remove('active');
+    });
+    document.getElementById('btn-box').addEventListener('click', () => {
+        selectMode = 'box';
+        document.getElementById('btn-box').classList.add('active');
+        document.getElementById('btn-select').classList.remove('active');
+    });
+    document.getElementById('btn-save-all').addEventListener('click', saveAll);
+    document.getElementById('btn-undo').addEventListener('click', undo);
+
+    // Info panel
+    document.getElementById('btn-apply').addEventListener('click', applyChanges);
+    document.getElementById('btn-cancel').addEventListener('click', () => {
+        document.getElementById('info-panel').style.display = 'none';
+    });
+
+    // Search
+    document.getElementById('search-box').addEventListener('input', (e) => {
+        filterTree(e.target.value);
+    });
+
+    // Keyboard shortcuts
+    document.addEventListener('keydown', (e) => {
+        if (e.ctrlKey && e.key === 's') { e.preventDefault(); saveAll(); }
+        if (e.ctrlKey && e.key === 'z') { e.preventDefault(); undo(); }
+    });
+}
+
+function updateHover(mapX, mapY) {
+    if (mapX < 0 || mapX >= MAP_W || mapY < 0 || mapY >= MAP_H) {
+        document.getElementById('status-pos').textContent = '坐标: -';
+        document.getElementById('status-province').textContent = '省份: -';
+        return;
+    }
+    // Read pixel from map image
+    const tmpCanvas = document.createElement('canvas');
+    tmpCanvas.width = 1; tmpCanvas.height = 1;
+    const tmpCtx = tmpCanvas.getContext('2d');
+    tmpCtx.drawImage(mapImg, mapX, mapY, 1, 1, 0, 0, 1, 1);
+    const pixel = tmpCtx.getImageData(0, 0, 1, 1).data;
+    const key = `${pixel[0]},${pixel[1]},${pixel[2]}`;
+    const pid = RGB_TO_ID[key];
+    
+    document.getElementById('status-pos').textContent = `坐标: ${mapX},${mapY}`;
+    if (pid) {
+        const hier = HIERARCHY[pid] || {};
+        const locName = LOCALIZATION[hier.duchy] || LOCALIZATION[hier.county] || '-';
+        document.getElementById('status-province').textContent = `省份: ${pid} (${hier.duchy || '-'}: ${locName})`;
+    } else {
+        document.getElementById('status-province').textContent = '省份: 海洋/无效';
+    }
+}
+
+function selectProvinceAt(mapX, mapY) {
+    const tmpCanvas = document.createElement('canvas');
+    tmpCanvas.width = 1; tmpCanvas.height = 1;
+    const tmpCtx = tmpCanvas.getContext('2d');
+    tmpCtx.drawImage(mapImg, mapX, mapY, 1, 1, 0, 0, 1, 1);
+    const pixel = tmpCtx.getImageData(0, 0, 1, 1).data;
+    const key = `${pixel[0]},${pixel[1]},${pixel[2]}`;
+    const pid = RGB_TO_ID[key];
+    if (pid) {
+        selectedProvinces = [pid];
+        showInfoPanel(pid);
+    }
+}
+
+function selectProvincesInBox(x1, y1, x2, y2) {
+    // Convert screen coords to map coords
+    const mapX1 = Math.floor((Math.min(x1, x2) - viewX) / viewScale);
+    const mapY1 = Math.floor((Math.min(y1, y2) - viewY) / viewScale);
+    const mapX2 = Math.floor((Math.max(x1, x2) - viewX) / viewScale);
+    const mapY2 = Math.floor((Math.max(y1, y2) - viewY) / viewScale);
+    
+    // Sample pixels in the box to find provinces
+    const tmpCanvas = document.createElement('canvas');
+    const bw = Math.min(mapX2 - mapX1, 200);
+    const bh = Math.min(mapY2 - mapY1, 200);
+    if (bw <= 0 || bh <= 0) return;
+    tmpCanvas.width = bw; tmpCanvas.height = bh;
+    const tmpCtx = tmpCanvas.getContext('2d');
+    tmpCtx.drawImage(mapImg, mapX1, mapY1, bw, bh, 0, 0, bw, bh);
+    const imgData = tmpCtx.getImageData(0, 0, bw, bh);
+    
+    const pids = new Set();
+    for (let i = 0; i < imgData.data.length; i += 4) {
+        const key = `${imgData.data[i]},${imgData.data[i+1]},${imgData.data[i+2]}`;
+        const pid = RGB_TO_ID[key];
+        if (pid) pids.add(pid);
+    }
+    
+    selectedProvinces = [...pids];
+    if (selectedProvinces.length > 0) showInfoPanel(selectedProvinces[0]);
+    document.getElementById('status-modified').textContent = `选中: ${selectedProvinces.length} 省份`;
+}
+
+function showInfoPanel(pid) {
+    const panel = document.getElementById('info-panel');
+    const hier = HIERARCHY[pid] || {};
+    
+    document.getElementById('info-pid').textContent = pid + (selectedProvinces.length > 1 ? ` (+${selectedProvinces.length - 1}个)` : '');
+    
+    // Populate dropdowns
+    populateSelect('info-empire', Object.keys(TITLES).filter(k => TITLES[k].type === 'e'), hier.empire);
+    populateSelect('info-kingdom', getChildren(hier.empire, 'k'), hier.kingdom);
+    populateSelect('info-duchy', getChildren(hier.kingdom, 'd'), hier.duchy);
+    populateSelect('info-county', getChildren(hier.duchy, 'c'), hier.county);
+    
+    // Localization
+    const locKey = hier.duchy || hier.county || '';
+    document.getElementById('info-loc-name').value = LOCALIZATION[locKey] || '';
+    document.getElementById('info-loc-name').dataset.key = locKey;
+    
+    // Province history
+    const ph = PROVINCE_HISTORY[pid] || {};
+    document.getElementById('info-culture').textContent = ph.culture || '-';
+    document.getElementById('info-religion').textContent = ph.religion || '-';
+    
+    panel.style.display = 'block';
+    
+    // Cascade dropdown updates
+    document.getElementById('info-empire').onchange = () => {
+        const emp = document.getElementById('info-empire').value;
+        populateSelect('info-kingdom', getChildren(emp, 'k'), '');
+        populateSelect('info-duchy', [], '');
+        populateSelect('info-county', [], '');
+    };
+    document.getElementById('info-kingdom').onchange = () => {
+        const kg = document.getElementById('info-kingdom').value;
+        populateSelect('info-duchy', getChildren(kg, 'd'), '');
+        populateSelect('info-county', [], '');
+    };
+    document.getElementById('info-duchy').onchange = () => {
+        const dc = document.getElementById('info-duchy').value;
+        populateSelect('info-county', getChildren(dc, 'c'), '');
+        document.getElementById('info-loc-name').dataset.key = dc;
+        document.getElementById('info-loc-name').value = LOCALIZATION[dc] || '';
+    };
+}
+
+function getChildren(parentKey, type) {
+    if (!parentKey || !TITLES[parentKey]) return [];
+    return TITLES[parentKey].children.filter(k => TITLES[k] && TITLES[k].type === type);
+}
+
+function populateSelect(id, options, selected) {
+    const sel = document.getElementById(id);
+    sel.innerHTML = '<option value="">--</option>' + options.map(k => 
+        `<option value="${k}" ${k === selected ? 'selected' : ''}>${k} (${LOCALIZATION[k] || ''})</option>`
+    ).join('');
+}
+
+function applyChanges() {
+    const newEmpire = document.getElementById('info-empire').value;
+    const newKingdom = document.getElementById('info-kingdom').value;
+    const newDuchy = document.getElementById('info-duchy').value;
+    const newCounty = document.getElementById('info-county').value;
+    const locKey = document.getElementById('info-loc-name').dataset.key;
+    const locValue = document.getElementById('info-loc-name').value;
+    
+    // Save undo state
+    const undoEntry = { provinces: [...selectedProvinces], hierarchy: {}, localization: {} };
+    selectedProvinces.forEach(pid => {
+        undoEntry.hierarchy[pid] = { ...HIERARCHY[pid] };
+    });
+    if (locKey) undoEntry.localization[locKey] = LOCALIZATION[locKey] || '';
+    undoStack.push(undoEntry);
+    
+    // Apply hierarchy changes
+    selectedProvinces.forEach(pid => {
+        if (newEmpire) HIERARCHY[pid] = { ...HIERARCHY[pid], empire: newEmpire };
+        if (newKingdom) HIERARCHY[pid] = { ...HIERARCHY[pid], kingdom: newKingdom };
+        if (newDuchy) HIERARCHY[pid] = { ...HIERARCHY[pid], duchy: newDuchy };
+        if (newCounty) HIERARCHY[pid] = { ...HIERARCHY[pid], county: newCounty };
+        modifications[pid] = HIERARCHY[pid];
+    });
+    
+    // Apply localization change
+    if (locKey && locValue) {
+        LOCALIZATION[locKey] = locValue;
+    }
+    
+    document.getElementById('status-modified').textContent = `修改: ${Object.keys(modifications).length} 省份`;
+    document.getElementById('info-panel').style.display = 'none';
+    render();
+}
+
+function undo() {
+    if (undoStack.length === 0) return;
+    const entry = undoStack.pop();
+    entry.provinces.forEach(pid => {
+        HIERARCHY[pid] = entry.hierarchy[pid];
+        delete modifications[pid];
+    });
+    if (entry.localization) {
+        Object.assign(LOCALIZATION, entry.localization);
+    }
+    document.getElementById('status-modified').textContent = `修改: ${Object.keys(modifications).length} 省份`;
+    render();
+}
+
+async function saveAll() {
+    if (Object.keys(modifications).length === 0 && undoStack.length === 0) {
+        alert('没有需要保存的修改');
+        return;
+    }
+    
+    // Save hierarchy changes
+    if (Object.keys(modifications).length > 0) {
+        await fetch('/api/save_hierarchy', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(modifications),
+        });
+    }
+    
+    // Save localization changes
+    const locChanges = {};
+    undoStack.forEach(entry => {
+        if (entry.localization) {
+            Object.keys(entry.localization).forEach(k => {
+                locChanges[k] = LOCALIZATION[k];
+            });
+        }
+    });
+    if (Object.keys(locChanges).length > 0) {
+        await fetch('/api/save_localization', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(locChanges),
+        });
+    }
+    
+    modifications = {};
+    undoStack = [];
+    document.getElementById('status-modified').textContent = '修改: 0 (已保存)';
+    alert('保存成功！');
+}
+
+// === Tree View ===
+function buildTree() {
+    const container = document.getElementById('tree-container');
+    const empires = Object.keys(TITLES).filter(k => TITLES[k].type === 'e').sort();
+    
+    let html = '';
+    empires.forEach(emp => {
+        const empName = LOCALIZATION[emp] || emp;
+        html += `<div class="tree-node tree-empire" data-key="${emp}" onclick="treeClick('${emp}')"><span class="indent" style="width:0px"></span>🏛 ${empName}</div>`;
+        const kingdoms = getChildren(emp, 'k').sort();
+        kingdoms.forEach(kg => {
+            const kgName = LOCALIZATION[kg] || kg;
+            html += `<div class="tree-node tree-kingdom" data-key="${kg}" onclick="treeClick('${kg}')"><span class="indent" style="width:16px"></span>👑 ${kgName}</div>`;
+            const duchies = getChildren(kg, 'd').sort();
+            duchies.forEach(dc => {
+                const dcName = LOCALIZATION[dc] || dc;
+                html += `<div class="tree-node tree-duchy" data-key="${dc}" onclick="treeClick('${dc}')"><span class="indent" style="width:32px"></span>🏰 ${dcName}</div>`;
+            });
+        });
+    });
+    container.innerHTML = html;
+}
+
+function treeClick(key) {
+    // Highlight in tree
+    document.querySelectorAll('.tree-node.selected').forEach(n => n.classList.remove('selected'));
+    const node = document.querySelector(`.tree-node[data-key="${key}"]`);
+    if (node) node.classList.add('selected');
+    
+    // Find provinces in this title and select them
+    const pids = Object.keys(HIERARCHY).filter(pid => {
+        const h = HIERARCHY[pid];
+        return h.empire === key || h.kingdom === key || h.duchy === key || h.county === key;
+    }).map(Number);
+    
+    if (pids.length > 0) {
+        selectedProvinces = pids;
+        showInfoPanel(pids[0]);
+        // Center map on first province (approximate - would need province centers)
+    }
+}
+
+function filterTree(query) {
+    const nodes = document.querySelectorAll('.tree-node');
+    const q = query.toLowerCase();
+    nodes.forEach(node => {
+        const key = node.dataset.key;
+        const loc = (LOCALIZATION[key] || '').toLowerCase();
+        const visible = !q || key.toLowerCase().includes(q) || loc.includes(q);
+        node.style.display = visible ? '' : 'none';
+    });
+}
+
+function updateStatus() {
+    document.getElementById('status-zoom').textContent = `缩放: ${Math.round(viewScale * 100)}%`;
+}
+
+// Start
+init();
+</script>
+</body>
+</html>
