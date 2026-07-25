@@ -285,30 +285,6 @@
 		}
 	
 
-		cathayan_pantheon = {
-			color = { 8 140 131 }
-			icon = taoism
-
-			holy_site = jenne
-
-			#Main Group
-			doctrine = doctrine_spiritual_head
-			doctrine = doctrine_pluralism_righteous
-
-			#Crimes
-			doctrine = doctrine_adultery_men_crime
-			doctrine = doctrine_adultery_women_crime
-			doctrine = doctrine_deviancy_crime
-
-			#Clerical Functions
-			doctrine = doctrine_clerical_function_taxation
-			doctrine = doctrine_clerical_marriage_disallowed
-			doctrine = doctrine_clerical_succession_spiritual_fixed_appointment
-
-			doctrine = tenet_communion
-			doctrine = tenet_esotericism
-			doctrine = tenet_mendicant_preachers
-		}
 
 
 	}

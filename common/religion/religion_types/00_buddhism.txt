@@ -780,17 +780,6 @@
 		}
 	
 
-		nehekhara = {
-			color = { 0.8 0.4 0.0 }
-			icon = buddhism
-
-			holy_site = jenne
-
-			doctrine = tenet_dharmic_pacifism
-			doctrine = tenet_monasticism
-			doctrine = tenet_literalism
-			doctrine = doctrine_polygamy
-		}
 
 
 

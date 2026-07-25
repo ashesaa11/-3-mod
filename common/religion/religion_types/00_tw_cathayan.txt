@@ -1,0 +1,193 @@
+cathayan_religion = {
+	family = rf_order
+
+	graphical_faith = "dharmic_gfx"
+	doctrine_background_icon = core_tenet_banner_eastern.dds
+
+	doctrine = eastern_hostility_doctrine
+
+	doctrine = doctrine_temporal_head
+	doctrine = doctrine_gender_equal
+	doctrine = doctrine_pluralism_pluralistic
+	doctrine = doctrine_theocracy_temporal
+
+	doctrine = doctrine_monogamy
+	doctrine = doctrine_divorce_allowed
+	doctrine = doctrine_bastardry_legitimization
+	doctrine = doctrine_consanguinity_cousins
+
+	doctrine = doctrine_homosexuality_accepted
+	doctrine = doctrine_adultery_men_shunned
+	doctrine = doctrine_adultery_women_shunned
+	doctrine = doctrine_kinslaying_close_kin_crime
+	doctrine = doctrine_deviancy_shunned
+	doctrine = doctrine_witchcraft_accepted
+
+	doctrine = doctrine_clerical_function_taxation
+	doctrine = doctrine_clerical_gender_either
+	doctrine = doctrine_clerical_marriage_allowed
+	doctrine = doctrine_clerical_succession_temporal_appointment
+
+	doctrine = doctrine_pilgrimage_encouraged
+	doctrine = doctrine_funeral_stoic
+
+	traits = {
+		virtues = { calm patient just }
+		sins = { wrathful impatient arbitrary }
+	}
+
+	custom_faith_icons = {
+		custom_faith_1 custom_faith_2 custom_faith_3 custom_faith_4 custom_faith_5 custom_faith_6 custom_faith_7 custom_faith_8 custom_faith_9 custom_faith_10 taoism_custom_1 buddhism_custom_1 buddhism_custom_2 buddhism_custom_3 buddhism_custom_4 custom_faith_lotus custom_faith_aum_tibetan custom_faith_gankyil
+	}
+
+	holy_order_names = {
+		{ name = "holy_order_warriors_of_highgod" }
+	}
+
+	localization = {
+		HighGodName = taoism_high_god_name
+		HighGodName2 = taoism_high_god_name_2
+		HighGodNamePossessive = taoism_high_god_name_possessive
+		HighGodNameSheHe = CHARACTER_SHEHE_IT
+		HighGodHerselfHimself = CHARACTER_ITSELF
+		HighGodHerHis = CHARACTER_HERHIS_ITS
+		HighGodNameAlternate = taoism_high_god_name_alternate
+		HighGodNameAlternatePossessive = taoism_high_god_name_alternate_possessive
+		CreatorName = taoism_creator_god_name
+		CreatorNamePossessive = taoism_creator_god_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_IT
+		CreatorHerHis = CHARACTER_HERHIS_ITS
+		CreatorHerHim = CHARACTER_HERHIM_IT
+		HealthGodName = taoism_health_god_name
+		HealthGodNamePossessive = taoism_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_IT
+		HealthGodHerHis = CHARACTER_HERHIS_ITS
+		HealthGodHerHim = CHARACTER_HERHIM_IT
+		FertilityGodName = taoism_fertility_god_name
+		FertilityGodNamePossessive = taoism_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_IT
+		FertilityGodHerHis = CHARACTER_HERHIS_ITS
+		FertilityGodHerHim = CHARACTER_HERHIM_IT
+		WealthGodName = taoism_wealth_god_name
+		WealthGodNamePossessive = taoism_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_IT
+		WealthGodHerHis = CHARACTER_HERHIS_ITS
+		WealthGodHerHim = CHARACTER_HERHIM_IT
+		HouseholdGodName = taoism_household_god_name
+		HouseholdGodNamePossessive = taoism_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_IT
+		HouseholdGodHerHis = CHARACTER_HERHIS_ITS
+		HouseholdGodHerHim = CHARACTER_HERHIM_IT
+		FateGodName = taoism_fate_god_name
+		FateGodNamePossessive = taoism_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_IT
+		FateGodHerHis = CHARACTER_HERHIS_ITS
+		FateGodHerHim = CHARACTER_HERHIM_IT
+		KnowledgeGodName = taoism_knowledge_god_name
+		KnowledgeGodNamePossessive = taoism_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_IT
+		KnowledgeGodHerHis = CHARACTER_HERHIS_ITS
+		KnowledgeGodHerHim = CHARACTER_HERHIM_IT
+		WarGodName = taoism_war_god_name
+		WarGodNamePossessive = taoism_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_IT
+		WarGodHerHis = CHARACTER_HERHIS_ITS
+		WarGodHerHim = CHARACTER_HERHIM_IT
+		TricksterGodName = taoism_trickster_god_name
+		TricksterGodNamePossessive = taoism_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_IT
+		TricksterGodHerHis = CHARACTER_HERHIS_ITS
+		TricksterGodHerHim = CHARACTER_HERHIM_IT
+		NightGodName = taoism_night_god_name
+		NightGodNamePossessive = taoism_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_IT
+		NightGodHerHis = CHARACTER_HERHIS_ITS
+		NightGodHerHim = CHARACTER_HERHIM_IT
+		WaterGodName = taoism_water_god_name
+		WaterGodNamePossessive = taoism_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_IT
+		WaterGodHerHis = CHARACTER_HERHIS_ITS
+		WaterGodHerHim = CHARACTER_HERHIM_IT
+		PantheonTerm = taoism_high_god_name
+		PantheonTerm2 = taoism_high_god_name_2
+		PantheonTerm3 = taoism_high_god_name_3
+		PantheonTermHasHave = pantheon_term_has
+		GoodGodNames = { taoism_high_god_name taoism_high_god_name_alternate }
+		DevilName = taoism_devil_name
+		DevilNamePossessive = taoism_devil_name_possessive
+		DevilSheHe = CHARACTER_SHEHE_IT
+		DevilHerHis = CHARACTER_HERHIS_ITS
+		DevilHerselfHimself = CHARACTER_ITSELF
+		EvilGodNames = { taoism_devil_name }
+		HouseOfWorship = taoism_house_of_worship
+		HouseOfWorship2 = taoism_house_of_worship_2
+		HouseOfWorship3 = taoism_house_of_worship_3
+		HouseOfWorshipPlural = taoism_house_of_worship_plural
+		ReligiousSymbol = taoism_religious_symbol
+		ReligiousSymbol2 = taoism_religious_symbol_2
+		ReligiousSymbol3 = taoism_religious_symbol_3
+		ReligiousText = taoism_religious_text
+		ReligiousText2 = taoism_religious_text_2
+		ReligiousText3 = taoism_religious_text_3
+		ReligiousHeadName = taoism_religious_head_title
+		ReligiousHeadTitleName = taoism_religious_head_title_name
+		DevoteeMale = taoism_devotee_male
+		DevoteeMalePlural = taoism_devotee_male_plural
+		DevoteeFemale = taoism_devotee_female
+		DevoteeFemalePlural = taoism_devotee_female_plural
+		DevoteeNeuter = taoism_devotee_neuter
+		DevoteeNeuterPlural = taoism_devotee_neuter_plural
+		PriestMale = taoism_priest
+		PriestMalePlural = taoism_priest_plural
+		PriestFemale = taoism_priest
+		PriestFemalePlural = taoism_priest_plural
+		PriestNeuter = taoism_priest
+		PriestNeuterPlural = taoism_priest_plural
+		AltPriestTermPlural = taoism_priest_term_plural
+		BishopMale = taoism_bishop
+		BishopMalePlural = taoism_bishop_plural
+		BishopFemale = taoism_bishop
+		BishopFemalePlural = taoism_bishop_plural
+		BishopNeuter = taoism_bishop
+		BishopNeuterPlural = taoism_bishop_plural
+		DivineRealm = taoism_divine_realm
+		DivineRealm2 = taoism_divine_realm_2
+		DivineRealm3 = taoism_divine_realm_3
+		PositiveAfterLife = taoism_positive_afterlife
+		PositiveAfterLife2 = taoism_positive_afterlife_2
+		PositiveAfterLife3 = taoism_positive_afterlife_3
+		NegativeAfterLife = taoism_negative_afterlife
+		NegativeAfterLife2 = taoism_negative_afterlife_2
+		NegativeAfterLife3 = taoism_negative_afterlife_3
+		DeathDeityName = taoism_death_deity_name
+		DeathDeityNamePossessive = taoism_death_deity_name_possessive
+		DeathDeitySheHe = CHARACTER_SHEHE_IT
+		DeathDeityHerHis = CHARACTER_HERHIS_ITS
+		DeathDeityHerHim = CHARACTER_HERHIM_IT
+		WitchGodName = taoism_witchgod_name
+		WitchGodNamePossessive = taoism_witchgod_name_possessive
+		WitchGodHerHis = CHARACTER_HERHIS_ITS
+		WitchGodSheHe = CHARACTER_SHEHE_IT
+		WitchGodHerHim = CHARACTER_HERHIM_IT
+		WitchGodMistressMaster = master
+		WitchGodMotherFather = father
+
+		GHWName = ghw_purification
+		GHWNamePlural = ghw_purifications
+	}
+
+	piety_icon_group = "eastern"
+
+	faiths = {
+		cathayan_pantheon = {
+			color = { 0.1 0.8 0.4 }
+			icon = taoism
+
+			holy_site = cathayan_pantheon_1
+
+			doctrine = tenet_inner_peace
+			doctrine = tenet_astrology
+			doctrine = tenet_eastern_syncretism
+		}
+	}
+}

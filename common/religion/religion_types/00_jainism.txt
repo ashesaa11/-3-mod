@@ -304,19 +304,6 @@
 		}
 	
 
-		old_ones = {
-			color = { 1.0 1.0 0.4 }
-			icon = jainism
-
-			holy_site = jenne
-
-			doctrine = tenet_dharmic_pacifism
-			doctrine = tenet_asceticism
-			doctrine = tenet_ritual_hospitality
-
-			doctrine = doctrine_clerical_gender_male_only
-			doctrine = special_doctrine_naked_priests # Digambara, or "sky-clad", these Jain monks do not wear clothes as part of their religious practices.
-		}
 
 
 	}
