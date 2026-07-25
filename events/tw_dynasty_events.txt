@@ -1,4 +1,4 @@
-namespace = TW_DYNASTY
+﻿namespace = TW_DYNASTY
 
 # TW_DYNASTY.100 - Child shows signs of warpstone sensitivity (Skaven)
 TW_DYNASTY.100 = {
@@ -54,7 +54,7 @@ TW_DYNASTY.200 = {
 	left_portrait = root
 
 	trigger = {
-		culture = { has_cultural_pillar = heritage_empire }
+		culture = { this = culture:empire }
 		is_ruler = yes
 		any_child = {
 			is_adult = no
@@ -147,7 +147,7 @@ TW_DYNASTY.400 = {
 	left_portrait = root
 
 	trigger = {
-		culture = { has_cultural_pillar = heritage_bretonnia }
+		culture = { this = culture:bretonnia }
 		is_ruler = yes
 		any_child = {
 			is_adult = no

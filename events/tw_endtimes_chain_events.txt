@@ -1,4 +1,4 @@
-namespace = TW_ENDTIMES_CHAIN
+﻿namespace = TW_ENDTIMES_CHAIN
 
 # === CHAIN 1: The Gathering Storm ===
 # Triggered when a chaos neighbor exists and player is not chaos
@@ -247,8 +247,8 @@ TW_ENDTIMES_CHAIN.400 = {
 	trigger = {
 		is_ruler = yes
 		OR = {
-			culture = { has_cultural_pillar = heritage_high_elves }
-			culture = { has_cultural_pillar = heritage_dark_elves }
+			culture = { this = culture:high_elves }
+			culture = { this = culture:dark_elves }
 		}
 		NOT = { has_character_flag = tw_chain_elven_schism }
 	}

@@ -1,4 +1,4 @@
-# Additional faction-specific Casus Belli types
+﻿# Additional faction-specific Casus Belli types
 
 # === Dwarf - Grudge War ===
 tw_grudge_war = {
@@ -83,12 +83,12 @@ tw_norscan_great_raid = {
 
 	combine_into_one = yes
 	allowed_for_character = {
-		culture = { has_cultural_pillar = heritage_norscan }
+		culture = { this = culture:norscan }
 		is_ruler = yes
 	}
 
 	allowed_against_character = {
-		NOT = { culture = { has_cultural_pillar = heritage_norscan } }
+		NOT = { culture = { this = culture:norscan } }
 	}
 
 	target_titles = neighbor_land_or_water
@@ -321,7 +321,7 @@ tw_kislev_defensive_war = {
 
 	allowed_against_character = {
 		OR = {
-			culture = { has_cultural_pillar = heritage_norscan }
+			culture = { this = culture:norscan }
 			faith = { religion_tag = chaos_religion }
 		}
 	}

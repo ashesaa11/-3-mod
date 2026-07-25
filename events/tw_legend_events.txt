@@ -1,4 +1,4 @@
-namespace = TW_LEGENDS
+﻿namespace = TW_LEGENDS
 
 # TW_LEGENDS.100 - The legend of Sigmar's hammer
 TW_LEGENDS.100 = {
@@ -9,7 +9,7 @@ TW_LEGENDS.100 = {
 	left_portrait = root
 
 	trigger = {
-		culture = { has_cultural_pillar = heritage_empire }
+		culture = { this = culture:empire }
 		is_ruler = yes
 		piety_level >= 2
 		NOT = { has_character_flag = tw_sigmar_hammer_fired }
@@ -46,7 +46,7 @@ TW_LEGENDS.200 = {
 	left_portrait = root
 
 	trigger = {
-		culture = { has_cultural_pillar = heritage_bretonnia }
+		culture = { this = culture:bretonnia }
 		is_ruler = yes
 		piety_level >= 3
 		NOT = { has_character_flag = tw_grail_vision_fired }
@@ -161,7 +161,7 @@ TW_LEGENDS.500 = {
 	left_portrait = root
 
 	trigger = {
-		culture = { has_cultural_pillar = heritage_high_elves }
+		culture = { this = culture:high_elves }
 		is_ruler = yes
 		learning >= 12
 		NOT = { has_character_flag = tw_phoenix_legacy_fired }
@@ -198,7 +198,7 @@ TW_LEGENDS.600 = {
 	left_portrait = root
 
 	trigger = {
-		culture = { has_cultural_pillar = heritage_dark_elves }
+		culture = { this = culture:dark_elves }
 		is_ruler = yes
 		intrigue >= 12
 		NOT = { has_character_flag = tw_witch_king_curse_fired }
@@ -235,7 +235,7 @@ TW_LEGENDS.700 = {
 	left_portrait = root
 
 	trigger = {
-		culture = { has_cultural_pillar = heritage_cathay }
+		culture = { has_cultural_pillar = heritagh_china }
 		is_ruler = yes
 		highest_held_title_tier >= tier_kingdom
 		NOT = { has_character_flag = tw_dragon_mandate_fired }

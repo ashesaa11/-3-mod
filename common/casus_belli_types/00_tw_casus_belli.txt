@@ -1,4 +1,4 @@
-# Warhammer Fantasy Casus Belli Types for ThumbWar mod
+﻿# Warhammer Fantasy Casus Belli Types for ThumbWar mod
 
 # WAAAGH! - Greenskin invasion CB
 tw_waaagh_war = {
@@ -82,7 +82,7 @@ tw_grail_quest_war = {
 	group = religious
 
 	allowed_for_character = {
-		culture = { has_cultural_pillar = heritage_bretonnia }
+		culture = { this = culture:bretonnia }
 		is_ruler = yes
 		piety_level >= 2
 	}

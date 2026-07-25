@@ -1,4 +1,4 @@
-namespace = TW_FLAVOR2
+﻿namespace = TW_FLAVOR2
 
 # TW_FLAVOR2.100 - Norscan raiders sighted on the coast
 TW_FLAVOR2.100 = {
@@ -10,9 +10,9 @@ TW_FLAVOR2.100 = {
 
 	trigger = {
 		is_ruler = yes
-		NOT = { culture = { has_cultural_pillar = heritage_norscan } }
+		NOT = { culture = { this = culture:norscan } }
 		any_neighboring_and_across_water_realm_owner = {
-			culture = { has_cultural_pillar = heritage_norscan }
+			culture = { this = culture:norscan }
 		}
 		NOT = { has_character_flag = tw_norscan_raid_fired }
 	}
@@ -48,7 +48,7 @@ TW_FLAVOR2.200 = {
 
 	trigger = {
 		is_ruler = yes
-		NOT = { culture = { has_cultural_pillar = heritage_dark_elves } }
+		NOT = { culture = { this = culture:dark_elves } }
 		NOT = { has_character_flag = tw_druchii_raid_fired }
 	}
 
@@ -82,7 +82,7 @@ TW_FLAVOR2.300 = {
 
 	trigger = {
 		is_ruler = yes
-		NOT = { culture = { has_cultural_pillar = heritage_woodelves } }
+		NOT = { culture = { this = culture:woodelves } }
 		NOT = { has_character_flag = tw_woodelf_warning_fired }
 	}
 
@@ -156,7 +156,7 @@ TW_FLAVOR2.500 = {
 
 	trigger = {
 		is_ruler = yes
-		NOT = { culture = { has_cultural_pillar = heritage_cathay } }
+		NOT = { culture = { has_cultural_pillar = heritagh_china } }
 		NOT = { has_character_flag = tw_cathay_caravan_fired }
 	}
 
@@ -295,7 +295,7 @@ TW_FLAVOR2.900 = {
 	left_portrait = root
 
 	trigger = {
-		culture = { has_cultural_pillar = heritage_empire }
+		culture = { this = culture:empire }
 		is_ruler = yes
 		highest_held_title_tier >= tier_kingdom
 		NOT = { has_character_flag = tw_elector_demands_fired }
@@ -314,7 +314,7 @@ TW_FLAVOR2.900 = {
 		add_prestige = -100
 		add_diplomacy_skill = 1
 		every_vassal = {
-			limit = { culture = { has_cultural_pillar = heritage_empire } }
+			limit = { culture = { this = culture:empire } }
 			add_opinion = {
 				target = root
 				modifier = tw_empire_loyalty

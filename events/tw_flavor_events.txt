@@ -1,4 +1,4 @@
-namespace = TW_FLAVOR
+﻿namespace = TW_FLAVOR
 
 # TW_FLAVOR.100 - WAAAGH! Fever spreads among greenskins
 TW_FLAVOR.100 = {
@@ -52,7 +52,7 @@ TW_FLAVOR.200 = {
 	left_portrait = root
 
 	trigger = {
-		culture = { has_cultural_pillar = heritage_bretonnia }
+		culture = { this = culture:bretonnia }
 		is_ruler = yes
 		piety_level >= 2
 		NOT = { has_character_flag = tw_lady_vision_fired }
@@ -257,7 +257,7 @@ TW_FLAVOR.700 = {
 	left_portrait = root
 
 	trigger = {
-		culture = { has_cultural_pillar = heritage_high_elves }
+		culture = { this = culture:high_elves }
 		is_ruler = yes
 		learning >= 10
 		NOT = { has_character_flag = tw_hoeth_debate_fired }

@@ -1,4 +1,4 @@
-# Warhammer Fantasy Major Decisions for ThumbWar mod
+﻿# Warhammer Fantasy Major Decisions for ThumbWar mod
 
 # WAAAGH! - Greenskin rulers declare a massive war mobilization
 tw_waaagh_decision = {
@@ -82,7 +82,7 @@ tw_grail_vow_decision = {
 	desc = tw_grail_vow_decision_desc
 
 	is_shown = {
-		culture = { has_cultural_pillar = heritage_bretonnia }
+		culture = { this = culture:bretonnia }
 		NOT = { has_trait = tw_grail_knight }
 		NOT = {
 			is_target_in_global_variable_list = {
@@ -93,7 +93,7 @@ tw_grail_vow_decision = {
 	}
 
 	is_valid = {
-		culture = { has_cultural_pillar = heritage_bretonnia }
+		culture = { this = culture:bretonnia }
 		piety_level >= 3
 		prowess >= 12
 	}
@@ -433,7 +433,7 @@ tw_unite_empire_decision = {
 	desc = tw_unite_empire_decision_desc
 
 	is_shown = {
-		culture = { has_cultural_pillar = heritage_empire }
+		culture = { this = culture:empire }
 		highest_held_title_tier >= tier_kingdom
 		NOT = {
 			is_target_in_global_variable_list = {
@@ -444,7 +444,7 @@ tw_unite_empire_decision = {
 	}
 
 	is_valid = {
-		culture = { has_cultural_pillar = heritage_empire }
+		culture = { this = culture:empire }
 		prestige_level >= 4
 		piety_level >= 2
 	}
@@ -555,7 +555,7 @@ tw_cathay_harmony_decision = {
 	desc = tw_cathay_harmony_decision_desc
 
 	is_shown = {
-		culture = { has_cultural_pillar = heritage_cathay }
+		culture = { this = culture:cathay }
 		highest_held_title_tier >= tier_kingdom
 		NOT = {
 			is_target_in_global_variable_list = {
@@ -566,7 +566,7 @@ tw_cathay_harmony_decision = {
 	}
 
 	is_valid = {
-		culture = { has_cultural_pillar = heritage_cathay }
+		culture = { this = culture:cathay }
 		prestige_level >= 3
 		learning >= 12
 	}

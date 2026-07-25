@@ -1,4 +1,4 @@
-# Warhammer Fantasy Title Flavorization for ThumbWar mod
+﻿# Warhammer Fantasy Title Flavorization for ThumbWar mod
 # Gives faction-appropriate ruler titles
 
 # === Empire ===
@@ -7,7 +7,7 @@ tw_empire_emperor = {
 	gender = male
 	tier = empire
 	priority = 301
-	heritages = { heritage_empire }
+	cultures = { empire }
 }
 
 tw_empire_empress = {
@@ -15,7 +15,7 @@ tw_empire_empress = {
 	gender = female
 	tier = empire
 	priority = 301
-	heritages = { heritage_empire }
+	cultures = { empire }
 }
 
 tw_empire_king = {
@@ -23,7 +23,7 @@ tw_empire_king = {
 	gender = male
 	tier = kingdom
 	priority = 301
-	heritages = { heritage_empire }
+	cultures = { empire }
 }
 
 tw_empire_elector = {
@@ -31,7 +31,7 @@ tw_empire_elector = {
 	gender = male
 	tier = duchy
 	priority = 301
-	heritages = { heritage_empire }
+	cultures = { empire }
 }
 
 # === Bretonnia ===
@@ -40,7 +40,7 @@ tw_bretonnia_king = {
 	gender = male
 	tier = kingdom
 	priority = 301
-	heritages = { heritage_bretonnia }
+	cultures = { bretonnia }
 }
 
 tw_bretonnia_queen = {
@@ -48,7 +48,7 @@ tw_bretonnia_queen = {
 	gender = female
 	tier = kingdom
 	priority = 301
-	heritages = { heritage_bretonnia }
+	cultures = { bretonnia }
 }
 
 tw_bretonnia_duke = {
@@ -56,7 +56,7 @@ tw_bretonnia_duke = {
 	gender = male
 	tier = duchy
 	priority = 301
-	heritages = { heritage_bretonnia }
+	cultures = { bretonnia }
 }
 
 # === Greenskins ===
@@ -165,7 +165,7 @@ tw_helf_phoenix_king = {
 	gender = male
 	tier = empire
 	priority = 301
-	heritages = { heritage_high_elves }
+	cultures = { high_elves }
 }
 
 tw_helf_phoenix_queen = {
@@ -173,7 +173,7 @@ tw_helf_phoenix_queen = {
 	gender = female
 	tier = empire
 	priority = 301
-	heritages = { heritage_high_elves }
+	cultures = { high_elves }
 }
 
 tw_helf_king = {
@@ -181,7 +181,7 @@ tw_helf_king = {
 	gender = male
 	tier = kingdom
 	priority = 301
-	heritages = { heritage_high_elves }
+	cultures = { high_elves }
 }
 
 tw_helf_prince = {
@@ -189,7 +189,7 @@ tw_helf_prince = {
 	gender = male
 	tier = duchy
 	priority = 301
-	heritages = { heritage_high_elves }
+	cultures = { high_elves }
 }
 
 # === Dark Elves ===
@@ -198,7 +198,7 @@ tw_delf_witch_king = {
 	gender = male
 	tier = empire
 	priority = 301
-	heritages = { heritage_dark_elves }
+	cultures = { dark_elves }
 }
 
 tw_delf_king = {
@@ -206,7 +206,7 @@ tw_delf_king = {
 	gender = male
 	tier = kingdom
 	priority = 301
-	heritages = { heritage_dark_elves }
+	cultures = { dark_elves }
 }
 
 tw_delf_lord = {
@@ -214,7 +214,7 @@ tw_delf_lord = {
 	gender = male
 	tier = duchy
 	priority = 301
-	heritages = { heritage_dark_elves }
+	cultures = { dark_elves }
 }
 
 # === Tomb Kings ===
@@ -248,7 +248,7 @@ tw_norscan_king = {
 	gender = male
 	tier = kingdom
 	priority = 301
-	heritages = { heritage_norscan }
+	cultures = { norscan }
 }
 
 tw_norscan_chieftain = {
@@ -256,7 +256,7 @@ tw_norscan_chieftain = {
 	gender = male
 	tier = duchy
 	priority = 301
-	heritages = { heritage_norscan }
+	cultures = { norscan }
 }
 
 tw_norscan_emperor = {
@@ -264,7 +264,7 @@ tw_norscan_emperor = {
 	gender = male
 	tier = empire
 	priority = 301
-	heritages = { heritage_norscan }
+	cultures = { norscan }
 }
 
 # === Beastmen ===
@@ -290,7 +290,7 @@ tw_cathay_dragon_emperor = {
 	gender = male
 	tier = empire
 	priority = 301
-	heritages = { heritage_cathay }
+	cultures = { cathay }
 }
 
 tw_cathay_dragon_empress = {
@@ -298,7 +298,7 @@ tw_cathay_dragon_empress = {
 	gender = female
 	tier = empire
 	priority = 301
-	heritages = { heritage_cathay }
+	cultures = { cathay }
 }
 
 tw_cathay_king = {
@@ -306,7 +306,7 @@ tw_cathay_king = {
 	gender = male
 	tier = kingdom
 	priority = 301
-	heritages = { heritage_cathay }
+	cultures = { cathay }
 }
 
 tw_cathay_warden = {
@@ -314,7 +314,7 @@ tw_cathay_warden = {
 	gender = male
 	tier = duchy
 	priority = 301
-	heritages = { heritage_cathay }
+	cultures = { cathay }
 }
 
 # === Kislev ===
@@ -323,7 +323,7 @@ tw_kislev_tsar = {
 	gender = male
 	tier = kingdom
 	priority = 301
-	heritages = { heritage_kislev }
+	cultures = { kislev }
 }
 
 tw_kislev_tsarina = {
@@ -331,7 +331,7 @@ tw_kislev_tsarina = {
 	gender = female
 	tier = kingdom
 	priority = 301
-	heritages = { heritage_kislev }
+	cultures = { kislev }
 }
 
 tw_kislev_ataman = {
@@ -339,7 +339,7 @@ tw_kislev_ataman = {
 	gender = male
 	tier = duchy
 	priority = 301
-	heritages = { heritage_kislev }
+	cultures = { kislev }
 }
 
 # === Ogre ===
@@ -382,7 +382,7 @@ tw_woodelf_king = {
 	gender = male
 	tier = kingdom
 	priority = 301
-	heritages = { heritage_woodelves }
+	cultures = { woodelves }
 }
 
 tw_woodelf_queen = {
@@ -390,7 +390,7 @@ tw_woodelf_queen = {
 	gender = female
 	tier = kingdom
 	priority = 301
-	heritages = { heritage_woodelves }
+	cultures = { woodelves }
 }
 
 tw_woodelf_lord = {
@@ -398,7 +398,7 @@ tw_woodelf_lord = {
 	gender = male
 	tier = duchy
 	priority = 301
-	heritages = { heritage_woodelves }
+	cultures = { woodelves }
 }
 
 # === Chaos Dwarf ===

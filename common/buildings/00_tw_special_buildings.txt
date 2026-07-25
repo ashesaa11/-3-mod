@@ -1,4 +1,4 @@
-# Warhammer Fantasy Special Buildings for ThumbWar mod
+﻿# Warhammer Fantasy Special Buildings for ThumbWar mod
 
 # Empire - Altdorf Great Theogonist Temple
 tw_altdorf_temple = {
@@ -11,7 +11,7 @@ tw_altdorf_temple = {
 
 	can_construct = {
 		scope:holder = {
-			culture = { has_cultural_pillar = heritage_empire }
+			culture = { this = culture:empire }
 		}
 	}
 
@@ -44,7 +44,7 @@ tw_altdorf_temple_2 = {
 
 	can_construct = {
 		scope:holder = {
-			culture = { has_cultural_pillar = heritage_empire }
+			culture = { this = culture:empire }
 			culture = { has_innovation = innovation_crop_rotation }
 		}
 	}
@@ -77,7 +77,7 @@ tw_nuln_engineering = {
 
 	can_construct = {
 		scope:holder = {
-			culture = { has_cultural_pillar = heritage_empire }
+			culture = { this = culture:empire }
 		}
 	}
 
@@ -109,7 +109,7 @@ tw_nuln_engineering_2 = {
 
 	can_construct = {
 		scope:holder = {
-			culture = { has_cultural_pillar = heritage_empire }
+			culture = { this = culture:empire }
 			culture = { has_innovation = innovation_crop_rotation }
 		}
 	}
@@ -458,7 +458,7 @@ tw_tower_hoeth = {
 
 	can_construct = {
 		scope:holder = {
-			culture = { has_cultural_pillar = heritage_high_elves }
+			culture = { this = culture:high_elves }
 		}
 	}
 
@@ -491,7 +491,7 @@ tw_tower_hoeth_2 = {
 
 	can_construct = {
 		scope:holder = {
-			culture = { has_cultural_pillar = heritage_high_elves }
+			culture = { this = culture:high_elves }
 			culture = { has_innovation = innovation_crop_rotation }
 		}
 	}
@@ -525,7 +525,7 @@ tw_khaine_temple = {
 
 	can_construct = {
 		scope:holder = {
-			culture = { has_cultural_pillar = heritage_dark_elves }
+			culture = { this = culture:dark_elves }
 		}
 	}
 
@@ -557,7 +557,7 @@ tw_khaine_temple_2 = {
 
 	can_construct = {
 		scope:holder = {
-			culture = { has_cultural_pillar = heritage_dark_elves }
+			culture = { this = culture:dark_elves }
 			culture = { has_innovation = innovation_crop_rotation }
 		}
 	}
@@ -655,7 +655,7 @@ tw_great_bastion = {
 
 	can_construct = {
 		scope:holder = {
-			culture = { has_cultural_pillar = heritage_cathay }
+			culture = { this = culture:cathay }
 		}
 	}
 
@@ -686,7 +686,7 @@ tw_great_bastion_2 = {
 
 	can_construct = {
 		scope:holder = {
-			culture = { has_cultural_pillar = heritage_cathay }
+			culture = { this = culture:cathay }
 			culture = { has_innovation = innovation_crop_rotation }
 		}
 	}
@@ -718,7 +718,7 @@ tw_chaos_altar = {
 
 	can_construct = {
 		scope:holder = {
-			culture = { has_cultural_pillar = heritage_norscan }
+			culture = { this = culture:norscan }
 		}
 	}
 
@@ -750,7 +750,7 @@ tw_chaos_altar_2 = {
 
 	can_construct = {
 		scope:holder = {
-			culture = { has_cultural_pillar = heritage_norscan }
+			culture = { this = culture:norscan }
 		}
 	}
 
@@ -782,7 +782,7 @@ tw_grail_chapel = {
 
 	can_construct = {
 		scope:holder = {
-			culture = { has_cultural_pillar = heritage_bretonnia }
+			culture = { this = culture:bretonnia }
 		}
 	}
 
@@ -815,7 +815,7 @@ tw_grail_chapel_2 = {
 
 	can_construct = {
 		scope:holder = {
-			culture = { has_cultural_pillar = heritage_bretonnia }
+			culture = { this = culture:bretonnia }
 			culture = { has_innovation = innovation_crop_rotation }
 		}
 	}

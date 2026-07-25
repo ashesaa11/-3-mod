@@ -1,4 +1,4 @@
-# Buildings for factions that currently have none
+﻿# Buildings for factions that currently have none
 
 # === Kislev - Ice Court ===
 tw_ice_court = {
@@ -203,7 +203,7 @@ tw_waystone_grove = {
 
 	can_construct = {
 		scope:holder = {
-			culture = { has_cultural_pillar = heritage_woodelves }
+			culture = { this = culture:woodelves }
 		}
 	}
 
@@ -236,7 +236,7 @@ tw_waystone_grove_2 = {
 
 	can_construct = {
 		scope:holder = {
-			culture = { has_cultural_pillar = heritage_woodelves }
+			culture = { this = culture:woodelves }
 			culture = { has_innovation = innovation_crop_rotation }
 		}
 	}

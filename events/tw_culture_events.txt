@@ -1,4 +1,4 @@
-namespace = TW_CULTURE
+﻿namespace = TW_CULTURE
 
 # TW_CULTURE.100 - Empire: Engineering breakthrough
 TW_CULTURE.100 = {
@@ -9,7 +9,7 @@ TW_CULTURE.100 = {
 	left_portrait = root
 
 	trigger = {
-		culture = { has_cultural_pillar = heritage_empire }
+		culture = { this = culture:empire }
 		is_ruler = yes
 		learning >= 8
 		NOT = { has_character_flag = tw_empire_engineering_fired }
@@ -136,7 +136,7 @@ TW_CULTURE.400 = {
 	left_portrait = root
 
 	trigger = {
-		culture = { has_cultural_pillar = heritage_high_elves }
+		culture = { this = culture:high_elves }
 		is_ruler = yes
 		learning >= 10
 		NOT = { has_character_flag = tw_helf_knowledge_fired }
@@ -175,7 +175,7 @@ TW_CULTURE.500 = {
 	left_portrait = root
 
 	trigger = {
-		culture = { has_cultural_pillar = heritage_dark_elves }
+		culture = { this = culture:dark_elves }
 		is_ruler = yes
 		intrigue >= 8
 		NOT = { has_character_flag = tw_delf_intrigue_fired }
@@ -215,7 +215,7 @@ TW_CULTURE.600 = {
 	left_portrait = root
 
 	trigger = {
-		culture = { has_cultural_pillar = heritage_cathay }
+		culture = { has_cultural_pillar = heritagh_china }
 		is_ruler = yes
 		NOT = { has_character_flag = tw_cathay_harmony_event_fired }
 	}
@@ -251,7 +251,7 @@ TW_CULTURE.700 = {
 	left_portrait = root
 
 	trigger = {
-		culture = { has_cultural_pillar = heritage_norscan }
+		culture = { this = culture:norscan }
 		is_ruler = yes
 		NOT = { has_character_flag = tw_norscan_raid_season_fired }
 	}

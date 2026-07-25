@@ -1,4 +1,4 @@
-# Additional faction-specific decisions for underrepresented factions
+﻿# Additional faction-specific decisions for underrepresented factions
 
 # === Dwarf - Grudge Settlement ===
 tw_settle_grudge_decision = {
@@ -74,7 +74,7 @@ tw_phoenix_court_decision = {
 	desc = tw_phoenix_court_decision_desc
 
 	is_shown = {
-		culture = { has_cultural_pillar = heritage_high_elves }
+		culture = { this = culture:high_elves }
 		NOT = {
 			is_target_in_global_variable_list = {
 				name = unavailable_unique_decisions
@@ -84,7 +84,7 @@ tw_phoenix_court_decision = {
 	}
 
 	is_valid = {
-		culture = { has_cultural_pillar = heritage_high_elves }
+		culture = { this = culture:high_elves }
 		prestige_level >= 3
 		learning >= 10
 	}
@@ -132,7 +132,7 @@ tw_khaine_blessing_decision = {
 	desc = tw_khaine_blessing_decision_desc
 
 	is_shown = {
-		culture = { has_cultural_pillar = heritage_dark_elves }
+		culture = { this = culture:dark_elves }
 		NOT = {
 			is_target_in_global_variable_list = {
 				name = unavailable_unique_decisions
@@ -142,7 +142,7 @@ tw_khaine_blessing_decision = {
 	}
 
 	is_valid = {
-		culture = { has_cultural_pillar = heritage_dark_elves }
+		culture = { this = culture:dark_elves }
 		piety_level >= 2
 	}
 
@@ -189,7 +189,7 @@ tw_norscan_raid_decision = {
 	desc = tw_norscan_raid_decision_desc
 
 	is_shown = {
-		culture = { has_cultural_pillar = heritage_norscan }
+		culture = { this = culture:norscan }
 		NOT = {
 			is_target_in_global_variable_list = {
 				name = unavailable_unique_decisions
@@ -199,7 +199,7 @@ tw_norscan_raid_decision = {
 	}
 
 	is_valid = {
-		culture = { has_cultural_pillar = heritage_norscan }
+		culture = { this = culture:norscan }
 		prestige_level >= 2
 	}
 
@@ -538,7 +538,7 @@ tw_woodelf_council_decision = {
 	desc = tw_woodelf_council_decision_desc
 
 	is_shown = {
-		culture = { has_cultural_pillar = heritage_woodelves }
+		culture = { this = culture:woodelves }
 		NOT = {
 			is_target_in_global_variable_list = {
 				name = unavailable_unique_decisions
@@ -548,7 +548,7 @@ tw_woodelf_council_decision = {
 	}
 
 	is_valid = {
-		culture = { has_cultural_pillar = heritage_woodelves }
+		culture = { this = culture:woodelves }
 		prestige_level >= 2
 	}
 
