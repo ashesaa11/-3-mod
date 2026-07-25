@@ -7,10 +7,7 @@ e_hre = {
 		}
 	}
 }
-k_reikland = {
-	2696.1.1 = {
-		holder = 3000001
-		liege = 0
+liege = e_hre
 	}
 }
 d_reikland = {
@@ -181,10 +178,7 @@ c_1418 = {
 		liege = d_weisite
 	}
 }
-k_sylvania = {
-	2696.1.1 = {
-		holder = 3000006
-		liege = 0
+liege = e_hre
 	}
 }
 d_north_sylvania = {
@@ -329,10 +323,7 @@ e_kislev = {
 		holder = 3000010
 	}
 }
-k_northern_provinces = {
-	2696.1.1 = {
-		holder = 3000010
-		liege = 0
+liege = e_kislev
 	}
 }
 d_linsky_river = {
@@ -406,10 +397,7 @@ e_cathay = {
 		liege = h_china
 	}
 }
-k_yue = {
-	2696.1.1 = {
-		holder = 3000012
-		liege = 0
+liege = e_cathay
 	}
 }
 d_grand_canal = {
@@ -513,10 +501,7 @@ e_ulthuan = {
 		holder = 3000015
 	}
 }
-k_central_kingdom = {
-	2696.1.1 = {
-		holder = 3000015
-		liege = 0
+liege = e_ulthuan
 	}
 }
 d_avalon = {
@@ -615,10 +600,7 @@ c_1959 = {
 		liege = d_nagarythe
 	}
 }
-k_ship_graveyard = {
-	2696.1.1 = {
-		holder = 3000064
-		liege = 0
+liege = e_ulthuan
 	}
 }
 d_ship_graveyard_d = {
@@ -641,7 +623,7 @@ e_naggaroth = {
 k_wastelands = {
 	2696.1.1 = {
 		holder = 3000019
-		liege = 0
+		liege = e_naggaroth
 	}
 }
 d_kumu_forest = {
@@ -763,10 +745,7 @@ e_worlds_edge_mts = {
 		holder = 3000022
 	}
 }
-k_southern_black_mts = {
-	2696.1.1 = {
-		holder = 3000022
-		liege = 0
+liege = e_worlds_edge_mts
 	}
 }
 d_silver_road = {
@@ -834,10 +813,7 @@ e_badlands = {
 		holder = 3000024
 	}
 }
-k_north_badlands = {
-	2696.1.1 = {
-		holder = 3000024
-		liege = 0
+liege = e_badlands
 	}
 }
 d_xuehegu = {
@@ -935,10 +911,7 @@ e_nehekhara = {
 		holder = 3000027
 	}
 }
-k_northern_realms = {
-	2696.1.1 = {
-		holder = 3000027
-		liege = 0
+liege = e_nehekhara
 	}
 }
 d_muzhaouxianag = {
@@ -1024,10 +997,7 @@ e_norsca = {
 		holder = 3000029
 	}
 }
-k_northern_kingdom = {
-	2696.1.1 = {
-		holder = 3000029
-		liege = 0
+liege = e_norsca
 	}
 }
 d_naglfari_mts = {
@@ -1095,10 +1065,7 @@ e_ogre_kingdoms = {
 		holder = 3000031
 	}
 }
-k_ogre_kingdoms = {
-	2696.1.1 = {
-		holder = 3000031
-		liege = 0
+liege = e_ogre_kingdoms
 	}
 }
 d_ancient_giant_land = {
@@ -1125,10 +1092,7 @@ c_1859 = {
 		liege = d_ancient_giant_land
 	}
 }
-k_nagash_izar = {
-	2696.1.1 = {
-		holder = 3000032
-		liege = 0
+liege = e_ogre_kingdoms
 	}
 }
 d_long_tusk_road = {
@@ -1160,10 +1124,7 @@ e_chaos_wastes = {
 		holder = 3000033
 	}
 }
-k_central_wastes = {
-	2696.1.1 = {
-		holder = 3000033
-		liege = 0
+liege = e_chaos_wastes
 	}
 }
 d_xuezhao = {
@@ -1291,10 +1252,7 @@ e_gash_kadarak = {
 		holder = 3000036
 	}
 }
-k_northern_wastes = {
-	2696.1.1 = {
-		holder = 3000036
-		liege = 0
+liege = e_gash_kadarak
 	}
 }
 d_haigugaoyuan = {
@@ -1374,10 +1332,7 @@ e_lustria = {
 		holder = 3000038
 	}
 }
-k_central_lush_kingdom = {
-	2696.1.1 = {
-		holder = 3000038
-		liege = 0
+liege = e_lustria
 	}
 }
 d_haiguiqundao = {
