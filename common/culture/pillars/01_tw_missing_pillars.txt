@@ -1,9 +1,10 @@
-﻿# Missing heritage/language pillars for mod cultures
-heritage_high_elves = {
+# TW Custom Heritage and Language Pillars
+
+heritage_elf = {
 	type = heritage
 	is_shown = {
 		heritage_is_shown_trigger = {
-			HERITAGE = heritage_high_elves
+			HERITAGE = heritage_elf
 		}
 	}
 	audio_parameter = european
@@ -16,17 +17,7 @@ heritage_tomb_kings = {
 			HERITAGE = heritage_tomb_kings
 		}
 	}
-	audio_parameter = european
-}
-
-heritage_dark_elves = {
-	type = heritage
-	is_shown = {
-		heritage_is_shown_trigger = {
-			HERITAGE = heritage_dark_elves
-		}
-	}
-	audio_parameter = european
+	audio_parameter = mena
 }
 
 heritage_vampire_coast = {
@@ -49,11 +40,61 @@ heritage_lizardmen = {
 	audio_parameter = european
 }
 
-language_high_elves = {
+heritage_ogre = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_ogre
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_khorne = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_khorne
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_slaanesh = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_slaanesh
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_chaos_daemon = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_chaos_daemon
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_chaos_dwarf = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_chaos_dwarf
+		}
+	}
+	audio_parameter = european
+}
+
+language_elf = {
 	type = language
 	is_shown = {
 		language_is_shown_trigger = {
-			LANGUAGE = language_high_elves
+			LANGUAGE = language_elf
 		}
 	}
 	ai_will_do = {
@@ -66,18 +107,6 @@ language_tomb_kings = {
 	is_shown = {
 		language_is_shown_trigger = {
 			LANGUAGE = language_tomb_kings
-		}
-	}
-	ai_will_do = {
-		value = 10
-	}
-}
-
-language_dark_elves = {
-	type = language
-	is_shown = {
-		language_is_shown_trigger = {
-			LANGUAGE = language_dark_elves
 		}
 	}
 	ai_will_do = {
@@ -109,53 +138,11 @@ language_lizardmen = {
 	}
 }
 
-heritage_bretonnia = {
-	type = heritage
-	is_shown = {
-		heritage_is_shown_trigger = {
-			HERITAGE = heritage_bretonnia
-		}
-	}
-	audio_parameter = european
-}
-
-heritage_cathay = {
-	type = heritage
-	is_shown = {
-		heritage_is_shown_trigger = {
-			HERITAGE = heritage_cathay
-		}
-	}
-	audio_parameter = asian
-}
-
-heritage_ogre = {
-	type = heritage
-	is_shown = {
-		heritage_is_shown_trigger = {
-			HERITAGE = heritage_ogre
-		}
-	}
-	audio_parameter = european
-}
-
 language_bretonnia = {
 	type = language
 	is_shown = {
 		language_is_shown_trigger = {
 			LANGUAGE = language_bretonnia
-		}
-	}
-	ai_will_do = {
-		value = 10
-	}
-}
-
-language_cathay = {
-	type = language
-	is_shown = {
-		language_is_shown_trigger = {
-			LANGUAGE = language_cathay
 		}
 	}
 	ai_will_do = {
@@ -175,3 +162,50 @@ language_ogre = {
 	}
 }
 
+language_khorne = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_khorne
+		}
+	}
+	ai_will_do = {
+		value = 10
+	}
+}
+
+language_slaanesh = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_slaanesh
+		}
+	}
+	ai_will_do = {
+		value = 10
+	}
+}
+
+language_chaos_daemon = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_chaos_daemon
+		}
+	}
+	ai_will_do = {
+		value = 10
+	}
+}
+
+language_chaos_dwarf = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_chaos_dwarf
+		}
+	}
+	ai_will_do = {
+		value = 10
+	}
+}

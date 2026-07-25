@@ -1,38 +1,26 @@
-﻿chaos_daemon = {
+chaos_daemon = {
 	color = { 132 236 23 }
-	created = 1000.1.1
-	parents = { norse }
-	
-	ethos = ethos_communal
-	heritage = heritage_dwarf
-	language = language_dwarf
+	created = 1.1.1
+	ethos = ethos_bellicose
+	heritage = heritage_chaos_daemon
+	language = language_chaos_daemon
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {
 		tradition_tw_daemon
-		tradition_storytellers
-		tradition_runestones
-		tradition_things
-		tradition_mountaineers
+		tradition_warrior_culture
+		tradition_only_the_strong
+		tradition_malleable_invaders
 	}
-	# FP1 Traditions
-	dlc_tradition = {
-		trait = tradition_fp1_coastal_warriors
-		requires_dlc_flag = the_northern_lords
-		fallback = tradition_hird
-	}
-
-	name_list = name_list_norwegian
-	
-	coa_gfx = { norwegian_coa_gfx western_coa_gfx }
+	name_list = name_list_old_saxon
+	coa_gfx = { western_coa_gfx }
 	building_gfx = { western_building_gfx }
-	clothing_gfx = { northern_clothing_gfx }
-	unit_gfx = { northern_unit_gfx }
-	
+	clothing_gfx = { western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
 	ethnicities = {
-		70 = caucasian_northern_blond
-		15 = caucasian_northern_ginger
-		10 = caucasian_northern_brown_hair
-		5 = caucasian_northern_dark_hair
+		25 = caucasian_blond
+		15 = caucasian_ginger
+		35 = caucasian_brown_hair
+		25 = caucasian_dark_hair
 	}
 }

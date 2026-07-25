@@ -1,36 +1,27 @@
-﻿tzeentch = {
-		color = { 89.0 32.0 41.0 }
-		created = 843.1.1
-		ethos = ethos_stoic
-		heritage = heritage_tzeentch
-		language = language_tzeentch
-		martial_custom = martial_custom_male_only
-		head_determination = head_determination_domain
+tzeentch = {
+	color = { 89.0 32.0 41.0 }
+	created = 1.1.1
+	ethos = ethos_bureaucratic
+	heritage = heritage_tzeentch
+	language = language_tzeentch
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
 	traditions = {
 		tradition_tw_tzeentch_schemes
-		tradition_stand_and_fight
-		tradition_ruling_caste
-		tradition_religious_patronage
+		tradition_philosopher_culture
+		tradition_language_scholars
+		tradition_ep3_palace_politics
+		tradition_talent_acquisition
 	}
-		name_list = name_list_saxon
-		coa_gfx = {
-			german_group_coa_gfx
-			western_coa_gfx
-		}
-		building_gfx = {
-			western_building_gfx
-		}
-		clothing_gfx = {
-			
-			western_clothing_gfx
-		}
-		unit_gfx = {
-			western_unit_gfx
-		}
-		ethnicities = {
-			25 = caucasian_blond
-			15 = caucasian_ginger
-			35 = caucasian_brown_hair
-			25 = caucasian_dark_hair
-		}
+	name_list = name_list_old_saxon
+	coa_gfx = { byzantine_group_coa_gfx western_coa_gfx }
+	building_gfx = { byzantine_building_gfx }
+	clothing_gfx = { byzantine_clothing_gfx }
+	unit_gfx = { eastern_unit_gfx }
+	ethnicities = {
+		25 = caucasian_blond
+		15 = caucasian_ginger
+		35 = caucasian_brown_hair
+		25 = caucasian_dark_hair
+	}
 }

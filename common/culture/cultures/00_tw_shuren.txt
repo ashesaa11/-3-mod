@@ -1,48 +1,24 @@
-﻿clan_pestilens = {
-	color = {
-		213
-		24
-		256
-	}
-	created = 843.1.1
-	ethos = ethos_bellicose
+clan_pestilens = {
+	color = { 213 24 256 }
+	created = 1.1.1
+	ethos = ethos_spiritual
 	heritage = heritage_skaven
 	language = language_skaven
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {
 		tradition_tw_pestilens
-		tradition_things
+		tradition_strength_in_numbers
+		tradition_hidden_cities
+		tradition_quarrelsome
+		tradition_only_the_strong
+		tradition_zealous_people
 	}
-	dlc_tradition = {
-		trait = tradition_malleable_invaders
-		requires_dlc_flag = hybridize_culture
-	}
-	# FP1 Traditions
-	dlc_tradition = {
-		trait = tradition_fp1_coastal_warriors
-		requires_dlc_flag = the_northern_lords
-		fallback = tradition_hird
-	}
-	dlc_tradition = {
-		trait = tradition_fp1_performative_honour
-		requires_dlc_flag = the_northern_lords
-		fallback = tradition_poetry
-	}
-	name_list = name_list_saxon
-	coa_gfx = {
-		german_group_coa_gfx
-		western_coa_gfx
-	}
-	building_gfx = {
-		western_building_gfx
-	}
-	clothing_gfx = {
-		western_clothing_gfx
-	}
-	unit_gfx = {
-		western_unit_gfx
-	}
+	name_list = name_list_old_saxon
+	coa_gfx = { german_group_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
 	ethnicities = {
 		25 = caucasian_blond
 		15 = caucasian_ginger
@@ -52,50 +28,26 @@
 }
 
 clan_skryre = {
-	color = {
-		213
-		24
-		256
-	}
-	created = 843.1.1
-	ethos = ethos_stoic
+	color = { 213 24 200 }
+	created = 1.1.1
+	ethos = ethos_bureaucratic
 	heritage = heritage_skaven
 	language = language_skaven
 	martial_custom = martial_custom_male_only
 	head_determination = head_determination_domain
 	traditions = {
 		tradition_tw_skryre
-		tradition_things
+		tradition_strength_in_numbers
+		tradition_hidden_cities
+		tradition_quarrelsome
+		tradition_only_the_strong
+		tradition_sorcerous_metallurgy
 	}
-	dlc_tradition = {
-		trait = tradition_malleable_invaders
-		requires_dlc_flag = hybridize_culture
-	}
-	# FP1 Traditions
-	dlc_tradition = {
-		trait = tradition_fp1_coastal_warriors
-		requires_dlc_flag = the_northern_lords
-		fallback = tradition_hird
-	}
-	dlc_tradition = {
-		trait = tradition_fp1_performative_honour
-		requires_dlc_flag = the_northern_lords
-		fallback = tradition_poetry
-	}
-	name_list = name_list_saxon
-	coa_gfx = {
-		german_group_coa_gfx
-		western_coa_gfx
-	}
-	building_gfx = {
-		western_building_gfx
-	}
-	clothing_gfx = {
-		western_clothing_gfx
-	}
-	unit_gfx = {
-		western_unit_gfx
-	}
+	name_list = name_list_old_saxon
+	coa_gfx = { german_group_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
 	ethnicities = {
 		25 = caucasian_blond
 		15 = caucasian_ginger

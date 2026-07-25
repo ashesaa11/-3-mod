@@ -519,15 +519,6 @@ heritage_beastman = {
 	}
 	audio_parameter = european
 }
-heritage_woodelves = {
-	type = heritage
-	is_shown = {
-		heritage_is_shown_trigger = {
-			HERITAGE = heritage_woodelves
-		}
-	}
-	audio_parameter = european
-}
 heritage_tzeentch = {
 	type = heritage
 	is_shown = {
