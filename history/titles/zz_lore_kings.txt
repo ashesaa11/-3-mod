@@ -1,5 +1,5 @@
 ﻿# End Times lore ruler title history (overrides generated holders via load order)
-e_the_empire = {
+e_hre = {
 	2696.1.1 = {
 		holder = 3000001
 	}
@@ -7,7 +7,7 @@ e_the_empire = {
 k_reikland = {
 	2696.1.1 = {
 		holder = 3000001
-		liege = 0
+		liege = e_hre
 	}
 }
 d_reikland = {
@@ -37,7 +37,7 @@ c_1925 = {
 k_middenland = {
 	2696.1.1 = {
 		holder = 3000002
-		liege = e_the_empire
+		liege = e_hre
 	}
 }
 d_middenland = {
@@ -85,7 +85,7 @@ c_1756 = {
 k_talabecland = {
 	2696.1.1 = {
 		holder = 3000003
-		liege = e_the_empire
+		liege = e_hre
 	}
 }
 d_talabecland = {
@@ -115,7 +115,7 @@ c_1678 = {
 k_wissenland = {
 	2696.1.1 = {
 		holder = 3000004
-		liege = e_the_empire
+		liege = e_hre
 	}
 }
 d_wissenland = {
@@ -157,7 +157,7 @@ c_2173 = {
 k_western_marches = {
 	2696.1.1 = {
 		holder = 3000005
-		liege = e_the_empire
+		liege = e_hre
 	}
 }
 d_weisite = {
@@ -395,12 +395,13 @@ c_1323 = {
 e_cathay = {
 	2696.1.1 = {
 		holder = 3000012
+		liege = h_china
 	}
 }
 k_yue = {
 	2696.1.1 = {
 		holder = 3000012
-		liege = 0
+		liege = e_cathay
 	}
 }
 d_grand_canal = {
@@ -507,7 +508,7 @@ e_ulthuan = {
 k_central_kingdom = {
 	2696.1.1 = {
 		holder = 3000015
-		liege = 0
+		liege = e_ulthuan
 	}
 }
 d_avalon = {
@@ -609,7 +610,7 @@ c_1959 = {
 k_ship_graveyard = {
 	2696.1.1 = {
 		holder = 3000064
-		liege = 0
+		liege = e_ulthuan
 	}
 }
 d_ship_graveyard_d = {
@@ -632,7 +633,7 @@ e_naggaroth = {
 k_wastelands = {
 	2696.1.1 = {
 		holder = 3000019
-		liege = 0
+		liege = e_naggaroth
 	}
 }
 d_kumu_forest = {
@@ -1632,7 +1633,7 @@ c_3542 = {
 k_north_lush_kingdom = {
 	2696.1.1 = {
 		holder = 3000021
-		liege = e_lustria
+		liege = e_naggaroth
 	}
 }
 d_titan_peaks = {
@@ -2010,5 +2011,30 @@ k_border_princes = {
 e_gray_mountains = {
 	2696.1.1 = {
 		holder = 3000072
+	}
+}
+
+h_china = {
+	2696.1.1 = {
+		holder = 3000012
+	}
+}
+
+c_2243 = {
+	2696.1.1 = {
+		holder = 1000192
+		liege = d_avalon
+	}
+}
+c_1962 = {
+	2696.1.1 = {
+		holder = 1000193
+		liege = d_nagarythe
+	}
+}
+c_1971 = {
+	2696.1.1 = {
+		holder = 1000194
+		liege = d_kesikui
 	}
 }
