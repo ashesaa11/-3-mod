@@ -2,502 +2,287 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<title>CK3 领地编辑器 - ThumbWar</title>
+<title>CK3 公国Liege修正工具</title>
 <style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-body { font-family: 'Microsoft YaHei', sans-serif; background: #1a1a2e; color: #eee; overflow: hidden; height: 100vh; }
-#app { display: flex; height: 100vh; }
-#sidebar { width: 280px; background: #16213e; border-right: 1px solid #333; display: flex; flex-direction: column; }
-#map-area { flex: 1; position: relative; overflow: hidden; }
-canvas { position: absolute; top: 0; left: 0; }
-#map-canvas { cursor: grab; }
-#map-canvas:active { cursor: grabbing; }
-#overlay-canvas { pointer-events: none; }
-#click-canvas { cursor: crosshair; }
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Microsoft YaHei',sans-serif;background:#111;color:#eee;overflow:hidden;height:100vh}
+#app{display:flex;height:100vh}
+#sidebar{width:300px;background:#1a1a2e;border-right:1px solid #333;display:flex;flex-direction:column}
+#map-area{flex:1;position:relative;overflow:hidden}
+canvas{position:absolute;top:0;left:0}
+#map-canvas{cursor:grab}
+#map-canvas:active{cursor:grabbing}
+#overlay-canvas{pointer-events:none}
+#click-canvas{cursor:crosshair}
 
-/* Sidebar */
-.sidebar-header { padding: 10px; border-bottom: 1px solid #333; }
-.sidebar-header h2 { font-size: 14px; color: #e94560; }
-#search { width: 100%; padding: 6px 10px; margin-top: 6px; background: #0a1628; border: 1px solid #444; color: #eee; border-radius: 4px; font-size: 13px; }
-#duchy-list { flex: 1; overflow-y: auto; font-size: 12px; }
-.duchy-item { padding: 4px 10px; cursor: pointer; border-bottom: 1px solid #1a1a2e; display: flex; justify-content: space-between; }
-.duchy-item:hover { background: #1a5276; }
-.duchy-item.selected { background: #e94560; }
-.duchy-item .name { color: #eee; }
-.duchy-item .liege { color: #888; font-size: 11px; }
+.sh{padding:8px 10px;border-bottom:1px solid #333}
+.sh h2{font-size:13px;color:#e94560;margin-bottom:4px}
+.sh .stats{font-size:11px;color:#888}
+.sh .stats span{color:#e94560;font-weight:bold}
+#search{width:100%;padding:5px 8px;margin-top:4px;background:#0a0a1a;border:1px solid #333;color:#eee;border-radius:3px;font-size:12px}
+#filter-row{display:flex;gap:4px;margin-top:4px}
+#filter-row button{flex:1;padding:3px;font-size:11px;background:#0f3460;border:1px solid #444;color:#aaa;border-radius:3px;cursor:pointer}
+#filter-row button.active{background:#e94560;color:#fff;border-color:#e94560}
+#duchy-list{flex:1;overflow-y:auto;font-size:12px}
+.di{padding:4px 10px;cursor:pointer;border-bottom:1px solid #0a0a1a;display:flex;justify-content:space-between;align-items:center}
+.di:hover{background:#1a3a5c}
+.di.sel{background:#e94560}
+.di.no-liege{border-left:3px solid #e94560}
+.di .nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.di .lg{color:#666;font-size:10px;margin-left:6px;max-width:100px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.di.no-liege .lg{color:#e94560}
 
-/* Toolbar */
-#toolbar { position: absolute; top: 8px; left: 8px; display: flex; gap: 6px; z-index: 10; }
-#toolbar button, #toolbar select { padding: 5px 10px; background: #0f3460; border: 1px solid #555; color: #eee; border-radius: 4px; cursor: pointer; font-size: 12px; }
-#toolbar button:hover { background: #1a5276; }
-#toolbar button.active { background: #e94560; }
+#toolbar{position:absolute;top:6px;left:6px;display:flex;gap:4px;z-index:10}
+#toolbar button{padding:4px 8px;background:#0f3460;border:1px solid #444;color:#eee;border-radius:3px;cursor:pointer;font-size:11px}
+#toolbar button:hover{background:#1a5276}
 
-/* Edit panel */
-#edit-panel { position: absolute; top: 8px; right: 8px; background: rgba(22,33,62,0.95); border: 1px solid #555; border-radius: 6px; padding: 12px; width: 280px; z-index: 10; display: none; }
-#edit-panel h3 { color: #e94560; font-size: 13px; margin-bottom: 8px; }
-.field { margin: 6px 0; }
-.field label { display: block; color: #aaa; font-size: 11px; margin-bottom: 2px; }
-.field select, .field input { width: 100%; padding: 4px 8px; background: #0a1628; border: 1px solid #444; color: #eee; border-radius: 3px; font-size: 12px; }
-.field .readonly { color: #888; font-size: 12px; }
-.btn-row { display: flex; gap: 6px; margin-top: 10px; }
-.btn-row button { flex: 1; padding: 6px; border: none; border-radius: 4px; cursor: pointer; font-size: 12px; }
-#btn-apply { background: #27ae60; color: white; }
-#btn-cancel { background: #555; color: white; }
+#ep{position:absolute;top:6px;right:6px;background:rgba(20,20,40,0.95);border:1px solid #555;border-radius:5px;padding:10px;width:260px;z-index:10;display:none}
+#ep h3{color:#e94560;font-size:12px;margin-bottom:6px}
+.f{margin:4px 0}
+.f label{display:block;color:#888;font-size:10px}
+.f .v{color:#ccc;font-size:12px}
+.f select,.f input{width:100%;padding:3px 6px;background:#0a0a1a;border:1px solid #444;color:#eee;border-radius:3px;font-size:12px;margin-top:2px}
+.br{display:flex;gap:4px;margin-top:8px}
+.br button{flex:1;padding:5px;border:none;border-radius:3px;cursor:pointer;font-size:11px}
+#btn-ok{background:#27ae60;color:#fff}
+#btn-no{background:#444;color:#ccc}
 
-/* Minimap */
-#minimap { position: absolute; bottom: 30px; right: 8px; width: 180px; height: 90px; border: 2px solid #555; background: #000; cursor: pointer; z-index: 10; }
-#minimap canvas { width: 100%; height: 100%; }
-#minimap-vp { position: absolute; border: 1px solid #0f0; pointer-events: none; }
+#minimap{position:absolute;bottom:26px;right:6px;width:160px;height:80px;border:1px solid #444;background:#000;cursor:pointer;z-index:10}
+#minimap canvas{width:100%;height:100%}
+#mvp{position:absolute;border:1px solid #0f0;pointer-events:none}
 
-/* Status bar */
-#status { position: absolute; bottom: 0; left: 0; right: 0; height: 24px; background: #0a1628; border-top: 1px solid #333; display: flex; align-items: center; padding: 0 10px; font-size: 11px; color: #888; gap: 15px; }
+#status{position:absolute;bottom:0;left:0;right:0;height:22px;background:#0a0a1a;border-top:1px solid #333;display:flex;align-items:center;padding:0 8px;font-size:10px;color:#666;gap:12px}
 
-/* Loading */
-#loading { position: fixed; inset: 0; background: rgba(0,0,0,0.9); display: flex; align-items: center; justify-content: center; z-index: 1000; font-size: 16px; flex-direction: column; gap: 10px; }
-#loading .progress { color: #e94560; }
+#loading{position:fixed;inset:0;background:rgba(0,0,0,0.95);display:flex;align-items:center;justify-content:center;z-index:9999;font-size:14px;color:#e94560}
 </style>
 </head>
 <body>
-<div id="loading">加载中...<div class="progress" id="load-status"></div></div>
+<div id="loading">加载中...</div>
 <div id="app">
-  <div id="sidebar">
-    <div class="sidebar-header">
-      <h2>公国列表 (199)</h2>
-      <input type="text" id="search" placeholder="搜索公国key或中文名...">
-    </div>
-    <div id="duchy-list"></div>
-  </div>
-  <div id="map-area">
-    <canvas id="map-canvas"></canvas>
-    <canvas id="overlay-canvas"></canvas>
-    <canvas id="click-canvas"></canvas>
-    <div id="toolbar">
-      <select id="color-mode">
-        <option value="kingdom">按王国着色</option>
-        <option value="duchy">按公国着色</option>
-        <option value="empire">按帝国着色</option>
-      </select>
-      <button id="btn-save" title="Ctrl+S">💾 保存</button>
-      <button id="btn-undo" title="Ctrl+Z">↩ 撤销</button>
-    </div>
-    <div id="edit-panel">
-      <h3 id="ep-title">编辑公国</h3>
-      <div class="field"><label>公国Key</label><div class="readonly" id="ep-key"></div></div>
-      <div class="field"><label>当前liege (王国)</label><div class="readonly" id="ep-current-liege"></div></div>
-      <div class="field"><label>修改liege为</label><select id="ep-new-liege"></select></div>
-      <div class="field"><label>中文名</label><input type="text" id="ep-loc-name"></div>
-      <div class="btn-row">
-        <button id="btn-apply">应用</button>
-        <button id="btn-cancel">取消</button>
-      </div>
-    </div>
-    <div id="minimap"><canvas id="minimap-canvas" width="180" height="90"></canvas><div id="minimap-vp"></div></div>
-    <div id="status">
-      <span id="st-zoom">100%</span>
-      <span id="st-hover">-</span>
-      <span id="st-changes">未修改</span>
+<div id="sidebar">
+  <div class="sh">
+    <h2>公国Liege修正</h2>
+    <div class="stats">共 <span id="s-total">0</span> 公国，<span id="s-noliege">0</span> 个无liege</div>
+    <input type="text" id="search" placeholder="搜索key或中文名...">
+    <div id="filter-row">
+      <button id="f-all" class="active">全部</button>
+      <button id="f-noliege">无liege</button>
+      <button id="f-hasliege">有liege</button>
     </div>
   </div>
+  <div id="duchy-list"></div>
+</div>
+<div id="map-area">
+  <canvas id="map-canvas"></canvas>
+  <canvas id="overlay-canvas"></canvas>
+  <canvas id="click-canvas"></canvas>
+  <div id="toolbar">
+    <button id="btn-save" title="Ctrl+S">💾保存</button>
+  </div>
+  <div id="ep">
+    <h3 id="ep-t">编辑公国</h3>
+    <div class="f"><label>Key</label><div class="v" id="ep-k"></div></div>
+    <div class="f"><label>中文名</label><input type="text" id="ep-loc"></div>
+    <div class="f"><label>当前liege</label><div class="v" id="ep-cur"></div></div>
+    <div class="f"><label>修改liege为 (留空=独立/无上级)</label><input type="text" id="ep-liege" placeholder="输入王国key如 k_reikland"></div>
+    <div class="br"><button id="btn-ok">应用</button><button id="btn-no">取消</button></div>
+  </div>
+  <div id="minimap"><canvas id="mm-c" width="160" height="80"></canvas><div id="mvp"></div></div>
+  <div id="status"><span id="st-z">100%</span><span id="st-h">-</span></div>
+</div>
 </div>
 <script>
-const MAP_W = 8192, MAP_H = 4096;
-let duchies = {}, kingdoms = {}, empires = {}, provToDuchy = {};
-let mapImg = null;
-let viewX = 0, viewY = 0, viewScale = 0.12;
-let colorMode = 'kingdom';
-let undoStack = [];
-let liegeChanges = {}, locChanges = {};
-let selectedDuchy = null;
+const MW=8192,MH=4096;
+let DUCHIES=[],PROV2D={},RGB2ID=null,mapImg=null;
+let vx=0,vy=0,vs=0.12;
+let selKey=null,filter='all';
+let mapC,mapX,ovC,ovX,clC,clX,mmC,mmX;
+const $=id=>document.getElementById(id);
 
-// Canvas refs
-let mapC, mapX, overC, overX, clickC, clickX, miniC, miniX;
+async function init(){
+  mapC=$('map-canvas');mapX=mapC.getContext('2d');
+  ovC=$('overlay-canvas');ovX=ovC.getContext('2d');
+  clC=$('click-canvas');clX=clC.getContext('2d');
+  mmC=$('mm-c');mmX=mmC.getContext('2d');
+  resize();window.addEventListener('resize',resize);
 
-function $(id) { return document.getElementById(id); }
+  $('loading').textContent='加载数据...';
+  const d=await fetch('/api/data').then(r=>r.json());
+  DUCHIES=d.duchies;PROV2D=d.prov_to_duchy;
 
-async function init() {
-  mapC = $('map-canvas'); mapX = mapC.getContext('2d');
-  overC = $('overlay-canvas'); overX = overC.getContext('2d');
-  clickC = $('click-canvas'); clickX = clickC.getContext('2d');
-  miniC = $('minimap-canvas'); miniX = miniC.getContext('2d');
-
-  resize();
-  window.addEventListener('resize', resize);
-
-  $('load-status').textContent = '加载数据...';
-  const [dRes, kRes, eRes, pRes] = await Promise.all([
-    fetch('/api/duchies').then(r=>r.json()),
-    fetch('/api/kingdoms').then(r=>r.json()),
-    fetch('/api/empires').then(r=>r.json()),
-    fetch('/api/prov_to_duchy').then(r=>r.json()),
-  ]);
-  duchies = dRes; kingdoms = kRes; empires = eRes; provToDuchy = pRes;
-
-  $('load-status').textContent = '加载地图...';
-  mapImg = new Image();
-  mapImg.onload = () => {
-    $('loading').style.display = 'none';
-    drawMinimap();
-    render();
-    buildList();
-    setupEvents();
+  $('loading').textContent='加载地图...';
+  mapImg=new Image();
+  mapImg.onload=()=>{
+    $('loading').style.display='none';
+    mmX.drawImage(mapImg,0,0,160,80);
+    render();buildList();setup();
   };
-  mapImg.src = '/api/provinces.png';
+  mapImg.src='/api/provinces.png';
+
+  // Load RGB mapping in background
+  fetch('/api/definition').then(r=>r.json()).then(d=>{RGB2ID=d;render();});
 }
 
-function resize() {
-  const area = $('map-area');
-  const w = area.clientWidth, h = area.clientHeight - 24;
-  [mapC, overC, clickC].forEach(c => { c.width = w; c.height = h; });
+function resize(){
+  const a=$('map-area'),w=a.clientWidth,h=a.clientHeight-22;
+  [mapC,ovC,clC].forEach(c=>{c.width=w;c.height=h});
   render();
 }
 
-// === Color helpers ===
-function hsl(h, s, l) { return `hsl(${h},${s}%,${l}%)`; }
-let colorCache = {};
-function titleColor(key) {
-  if (colorCache[key]) return colorCache[key];
-  let h = 0;
-  for (let i = 0; i < key.length; i++) h = ((h << 5) - h + key.charCodeAt(i)) | 0;
-  const color = hsl(Math.abs(h) % 360, 60, 45);
-  colorCache[key] = color;
-  return color;
-}
-function hexToRgb(hex) {
-  const m = hex.match(/\w\w/g);
-  return m ? m.map(x => parseInt(x, 16)) : [128,128,128];
-}
-function hslToRgb(h, s, l) {
-  s /= 100; l /= 100;
-  const c = (1 - Math.abs(2*l-1)) * s;
-  const x = c * (1 - Math.abs((h/60)%2 - 1));
-  const m = l - c/2;
-  let r, g, b;
-  if (h < 60) { r=c; g=x; b=0; }
-  else if (h < 120) { r=x; g=c; b=0; }
-  else if (h < 180) { r=0; g=c; b=x; }
-  else if (h < 240) { r=0; g=x; b=c; }
-  else if (h < 300) { r=x; g=0; b=c; }
-  else { r=c; g=0; b=x; }
-  return [Math.round((r+m)*255), Math.round((g+m)*255), Math.round((b+m)*255)];
+function render(){
+  if(!mapImg)return;
+  const w=mapC.width,h=mapC.height;
+  mapX.fillStyle='#111';mapX.fillRect(0,0,w,h);
+  mapX.save();mapX.translate(vx,vy);mapX.scale(vs,vs);
+  mapX.drawImage(mapImg,0,0);mapX.restore();
+  drawOverlay();updMMVP();
 }
 
-// === Rendering ===
-function render() {
-  if (!mapImg) return;
-  const w = mapC.width, h = mapC.height;
-  mapX.fillStyle = '#111';
-  mapX.fillRect(0, 0, w, h);
-  mapX.save();
-  mapX.translate(viewX, viewY);
-  mapX.scale(viewScale, viewScale);
-  mapX.drawImage(mapImg, 0, 0);
-  mapX.restore();
-  drawOverlay();
-  updateMinimapVP();
-}
+function drawOverlay(){
+  if(!RGB2ID||!mapImg)return;
+  const w=ovC.width,h=ovC.height;
+  ovX.clearRect(0,0,w,h);
+  const sc=0.15,ow=Math.floor(MW*sc),oh=Math.floor(MH*sc);
+  const tmp=document.createElement('canvas');tmp.width=ow;tmp.height=oh;
+  const tx=tmp.getContext('2d');tx.drawImage(mapImg,0,0,ow,oh);
+  const id=tx.getImageData(0,0,ow,oh),px=id.data;
+  const od=tx.createImageData(ow,oh),op=od.data;
 
-function drawOverlay() {
-  const w = overC.width, h = overC.height;
-  overX.clearRect(0, 0, w, h);
-  const sc = 0.2;
-  const ow = Math.floor(MAP_W * sc), oh = Math.floor(MAP_H * sc);
-  const tmp = document.createElement('canvas');
-  tmp.width = ow; tmp.height = oh;
-  const tx = tmp.getContext('2d');
-  tx.drawImage(mapImg, 0, 0, ow, oh);
-  const imgD = tx.getImageData(0, 0, ow, oh);
-  const px = imgD.data;
-  const ovD = tx.createImageData(ow, oh);
-  const op = ovD.data;
+  // Build set of duchies without liege for highlighting
+  const noLiege=new Set(DUCHIES.filter(d=>!d.has_liege).map(d=>d.key));
 
-  // Build RGB lookup from definition (embedded in provToDuchy via pixel reading)
-  // We need RGB_TO_ID - but we don't have it on frontend. Instead use a different approach:
-  // Pre-render colored map at low res using province data
-  // Actually we need the RGB->ID mapping. Let's fetch it once.
-  // For now, skip overlay if no mapping loaded.
-  if (!window.RGB_TO_ID) {
-    // Load it
-    fetch('/api/definition').then(r=>r.json()).then(d => { window.RGB_TO_ID = d; drawOverlay(); });
-    return;
-  }
-
-  const rgbMap = window.RGB_TO_ID;
-  for (let i = 0; i < px.length; i += 4) {
-    const key = `${px[i]},${px[i+1]},${px[i+2]}`;
-    const pid = rgbMap[key];
-    if (pid && provToDuchy[pid]) {
-      const dkey = provToDuchy[pid];
-      const d = duchies[dkey];
-      if (!d) continue;
-      let colorKey;
-      if (colorMode === 'empire') colorKey = d.empire;
-      else if (colorMode === 'kingdom') colorKey = d.liege || d.kingdom;
-      else colorKey = dkey;
-
-      if (colorKey) {
-        const c = titleColor(colorKey);
-        const m = c.match(/hsl\((\d+),(\d+)%,(\d+)%\)/);
-        if (m) {
-          const [r, g, b] = hslToRgb(parseInt(m[1]), parseInt(m[2]), parseInt(m[3]));
-          op[i] = r; op[i+1] = g; op[i+2] = b; op[i+3] = 100;
-        }
+  for(let i=0;i<px.length;i+=4){
+    const k=`${px[i]},${px[i+1]},${px[i+2]}`;
+    const pid=RGB2ID[k];
+    if(pid&&PROV2D[pid]){
+      const dk=PROV2D[pid];
+      if(noLiege.has(dk)){
+        // Red highlight for no-liege
+        op[i]=220;op[i+1]=40;op[i+2]=40;op[i+3]=140;
+      } else if(dk===selKey){
+        // Yellow for selected
+        op[i]=255;op[i+1]=220;op[i+2]=0;op[i+3]=120;
+      } else {
+        // Dim green for has-liege
+        op[i]=40;op[i+1]=120;op[i+2]=40;op[i+3]=50;
       }
     }
   }
-  tx.putImageData(ovD, 0, 0);
-  overX.save();
-  overX.translate(viewX, viewY);
-  overX.scale(viewScale / sc, viewScale / sc);
-  overX.drawImage(tmp, 0, 0);
-  overX.restore();
-
-  // Highlight selected duchy
-  if (selectedDuchy) {
-    overX.save();
-    overX.translate(viewX, viewY);
-    overX.scale(viewScale, viewScale);
-    overX.strokeStyle = '#fff';
-    overX.lineWidth = 2 / viewScale;
-    // We can't easily outline - just flash the info
-    overX.restore();
-  }
+  tx.putImageData(od,0,0);
+  ovX.save();ovX.translate(vx,vy);ovX.scale(vs/sc,vs/sc);
+  ovX.drawImage(tmp,0,0);ovX.restore();
 }
 
-function drawMinimap() {
-  miniX.drawImage(mapImg, 0, 0, 180, 90);
-}
-function updateMinimapVP() {
-  const vp = $('minimap-vp');
-  const sx = 180/MAP_W, sy = 90/MAP_H;
-  vp.style.left = (-viewX/viewScale)*sx + 'px';
-  vp.style.top = (-viewY/viewScale)*sy + 'px';
-  vp.style.width = (mapC.width/viewScale)*sx + 'px';
-  vp.style.height = (mapC.height/viewScale)*sy + 'px';
+function updMMVP(){
+  const vp=$('mvp'),sx=160/MW,sy=80/MH;
+  vp.style.left=(-vx/vs)*sx+'px';vp.style.top=(-vy/vs)*sy+'px';
+  vp.style.width=(mapC.width/vs)*sx+'px';vp.style.height=(mapC.height/vs)*sy+'px';
 }
 
-// === Sidebar list ===
-function buildList() {
-  const list = $('duchy-list');
-  const sorted = Object.keys(duchies).sort((a,b) => {
-    const na = duchies[a].loc_name || a;
-    const nb = duchies[b].loc_name || b;
-    return na.localeCompare(nb);
-  });
-  list.innerHTML = sorted.map(k => {
-    const d = duchies[k];
-    const liegeName = kingdoms[d.liege]?.loc_name || d.liege || '-';
-    return `<div class="duchy-item" data-key="${k}"><span class="name">${d.loc_name || k}</span><span class="liege">${liegeName}</span></div>`;
+function buildList(){
+  const list=$('duchy-list');
+  const q=($('search').value||'').toLowerCase();
+  let filtered=DUCHIES;
+  if(filter==='noliege')filtered=DUCHIES.filter(d=>!d.has_liege);
+  else if(filter==='hasliege')filtered=DUCHIES.filter(d=>d.has_liege);
+  if(q)filtered=filtered.filter(d=>d.key.toLowerCase().includes(q)||(d.loc_name||'').toLowerCase().includes(q)||(d.liege||'').toLowerCase().includes(q)||(d.liege_name||'').toLowerCase().includes(q));
+
+  $('s-total').textContent=DUCHIES.length;
+  $('s-noliege').textContent=DUCHIES.filter(d=>!d.has_liege).length;
+
+  list.innerHTML=filtered.map(d=>{
+    const cls='di'+(d.has_liege?'':' no-liege')+(d.key===selKey?' sel':'');
+    const lg=d.has_liege?`${d.liege_name||d.liege}`:'⚠ 无liege';
+    return `<div class="${cls}" data-k="${d.key}"><span class="nm">${d.loc_name||d.key}</span><span class="lg">${lg}</span></div>`;
   }).join('');
-
-  list.addEventListener('click', e => {
-    const item = e.target.closest('.duchy-item');
-    if (item) selectDuchy(item.dataset.key);
-  });
 }
 
-function filterList(q) {
-  const items = document.querySelectorAll('.duchy-item');
-  const ql = q.toLowerCase();
-  items.forEach(el => {
-    const k = el.dataset.key;
-    const name = (duchies[k]?.loc_name || '').toLowerCase();
-    el.style.display = (!ql || k.toLowerCase().includes(ql) || name.includes(ql)) ? '' : 'none';
+function setup(){
+  let drag=false,lx,ly;
+  clC.addEventListener('mousedown',e=>{drag=true;lx=e.offsetX;ly=e.offsetY;clC.style.cursor='grabbing'});
+  clC.addEventListener('mousemove',e=>{
+    if(drag){vx+=e.offsetX-lx;vy+=e.offsetY-ly;lx=e.offsetX;ly=e.offsetY;render()}
+    else hover(e.offsetX,e.offsetY);
   });
-}
-
-function selectDuchy(key) {
-  selectedDuchy = key;
-  document.querySelectorAll('.duchy-item.selected').forEach(el => el.classList.remove('selected'));
-  const el = document.querySelector(`.duchy-item[data-key="${key}"]`);
-  if (el) { el.classList.add('selected'); el.scrollIntoView({block:'nearest'}); }
-  showEditPanel(key);
-  // Center map on duchy (use first province pixel - approximate)
-  centerOnDuchy(key);
-}
-
-function centerOnDuchy(key) {
-  // Find provinces of this duchy from provToDuchy
-  const pids = Object.keys(provToDuchy).filter(p => provToDuchy[p] === key).map(Number);
-  if (pids.length === 0) return;
-  // Use a rough center - pick middle province and estimate position from definition
-  // We don't have province centers on frontend, so skip centering for now
-  // User can use minimap or manual navigation
-}
-
-function showEditPanel(key) {
-  const d = duchies[key];
-  if (!d) return;
-  $('ep-key').textContent = key;
-  const currentLiege = d.liege || d.kingdom;
-  const liegeName = kingdoms[currentLiege]?.loc_name || currentLiege;
-  $('ep-current-liege').textContent = `${currentLiege} (${liegeName})`;
-  $('ep-loc-name').value = d.loc_name || '';
-
-  // Populate liege dropdown with all kingdoms
-  const opts = Object.keys(kingdoms).sort().map(k =>
-    `<option value="${k}" ${k===currentLiege?'selected':''}>${k} (${kingdoms[k].loc_name||''})</option>`
-  ).join('');
-  $('ep-new-liege').innerHTML = opts;
-
-  $('edit-panel').style.display = 'block';
-}
-
-// === Events ===
-function setupEvents() {
-  let dragging = false, lastX, lastY;
-
-  clickC.addEventListener('mousedown', e => {
-    dragging = true;
-    lastX = e.offsetX; lastY = e.offsetY;
-    clickC.style.cursor = 'grabbing';
+  clC.addEventListener('mouseup',e=>{
+    if(drag&&Math.abs(e.offsetX-lx)<3&&Math.abs(e.offsetY-ly)<3)click(e.offsetX,e.offsetY);
+    drag=false;clC.style.cursor='crosshair';
   });
-  clickC.addEventListener('mousemove', e => {
-    if (dragging) {
-      viewX += e.offsetX - lastX;
-      viewY += e.offsetY - lastY;
-      lastX = e.offsetX; lastY = e.offsetY;
-      render();
-    } else {
-      hoverAt(e.offsetX, e.offsetY);
-    }
-  });
-  clickC.addEventListener('mouseup', e => {
-    const dx = Math.abs(e.offsetX - lastX), dy = Math.abs(e.offsetY - lastY);
-    if (dx < 3 && dy < 3) clickAt(e.offsetX, e.offsetY);
-    dragging = false;
-    clickC.style.cursor = 'crosshair';
-  });
-  clickC.addEventListener('wheel', e => {
+  clC.addEventListener('wheel',e=>{
     e.preventDefault();
-    const f = e.deltaY < 0 ? 1.2 : 0.8;
-    const ns = Math.max(0.03, Math.min(5, viewScale * f));
-    viewX = e.offsetX - (e.offsetX - viewX) * (ns / viewScale);
-    viewY = e.offsetY - (e.offsetY - viewY) * (ns / viewScale);
-    viewScale = ns;
-    render();
-    $('st-zoom').textContent = Math.round(viewScale*100) + '%';
+    const f=e.deltaY<0?1.2:0.8,ns=Math.max(0.02,Math.min(6,vs*f));
+    vx=e.offsetX-(e.offsetX-vx)*(ns/vs);vy=e.offsetY-(e.offsetY-vy)*(ns/vs);vs=ns;
+    render();$('st-z').textContent=Math.round(vs*100)+'%';
   });
-
-  $('minimap').addEventListener('click', e => {
-    const rect = e.target.getBoundingClientRect();
-    const mx = (e.clientX - rect.left) / 180 * MAP_W;
-    const my = (e.clientY - rect.top) / 90 * MAP_H;
-    viewX = mapC.width/2 - mx*viewScale;
-    viewY = mapC.height/2 - my*viewScale;
-    render();
+  $('minimap').addEventListener('click',e=>{
+    const r=e.target.getBoundingClientRect();
+    const mx=(e.clientX-r.left)/160*MW,my=(e.clientY-r.top)/80*MH;
+    vx=mapC.width/2-mx*vs;vy=mapC.height/2-my*vs;render();
   });
+  $('search').addEventListener('input',buildList);
+  $('f-all').addEventListener('click',()=>{filter='all';setFilterBtn('f-all');buildList()});
+  $('f-noliege').addEventListener('click',()=>{filter='noliege';setFilterBtn('f-noliege');buildList()});
+  $('f-hasliege').addEventListener('click',()=>{filter='hasliege';setFilterBtn('f-hasliege');buildList()});
+  $('duchy-list').addEventListener('click',e=>{const el=e.target.closest('.di');if(el)select(el.dataset.k)});
+  $('btn-ok').addEventListener('click',apply);
+  $('btn-no').addEventListener('click',()=>{$('ep').style.display='none'});
+  $('btn-save').addEventListener('click',()=>alert('修改已即时保存到文件'));
+  document.addEventListener('keydown',e=>{if(e.ctrlKey&&e.key==='s'){e.preventDefault()}});
+}
+function setFilterBtn(id){document.querySelectorAll('#filter-row button').forEach(b=>b.classList.remove('active'));$(id).classList.add('active')}
 
-  $('color-mode').addEventListener('change', e => { colorMode = e.target.value; render(); });
-  $('search').addEventListener('input', e => filterList(e.target.value));
-  $('btn-apply').addEventListener('click', applyEdit);
-  $('btn-cancel').addEventListener('click', () => { $('edit-panel').style.display = 'none'; });
-  $('btn-save').addEventListener('click', saveAll);
-  $('btn-undo').addEventListener('click', undo);
-  document.addEventListener('keydown', e => {
-    if (e.ctrlKey && e.key === 's') { e.preventDefault(); saveAll(); }
-    if (e.ctrlKey && e.key === 'z') { e.preventDefault(); undo(); }
-  });
+function hover(sx,sy){
+  const mx=Math.floor((sx-vx)/vs),my=Math.floor((sy-vy)/vs);
+  if(mx<0||mx>=MW||my<0||my>=MH){$('st-h').textContent='-';return}
+  if(!RGB2ID){$('st-h').textContent=`${mx},${my}`;return}
+  const tmp=document.createElement('canvas');tmp.width=1;tmp.height=1;
+  const tx=tmp.getContext('2d');tx.drawImage(mapImg,mx,my,1,1,0,0,1,1);
+  const p=tx.getImageData(0,0,1,1).data;
+  const pid=RGB2ID[`${p[0]},${p[1]},${p[2]}`];
+  if(pid&&PROV2D[pid]){
+    const dk=PROV2D[pid],d=DUCHIES.find(x=>x.key===dk);
+    $('st-h').textContent=`省${pid} → ${dk} (${d?.loc_name||''}) liege=${d?.liege||'无'}`;
+  }else $('st-h').textContent=`省${pid||'?'} (${mx},${my})`;
 }
 
-function hoverAt(sx, sy) {
-  const mx = Math.floor((sx - viewX) / viewScale);
-  const my = Math.floor((sy - viewY) / viewScale);
-  if (mx < 0 || mx >= MAP_W || my < 0 || my >= MAP_H) { $('st-hover').textContent = '-'; return; }
-  // Read pixel
-  const tmp = document.createElement('canvas'); tmp.width=1; tmp.height=1;
-  const tx = tmp.getContext('2d');
-  tx.drawImage(mapImg, mx, my, 1, 1, 0, 0, 1, 1);
-  const px = tx.getImageData(0,0,1,1).data;
-  if (!window.RGB_TO_ID) { $('st-hover').textContent = `${mx},${my}`; return; }
-  const pid = window.RGB_TO_ID[`${px[0]},${px[1]},${px[2]}`];
-  if (pid && provToDuchy[pid]) {
-    const dk = provToDuchy[pid];
-    const d = duchies[dk];
-    $('st-hover').textContent = `省${pid} → ${dk} (${d?.loc_name||''}) [${d?.liege||d?.kingdom||''}]`;
-  } else {
-    $('st-hover').textContent = `省${pid||'?'} (${mx},${my})`;
-  }
+function click(sx,sy){
+  const mx=Math.floor((sx-vx)/vs),my=Math.floor((sy-vy)/vs);
+  if(mx<0||mx>=MW||my<0||my>=MH||!RGB2ID)return;
+  const tmp=document.createElement('canvas');tmp.width=1;tmp.height=1;
+  const tx=tmp.getContext('2d');tx.drawImage(mapImg,mx,my,1,1,0,0,1,1);
+  const p=tx.getImageData(0,0,1,1).data;
+  const pid=RGB2ID[`${p[0]},${p[1]},${p[2]}`];
+  if(pid&&PROV2D[pid])select(PROV2D[pid]);
 }
 
-function clickAt(sx, sy) {
-  const mx = Math.floor((sx - viewX) / viewScale);
-  const my = Math.floor((sy - viewY) / viewScale);
-  if (mx < 0 || mx >= MAP_W || my < 0 || my >= MAP_H) return;
-  const tmp = document.createElement('canvas'); tmp.width=1; tmp.height=1;
-  const tx = tmp.getContext('2d');
-  tx.drawImage(mapImg, mx, my, 1, 1, 0, 0, 1, 1);
-  const px = tx.getImageData(0,0,1,1).data;
-  if (!window.RGB_TO_ID) return;
-  const pid = window.RGB_TO_ID[`${px[0]},${px[1]},${px[2]}`];
-  if (pid && provToDuchy[pid]) {
-    selectDuchy(provToDuchy[pid]);
-  }
+function select(key){
+  selKey=key;
+  const d=DUCHIES.find(x=>x.key===key);if(!d)return;
+  $('ep-k').textContent=key;
+  $('ep-loc').value=d.loc_name||'';
+  $('ep-cur').textContent=d.has_liege?`${d.liege} (${d.liege_name||''})`:'⚠ 无liege (独立)';
+  $('ep-liege').value=d.liege||'';
+  $('ep').style.display='block';
+  buildList();render();
 }
 
-function applyEdit() {
-  const key = $('ep-key').textContent;
-  const newLiege = $('ep-new-liege').value;
-  const newLoc = $('ep-loc-name').value;
-  const d = duchies[key];
-  const oldLiege = d.liege || d.kingdom;
-  const oldLoc = d.loc_name || '';
+async function apply(){
+  const key=$('ep-k').textContent;
+  const newLiege=$('ep-liege').value.trim();
+  const newLoc=$('ep-loc').value.trim();
+  const d=DUCHIES.find(x=>x.key===key);if(!d)return;
 
-  // Undo entry
-  undoStack.push({ key, oldLiege, oldLoc });
+  await fetch('/api/save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({duchy:key,liege:newLiege,loc_name:newLoc!==d.loc_name?newLoc:null})});
 
-  // Apply
-  if (newLiege !== oldLiege) {
-    liegeChanges[key] = newLiege;
-    duchies[key].liege = newLiege;
-    duchies[key].kingdom = newLiege;
-    if (kingdoms[newLiege]) duchies[key].empire = kingdoms[newLiege].empire;
-  }
-  if (newLoc !== oldLoc) {
-    locChanges[key] = newLoc;
-    duchies[key].loc_name = newLoc;
-  }
+  // Update local state
+  d.liege=newLiege;d.has_liege=!!newLiege&&newLiege!=='0';
+  d.loc_name=newLoc;
+  // Try to find liege_name
+  const ld=DUCHIES.find(x=>x.key===newLiege);
+  d.liege_name=ld?ld.loc_name:'';
 
-  $('edit-panel').style.display = 'none';
-  updateChangesStatus();
-  buildList(); // Refresh list
-  render();
-}
-
-function undo() {
-  if (!undoStack.length) return;
-  const entry = undoStack.pop();
-  const d = duchies[entry.key];
-  if (entry.oldLiege !== d.liege) {
-    d.liege = entry.oldLiege;
-    d.kingdom = entry.oldLiege;
-    delete liegeChanges[entry.key];
-  }
-  if (entry.oldLoc !== d.loc_name) {
-    d.loc_name = entry.oldLoc;
-    delete locChanges[entry.key];
-  }
-  updateChangesStatus();
-  buildList();
-  render();
-}
-
-async function saveAll() {
-  if (!Object.keys(liegeChanges).length && !Object.keys(locChanges).length) {
-    alert('没有修改'); return;
-  }
-  const res = await fetch('/api/save', {
-    method: 'POST',
-    headers: {'Content-Type':'application/json'},
-    body: JSON.stringify({liege_changes: liegeChanges, loc_changes: locChanges}),
-  }).then(r=>r.json());
-  liegeChanges = {}; locChanges = {}; undoStack = [];
-  updateChangesStatus();
-  alert(`保存成功！修改了 ${res.liege_saved} 个liege + ${res.loc_saved} 个中文名`);
-}
-
-function updateChangesStatus() {
-  const n = Object.keys(liegeChanges).length + Object.keys(locChanges).length;
-  $('st-changes').textContent = n > 0 ? `未保存修改: ${n}` : '已保存';
+  $('ep').style.display='none';
+  buildList();render();
 }
 
 init();
