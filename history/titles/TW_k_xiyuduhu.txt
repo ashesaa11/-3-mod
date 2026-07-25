@@ -385,133 +385,133 @@ c_2771 = {
 c_2551 = {
   2696.1.1 = {
     holder = 1002247
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2552 = {
   2696.1.1 = {
     holder = 1002248
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2553 = {
   2696.1.1 = {
-    holder = 3000067
+    holder = 1000137
     liege = 0
   }
 }
 c_2554 = {
   2696.1.1 = {
     holder = 1002249
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2555 = {
   2696.1.1 = {
     holder = 1002250
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2556 = {
   2696.1.1 = {
     holder = 1002251
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2557 = {
   2696.1.1 = {
     holder = 1002252
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2558 = {
   2696.1.1 = {
     holder = 1002253
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2559 = {
   2696.1.1 = {
     holder = 1002254
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2560 = {
   2696.1.1 = {
     holder = 1002255
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2561 = {
   2696.1.1 = {
     holder = 1002256
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2562 = {
   2696.1.1 = {
     holder = 1002257
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2563 = {
   2696.1.1 = {
     holder = 1002258
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2564 = {
   2696.1.1 = {
     holder = 1002259
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2565 = {
   2696.1.1 = {
     holder = 1002260
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2566 = {
   2696.1.1 = {
     holder = 1002261
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2567 = {
   2696.1.1 = {
     holder = 1002262
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2568 = {
   2696.1.1 = {
     holder = 1002263
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2569 = {
   2696.1.1 = {
     holder = 1002264
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2570 = {
   2696.1.1 = {
     holder = 1002265
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2571 = {
   2696.1.1 = {
     holder = 1002266
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 c_2572 = {
   2696.1.1 = {
     holder = 1002267
-    liege = d_tiantingheyuan
+    liege = d_golden_wastes
   }
 }
 

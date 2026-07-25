@@ -157,7 +157,7 @@ c_263 = {
 c_463 = {
   2696.1.1 = {
     holder = 1003184
-    liege = d_yitaien
+    liege = d_caledor
   }
 }
 c_173 = {

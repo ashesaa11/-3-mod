@@ -243,7 +243,7 @@ c_218 = {
 c_286 = {
   2696.1.1 = {
     holder = 1001307
-    liege = d_demon_forest
+    liege = d_kuxingsengzhidi
   }
 }
 c_560 = {

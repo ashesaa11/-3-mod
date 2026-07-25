@@ -77,13 +77,13 @@ c_2149 = {
 c_2150 = {
   2696.1.1 = {
     holder = 1003270
-    liege = d_safurui
+    liege = d_avalon
   }
 }
 c_2151 = {
   2696.1.1 = {
     holder = 1003271
-    liege = d_safurui
+    liege = d_avalon
   }
 }
 c_2152 = {

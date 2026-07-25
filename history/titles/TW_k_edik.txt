@@ -17,7 +17,7 @@ c_577 = {
 c_493 = {
   2696.1.1 = {
     holder = 1001052
-    liege = d_nongchangpendi
+    liege = d_south_badlands
   }
 }
 c_112 = {
@@ -29,7 +29,7 @@ c_112 = {
 c_116 = {
   2696.1.1 = {
     holder = 1001054
-    liege = d_binghuopingyuan
+    liege = d_south_badlands
   }
 }
 c_615 = {
@@ -309,31 +309,31 @@ c_3200 = {
 c_3173 = {
   2696.1.1 = {
     holder = 1001088
-    liege = d_ruxingconglin
+    liege = d_duanya
   }
 }
 c_3174 = {
   2696.1.1 = {
     holder = 1001089
-    liege = d_ruxingconglin
+    liege = d_duanya
   }
 }
 c_3175 = {
   2696.1.1 = {
-    holder = 1000166
+    holder = 1000081
     liege = 0
   }
 }
 c_3176 = {
   2696.1.1 = {
     holder = 1001090
-    liege = d_ruxingconglin
+    liege = d_duanya
   }
 }
 c_571 = {
   2696.1.1 = {
     holder = 1001091
-    liege = d_ruxingconglin
+    liege = d_duanya
   }
 }
 c_190 = {

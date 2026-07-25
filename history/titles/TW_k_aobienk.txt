@@ -53,7 +53,7 @@ c_1315 = {
 c_1351 = {
   2696.1.1 = {
     holder = 1000798
-    liege = d_lizhuahaian
+    liege = d_aobien
   }
 }
 c_1422 = {
