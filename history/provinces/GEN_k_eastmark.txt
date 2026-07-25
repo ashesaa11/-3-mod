@@ -1,4 +1,4 @@
-### Generated history for k_eastmark (e_cathay)
+### Generated history for k_eastmark (h_china)
 ## culture=cathay, religion=cathayan_pantheon
 
 4081 = {

@@ -1,4 +1,4 @@
-### Generated history for k_western_protectorate (e_cathay)
+### Generated history for k_western_protectorate (h_china)
 ## culture=cathay, religion=cathayan_pantheon
 
 3612 = {

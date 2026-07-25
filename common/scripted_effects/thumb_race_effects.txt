@@ -84,6 +84,24 @@ set_race_effect = {
 	# 	}
 	# 	remove_trait = wretched
 	# }
+	if = {
+		limit = {
+			OR = {
+				has_trait = creature_nurgle
+				has_trait = creature_tzeentch
+				has_trait = creature_vampire
+				has_trait = creature_woodelves
+				has_trait = creature_high_elves
+				has_trait = creature_dark_elves
+				has_trait = creature_tomb_kings
+				has_trait = creature_vampire_coast
+				has_trait = creature_khorne
+				has_trait = creature_slaanesh
+				has_trait = creature_chaos_daemon
+			}
+		}
+		add_character_flag = immune_to_disease
+	}
 	add_character_flag = race_giving_fired_flag
 }
 
@@ -191,7 +209,7 @@ copy_race_effect = {
 		}
 		if = {
 			limit = { has_culture = culture:cathay }
-			set_race_effect = { RACE = creature_cathay }
+			set_race_effect = { RACE = creaturh_china }
 		}
 		if = {
 			limit = { has_culture = culture:high_elves }

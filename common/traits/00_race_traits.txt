@@ -345,7 +345,7 @@ creature_southern_realms = {
 
 	# ai_energy = 20
 }
-creature_cathay = {
+creaturh_china = {
 	stewardship = 1
 	learning = 1
 	monthly_lifestyle_xp_gain_mult = 0.1
@@ -353,7 +353,7 @@ creature_cathay = {
 	parent_inheritance_sex = male
 	flag = race_trait
 	ruler_designer_cost = 0
-	desc = trait_creature_cathay_desc
+	desc = trait_creaturh_china_desc
 }
 
 creature_high_elves = {
@@ -439,7 +439,7 @@ creature_slaanesh = {
 creature_chaos_dwarf = {
 	stewardship = 3
 	prowess = 3
-	health = 1.5
+	health = 2.5
 	monthly_lifestyle_xp_gain_mult = -0.7
 	inherit_chance = 100
 	parent_inheritance_sex = male
@@ -463,7 +463,7 @@ creature_chaos_daemon = {
 creature_ogre = {
 	prowess = 9
 	stewardship = -2
-	health = 1.5
+	health = 2.5
 	monthly_lifestyle_xp_gain_mult = -0.6
 	inherit_chance = 100
 	parent_inheritance_sex = male
@@ -475,7 +475,7 @@ creature_ogre = {
 creature_lizardmen = {
 	prowess = 6
 	diplomacy = -1
-	health = 1
+	health = 2
 	monthly_lifestyle_xp_gain_mult = -0.8
 	inherit_chance = 100
 	parent_inheritance_sex = male

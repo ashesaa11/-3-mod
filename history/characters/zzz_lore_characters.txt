@@ -225,7 +225,7 @@
 	stewardship = 12
 	learning = 12
 	prowess = 10
-	trait = creature_cathay
+	trait = creaturh_china
 	trait = calm
 	trait = patient
 	trait = diligent
@@ -245,7 +245,7 @@
 	stewardship = 9
 	learning = 8
 	prowess = 9
-	trait = creature_cathay
+	trait = creaturh_china
 	trait = brave
 	trait = diligent
 	1800.1.1 = {
@@ -264,7 +264,7 @@
 	stewardship = 10
 	learning = 8
 	prowess = 8
-	trait = creature_cathay
+	trait = creaturh_china
 	trait = gregarious
 	trait = diligent
 	1800.1.1 = {
@@ -1255,7 +1255,7 @@
 	stewardship = 9
 	learning = 9
 	prowess = 8
-	trait = creature_cathay
+	trait = creaturh_china
 	trait = calm
 	trait = diligent
 	1800.1.1 = {
@@ -1274,7 +1274,7 @@
 	stewardship = 8
 	learning = 8
 	prowess = 10
-	trait = creature_cathay
+	trait = creaturh_china
 	trait = wrathful
 	trait = brave
 	1800.1.1 = {

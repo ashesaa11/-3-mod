@@ -1,4 +1,4 @@
-### Generated history for k_yue (e_cathay)
+### Generated history for k_yue (h_china)
 ## culture=cathay, religion=cathayan_pantheon
 
 6880 = {

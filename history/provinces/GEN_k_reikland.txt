@@ -1,4 +1,4 @@
-### Generated history for k_reikland (e_the_empire)
+### Generated history for k_reikland (e_hre)
 ## culture=empire, religion=sigmar
 
 3000 = {

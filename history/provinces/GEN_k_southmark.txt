@@ -1,4 +1,4 @@
-### Generated history for k_southmark (e_cathay)
+### Generated history for k_southmark (h_china)
 ## culture=cathay, religion=cathayan_pantheon
 
 5296 = {

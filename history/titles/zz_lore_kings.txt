@@ -1,7 +1,10 @@
 ﻿# End Times lore ruler title history (overrides generated holders via load order)
-e_the_empire = {
+e_hre = {
 	2696.1.1 = {
 		holder = 3000001
+		succession_laws = {
+			princely_elective_succession_law
+		}
 	}
 }
 k_reikland = {
@@ -37,7 +40,7 @@ c_1925 = {
 k_middenland = {
 	2696.1.1 = {
 		holder = 3000002
-		liege = e_the_empire
+		liege = e_hre
 	}
 }
 d_middenland = {
@@ -85,7 +88,7 @@ c_1756 = {
 k_talabecland = {
 	2696.1.1 = {
 		holder = 3000003
-		liege = e_the_empire
+		liege = e_hre
 	}
 }
 d_talabecland = {
@@ -115,7 +118,7 @@ c_1678 = {
 k_wissenland = {
 	2696.1.1 = {
 		holder = 3000004
-		liege = e_the_empire
+		liege = e_hre
 	}
 }
 d_wissenland = {
@@ -157,7 +160,7 @@ c_2173 = {
 k_western_marches = {
 	2696.1.1 = {
 		holder = 3000005
-		liege = e_the_empire
+		liege = e_hre
 	}
 }
 d_weisite = {
@@ -392,7 +395,7 @@ c_1323 = {
 		liege = d_usk_river
 	}
 }
-e_cathay = {
+h_china = {
 	2696.1.1 = {
 		holder = 3000012
 	}
@@ -430,7 +433,7 @@ c_3051 = {
 k_westmark = {
 	2696.1.1 = {
 		holder = 3000013
-		liege = e_cathay
+		liege = h_china
 	}
 }
 d_great_wall = {
@@ -472,7 +475,7 @@ c_1799 = {
 k_western_protectorate = {
 	2696.1.1 = {
 		holder = 3000014
-		liege = e_cathay
+		liege = h_china
 	}
 }
 d_warpstone_desert = {
@@ -1518,7 +1521,7 @@ c_489 = {
 k_eastmark = {
 	2696.1.1 = {
 		holder = 3000066
-		liege = e_cathay
+		liege = h_china
 	}
 }
 d_bright_moon = {
@@ -1548,25 +1551,25 @@ c_2246 = {
 k_southmark = {
 	2696.1.1 = {
 		holder = 3000067
-		liege = e_cathay
+		liege = h_china
 	}
 }
 d_tiantingheyuan = {
 	2696.1.1 = {
 		holder = 3000067
-		liege = k_southmark
+		liege = h_china
 	}
 }
 d_nongchangpendi = {
 	2696.1.1 = {
 		holder = 1000140
-		liege = k_southmark
+		liege = h_china
 	}
 }
 d_lishan = {
 	2696.1.1 = {
 		holder = 1000141
-		liege = k_southmark
+		liege = h_china
 	}
 }
 c_2551 = {
