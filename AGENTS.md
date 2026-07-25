@@ -108,6 +108,11 @@ gfx/map/map_object_data, map_data
 | **culture pillar 缺失崩溃 0x...A076E7** | 文化定义引用了不存在的 heritage/language pillar（如 `heritage_cathay`），引擎评估文化触发器时空指针 | 在 `common/culture/pillars/01_tw_missing_pillars.txt` 补齐缺失的 pillar 定义；改文化后必须验证 pillar 引用完整性 |
 | **landed_titles 层级跳级崩溃** | h_（hegemony）直接包含 k_（kingdom），1.19 要求 h_ > e_ > k_ 严格层级 | 在 h_china 下加 e_cathay 帝国做桥接，kingdoms 挂在 e_cathay 下 |
 | **本地化文件缺少语言头崩溃** | yml 文件有 BOM 但缺少 `l_simp_chinese:` 首行，引擎报 "outside of a language" 后崩溃 | 确保每个 yml 文件第一行（BOM 后）是 `l_simp_chinese:` 或 `l_english:`，无前导空格 |
+| **flavorization 不支持 `cultures =` 字段** | 头衔 flavorization 只认 `heritages =`，写 `cultures =` 会被静默忽略，头衔回退为默认"伯爵" | 所有 flavorization 条目必须用 `heritages = { heritage_X }`；若需按文化区分，必须给每个文化独立 heritage |
+| **剧本选择页空白** | bookmark 背景图命名必须是 `bm_[bookmark_key].dds`（如 `bm_end_times.dds`），放在 `gfx/interface/bookmarks/`；vanilla 的 `_default.dds` 只有 384 字节是透明占位，不能用 | 复制一个真实的 vanilla bookmark .dds（~1MB）作为占位图 |
+| **tradition 本地化显示为 key** | tradition 本地化 key 格式必须是 `tradition_X_name`（带 `_name` 后缀），不是 `tradition_X` | 对照 vanilla：`tradition_chivalry_name: "骑士精神"` |
+| **帝国/王国不显示** | title history 中 kingdom 写了 `liege = 0`（强制独立），导致其 parent empire 无附庸、不显示 | kingdom 的 liege 应指向其 parent empire（如 `liege = e_naggaroth`），或删除 liege 字段让 landed_titles 层级自动生效 |
+| **种族特质/王朝传承显示为 key** | 新增的 creature_X trait 和 dynasty perk track 从未添加本地化条目 | 每新增一个 trait/perk 必须同步添加 `trait_X: "名称"` 和 `track_key: "名称"` 到本地化 yml |
 
 ### 已知非阻塞错误（可安全忽略）
 以下错误在 error.log / game.log 中大量出现但**不会导致崩溃**，排查时直接过滤：
