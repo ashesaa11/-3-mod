@@ -10,6 +10,36 @@ heritage_elf = {
 	audio_parameter = european
 }
 
+heritage_high_elves = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_high_elves
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_dark_elves = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_dark_elves
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_wood_elves = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_wood_elves
+		}
+	}
+	audio_parameter = european
+}
+
 heritage_cathay = {
 	type = heritage
 	is_shown = {
