@@ -345,31 +345,31 @@ d_fire_mournful = {
 c_3348 = {
   2696.1.1 = {
     holder = 1001201
-    liege = d_fire_mournful
+    liege = d_siliezhidi
   }
 }
 c_3349 = {
   2696.1.1 = {
     holder = 1001202
-    liege = d_fire_mournful
+    liege = d_siliezhidi
   }
 }
 c_3350 = {
   2696.1.1 = {
     holder = 1001203
-    liege = d_fire_mournful
+    liege = d_siliezhidi
   }
 }
 c_3351 = {
   2696.1.1 = {
     holder = 1001204
-    liege = d_fire_mournful
+    liege = d_siliezhidi
   }
 }
 c_3352 = {
   2696.1.1 = {
     holder = 1001205
-    liege = d_fire_mournful
+    liege = d_siliezhidi
   }
 }
 c_555 = {

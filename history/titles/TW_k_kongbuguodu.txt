@@ -294,25 +294,25 @@ c_1247 = {
 }
 c_1248 = {
   2696.1.1 = {
-    holder = 1002515
+    holder = 1000150
     liege = d_black_prison
   }
 }
 c_1249 = {
   2696.1.1 = {
-    holder = 1002516
+    holder = 1000150
     liege = d_black_prison
   }
 }
 c_1250 = {
   2696.1.1 = {
-    holder = 1002517
+    holder = 1000150
     liege = d_black_prison
   }
 }
 c_1251 = {
   2696.1.1 = {
-    holder = 1002518
+    holder = 1000150
     liege = d_black_prison
   }
 }

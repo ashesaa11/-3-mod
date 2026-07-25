@@ -561,7 +561,7 @@ c_216 = {
 c_620 = {
   2696.1.1 = {
     holder = 1001827
-    liege = d_red_earth_wastes
+    liege = d_pahuaxia_jungle
   }
 }
 c_221 = {

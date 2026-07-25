@@ -307,7 +307,7 @@ c_2738 = {
 c_2739 = {
   2696.1.1 = {
     holder = 1002351
-    liege = d_nongchangpendi
+    liege = d_lishan
   }
 }
 c_2740 = {
@@ -415,7 +415,7 @@ c_2861 = {
 c_107 = {
   2696.1.1 = {
     holder = 1002366
-    liege = d_nongchangpendi
+    liege = d_lishan
   }
 }
 c_493 = {
@@ -463,7 +463,7 @@ c_135 = {
 c_103 = {
   2696.1.1 = {
     holder = 1002374
-    liege = d_nongchangpendi
+    liege = d_yitaien
   }
 }
 c_347 = {
@@ -499,7 +499,7 @@ c_466 = {
 c_3125 = {
   2696.1.1 = {
     holder = 1002380
-    liege = d_nongchangpendi
+    liege = d_lishan
   }
 }
 c_106 = {

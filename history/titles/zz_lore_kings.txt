@@ -338,12 +338,19 @@ d_ogre_country = {
 		liege = k_northern_provinces
 	}
 }
-d_hell_pit = {
+k_hell_pit = {
 	2696.1.1 = {
-		holder = 1000053
-		liege = k_northern_provinces
+		holder = 3000074
+		liege = 0
 	}
 }
+d_hell_pit = {
+	2696.1.1 = {
+		holder = 3000074
+		liege = k_hell_pit
+	}
+}
+
 d_cursed_city = {
 	2696.1.1 = {
 		holder = 1000054
@@ -1990,10 +1997,16 @@ d_east_border_princes = {
 		liege = k_border_princes
 	}
 }
+k_withered_marsh = {
+	2696.1.1 = {
+		holder = 3000075
+		liege = 0
+	}
+}
 d_kuweizaoze = {
 	2696.1.1 = {
-		holder = 1000381
-		liege = k_estalia
+		holder = 3000075
+		liege = k_withered_marsh
 	}
 }
 d_liedaoxin = {

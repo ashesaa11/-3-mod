@@ -10,3 +10,7 @@
 	name = "dynn_Grey_Seers"
 	culture = clan_skryre
 }
+2300074 = {
+	name = "dynn_Clan_Moulder"
+	culture = clan_moulder
+}

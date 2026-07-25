@@ -459,7 +459,7 @@ c_516 = {
 c_510 = {
   2696.1.1 = {
     holder = 1002185
-    liege = d_yujiangsanjiaozhou
+    liege = d_lishan
   }
 }
 c_97 = {
@@ -494,7 +494,7 @@ c_159 = {
 }
 c_68 = {
   2696.1.1 = {
-    holder = 1000135
+    holder = 1000141
     liege = 0
   }
 }

@@ -138,7 +138,7 @@ c_3105 = {
 }
 c_3126 = {
   2696.1.1 = {
-    holder = 1000273
+    holder = 1000014
     liege = d_aisitaliya
   }
 }
@@ -156,7 +156,7 @@ c_3102 = {
 }
 c_607 = {
   2696.1.1 = {
-    holder = 1000276
+    holder = 1000014
     liege = d_aisitaliya
   }
 }
@@ -174,7 +174,7 @@ c_3088 = {
 }
 c_3104 = {
   2696.1.1 = {
-    holder = 1000279
+    holder = 1000014
     liege = d_aisitaliya
   }
 }

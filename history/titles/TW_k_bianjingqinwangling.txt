@@ -88,7 +88,7 @@ c_2929 = {
 }
 c_3021 = {
   2696.1.1 = {
-    holder = 1000307
+    holder = 1000273
     liege = d_west_border_princes
   }
 }
@@ -133,7 +133,7 @@ d_east_border_princes = {
 c_2648 = {
   2696.1.1 = {
     holder = 1000310
-    liege = d_east_border_princes
+    liege = d_black_mts_duchy
   }
 }
 c_2649 = {
@@ -145,7 +145,7 @@ c_2649 = {
 c_2650 = {
   2696.1.1 = {
     holder = 1000311
-    liege = d_east_border_princes
+    liege = d_black_mts_duchy
   }
 }
 c_2651 = {

@@ -77,7 +77,7 @@ c_405 = {
 c_340 = {
   2696.1.1 = {
     holder = 1003223
-    liege = d_kesikui
+    liege = d_north_yrvys
   }
 }
 c_318 = {
@@ -169,7 +169,7 @@ c_533 = {
 c_242 = {
   2696.1.1 = {
     holder = 1003236
-    liege = d_north_yrvys
+    liege = d_safurui
   }
 }
 c_165 = {
@@ -333,7 +333,7 @@ c_88 = {
 c_103 = {
   2696.1.1 = {
     holder = 1003255
-    liege = d_south_yrvys
+    liege = d_yitaien
   }
 }
 c_360 = {

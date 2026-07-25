@@ -204,7 +204,7 @@ c_2648 = {
 }
 c_2649 = {
   2696.1.1 = {
-    holder = 1000381
+    holder = 1000024
     liege = d_black_mts_duchy
   }
 }
