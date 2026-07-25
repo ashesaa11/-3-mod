@@ -1,16 +1,13 @@
 ﻿# End Times lore ruler title history (overrides generated holders via load order)
-e_hre = {
+e_the_empire = {
 	2696.1.1 = {
 		holder = 3000001
-		succession_laws = {
-			princely_elective_succession_law
-		}
 	}
 }
 k_reikland = {
 	2696.1.1 = {
 		holder = 3000001
-		liege = e_hre
+		liege = 0
 	}
 }
 d_reikland = {
@@ -40,7 +37,7 @@ c_1925 = {
 k_middenland = {
 	2696.1.1 = {
 		holder = 3000002
-		liege = e_hre
+		liege = e_the_empire
 	}
 }
 d_middenland = {
@@ -88,7 +85,7 @@ c_1756 = {
 k_talabecland = {
 	2696.1.1 = {
 		holder = 3000003
-		liege = e_hre
+		liege = e_the_empire
 	}
 }
 d_talabecland = {
@@ -118,7 +115,7 @@ c_1678 = {
 k_wissenland = {
 	2696.1.1 = {
 		holder = 3000004
-		liege = e_hre
+		liege = e_the_empire
 	}
 }
 d_wissenland = {
@@ -160,7 +157,7 @@ c_2173 = {
 k_western_marches = {
 	2696.1.1 = {
 		holder = 3000005
-		liege = e_hre
+		liege = e_the_empire
 	}
 }
 d_weisite = {
@@ -181,7 +178,10 @@ c_1418 = {
 		liege = d_weisite
 	}
 }
-liege = e_hre
+k_sylvania = {
+	2696.1.1 = {
+		holder = 3000006
+		liege = 0
 	}
 }
 d_north_sylvania = {
@@ -326,7 +326,10 @@ e_kislev = {
 		holder = 3000010
 	}
 }
-liege = e_kislev
+k_northern_provinces = {
+	2696.1.1 = {
+		holder = 3000010
+		liege = 0
 	}
 }
 d_linsky_river = {
@@ -389,18 +392,15 @@ c_1323 = {
 		liege = d_usk_river
 	}
 }
-h_china = {
-	2696.1.1 = {
-		holder = 3000012
-	}
-}
 e_cathay = {
 	2696.1.1 = {
 		holder = 3000012
-		liege = h_china
 	}
 }
-liege = e_cathay
+k_yue = {
+	2696.1.1 = {
+		holder = 3000012
+		liege = 0
 	}
 }
 d_grand_canal = {
@@ -504,7 +504,10 @@ e_ulthuan = {
 		holder = 3000015
 	}
 }
-liege = e_ulthuan
+k_central_kingdom = {
+	2696.1.1 = {
+		holder = 3000015
+		liege = 0
 	}
 }
 d_avalon = {
@@ -603,7 +606,10 @@ c_1959 = {
 		liege = d_nagarythe
 	}
 }
-liege = e_ulthuan
+k_ship_graveyard = {
+	2696.1.1 = {
+		holder = 3000064
+		liege = 0
 	}
 }
 d_ship_graveyard_d = {
@@ -626,7 +632,7 @@ e_naggaroth = {
 k_wastelands = {
 	2696.1.1 = {
 		holder = 3000019
-		liege = e_naggaroth
+		liege = 0
 	}
 }
 d_kumu_forest = {
@@ -748,7 +754,10 @@ e_worlds_edge_mts = {
 		holder = 3000022
 	}
 }
-liege = e_worlds_edge_mts
+k_southern_black_mts = {
+	2696.1.1 = {
+		holder = 3000022
+		liege = 0
 	}
 }
 d_silver_road = {
@@ -816,7 +825,10 @@ e_badlands = {
 		holder = 3000024
 	}
 }
-liege = e_badlands
+k_north_badlands = {
+	2696.1.1 = {
+		holder = 3000024
+		liege = 0
 	}
 }
 d_xuehegu = {
@@ -914,7 +926,10 @@ e_nehekhara = {
 		holder = 3000027
 	}
 }
-liege = e_nehekhara
+k_northern_realms = {
+	2696.1.1 = {
+		holder = 3000027
+		liege = 0
 	}
 }
 d_muzhaouxianag = {
@@ -1000,7 +1015,10 @@ e_norsca = {
 		holder = 3000029
 	}
 }
-liege = e_norsca
+k_northern_kingdom = {
+	2696.1.1 = {
+		holder = 3000029
+		liege = 0
 	}
 }
 d_naglfari_mts = {
@@ -1068,7 +1086,10 @@ e_ogre_kingdoms = {
 		holder = 3000031
 	}
 }
-liege = e_ogre_kingdoms
+k_ogre_kingdoms = {
+	2696.1.1 = {
+		holder = 3000031
+		liege = 0
 	}
 }
 d_ancient_giant_land = {
@@ -1095,12 +1116,21 @@ c_1859 = {
 		liege = d_ancient_giant_land
 	}
 }
-liege = e_ogre_kingdoms
+k_nagash_izar = {
+	2696.1.1 = {
+		holder = 3000032
+		liege = 0
 	}
 }
 d_long_tusk_road = {
 	2696.1.1 = {
 		holder = 3000032
+		liege = k_nagash_izar
+	}
+}
+d_guntansanjiaozhou = {
+	2696.1.1 = {
+		holder = 1001160
 		liege = k_nagash_izar
 	}
 }
@@ -1127,7 +1157,10 @@ e_chaos_wastes = {
 		holder = 3000033
 	}
 }
-liege = e_chaos_wastes
+k_central_wastes = {
+	2696.1.1 = {
+		holder = 3000033
+		liege = 0
 	}
 }
 d_xuezhao = {
@@ -1255,7 +1288,10 @@ e_gash_kadarak = {
 		holder = 3000036
 	}
 }
-liege = e_gash_kadarak
+k_northern_wastes = {
+	2696.1.1 = {
+		holder = 3000036
+		liege = 0
 	}
 }
 d_haigugaoyuan = {
@@ -1335,7 +1371,10 @@ e_lustria = {
 		holder = 3000038
 	}
 }
-liege = e_lustria
+k_central_lush_kingdom = {
+	2696.1.1 = {
+		holder = 3000038
+		liege = 0
 	}
 }
 d_haiguiqundao = {
@@ -1521,19 +1560,19 @@ k_southmark = {
 d_tiantingheyuan = {
 	2696.1.1 = {
 		holder = 3000067
-		liege = e_cathay
+		liege = k_southmark
 	}
 }
 d_nongchangpendi = {
 	2696.1.1 = {
 		holder = 1000140
-		liege = e_cathay
+		liege = k_southmark
 	}
 }
 d_lishan = {
 	2696.1.1 = {
 		holder = 1000141
-		liege = e_cathay
+		liege = k_southmark
 	}
 }
 c_2551 = {
@@ -1545,7 +1584,7 @@ c_2551 = {
 k_south_lush_kingdom = {
 	2696.1.1 = {
 		holder = 3000053
-		liege = e_nehekhara
+		liege = e_lustria
 	}
 }
 d_jungle_heart = {
@@ -1593,7 +1632,7 @@ c_3542 = {
 k_north_lush_kingdom = {
 	2696.1.1 = {
 		holder = 3000021
-		liege = e_naggaroth
+		liege = e_lustria
 	}
 }
 d_titan_peaks = {
@@ -1701,7 +1740,7 @@ c_3348 = {
 k_south_chaos_wastes = {
 	2696.1.1 = {
 		holder = 3000070
-		liege = e_south_chaos_wastes
+		liege = e_chaos_wastes
 	}
 }
 d_binghuopingyuan = {
@@ -1737,7 +1776,7 @@ c_3691 = {
 k_south_gray_mts_kingdom = {
 	2696.1.1 = {
 		holder = 3000071
-		liege = e_gray_mountains
+		liege = e_worlds_edge_mts
 	}
 }
 d_south_gray_mts = {
@@ -1761,7 +1800,7 @@ c_2175 = {
 k_north_gray_mts_kingdom = {
 	2696.1.1 = {
 		holder = 3000072
-		liege = e_gray_mountains
+		liege = e_worlds_edge_mts
 	}
 }
 d_gunthar_mine = {
@@ -1971,166 +2010,5 @@ k_border_princes = {
 e_gray_mountains = {
 	2696.1.1 = {
 		holder = 3000072
-	}
-}
-
-# Auto-assigned missing duchies
-d_aisitaliya = {
-	2696.1.1 = {
-		holder = 1000014
-		liege = k_estalia
-	}
-}
-d_aobien = {
-	2696.1.1 = {
-		holder = 1000381
-		liege = k_albion
-	}
-}
-d_east_border_princes = {
-	2696.1.1 = {
-		holder = 1000307
-		liege = k_border_princes
-	}
-}
-d_kuweizaoze = {
-	2696.1.1 = {
-		holder = 1000381
-		liege = k_estalia
-	}
-}
-d_liedaoxin = {
-	2696.1.1 = {
-		holder = 1000276
-		liege = k_new_world_colonies
-	}
-}
-d_tilea_duchy = {
-	2696.1.1 = {
-		holder = 1000287
-		liege = k_tilea
-	}
-}
-d_west_border_princes = {
-	2696.1.1 = {
-		holder = 1000273
-		liege = k_border_princes
-	}
-}
-d_yllana_mts = {
-	2696.1.1 = {
-		holder = 1000279
-		liege = k_estalia
-	}
-}
-k_albion = {
-	2696.1.1 = {
-		holder = 1000381
-		liege = e_norsca
-	}
-}
-
-k_central_kingdom = {
-	2696.1.1 = {
-		holder = 3000047
-		liege = e_ulthuan
-	}
-}
-
-k_central_lush_kingdom = {
-	2696.1.1 = {
-		holder = 3000059
-		liege = e_lustria
-	}
-}
-
-k_central_wastes = {
-	2696.1.1 = {
-		holder = 3000055
-		liege = e_chaos_wastes
-	}
-}
-
-k_nagash_izar = {
-	2696.1.1 = {
-		holder = 3000032
-		liege = e_ogre_kingdoms
-	}
-}
-
-k_new_world_colonies = {
-	2696.1.1 = {
-		holder = 1000276
-		liege = e_new_world_colonies
-	}
-}
-
-k_north_badlands = {
-	2696.1.1 = {
-		holder = 3000024
-		liege = e_badlands
-	}
-}
-
-k_northern_kingdom = {
-	2696.1.1 = {
-		holder = 3000029
-		liege = e_norsca
-	}
-}
-
-k_northern_provinces = {
-	2696.1.1 = {
-		holder = 3000010
-		liege = e_kislev
-	}
-}
-
-k_northern_realms = {
-	2696.1.1 = {
-		holder = 3000052
-		liege = e_nehekhara
-	}
-}
-
-k_northern_wastes = {
-	2696.1.1 = {
-		holder = 3000036
-		liege = e_gash_kadarak
-	}
-}
-
-k_ogre_kingdoms = {
-	2696.1.1 = {
-		holder = 3000054
-		liege = e_ogre_kingdoms
-	}
-}
-
-k_ship_graveyard = {
-	2696.1.1 = {
-		holder = 3000064
-		liege = e_ulthuan
-	}
-}
-
-k_southern_black_mts = {
-	2696.1.1 = {
-		holder = 3000049
-		liege = e_worlds_edge_mts
-	}
-}
-
-k_sylvania = {
-	2696.1.1 = {
-		holder = 3000006
-		liege = e_hre
-	}
-}
-
-k_yue = {
-	2696.1.1 = {
-		holder = 3000012
-		liege = e_cathay
 	}
 }

@@ -232,6 +232,12 @@ c_2352 = {
 }
 
 ##guntansanjiaozhou
+d_guntansanjiaozhou = {
+  2696.1.1 = {
+    holder = 1000125
+    liege = 0
+  }
+}
 
 ##naobulaguodu
 d_nagash_country = {

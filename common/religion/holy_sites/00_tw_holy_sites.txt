@@ -1,0 +1,231 @@
+# Warhammer Fantasy Holy Sites
+
+#################
+# Order Religion
+#################
+
+sigmar_1 = {
+	county = c_1925
+	character_modifier = {
+		name = holy_site_sigmar_effect_name
+		martial = 2
+		monthly_prestige_gain_mult = 0.1
+	}
+}
+
+ulric_1 = {
+	county = c_1756
+	character_modifier = {
+		name = holy_site_ulric_effect_name
+		martial = 1
+		prowess = 2
+	}
+}
+
+lady_of_the_lake_1 = {
+	county = c_1575
+	character_modifier = {
+		name = holy_site_lady_effect_name
+		diplomacy = 2
+		monthly_piety_gain_mult = 0.1
+	}
+}
+
+ursun_1 = {
+	county = c_1123
+	character_modifier = {
+		name = holy_site_ursun_effect_name
+		martial = 1
+		stewardship = 1
+		negate_health_penalty_add = 0.25
+	}
+}
+
+southern_pantheon_1 = {
+	county = c_2886
+	character_modifier = {
+		name = holy_site_southern_effect_name
+		stewardship = 2
+		monthly_prestige_gain_mult = 0.05
+	}
+}
+
+#################
+# Cathayan Religion
+#################
+
+cathayan_pantheon_1 = {
+	county = c_2246
+	character_modifier = {
+		name = holy_site_cathayan_effect_name
+		stewardship = 2
+		learning = 1
+		monthly_piety_gain_mult = 0.1
+	}
+}
+
+#################
+# Elven Religion
+#################
+
+asuryan_1 = {
+	county = c_2241
+	character_modifier = {
+		name = holy_site_asuryan_effect_name
+		learning = 2
+		monthly_piety_gain_mult = 0.1
+	}
+}
+
+khaine_1 = {
+	county = c_883
+	character_modifier = {
+		name = holy_site_khaine_effect_name
+		prowess = 3
+		enemy_hard_casualty_modifier = 0.05
+	}
+}
+
+athel_loren_1 = {
+	county = c_2621
+	character_modifier = {
+		name = holy_site_athel_loren_effect_name
+		intrigue = 2
+		archers_damage_mult = 0.1
+	}
+}
+
+#################
+# Dwarven Religion
+#################
+
+ancestor_gods_1 = {
+	county = c_2175
+	character_modifier = {
+		name = holy_site_ancestor_effect_name
+		stewardship = 2
+		heavy_infantry_toughness_mult = 0.1
+	}
+}
+
+#################
+# Nehekharan Religion
+#################
+
+nehekhara_1 = {
+	county = c_3243
+	character_modifier = {
+		name = holy_site_nehekhara_effect_name
+		learning = 2
+		monthly_piety_gain_mult = 0.1
+	}
+}
+
+#################
+# Lizardmen Religion
+#################
+
+old_ones_1 = {
+	county = c_3337
+	character_modifier = {
+		name = holy_site_old_ones_effect_name
+		learning = 2
+		heavy_infantry_damage_mult = 0.1
+	}
+}
+
+#################
+# Orc Religion
+#################
+
+gork_mork_1 = {
+	county = c_2594
+	character_modifier = {
+		name = holy_site_gork_mork_effect_name
+		prowess = 2
+		levy_size = 0.1
+	}
+}
+
+#################
+# Skaven Religion
+#################
+
+great_horned_rat_1 = {
+	county = c_2424
+	character_modifier = {
+		name = holy_site_horned_rat_effect_name
+		intrigue = 2
+		scheme_power_add = 10
+	}
+}
+
+#################
+# Ogre Religion
+#################
+
+great_maw_1 = {
+	county = c_1859
+	character_modifier = {
+		name = holy_site_great_maw_effect_name
+		prowess = 2
+		heavy_infantry_damage_mult = 0.1
+	}
+}
+
+#################
+# Vampiric Religion
+#################
+
+wsoran_1 = {
+	county = c_1996
+	character_modifier = {
+		name = holy_site_wsoran_effect_name
+		intrigue = 2
+		learning = 1
+	}
+}
+
+#################
+# Chaos Religion
+#################
+
+chaos_undivided_1 = {
+	county = c_743
+	character_modifier = {
+		name = holy_site_chaos_undivided_effect_name
+		prowess = 2
+		martial = 1
+	}
+}
+
+chaos_nurgle_1 = {
+	county = c_1379
+	character_modifier = {
+		name = holy_site_nurgle_effect_name
+		health = 1
+		disease_resistance_health_boost = 0.3
+	}
+}
+
+chaos_daemon_1 = {
+	county = c_1174
+	character_modifier = {
+		name = holy_site_chaos_daemon_effect_name
+		prowess = 3
+		knight_effectiveness_mult = 0.1
+	}
+}
+
+#################
+# Dark Religion
+#################
+
+dark_gods_1 = {
+	county = c_798
+	character_modifier = {
+		name = holy_site_dark_gods_effect_name
+		intrigue = 2
+		prowess = 1
+	}
+}
