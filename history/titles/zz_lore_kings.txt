@@ -2006,3 +2006,53 @@ e_gray_mountains = {
 		holder = 3000072
 	}
 }
+
+# Auto-assigned missing duchies
+d_aisitaliya = {
+	2696.1.1 = {
+		holder = 1000014
+		liege = k_estalia
+	}
+}
+d_aobien = {
+	2696.1.1 = {
+		holder = 1000381
+		liege = k_albion
+	}
+}
+d_east_border_princes = {
+	2696.1.1 = {
+		holder = 1000307
+		liege = k_border_princes
+	}
+}
+d_kuweizaoze = {
+	2696.1.1 = {
+		holder = 1000381
+		liege = k_estalia
+	}
+}
+d_liedaoxin = {
+	2696.1.1 = {
+		holder = 1000276
+		liege = k_new_world_colonies
+	}
+}
+d_tilea_duchy = {
+	2696.1.1 = {
+		holder = 1000287
+		liege = k_tilea
+	}
+}
+d_west_border_princes = {
+	2696.1.1 = {
+		holder = 1000273
+		liege = k_border_princes
+	}
+}
+d_yllana_mts = {
+	2696.1.1 = {
+		holder = 1000279
+		liege = k_estalia
+	}
+}
