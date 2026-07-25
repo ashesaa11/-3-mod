@@ -16,6 +16,7 @@
 	flag = mammal_class
 	flag = human_class
 	flag = race_trait
+	icon = pure_blooded.dds
 
 
 	inherit_chance = 100
@@ -39,6 +40,7 @@ creature_nurgle = {
 	monthly_lifestyle_xp_gain_mult = -1
 	immortal = yes
 	set_immortal_age = 30
+	health = 5
 	
 	inherit_chance = 100
 	parent_inheritance_sex = male
@@ -48,6 +50,8 @@ creature_nurgle = {
 	flag = mammal_class
 	flag = nurgle_class
 	flag = race_trait
+	icon = pure_blooded.dds
+	flag = is_immortal
 
 	#opposite_opinion = -80
 
@@ -68,11 +72,14 @@ creature_tzeentch = {
 	monthly_lifestyle_xp_gain_mult = -1
 	immortal = yes
 	set_immortal_age = 30
+	health = 5
 	
 	inherit_chance = 100
 	parent_inheritance_sex = male
 
 	flag = race_trait
+	icon = pure_blooded.dds
+	flag = is_immortal
 
 	#opposite_opinion = -80
 	
@@ -95,11 +102,14 @@ creature_vampire = {
 	monthly_lifestyle_xp_gain_mult = -1
 	immortal = yes
 	set_immortal_age = 30
+	health = 5
 	
 	inherit_chance = 100
 	parent_inheritance_sex = male
 
 	flag = race_trait
+	icon = pure_blooded.dds
+	flag = is_immortal
 
 	#opposite_opinion = -80
 	
@@ -125,11 +135,14 @@ creature_woodelves = {
 	monthly_lifestyle_xp_gain_mult = -1.2
 	immortal = yes
 	set_immortal_age = 30
+	health = 5
 	
 	inherit_chance = 100
 	parent_inheritance_sex = male
 
 	flag = race_trait
+	icon = pure_blooded.dds
+	flag = is_immortal
 
 	#opposite_opinion = -80
 	
@@ -156,6 +169,7 @@ creature_beastman = {
 	parent_inheritance_sex = male
 
 	flag = race_trait
+	icon = pure_blooded.dds
 	
 	#opposite_opinion = -80
 	
@@ -183,6 +197,7 @@ creature_orcs = {
 	parent_inheritance_sex = male
 
 	flag = race_trait
+	icon = pure_blooded.dds
 
 	#opposite_opinion = -80
 	
@@ -205,6 +220,7 @@ creature_skaven = {
 	parent_inheritance_sex = male
 
 	flag = race_trait
+	icon = pure_blooded.dds
 
 	#opposite_opinion = -80
 	
@@ -229,6 +245,7 @@ creature_dwarf = {
 	parent_inheritance_sex = male
 
 	flag = race_trait
+	icon = pure_blooded.dds
 
 	#opposite_opinion = -80
 	
@@ -251,6 +268,7 @@ creature_kislev = {
 	parent_inheritance_sex = male
 
 	flag = race_trait
+	icon = pure_blooded.dds
 
 	#opposite_opinion = -80
 	
@@ -273,6 +291,7 @@ creature_norscan = {
 	parent_inheritance_sex = male
 
 	flag = race_trait
+	icon = pure_blooded.dds
 
 	#opposite_opinion = -80
 	
@@ -295,6 +314,7 @@ creature_norscan_troll = {
 	parent_inheritance_sex = male
 
 	flag = race_trait
+	icon = pure_blooded.dds
 
 	#opposite_opinion = -80
 	
@@ -318,6 +338,7 @@ creature_bretonnia = {
 	parent_inheritance_sex = male
 
 	flag = race_trait
+	icon = pure_blooded.dds
 
 	#opposite_opinion = -80
 	
@@ -338,6 +359,7 @@ creature_southern_realms = {
 	parent_inheritance_sex = male
 
 	flag = race_trait
+	icon = pure_blooded.dds
 
 	#opposite_opinion = -80
 	
@@ -352,6 +374,7 @@ creaturh_china = {
 	inherit_chance = 100
 	parent_inheritance_sex = male
 	flag = race_trait
+	icon = pure_blooded.dds
 	ruler_designer_cost = 0
 	desc = trait_creaturh_china_desc
 }
@@ -363,9 +386,12 @@ creature_high_elves = {
 	monthly_lifestyle_xp_gain_mult = -1.2
 	immortal = yes
 	set_immortal_age = 30
+	health = 5
 	inherit_chance = 100
 	parent_inheritance_sex = male
 	flag = race_trait
+	icon = pure_blooded.dds
+	flag = is_immortal
 	ruler_designer_cost = 0
 	desc = trait_creature_high_elves_desc
 }
@@ -377,22 +403,27 @@ creature_dark_elves = {
 	monthly_lifestyle_xp_gain_mult = -1.2
 	immortal = yes
 	set_immortal_age = 30
+	health = 5
 	inherit_chance = 100
 	parent_inheritance_sex = male
 	flag = race_trait
+	icon = pure_blooded.dds
+	flag = is_immortal
 	ruler_designer_cost = 0
 	desc = trait_creature_dark_elves_desc
 }
 
 creature_tomb_kings = {
 	prowess = 4
-	health = 1
+	health = 5
 	monthly_lifestyle_xp_gain_mult = -1
 	immortal = yes
 	set_immortal_age = 30
 	inherit_chance = 100
 	parent_inheritance_sex = male
 	flag = race_trait
+	icon = pure_blooded.dds
+	flag = is_immortal
 	ruler_designer_cost = 0
 	desc = trait_creature_tomb_kings_desc
 }
@@ -403,9 +434,12 @@ creature_vampire_coast = {
 	monthly_lifestyle_xp_gain_mult = -1
 	immortal = yes
 	set_immortal_age = 30
+	health = 5
 	inherit_chance = 100
 	parent_inheritance_sex = male
 	flag = race_trait
+	icon = pure_blooded.dds
+	flag = is_immortal
 	ruler_designer_cost = 0
 	desc = trait_creature_vampire_coast_desc
 }
@@ -416,9 +450,12 @@ creature_khorne = {
 	monthly_lifestyle_xp_gain_mult = -1
 	immortal = yes
 	set_immortal_age = 30
+	health = 5
 	inherit_chance = 100
 	parent_inheritance_sex = male
 	flag = race_trait
+	icon = pure_blooded.dds
+	flag = is_immortal
 	ruler_designer_cost = 0
 	desc = trait_creature_khorne_desc
 }
@@ -429,9 +466,12 @@ creature_slaanesh = {
 	monthly_lifestyle_xp_gain_mult = -1
 	immortal = yes
 	set_immortal_age = 30
+	health = 5
 	inherit_chance = 100
 	parent_inheritance_sex = male
 	flag = race_trait
+	icon = pure_blooded.dds
+	flag = is_immortal
 	ruler_designer_cost = 0
 	desc = trait_creature_slaanesh_desc
 }
@@ -444,6 +484,7 @@ creature_chaos_dwarf = {
 	inherit_chance = 100
 	parent_inheritance_sex = male
 	flag = race_trait
+	icon = pure_blooded.dds
 	ruler_designer_cost = 0
 	desc = trait_creature_chaos_dwarf_desc
 }
@@ -453,9 +494,12 @@ creature_chaos_daemon = {
 	monthly_lifestyle_xp_gain_mult = -1
 	immortal = yes
 	set_immortal_age = 30
+	health = 5
 	inherit_chance = 100
 	parent_inheritance_sex = male
 	flag = race_trait
+	icon = pure_blooded.dds
+	flag = is_immortal
 	ruler_designer_cost = 0
 	desc = trait_creature_chaos_daemon_desc
 }
@@ -468,6 +512,7 @@ creature_ogre = {
 	inherit_chance = 100
 	parent_inheritance_sex = male
 	flag = race_trait
+	icon = pure_blooded.dds
 	ruler_designer_cost = 0
 	desc = trait_creature_ogre_desc
 }
@@ -480,6 +525,7 @@ creature_lizardmen = {
 	inherit_chance = 100
 	parent_inheritance_sex = male
 	flag = race_trait
+	icon = pure_blooded.dds
 	ruler_designer_cost = 0
 	desc = trait_creature_lizardmen_desc
 }
