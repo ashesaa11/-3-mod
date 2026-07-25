@@ -7,7 +7,10 @@ e_hre = {
 		}
 	}
 }
-liege = e_hre
+k_reikland = {
+	2696.1.1 = {
+		holder = 3000001
+		liege = e_hre
 	}
 }
 d_reikland = {
@@ -1542,7 +1545,7 @@ c_2551 = {
 k_south_lush_kingdom = {
 	2696.1.1 = {
 		holder = 3000053
-		liege = e_lustria
+		liege = e_nehekhara
 	}
 }
 d_jungle_heart = {
@@ -1590,7 +1593,7 @@ c_3542 = {
 k_north_lush_kingdom = {
 	2696.1.1 = {
 		holder = 3000021
-		liege = e_lustria
+		liege = e_naggaroth
 	}
 }
 d_titan_peaks = {
@@ -1698,7 +1701,7 @@ c_3348 = {
 k_south_chaos_wastes = {
 	2696.1.1 = {
 		holder = 3000070
-		liege = e_chaos_wastes
+		liege = e_south_chaos_wastes
 	}
 }
 d_binghuopingyuan = {
@@ -1734,7 +1737,7 @@ c_3691 = {
 k_south_gray_mts_kingdom = {
 	2696.1.1 = {
 		holder = 3000071
-		liege = e_worlds_edge_mts
+		liege = e_gray_mountains
 	}
 }
 d_south_gray_mts = {
@@ -1758,7 +1761,7 @@ c_2175 = {
 k_north_gray_mts_kingdom = {
 	2696.1.1 = {
 		holder = 3000072
-		liege = e_worlds_edge_mts
+		liege = e_gray_mountains
 	}
 }
 d_gunthar_mine = {
@@ -2018,5 +2021,116 @@ d_yllana_mts = {
 	2696.1.1 = {
 		holder = 1000279
 		liege = k_estalia
+	}
+}
+k_albion = {
+	2696.1.1 = {
+		holder = 1000381
+		liege = e_norsca
+	}
+}
+
+k_central_kingdom = {
+	2696.1.1 = {
+		holder = 3000047
+		liege = e_ulthuan
+	}
+}
+
+k_central_lush_kingdom = {
+	2696.1.1 = {
+		holder = 3000059
+		liege = e_lustria
+	}
+}
+
+k_central_wastes = {
+	2696.1.1 = {
+		holder = 3000055
+		liege = e_chaos_wastes
+	}
+}
+
+k_nagash_izar = {
+	2696.1.1 = {
+		holder = 3000032
+		liege = e_ogre_kingdoms
+	}
+}
+
+k_new_world_colonies = {
+	2696.1.1 = {
+		holder = 1000276
+		liege = e_new_world_colonies
+	}
+}
+
+k_north_badlands = {
+	2696.1.1 = {
+		holder = 3000024
+		liege = e_badlands
+	}
+}
+
+k_northern_kingdom = {
+	2696.1.1 = {
+		holder = 3000029
+		liege = e_norsca
+	}
+}
+
+k_northern_provinces = {
+	2696.1.1 = {
+		holder = 3000010
+		liege = e_kislev
+	}
+}
+
+k_northern_realms = {
+	2696.1.1 = {
+		holder = 3000052
+		liege = e_nehekhara
+	}
+}
+
+k_northern_wastes = {
+	2696.1.1 = {
+		holder = 3000036
+		liege = e_gash_kadarak
+	}
+}
+
+k_ogre_kingdoms = {
+	2696.1.1 = {
+		holder = 3000054
+		liege = e_ogre_kingdoms
+	}
+}
+
+k_ship_graveyard = {
+	2696.1.1 = {
+		holder = 3000064
+		liege = e_ulthuan
+	}
+}
+
+k_southern_black_mts = {
+	2696.1.1 = {
+		holder = 3000049
+		liege = e_worlds_edge_mts
+	}
+}
+
+k_sylvania = {
+	2696.1.1 = {
+		holder = 3000006
+		liege = e_hre
+	}
+}
+
+k_yue = {
+	2696.1.1 = {
+		holder = 3000012
+		liege = e_cathay
 	}
 }
