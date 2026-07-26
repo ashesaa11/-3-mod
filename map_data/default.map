@@ -41,6 +41,7 @@ sea_zones = LIST { 521 540 557 580 1245 1333 2102 2742 3166 5264 6759 7134 7344 
 ############
 # These are actually supposed to be Wasteland:
 # Cannot be colored. Blocks unit movement, used for things like Sahara desert. 
+wasteland = LIST { 9 33 1273 1447 1621 1644 2649 3102 3195 3438 4359 5413 5590 5676 5714 6603 8467 8488 8511 8552 9249 }
 
 # IMPASSABLE SEA ZONES
 # These sea provinces cannot be crossed/sailed
