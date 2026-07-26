@@ -112,6 +112,7 @@
 	trait = deceitful
 	trait = ambitious
 	trait = callous
+	trait = immortal
 	2050.1.1 = {
 		birth = yes
 	}
@@ -289,6 +290,7 @@
 	trait = creature_high_elves
 	trait = calm
 	trait = cynical
+	trait = immortal
 	2100.1.1 = {
 		birth = yes
 	}
@@ -308,6 +310,7 @@
 	trait = creature_high_elves
 	trait = brave
 	trait = arrogant
+	trait = immortal
 	2250.1.1 = {
 		birth = yes
 	}
@@ -327,6 +330,7 @@
 	trait = creature_high_elves
 	trait = compassionate
 	trait = diligent
+	trait = immortal
 	2200.1.1 = {
 		birth = yes
 	}
@@ -346,6 +350,7 @@
 	trait = creature_high_elves
 	trait = deceitful
 	trait = vengeful
+	trait = immortal
 	2300.1.1 = {
 		birth = yes
 	}
@@ -369,6 +374,7 @@
 	trait = ambitious
 	trait = wrathful
 	trait = deceitful
+	trait = immortal
 	1600.1.1 = {
 		birth = yes
 	}
@@ -389,6 +395,7 @@
 	trait = deceitful
 	trait = lustful
 	trait = ambitious
+	trait = immortal
 	1900.1.1 = {
 		birth = yes
 	}
@@ -408,6 +415,7 @@
 	trait = creature_dark_elves
 	trait = wrathful
 	trait = zealous
+	trait = immortal
 	2100.1.1 = {
 		birth = yes
 	}
@@ -525,6 +533,7 @@
 	trait = ambitious
 	trait = arrogant
 	trait = wrathful
+	trait = immortal
 	400.1.1 = {
 		birth = yes
 	}
@@ -544,6 +553,7 @@
 	trait = creature_tomb_kings
 	trait = brave
 	trait = just
+	trait = immortal
 	400.1.1 = {
 		birth = yes
 	}
@@ -622,6 +632,7 @@
 	trait = callous
 	trait = ambitious
 	trait = deceitful
+	trait = immortal
 	300.1.1 = {
 		birth = yes
 	}
@@ -903,6 +914,7 @@
 	trait = sadistic
 	trait = arrogant
 	trait = brave
+	trait = immortal
 	1800.1.1 = {
 		birth = yes
 	}
@@ -925,6 +937,7 @@
 	trait = creature_high_elves
 	trait = diligent
 	trait = calm
+	trait = immortal
 	2250.1.1 = {
 		birth = yes
 	}
@@ -1035,6 +1048,7 @@
 	trait = creature_tomb_kings
 	trait = deceitful
 	trait = diligent
+	trait = immortal
 	500.1.1 = {
 		birth = yes
 	}
@@ -1057,6 +1071,7 @@
 	trait = creature_tomb_kings
 	trait = cynical
 	trait = diligent
+	trait = immortal
 	500.1.1 = {
 		birth = yes
 	}
@@ -1321,6 +1336,7 @@
 	trait = creature_tomb_kings
 	trait = diligent
 	trait = just
+	trait = immortal
 	500.1.1 = {
 		birth = yes
 	}
@@ -1400,6 +1416,7 @@
 	trait = brave
 	trait = just
 	trait = diligent
+	trait = immortal
 	2300.1.1 = {
 		birth = yes
 	}
