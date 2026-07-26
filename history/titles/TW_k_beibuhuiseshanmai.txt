@@ -4,20 +4,20 @@
 ##jianfengaikou
 d_peak_pass = {
   2696.1.1 = {
-    holder = 1000027
-    liege = 0
+    holder = 3000050
+    liege = k_north_gray_mts
   }
 }
 c_1849 = {
   2696.1.1 = {
-    holder = 1000394
+    holder = 3000023
     liege = d_peak_pass
   }
 }
 c_1850 = {
   2696.1.1 = {
     holder = 1000027
-    liege = 0
+    liege = d_peak_pass
   }
 }
 c_1851 = {
@@ -29,7 +29,7 @@ c_1851 = {
 c_1852 = {
   2696.1.1 = {
     holder = 1000027
-    liege = 0
+    liege = d_peak_pass
   }
 }
 c_1907 = {
@@ -41,7 +41,7 @@ c_1907 = {
 c_1908 = {
   2696.1.1 = {
     holder = 1000027
-    liege = 0
+    liege = d_peak_pass
   }
 }
 c_1909 = {
@@ -61,13 +61,13 @@ c_1910 = {
 d_north_worlds_edge = {
   2696.1.1 = {
     holder = 1000028
-    liege = 0
+    liege = k_north_gray_mts
   }
 }
 c_1599 = {
   2696.1.1 = {
     holder = 1000028
-    liege = 0
+    liege = d_north_worlds_edge
   }
 }
 c_1600 = {
@@ -115,7 +115,7 @@ c_1606 = {
 c_1607 = {
   2696.1.1 = {
     holder = 1000028
-    liege = 0
+    liege = d_north_worlds_edge
   }
 }
 c_1608 = {
@@ -223,7 +223,7 @@ c_1276 = {
 c_1277 = {
   2696.1.1 = {
     holder = 1000028
-    liege = 0
+    liege = d_north_worlds_edge
   }
 }
 c_1278 = {
@@ -266,8 +266,8 @@ c_1283 = {
 ##geluomaidenishanmai
 d_grom_mts = {
   2696.1.1 = {
-    holder = 1000029
-    liege = 0
+    holder = 3000051
+    liege = k_north_gray_mts
   }
 }
 c_956 = {
@@ -279,13 +279,13 @@ c_956 = {
 c_957 = {
   2696.1.1 = {
     holder = 1000029
-    liege = 0
+    liege = d_grom_mts
   }
 }
 c_958 = {
   2696.1.1 = {
     holder = 1000029
-    liege = 0
+    liege = d_grom_mts
   }
 }
 c_959 = {
@@ -381,7 +381,7 @@ c_1345 = {
 c_1346 = {
   2696.1.1 = {
     holder = 1000029
-    liege = 0
+    liege = d_grom_mts
   }
 }
 c_1347 = {
@@ -393,6 +393,6 @@ c_1347 = {
 c_1348 = {
   2696.1.1 = {
     holder = 1000029
-    liege = 0
+    liege = d_grom_mts
   }
 }

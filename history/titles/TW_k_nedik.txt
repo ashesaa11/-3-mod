@@ -4,13 +4,13 @@
 ##fengkuangzhaozhe
 d_mad_summoners = {
   2696.1.1 = {
-    holder = 1000083
-    liege = 0
+    holder = 3000026
+    liege = k_nordland
   }
 }
 c_3106 = {
   2696.1.1 = {
-    holder = 1001113
+    holder = 3000026
     liege = d_mad_summoners
   }
 }
@@ -77,7 +77,7 @@ c_3116 = {
 c_3117 = {
   2696.1.1 = {
     holder = 1000083
-    liege = 0
+    liege = d_mad_summoners
   }
 }
 c_3118 = {
@@ -89,7 +89,7 @@ c_3118 = {
 c_3119 = {
   2696.1.1 = {
     holder = 1000083
-    liege = 0
+    liege = d_mad_summoners
   }
 }
 c_3120 = {
@@ -113,13 +113,13 @@ c_3122 = {
 c_3123 = {
   2696.1.1 = {
     holder = 1000083
-    liege = 0
+    liege = d_mad_summoners
   }
 }
 c_3124 = {
   2696.1.1 = {
     holder = 1000083
-    liege = 0
+    liege = d_mad_summoners
   }
 }
 
@@ -127,7 +127,7 @@ c_3124 = {
 d_evil_lands = {
   2696.1.1 = {
     holder = 1000084
-    liege = 0
+    liege = k_nordland
   }
 }
 c_2695 = {
@@ -151,7 +151,7 @@ c_2697 = {
 c_2698 = {
   2696.1.1 = {
     holder = 1000084
-    liege = 0
+    liege = d_evil_lands
   }
 }
 c_2699 = {
@@ -235,7 +235,7 @@ c_3073 = {
 c_3074 = {
   2696.1.1 = {
     holder = 1000084
-    liege = 0
+    liege = d_evil_lands
   }
 }
 c_3075 = {
@@ -265,7 +265,7 @@ c_2839 = {
 c_2840 = {
   2696.1.1 = {
     holder = 1000084
-    liege = 0
+    liege = d_evil_lands
   }
 }
 c_2841 = {

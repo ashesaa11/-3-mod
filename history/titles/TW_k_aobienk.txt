@@ -5,19 +5,19 @@
 d_aobien = {
   2696.1.1 = {
     holder = 1000065
-    liege = 0
+    liege = k_albion
   }
 }
 c_1215 = {
   2696.1.1 = {
     holder = 1000065
-    liege = 0
+    liege = d_aobien
   }
 }
 c_1216 = {
   2696.1.1 = {
     holder = 1000065
-    liege = 0
+    liege = d_aobien
   }
 }
 c_1311 = {
@@ -35,7 +35,7 @@ c_1312 = {
 c_1313 = {
   2696.1.1 = {
     holder = 1000065
-    liege = 0
+    liege = d_aobien
   }
 }
 c_1314 = {
@@ -47,7 +47,7 @@ c_1314 = {
 c_1315 = {
   2696.1.1 = {
     holder = 1000065
-    liege = 0
+    liege = d_aobien
   }
 }
 c_1351 = {

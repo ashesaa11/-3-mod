@@ -4,14 +4,14 @@
 ##bintiehaian
 d_bintiehaian = {
   2696.1.1 = {
-    holder = 1000156
-    liege = 0
+    holder = 3000021
+    liege = k_western_desert
   }
 }
 c_843 = {
   2696.1.1 = {
-    holder = 1000156
-    liege = 0
+    holder = 3000021
+    liege = d_bintiehaian
   }
 }
 c_844 = {
@@ -71,7 +71,7 @@ c_951 = {
 c_991 = {
   2696.1.1 = {
     holder = 1000156
-    liege = 0
+    liege = d_bintiehaian
   }
 }
 c_992 = {
@@ -83,7 +83,7 @@ c_992 = {
 c_1027 = {
   2696.1.1 = {
     holder = 1000156
-    liege = 0
+    liege = d_bintiehaian
   }
 }
 c_1107 = {
@@ -119,7 +119,7 @@ c_1087 = {
 c_1088 = {
   2696.1.1 = {
     holder = 1000156
-    liege = 0
+    liege = d_bintiehaian
   }
 }
 c_1089 = {
@@ -175,7 +175,7 @@ c_1293 = {
 d_red_sands = {
   2696.1.1 = {
     holder = 1000157
-    liege = 0
+    liege = k_western_desert
   }
 }
 c_1316 = {
@@ -229,7 +229,7 @@ c_1482 = {
 c_1483 = {
   2696.1.1 = {
     holder = 1000157
-    liege = 0
+    liege = d_red_sands
   }
 }
 c_1484 = {
@@ -253,7 +253,7 @@ c_1486 = {
 c_1487 = {
   2696.1.1 = {
     holder = 1000157
-    liege = 0
+    liege = d_red_sands
   }
 }
 c_1488 = {
@@ -271,7 +271,7 @@ c_1613 = {
 c_1614 = {
   2696.1.1 = {
     holder = 1000157
-    liege = 0
+    liege = d_red_sands
   }
 }
 c_1615 = {
@@ -375,7 +375,7 @@ c_1930 = {
 d_iron_sands = {
   2696.1.1 = {
     holder = 1000158
-    liege = 0
+    liege = k_western_desert
   }
 }
 c_1963 = {
@@ -435,19 +435,19 @@ c_2043 = {
 c_2044 = {
   2696.1.1 = {
     holder = 1000158
-    liege = 0
+    liege = d_iron_sands
   }
 }
 c_2045 = {
   2696.1.1 = {
     holder = 1000158
-    liege = 0
+    liege = d_iron_sands
   }
 }
 c_1870 = {
   2696.1.1 = {
     holder = 1000158
-    liege = 0
+    liege = d_iron_sands
   }
 }
 c_1871 = {

@@ -4,13 +4,13 @@
 ##langye
 d_langye = {
   2696.1.1 = {
-    holder = 1000070
-    liege = 0
+    holder = 3000037
+    liege = k_south_chaos_kingdom
   }
 }
 c_2303 = {
   2696.1.1 = {
-    holder = 1000908
+    holder = 3000037
     liege = d_langye
   }
 }
@@ -23,7 +23,7 @@ c_2304 = {
 c_2305 = {
   2696.1.1 = {
     holder = 1000070
-    liege = 0
+    liege = d_langye
   }
 }
 c_2309 = {
@@ -83,7 +83,7 @@ c_2322 = {
 c_2323 = {
   2696.1.1 = {
     holder = 1000070
-    liege = 0
+    liege = d_langye
   }
 }
 c_2329 = {
@@ -95,7 +95,7 @@ c_2329 = {
 c_2330 = {
   2696.1.1 = {
     holder = 1000070
-    liege = 0
+    liege = d_langye
   }
 }
 c_2332 = {
@@ -149,7 +149,7 @@ c_2344 = {
 c_2346 = {
   2696.1.1 = {
     holder = 1000070
-    liege = 0
+    liege = d_langye
   }
 }
 c_2347 = {
@@ -169,7 +169,7 @@ c_2351 = {
 d_fallen_star_wastes = {
   2696.1.1 = {
     holder = 1000071
-    liege = 0
+    liege = k_south_chaos_kingdom
   }
 }
 c_2469 = {
@@ -271,13 +271,13 @@ c_2664 = {
 c_2665 = {
   2696.1.1 = {
     holder = 1000071
-    liege = 0
+    liege = d_fallen_star_wastes
   }
 }
 c_2666 = {
   2696.1.1 = {
     holder = 1000071
-    liege = 0
+    liege = d_fallen_star_wastes
   }
 }
 c_2667 = {
@@ -301,7 +301,7 @@ c_2669 = {
 c_2670 = {
   2696.1.1 = {
     holder = 1000071
-    liege = 0
+    liege = d_fallen_star_wastes
   }
 }
 c_2671 = {
@@ -315,7 +315,7 @@ c_2671 = {
 d_tiger_wastes = {
   2696.1.1 = {
     holder = 1000072
-    liege = 0
+    liege = k_south_chaos_kingdom
   }
 }
 c_2672 = {
@@ -333,7 +333,7 @@ c_2673 = {
 c_2674 = {
   2696.1.1 = {
     holder = 1000072
-    liege = 0
+    liege = d_tiger_wastes
   }
 }
 c_2675 = {
@@ -351,7 +351,7 @@ c_2676 = {
 c_2677 = {
   2696.1.1 = {
     holder = 1000072
-    liege = 0
+    liege = d_tiger_wastes
   }
 }
 c_2678 = {
@@ -429,7 +429,7 @@ c_2689 = {
 c_2690 = {
   2696.1.1 = {
     holder = 1000072
-    liege = 0
+    liege = d_tiger_wastes
   }
 }
 c_2691 = {
@@ -461,7 +461,7 @@ c_2694 = {
 d_haigupingyuan = {
   2696.1.1 = {
     holder = 1000073
-    liege = 0
+    liege = k_south_chaos_kingdom
   }
 }
 c_2916 = {
@@ -479,7 +479,7 @@ c_2917 = {
 c_2918 = {
   2696.1.1 = {
     holder = 1000073
-    liege = 0
+    liege = d_haigupingyuan
   }
 }
 c_2919 = {
@@ -503,7 +503,7 @@ c_2995 = {
 c_2996 = {
   2696.1.1 = {
     holder = 1000073
-    liege = 0
+    liege = d_haigupingyuan
   }
 }
 c_2997 = {
@@ -563,7 +563,7 @@ c_377 = {
 c_66 = {
   2696.1.1 = {
     holder = 1000073
-    liege = 0
+    liege = d_haigupingyuan
   }
 }
 c_371 = {
@@ -577,19 +577,19 @@ c_371 = {
 d_siyanliekou = {
   2696.1.1 = {
     holder = 1000074
-    liege = 0
+    liege = k_south_chaos_kingdom
   }
 }
 c_2192 = {
   2696.1.1 = {
     holder = 1000074
-    liege = 0
+    liege = d_siyanliekou
   }
 }
 c_2193 = {
   2696.1.1 = {
     holder = 1000074
-    liege = 0
+    liege = d_siyanliekou
   }
 }
 c_2194 = {
@@ -601,7 +601,7 @@ c_2194 = {
 c_2195 = {
   2696.1.1 = {
     holder = 1000074
-    liege = 0
+    liege = d_siyanliekou
   }
 }
 c_2196 = {

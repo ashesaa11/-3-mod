@@ -4,26 +4,26 @@
 ##dayoumingsanjiaozhou
 d_dayoumingsanjiaozhou = {
   2696.1.1 = {
-    holder = 1000091
-    liege = 0
+    holder = 3000053
+    liege = k_southern_realms
   }
 }
 c_3411 = {
   2696.1.1 = {
-    holder = 1000091
-    liege = 0
+    holder = 3000028
+    liege = d_dayoumingsanjiaozhou
   }
 }
 c_3412 = {
   2696.1.1 = {
     holder = 1000091
-    liege = 0
+    liege = d_dayoumingsanjiaozhou
   }
 }
 c_3413 = {
   2696.1.1 = {
     holder = 1000091
-    liege = 0
+    liege = d_dayoumingsanjiaozhou
   }
 }
 c_3414 = {
@@ -35,7 +35,7 @@ c_3414 = {
 c_3415 = {
   2696.1.1 = {
     holder = 1000091
-    liege = 0
+    liege = d_dayoumingsanjiaozhou
   }
 }
 c_3416 = {
@@ -49,7 +49,7 @@ c_3416 = {
 d_piaoyishadi = {
   2696.1.1 = {
     holder = 1000092
-    liege = 0
+    liege = k_southern_realms
   }
 }
 c_3470 = {
@@ -121,7 +121,7 @@ c_3488 = {
 c_3489 = {
   2696.1.1 = {
     holder = 1000092
-    liege = 0
+    liege = d_piaoyishadi
   }
 }
 c_3490 = {
@@ -157,13 +157,13 @@ c_3524 = {
 c_3525 = {
   2696.1.1 = {
     holder = 1000092
-    liege = 0
+    liege = d_piaoyishadi
   }
 }
 c_3526 = {
   2696.1.1 = {
     holder = 1000092
-    liege = 0
+    liege = d_piaoyishadi
   }
 }
 c_3527 = {
@@ -189,7 +189,7 @@ c_3529 = {
 d_kuxingsengzhidi = {
   2696.1.1 = {
     holder = 1000093
-    liege = 0
+    liege = k_southern_realms
   }
 }
 c_244 = {
@@ -201,13 +201,13 @@ c_244 = {
 c_301 = {
   2696.1.1 = {
     holder = 1000093
-    liege = 0
+    liege = d_kuxingsengzhidi
   }
 }
 c_622 = {
   2696.1.1 = {
     holder = 1000093
-    liege = 0
+    liege = d_kuxingsengzhidi
   }
 }
 c_162 = {
@@ -249,13 +249,13 @@ c_286 = {
 c_560 = {
   2696.1.1 = {
     holder = 1000093
-    liege = 0
+    liege = d_kuxingsengzhidi
   }
 }
 c_191 = {
   2696.1.1 = {
     holder = 1000093
-    liege = 0
+    liege = d_kuxingsengzhidi
   }
 }
 
@@ -263,13 +263,13 @@ c_191 = {
 d_golden_pass = {
   2696.1.1 = {
     holder = 1000094
-    liege = 0
+    liege = k_southern_realms
   }
 }
 c_3585 = {
   2696.1.1 = {
     holder = 1000094
-    liege = 0
+    liege = d_golden_pass
   }
 }
 c_3586 = {
@@ -281,13 +281,13 @@ c_3586 = {
 c_3587 = {
   2696.1.1 = {
     holder = 1000094
-    liege = 0
+    liege = d_golden_pass
   }
 }
 c_60 = {
   2696.1.1 = {
     holder = 1000094
-    liege = 0
+    liege = d_golden_pass
   }
 }
 c_338 = {
@@ -329,6 +329,6 @@ c_623 = {
 c_251 = {
   2696.1.1 = {
     holder = 1000094
-    liege = 0
+    liege = d_golden_pass
   }
 }

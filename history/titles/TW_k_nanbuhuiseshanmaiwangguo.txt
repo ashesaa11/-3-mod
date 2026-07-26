@@ -4,13 +4,13 @@
 ##nanbuhuiseshanmai
 d_south_gray_mts = {
   2696.1.1 = {
-    holder = 1000021
-    liege = 0
+    holder = 3000071
+    liege = k_south_gray_mts_kingdom
   }
 }
 c_2175 = {
   2696.1.1 = {
-    holder = 1000328
+    holder = 3000071
     liege = d_south_gray_mts
   }
 }
@@ -35,7 +35,7 @@ c_2178 = {
 c_2179 = {
   2696.1.1 = {
     holder = 1000021
-    liege = 0
+    liege = d_south_gray_mts
   }
 }
 c_2394 = {
@@ -71,13 +71,13 @@ c_2398 = {
 c_2399 = {
   2696.1.1 = {
     holder = 1000021
-    liege = 0
+    liege = d_south_gray_mts
   }
 }
 c_2500 = {
   2696.1.1 = {
     holder = 1000021
-    liege = 0
+    liege = d_south_gray_mts
   }
 }
 c_2501 = {
@@ -109,7 +109,7 @@ c_2504 = {
 d_underway_caverns = {
   2696.1.1 = {
     holder = 1000022
-    liege = 0
+    liege = k_south_gray_mts_kingdom
   }
 }
 c_2633 = {
@@ -157,7 +157,7 @@ c_2639 = {
 c_2640 = {
   2696.1.1 = {
     holder = 1000022
-    liege = 0
+    liege = d_underway_caverns
   }
 }
 c_2641 = {
@@ -217,12 +217,12 @@ c_2941 = {
 c_2942 = {
   2696.1.1 = {
     holder = 1000022
-    liege = 0
+    liege = d_underway_caverns
   }
 }
 c_2943 = {
   2696.1.1 = {
     holder = 1000022
-    liege = 0
+    liege = d_underway_caverns
   }
 }

@@ -4,20 +4,20 @@
 ##ciyuanshishamo
 d_warpstone_desert = {
   2696.1.1 = {
-    holder = 1000136
-    liege = 0
+    holder = 3000014
+    liege = k_western_protectorate
   }
 }
 c_2082 = {
   2696.1.1 = {
-    holder = 1002191
+    holder = 3000014
     liege = d_warpstone_desert
   }
 }
 c_2083 = {
   2696.1.1 = {
     holder = 1000136
-    liege = 0
+    liege = d_warpstone_desert
   }
 }
 c_2084 = {
@@ -143,7 +143,7 @@ c_2103 = {
 c_2104 = {
   2696.1.1 = {
     holder = 1000136
-    liege = 0
+    liege = d_warpstone_desert
   }
 }
 c_2105 = {
@@ -179,7 +179,7 @@ c_2109 = {
 c_2110 = {
   2696.1.1 = {
     holder = 1000136
-    liege = 0
+    liege = d_warpstone_desert
   }
 }
 c_2111 = {
@@ -223,7 +223,7 @@ c_2116 = {
 d_golden_wastes = {
   2696.1.1 = {
     holder = 1000137
-    liege = 0
+    liege = k_western_protectorate
   }
 }
 c_2532 = {
@@ -313,7 +313,7 @@ c_2759 = {
 c_2760 = {
   2696.1.1 = {
     holder = 1000137
-    liege = 0
+    liege = d_golden_wastes
   }
 }
 c_2761 = {
@@ -349,7 +349,7 @@ c_2765 = {
 c_2766 = {
   2696.1.1 = {
     holder = 1000137
-    liege = 0
+    liege = d_golden_wastes
   }
 }
 c_2767 = {
@@ -384,8 +384,8 @@ c_2771 = {
 }
 c_2551 = {
   2696.1.1 = {
-    holder = 1002247
-    liege = d_golden_wastes
+    holder = 3000067
+    liege = d_tiantingheyuan
   }
 }
 c_2552 = {
@@ -397,7 +397,7 @@ c_2552 = {
 c_2553 = {
   2696.1.1 = {
     holder = 1000137
-    liege = 0
+    liege = d_tiantingheyuan
   }
 }
 c_2554 = {
@@ -519,7 +519,7 @@ c_2572 = {
 d_tianlilietu = {
   2696.1.1 = {
     holder = 1000138
-    liege = 0
+    liege = k_western_protectorate
   }
 }
 c_2930 = {
@@ -579,7 +579,7 @@ c_2938 = {
 c_2939 = {
   2696.1.1 = {
     holder = 1000138
-    liege = 0
+    liege = d_tianlilietu
   }
 }
 c_2976 = {
@@ -687,7 +687,7 @@ c_2992 = {
 c_2993 = {
   2696.1.1 = {
     holder = 1000138
-    liege = 0
+    liege = d_tianlilietu
   }
 }
 c_2994 = {
@@ -741,7 +741,7 @@ c_3095 = {
 c_3096 = {
   2696.1.1 = {
     holder = 1000138
-    liege = 0
+    liege = d_tianlilietu
   }
 }
 c_3097 = {
@@ -759,7 +759,7 @@ c_3098 = {
 c_2971 = {
   2696.1.1 = {
     holder = 1000138
-    liege = 0
+    liege = d_tianlilietu
   }
 }
 c_2972 = {

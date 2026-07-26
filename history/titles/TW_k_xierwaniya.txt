@@ -4,20 +4,20 @@
 ##beixierwaniya
 d_north_sylvania = {
   2696.1.1 = {
-    holder = 1000049
-    liege = 0
+    holder = 3000006
+    liege = k_sylvania
   }
 }
 c_1996 = {
   2696.1.1 = {
-    holder = 1000586
+    holder = 3000006
     liege = d_north_sylvania
   }
 }
 c_1997 = {
   2696.1.1 = {
     holder = 1000049
-    liege = 0
+    liege = d_north_sylvania
   }
 }
 c_1998 = {
@@ -41,7 +41,7 @@ c_2000 = {
 c_2001 = {
   2696.1.1 = {
     holder = 1000049
-    liege = 0
+    liege = d_north_sylvania
   }
 }
 c_1931 = {
@@ -71,7 +71,7 @@ c_1855 = {
 c_1856 = {
   2696.1.1 = {
     holder = 1000049
-    liege = 0
+    liege = d_north_sylvania
   }
 }
 c_1857 = {
@@ -84,8 +84,8 @@ c_1857 = {
 ##nanxierwaniya
 d_south_sylvania = {
   2696.1.1 = {
-    holder = 1000050
-    liege = 0
+    holder = 3000046
+    liege = k_sylvania
   }
 }
 c_2284 = {
@@ -97,7 +97,7 @@ c_2284 = {
 c_2285 = {
   2696.1.1 = {
     holder = 1000050
-    liege = 0
+    liege = d_south_sylvania
   }
 }
 c_2286 = {
@@ -109,7 +109,7 @@ c_2286 = {
 c_2287 = {
   2696.1.1 = {
     holder = 1000050
-    liege = 0
+    liege = d_south_sylvania
   }
 }
 c_2063 = {
@@ -133,7 +133,7 @@ c_2065 = {
 c_2066 = {
   2696.1.1 = {
     holder = 1000050
-    liege = 0
+    liege = d_south_sylvania
   }
 }
 c_2067 = {
@@ -205,7 +205,7 @@ c_2288 = {
 c_2289 = {
   2696.1.1 = {
     holder = 1000050
-    liege = 0
+    liege = d_south_sylvania
   }
 }
 c_2290 = {

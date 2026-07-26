@@ -4,13 +4,13 @@
 ##talabeikeling
 d_talabecland = {
   2696.1.1 = {
-    holder = 1000041
-    liege = 0
+    holder = 3000003
+    liege = k_talabecland
   }
 }
 c_1678 = {
   2696.1.1 = {
-    holder = 1000528
+    holder = 3000003
     liege = d_talabecland
   }
 }
@@ -23,7 +23,7 @@ c_1679 = {
 c_1680 = {
   2696.1.1 = {
     holder = 1000041
-    liege = 0
+    liege = d_talabecland
   }
 }
 c_1681 = {
@@ -65,7 +65,7 @@ c_1628 = {
 c_1629 = {
   2696.1.1 = {
     holder = 1000041
-    liege = 0
+    liege = d_talabecland
   }
 }
 c_1630 = {
@@ -149,7 +149,7 @@ c_1438 = {
 c_1439 = {
   2696.1.1 = {
     holder = 1000041
-    liege = 0
+    liege = d_talabecland
   }
 }
 c_1440 = {
@@ -187,13 +187,13 @@ c_1444 = {
 d_ostermark = {
   2696.1.1 = {
     holder = 1000042
-    liege = 0
+    liege = k_talabecland
   }
 }
 c_1505 = {
   2696.1.1 = {
     holder = 1000042
-    liege = 0
+    liege = d_ostermark
   }
 }
 c_1506 = {
@@ -205,7 +205,7 @@ c_1506 = {
 c_1507 = {
   2696.1.1 = {
     holder = 1000042
-    liege = 0
+    liege = d_ostermark
   }
 }
 c_1508 = {
@@ -241,7 +241,7 @@ c_1595 = {
 c_1596 = {
   2696.1.1 = {
     holder = 1000042
-    liege = 0
+    liege = d_ostermark
   }
 }
 c_1597 = {
@@ -307,7 +307,7 @@ c_1661 = {
 c_1662 = {
   2696.1.1 = {
     holder = 1000042
-    liege = 0
+    liege = d_ostermark
   }
 }
 
@@ -315,18 +315,18 @@ c_1662 = {
 d_shijiulin = {
   2696.1.1 = {
     holder = 1000043
-    liege = 0
+    liege = k_talabecland
   }
 }
 c_1635 = {
   2696.1.1 = {
     holder = 1000043
-    liege = 0
+    liege = d_shijiulin
   }
 }
 c_1636 = {
   2696.1.1 = {
     holder = 1000043
-    liege = 0
+    liege = d_shijiulin
   }
 }

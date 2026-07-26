@@ -4,13 +4,13 @@
 ##xuehegu
 d_xuehegu = {
   2696.1.1 = {
-    holder = 1000075
-    liege = 0
+    holder = 3000024
+    liege = k_north_badlands
   }
 }
 c_2594 = {
   2696.1.1 = {
-    holder = 1000989
+    holder = 3000024
     liege = d_xuehegu
   }
 }
@@ -23,19 +23,19 @@ c_2595 = {
 c_2596 = {
   2696.1.1 = {
     holder = 1000075
-    liege = 0
+    liege = d_xuehegu
   }
 }
 c_2597 = {
   2696.1.1 = {
     holder = 1000075
-    liege = 0
+    liege = d_xuehegu
   }
 }
 c_2598 = {
   2696.1.1 = {
     holder = 1000075
-    liege = 0
+    liege = d_xuehegu
   }
 }
 c_2599 = {
@@ -71,7 +71,7 @@ c_2603 = {
 c_2604 = {
   2696.1.1 = {
     holder = 1000075
-    liege = 0
+    liege = d_xuehegu
   }
 }
 c_2605 = {
@@ -97,13 +97,13 @@ c_2607 = {
 d_death_pass = {
   2696.1.1 = {
     holder = 1000076
-    liege = 0
+    liege = k_north_badlands
   }
 }
 c_2573 = {
   2696.1.1 = {
     holder = 1000076
-    liege = 0
+    liege = d_death_pass
   }
 }
 c_2574 = {
@@ -145,13 +145,13 @@ c_2579 = {
 c_2580 = {
   2696.1.1 = {
     holder = 1000076
-    liege = 0
+    liege = d_death_pass
   }
 }
 c_2541 = {
   2696.1.1 = {
     holder = 1000076
-    liege = 0
+    liege = d_death_pass
   }
 }
 c_2542 = {
@@ -291,13 +291,13 @@ c_2796 = {
 d_eight_peaks = {
   2696.1.1 = {
     holder = 1000077
-    liege = 0
+    liege = k_north_badlands
   }
 }
 c_2869 = {
   2696.1.1 = {
     holder = 1000077
-    liege = 0
+    liege = d_eight_peaks
   }
 }
 c_2870 = {
@@ -363,7 +363,7 @@ c_2879 = {
 c_2880 = {
   2696.1.1 = {
     holder = 1000077
-    liege = 0
+    liege = d_eight_peaks
   }
 }
 c_2881 = {
@@ -381,7 +381,7 @@ c_2961 = {
 c_2962 = {
   2696.1.1 = {
     holder = 1000077
-    liege = 0
+    liege = d_eight_peaks
   }
 }
 c_2963 = {
@@ -418,14 +418,14 @@ c_2967 = {
 ##nanshijiebianyuanhsanmai
 d_south_worlds_edge = {
   2696.1.1 = {
-    holder = 1000078
-    liege = 0
+    holder = 3000052
+    liege = k_northern_realms
   }
 }
 c_3012 = {
   2696.1.1 = {
     holder = 1000078
-    liege = 0
+    liege = d_south_worlds_edge
   }
 }
 c_3013 = {
@@ -437,7 +437,7 @@ c_3013 = {
 c_3014 = {
   2696.1.1 = {
     holder = 1000078
-    liege = 0
+    liege = d_south_worlds_edge
   }
 }
 c_3015 = {
@@ -449,13 +449,13 @@ c_3015 = {
 c_3016 = {
   2696.1.1 = {
     holder = 1000078
-    liege = 0
+    liege = d_south_worlds_edge
   }
 }
 c_2797 = {
   2696.1.1 = {
     holder = 1000078
-    liege = 0
+    liege = d_south_worlds_edge
   }
 }
 c_2798 = {

@@ -4,13 +4,13 @@
 ##haigugaoyuan
 d_haigugaoyuan = {
   2696.1.1 = {
-    holder = 1000066
-    liege = 0
+    holder = 3000036
+    liege = k_northern_wastes
   }
 }
 c_1379 = {
   2696.1.1 = {
-    holder = 1000800
+    holder = 3000036
     liege = d_haigugaoyuan
   }
 }
@@ -59,7 +59,7 @@ c_1386 = {
 c_1387 = {
   2696.1.1 = {
     holder = 1000066
-    liege = 0
+    liege = d_haigugaoyuan
   }
 }
 c_1388 = {
@@ -125,13 +125,13 @@ c_1397 = {
 c_1398 = {
   2696.1.1 = {
     holder = 1000066
-    liege = 0
+    liege = d_haigugaoyuan
   }
 }
 c_1399 = {
   2696.1.1 = {
     holder = 1000066
-    liege = 0
+    liege = d_haigugaoyuan
   }
 }
 c_1586 = {
@@ -187,7 +187,7 @@ c_1593 = {
 d_ancestor_wastes = {
   2696.1.1 = {
     holder = 1000067
-    liege = 0
+    liege = k_northern_wastes
   }
 }
 c_1724 = {
@@ -307,7 +307,7 @@ c_1742 = {
 c_1743 = {
   2696.1.1 = {
     holder = 1000067
-    liege = 0
+    liege = d_ancestor_wastes
   }
 }
 c_1744 = {
@@ -331,7 +331,7 @@ c_1746 = {
 c_1747 = {
   2696.1.1 = {
     holder = 1000067
-    liege = 0
+    liege = d_ancestor_wastes
   }
 }
 c_1748 = {
@@ -349,13 +349,13 @@ c_1749 = {
 c_1750 = {
   2696.1.1 = {
     holder = 1000067
-    liege = 0
+    liege = d_ancestor_wastes
   }
 }
 c_1751 = {
   2696.1.1 = {
     holder = 1000067
-    liege = 0
+    liege = d_ancestor_wastes
   }
 }
 c_1752 = {
@@ -375,7 +375,7 @@ c_1753 = {
 d_zhaerpingyuan = {
   2696.1.1 = {
     holder = 1000068
-    liege = 0
+    liege = k_northern_wastes
   }
 }
 c_1700 = {
@@ -387,7 +387,7 @@ c_1700 = {
 c_1701 = {
   2696.1.1 = {
     holder = 1000068
-    liege = 0
+    liege = d_zhaerpingyuan
   }
 }
 c_1702 = {
@@ -399,7 +399,7 @@ c_1702 = {
 c_1703 = {
   2696.1.1 = {
     holder = 1000068
-    liege = 0
+    liege = d_zhaerpingyuan
   }
 }
 c_1704 = {
@@ -459,7 +459,7 @@ c_1712 = {
 c_1713 = {
   2696.1.1 = {
     holder = 1000068
-    liege = 0
+    liege = d_zhaerpingyuan
   }
 }
 c_1714 = {
@@ -471,7 +471,7 @@ c_1714 = {
 c_1715 = {
   2696.1.1 = {
     holder = 1000068
-    liege = 0
+    liege = d_zhaerpingyuan
   }
 }
 c_1716 = {
@@ -521,13 +521,13 @@ c_1722 = {
 d_jiashikadelake = {
   2696.1.1 = {
     holder = 1000069
-    liege = 0
+    liege = k_northern_wastes
   }
 }
 c_1649 = {
   2696.1.1 = {
     holder = 1000069
-    liege = 0
+    liege = d_jiashikadelake
   }
 }
 c_1650 = {
@@ -629,7 +629,7 @@ c_1554 = {
 c_1555 = {
   2696.1.1 = {
     holder = 1000069
-    liege = 0
+    liege = d_jiashikadelake
   }
 }
 c_1556 = {
@@ -689,7 +689,7 @@ c_1564 = {
 c_1565 = {
   2696.1.1 = {
     holder = 1000069
-    liege = 0
+    liege = d_jiashikadelake
   }
 }
 c_1566 = {
@@ -761,7 +761,7 @@ c_1777 = {
 c_1778 = {
   2696.1.1 = {
     holder = 1000069
-    liege = 0
+    liege = d_jiashikadelake
   }
 }
 c_1779 = {

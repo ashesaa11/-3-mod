@@ -4,13 +4,13 @@
 ##siliezhidi
 d_siliezhidi = {
   2696.1.1 = {
-    holder = 1000095
-    liege = 0
+    holder = 3000069
+    liege = k_arabia
   }
 }
 c_3348 = {
   2696.1.1 = {
-    holder = 1001315
+    holder = 3000069
     liege = d_siliezhidi
   }
 }
@@ -35,7 +35,7 @@ c_3351 = {
 c_3352 = {
   2696.1.1 = {
     holder = 1000095
-    liege = 0
+    liege = d_siliezhidi
   }
 }
 c_3301 = {
@@ -71,7 +71,7 @@ c_3309 = {
 c_3310 = {
   2696.1.1 = {
     holder = 1000095
-    liege = 0
+    liege = d_siliezhidi
   }
 }
 c_3311 = {
@@ -113,7 +113,7 @@ c_3428 = {
 c_3429 = {
   2696.1.1 = {
     holder = 1000095
-    liege = 0
+    liege = d_siliezhidi
   }
 }
 c_3430 = {
@@ -127,19 +127,19 @@ c_3430 = {
 d_arabian_coast = {
   2696.1.1 = {
     holder = 1000096
-    liege = 0
+    liege = k_arabia
   }
 }
 c_3260 = {
   2696.1.1 = {
     holder = 1000096
-    liege = 0
+    liege = d_arabian_coast
   }
 }
 c_3261 = {
   2696.1.1 = {
     holder = 1000096
-    liege = 0
+    liege = d_arabian_coast
   }
 }
 c_3262 = {
@@ -157,7 +157,7 @@ c_3263 = {
 c_3264 = {
   2696.1.1 = {
     holder = 1000096
-    liege = 0
+    liege = d_arabian_coast
   }
 }
 c_3217 = {
@@ -181,7 +181,7 @@ c_619 = {
 c_357 = {
   2696.1.1 = {
     holder = 1000096
-    liege = 0
+    liege = d_arabian_coast
   }
 }
 c_348 = {
@@ -201,7 +201,7 @@ c_90 = {
 d_assassin_land = {
   2696.1.1 = {
     holder = 1000097
-    liege = 0
+    liege = k_arabia
   }
 }
 c_3290 = {
@@ -219,7 +219,7 @@ c_3291 = {
 c_3270 = {
   2696.1.1 = {
     holder = 1000097
-    liege = 0
+    liege = d_assassin_land
   }
 }
 c_3354 = {
@@ -261,7 +261,7 @@ c_235 = {
 c_372 = {
   2696.1.1 = {
     holder = 1000097
-    liege = 0
+    liege = d_assassin_land
   }
 }
 c_599 = {
@@ -291,7 +291,7 @@ c_3418 = {
 c_3419 = {
   2696.1.1 = {
     holder = 1000097
-    liege = 0
+    liege = d_assassin_land
   }
 }
 c_3420 = {
@@ -317,7 +317,7 @@ c_3422 = {
 d_arabian_desert = {
   2696.1.1 = {
     holder = 1000098
-    liege = 0
+    liege = k_arabia
   }
 }
 c_3386 = {
@@ -365,19 +365,19 @@ c_3392 = {
 c_3393 = {
   2696.1.1 = {
     holder = 1000098
-    liege = 0
+    liege = d_arabian_desert
   }
 }
 c_3394 = {
   2696.1.1 = {
     holder = 1000098
-    liege = 0
+    liege = d_arabian_desert
   }
 }
 c_3395 = {
   2696.1.1 = {
     holder = 1000098
-    liege = 0
+    liege = d_arabian_desert
   }
 }
 c_3396 = {
@@ -395,7 +395,7 @@ c_3397 = {
 c_3398 = {
   2696.1.1 = {
     holder = 1000098
-    liege = 0
+    liege = d_arabian_desert
   }
 }
 c_3399 = {
@@ -409,7 +409,7 @@ c_3399 = {
 d_atalan_mts = {
   2696.1.1 = {
     holder = 1000099
-    liege = 0
+    liege = k_arabia
   }
 }
 c_3306 = {
@@ -421,7 +421,7 @@ c_3306 = {
 c_3307 = {
   2696.1.1 = {
     holder = 1000099
-    liege = 0
+    liege = d_atalan_mts
   }
 }
 c_3308 = {
@@ -433,7 +433,7 @@ c_3308 = {
 c_3316 = {
   2696.1.1 = {
     holder = 1000099
-    liege = 0
+    liege = d_atalan_mts
   }
 }
 c_3317 = {
@@ -457,7 +457,7 @@ c_3319 = {
 c_3320 = {
   2696.1.1 = {
     holder = 1000099
-    liege = 0
+    liege = d_atalan_mts
   }
 }
 c_3357 = {

@@ -4,13 +4,13 @@
 ##awalong
 d_avalon = {
   2696.1.1 = {
-    holder = 1000195
-    liege = 0
+    holder = 3000047
+    liege = k_central_kingdom
   }
 }
 c_2241 = {
   2696.1.1 = {
-    holder = 1003261
+    holder = 3000015
     liege = d_avalon
   }
 }
@@ -22,8 +22,8 @@ c_2242 = {
 }
 c_2243 = {
   2696.1.1 = {
-    holder = 1000195
-    liege = 0
+    holder = 1000192
+    liege = d_avalon
   }
 }
 c_2244 = {
@@ -41,7 +41,7 @@ c_2245 = {
 c_2144 = {
   2696.1.1 = {
     holder = 1000195
-    liege = 0
+    liege = d_safurui
   }
 }
 c_2145 = {
@@ -89,7 +89,7 @@ c_2151 = {
 c_2152 = {
   2696.1.1 = {
     holder = 1000195
-    liege = 0
+    liege = d_avalon
   }
 }
 c_2153 = {
@@ -103,7 +103,7 @@ c_2153 = {
 d_ailiang = {
   2696.1.1 = {
     holder = 1000196
-    liege = 0
+    liege = k_central_kingdom
   }
 }
 c_2278 = {
@@ -139,7 +139,7 @@ c_2282 = {
 c_2283 = {
   2696.1.1 = {
     holder = 1000196
-    liege = 0
+    liege = d_ailiang
   }
 }
 c_2203 = {
@@ -151,7 +151,7 @@ c_2203 = {
 c_2213 = {
   2696.1.1 = {
     holder = 1000196
-    liege = 0
+    liege = d_ailiang
   }
 }
 c_2206 = {
@@ -175,13 +175,13 @@ c_2204 = {
 c_2205 = {
   2696.1.1 = {
     holder = 1000196
-    liege = 0
+    liege = d_ailiang
   }
 }
 c_2220 = {
   2696.1.1 = {
     holder = 1000196
-    liege = 0
+    liege = d_ailiang
   }
 }
 
@@ -189,7 +189,7 @@ c_2220 = {
 d_yitaien = {
   2696.1.1 = {
     holder = 1000197
-    liege = 0
+    liege = k_central_kingdom
   }
 }
 c_355 = {
@@ -207,7 +207,7 @@ c_156 = {
 c_302 = {
   2696.1.1 = {
     holder = 1000197
-    liege = 0
+    liege = d_yitaien
   }
 }
 c_463 = {
@@ -231,7 +231,7 @@ c_175 = {
 c_302 = {
   2696.1.1 = {
     holder = 1000197
-    liege = 0
+    liege = d_yitaien
   }
 }
 c_288 = {
@@ -255,7 +255,7 @@ c_182 = {
 c_618 = {
   2696.1.1 = {
     holder = 1000197
-    liege = 0
+    liege = d_yitaien
   }
 }
 c_267 = {
@@ -281,7 +281,7 @@ c_542 = {
 d_safurui = {
   2696.1.1 = {
     holder = 1000198
-    liege = 0
+    liege = k_central_kingdom
   }
 }
 c_2518 = {
@@ -293,7 +293,7 @@ c_2518 = {
 c_2519 = {
   2696.1.1 = {
     holder = 1000198
-    liege = 0
+    liege = d_safurui
   }
 }
 c_2520 = {
@@ -305,7 +305,7 @@ c_2520 = {
 c_2521 = {
   2696.1.1 = {
     holder = 1000198
-    liege = 0
+    liege = d_safurui
   }
 }
 c_2522 = {
@@ -371,7 +371,7 @@ c_242 = {
 c_210 = {
   2696.1.1 = {
     holder = 1000198
-    liege = 0
+    liege = d_safurui
   }
 }
 c_89 = {
@@ -389,13 +389,13 @@ c_423 = {
 c_507 = {
   2696.1.1 = {
     holder = 1000198
-    liege = 0
+    liege = d_safurui
   }
 }
 c_2521 = {
   2696.1.1 = {
     holder = 1000198
-    liege = 0
+    liege = d_safurui
   }
 }
 c_2520 = {
@@ -421,7 +421,7 @@ c_2522 = {
 d_menwei = {
   2696.1.1 = {
     holder = 1000199
-    liege = 0
+    liege = k_central_kingdom
   }
 }
 c_2207 = {
@@ -463,7 +463,7 @@ c_2232 = {
 c_2140 = {
   2696.1.1 = {
     holder = 1000199
-    liege = 0
+    liege = d_menwei
   }
 }
 c_2141 = {
@@ -481,7 +481,7 @@ c_2142 = {
 c_2143 = {
   2696.1.1 = {
     holder = 1000199
-    liege = 0
+    liege = d_menwei
   }
 }
 c_2046 = {
@@ -517,7 +517,7 @@ c_2050 = {
 c_2051 = {
   2696.1.1 = {
     holder = 1000199
-    liege = 0
+    liege = d_menwei
   }
 }
 c_2052 = {

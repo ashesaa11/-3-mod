@@ -4,13 +4,13 @@
 ##tiantingheyuan
 d_tiantingheyuan = {
   2696.1.1 = {
-    holder = 1000139
-    liege = 0
+    holder = 3000067
+    liege = k_southmark
   }
 }
 c_2551 = {
   2696.1.1 = {
-    holder = 1002307
+    holder = 3000067
     liege = d_tiantingheyuan
   }
 }
@@ -65,13 +65,13 @@ c_2559 = {
 c_2560 = {
   2696.1.1 = {
     holder = 1000139
-    liege = 0
+    liege = d_tiantingheyuan
   }
 }
 c_2561 = {
   2696.1.1 = {
     holder = 1000139
-    liege = 0
+    liege = d_tiantingheyuan
   }
 }
 c_2562 = {
@@ -89,7 +89,7 @@ c_2563 = {
 c_2564 = {
   2696.1.1 = {
     holder = 1000139
-    liege = 0
+    liege = d_tiantingheyuan
   }
 }
 c_2565 = {
@@ -155,7 +155,7 @@ c_2782 = {
 c_2783 = {
   2696.1.1 = {
     holder = 1000139
-    liege = 0
+    liege = d_tiantingheyuan
   }
 }
 c_2784 = {
@@ -217,7 +217,7 @@ c_2885 = {
 d_nongchangpendi = {
   2696.1.1 = {
     holder = 1000140
-    liege = 0
+    liege = k_southmark
   }
 }
 c_2725 = {
@@ -319,7 +319,7 @@ c_2740 = {
 c_2741 = {
   2696.1.1 = {
     holder = 1000140
-    liege = 0
+    liege = d_nongchangpendi
   }
 }
 c_2742 = {
@@ -337,7 +337,7 @@ c_2848 = {
 c_2849 = {
   2696.1.1 = {
     holder = 1000140
-    liege = 0
+    liege = d_nongchangpendi
   }
 }
 c_2850 = {
@@ -385,7 +385,7 @@ c_2856 = {
 c_2857 = {
   2696.1.1 = {
     holder = 1000140
-    liege = 0
+    liege = d_nongchangpendi
   }
 }
 c_2858 = {
@@ -513,13 +513,13 @@ c_106 = {
 d_lishan = {
   2696.1.1 = {
     holder = 1000141
-    liege = 0
+    liege = k_southmark
   }
 }
 c_3029 = {
   2696.1.1 = {
     holder = 1000141
-    liege = 0
+    liege = d_lishan
   }
 }
 c_3030 = {
@@ -543,7 +543,7 @@ c_3032 = {
 c_3033 = {
   2696.1.1 = {
     holder = 1000141
-    liege = 0
+    liege = d_lishan
   }
 }
 c_3034 = {
@@ -615,13 +615,13 @@ c_509 = {
 c_68 = {
   2696.1.1 = {
     holder = 1000141
-    liege = 0
+    liege = d_lishan
   }
 }
 c_272 = {
   2696.1.1 = {
     holder = 1000141
-    liege = 0
+    liege = d_lishan
   }
 }
 c_158 = {

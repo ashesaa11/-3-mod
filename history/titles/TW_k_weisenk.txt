@@ -4,14 +4,14 @@
 ##weisengling
 d_wissenland = {
   2696.1.1 = {
-    holder = 1000044
-    liege = 0
+    holder = 3000004
+    liege = k_wissenland
   }
 }
 c_2173 = {
   2696.1.1 = {
-    holder = 1000044
-    liege = 0
+    holder = 3000004
+    liege = d_wissenland
   }
 }
 c_2174 = {
@@ -23,7 +23,7 @@ c_2174 = {
 c_2294 = {
   2696.1.1 = {
     holder = 1000044
-    liege = 0
+    liege = d_wissenland
   }
 }
 c_2295 = {
@@ -47,7 +47,7 @@ c_2381 = {
 c_2382 = {
   2696.1.1 = {
     holder = 1000044
-    liege = 0
+    liege = d_wissenland
   }
 }
 c_2383 = {
@@ -60,8 +60,8 @@ c_2383 = {
 ##aiweiling
 d_aveheim = {
   2696.1.1 = {
-    holder = 1000045
-    liege = 0
+    holder = 3000044
+    liege = k_wissenland
   }
 }
 c_2222 = {
@@ -91,7 +91,7 @@ c_2225 = {
 c_2226 = {
   2696.1.1 = {
     holder = 1000045
-    liege = 0
+    liege = d_aveheim
   }
 }
 c_2227 = {
@@ -109,7 +109,7 @@ c_2228 = {
 c_2384 = {
   2696.1.1 = {
     holder = 1000045
-    liege = 0
+    liege = d_aveheim
   }
 }
 c_2385 = {
@@ -127,7 +127,7 @@ c_2386 = {
 c_2387 = {
   2696.1.1 = {
     holder = 1000045
-    liege = 0
+    liege = d_aveheim
   }
 }
 c_2388 = {
@@ -141,7 +141,7 @@ c_2388 = {
 d_solland = {
   2696.1.1 = {
     holder = 1000046
-    liege = 0
+    liege = k_wissenland
   }
 }
 c_2414 = {
@@ -159,25 +159,25 @@ c_2415 = {
 c_2417 = {
   2696.1.1 = {
     holder = 1000046
-    liege = 0
+    liege = d_solland
   }
 }
 c_2418 = {
   2696.1.1 = {
     holder = 1000046
-    liege = 0
+    liege = d_solland
   }
 }
 c_2419 = {
   2696.1.1 = {
     holder = 1000046
-    liege = 0
+    liege = d_solland
   }
 }
 c_2420 = {
   2696.1.1 = {
     holder = 1000046
-    liege = 0
+    liege = d_solland
   }
 }
 
@@ -185,13 +185,13 @@ c_2420 = {
 d_suoeryaosai = {
   2696.1.1 = {
     holder = 1000047
-    liege = 0
+    liege = k_wissenland
   }
 }
 c_2507 = {
   2696.1.1 = {
     holder = 1000047
-    liege = 0
+    liege = d_suoeryaosai
   }
 }
 
@@ -199,30 +199,30 @@ c_2507 = {
 d_moot = {
   2696.1.1 = {
     holder = 1000048
-    liege = 0
+    liege = k_wissenland
   }
 }
 c_2154 = {
   2696.1.1 = {
     holder = 1000048
-    liege = 0
+    liege = d_moot
   }
 }
 c_2155 = {
   2696.1.1 = {
     holder = 1000048
-    liege = 0
+    liege = d_moot
   }
 }
 c_2156 = {
   2696.1.1 = {
     holder = 1000048
-    liege = 0
+    liege = d_moot
   }
 }
 c_2157 = {
   2696.1.1 = {
     holder = 1000048
-    liege = 0
+    liege = d_moot
   }
 }

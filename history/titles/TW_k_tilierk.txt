@@ -5,7 +5,7 @@
 d_tilea_duchy = {
   2696.1.1 = {
     holder = 1000016
-    liege = 0
+    liege = k_tilea
   }
 }
 c_2886 = {
@@ -17,7 +17,7 @@ c_2886 = {
 c_2887 = {
   2696.1.1 = {
     holder = 1000016
-    liege = 0
+    liege = d_tilea_duchy
   }
 }
 c_2888 = {
@@ -29,13 +29,13 @@ c_2888 = {
 c_2889 = {
   2696.1.1 = {
     holder = 1000016
-    liege = 0
+    liege = d_tilea_duchy
   }
 }
 c_2890 = {
   2696.1.1 = {
     holder = 1000016
-    liege = 0
+    liege = d_tilea_duchy
   }
 }
 c_2973 = {

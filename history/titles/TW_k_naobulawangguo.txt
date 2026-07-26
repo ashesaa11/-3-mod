@@ -4,13 +4,13 @@
 ##changyazhilu
 d_long_tusk_road = {
   2696.1.1 = {
-    holder = 1000124
-    liege = 0
+    holder = 3000032
+    liege = k_nagash_izar
   }
 }
 c_2583 = {
   2696.1.1 = {
-    holder = 1001921
+    holder = 3000032
     liege = d_long_tusk_road
   }
 }
@@ -95,7 +95,7 @@ c_2745 = {
 c_2746 = {
   2696.1.1 = {
     holder = 1000124
-    liege = 0
+    liege = d_long_tusk_road
   }
 }
 c_2747 = {
@@ -119,7 +119,7 @@ c_2749 = {
 c_2750 = {
   2696.1.1 = {
     holder = 1000124
-    liege = 0
+    liege = d_long_tusk_road
   }
 }
 c_2751 = {
@@ -143,7 +143,7 @@ c_2753 = {
 c_2754 = {
   2696.1.1 = {
     holder = 1000124
-    liege = 0
+    liege = d_long_tusk_road
   }
 }
 c_2612 = {
@@ -234,8 +234,8 @@ c_2352 = {
 ##guntansanjiaozhou
 d_guntansanjiaozhou = {
   2696.1.1 = {
-    holder = 1000125
-    liege = 0
+    holder = 1001160
+    liege = k_nagash_izar
   }
 }
 
@@ -243,7 +243,7 @@ d_guntansanjiaozhou = {
 d_nagash_country = {
   2696.1.1 = {
     holder = 1000126
-    liege = 0
+    liege = k_nagash_izar
   }
 }
 c_2812 = {
@@ -297,7 +297,7 @@ c_2819 = {
 c_2820 = {
   2696.1.1 = {
     holder = 1000126
-    liege = 0
+    liege = d_nagash_country
   }
 }
 c_2821 = {
@@ -333,7 +333,7 @@ c_2825 = {
 c_2826 = {
   2696.1.1 = {
     holder = 1000126
-    liege = 0
+    liege = d_nagash_country
   }
 }
 c_2827 = {
@@ -399,7 +399,7 @@ c_2893 = {
 c_2894 = {
   2696.1.1 = {
     holder = 1000126
-    liege = 0
+    liege = d_nagash_country
   }
 }
 c_2895 = {
@@ -453,7 +453,7 @@ c_2902 = {
 c_2903 = {
   2696.1.1 = {
     holder = 1000126
-    liege = 0
+    liege = d_nagash_country
   }
 }
 c_2904 = {
@@ -563,7 +563,7 @@ c_479 = {
 d_dragon_isles = {
   2696.1.1 = {
     holder = 1000127
-    liege = 0
+    liege = k_nagash_izar
   }
 }
 c_3288 = {
@@ -647,7 +647,7 @@ c_3085 = {
 c_3086 = {
   2696.1.1 = {
     holder = 1000127
-    liege = 0
+    liege = d_dragon_isles
   }
 }
 c_132 = {
@@ -671,7 +671,7 @@ c_171 = {
 c_196 = {
   2696.1.1 = {
     holder = 1000127
-    liege = 0
+    liege = d_dragon_isles
   }
 }
 c_528 = {
@@ -683,7 +683,7 @@ c_528 = {
 c_234 = {
   2696.1.1 = {
     holder = 1000127
-    liege = 0
+    liege = d_dragon_isles
   }
 }
 c_511 = {

@@ -4,13 +4,13 @@
 ##weisite
 d_weisite = {
   2696.1.1 = {
-    holder = 1000030
-    liege = 0
+    holder = 3000005
+    liege = k_western_marches
   }
 }
 c_1418 = {
   2696.1.1 = {
-    holder = 1000446
+    holder = 3000005
     liege = d_weisite
   }
 }
@@ -29,13 +29,13 @@ c_1420 = {
 c_1421 = {
   2696.1.1 = {
     holder = 1000030
-    liege = 0
+    liege = d_weisite
   }
 }
 c_1621 = {
   2696.1.1 = {
     holder = 1000030
-    liege = 0
+    liege = d_weisite
   }
 }
 c_1622 = {
@@ -65,13 +65,13 @@ c_1625 = {
 c_1626 = {
   2696.1.1 = {
     holder = 1000030
-    liege = 0
+    liege = d_weisite
   }
 }
 c_1786 = {
   2696.1.1 = {
     holder = 1000030
-    liege = 0
+    liege = d_weisite
   }
 }
 c_1787 = {
@@ -84,8 +84,8 @@ c_1787 = {
 ##miwuqiuling
 d_mist_hills = {
   2696.1.1 = {
-    holder = 1000031
-    liege = 0
+    holder = 3000045
+    liege = k_western_marches
   }
 }
 c_1331 = {
@@ -103,7 +103,7 @@ c_1332 = {
 c_1333 = {
   2696.1.1 = {
     holder = 1000031
-    liege = 0
+    liege = d_mist_hills
   }
 }
 c_1451 = {
@@ -115,18 +115,18 @@ c_1451 = {
 c_1452 = {
   2696.1.1 = {
     holder = 1000031
-    liege = 0
+    liege = d_mist_hills
   }
 }
 c_1453 = {
   2696.1.1 = {
     holder = 1000031
-    liege = 0
+    liege = d_mist_hills
   }
 }
 c_1454 = {
   2696.1.1 = {
     holder = 1000031
-    liege = 0
+    liege = d_mist_hills
   }
 }

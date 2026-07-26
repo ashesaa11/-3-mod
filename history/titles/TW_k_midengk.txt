@@ -4,13 +4,13 @@
 ##midengling
 d_middenland = {
   2696.1.1 = {
-    holder = 1000032
-    liege = 0
+    holder = 3000002
+    liege = k_middenland
   }
 }
 c_1756 = {
   2696.1.1 = {
-    holder = 1000457
+    holder = 3000002
     liege = d_middenland
   }
 }
@@ -59,13 +59,13 @@ c_1533 = {
 c_1534 = {
   2696.1.1 = {
     holder = 1000032
-    liege = 0
+    liege = d_middenland
   }
 }
 c_1535 = {
   2696.1.1 = {
     holder = 1000032
-    liege = 0
+    liege = d_middenland
   }
 }
 c_1536 = {
@@ -77,7 +77,7 @@ c_1536 = {
 c_1537 = {
   2696.1.1 = {
     holder = 1000032
-    liege = 0
+    liege = d_middenland
   }
 }
 c_1538 = {
@@ -107,7 +107,7 @@ c_1541 = {
 c_1542 = {
   2696.1.1 = {
     holder = 1000032
-    liege = 0
+    liege = d_middenland
   }
 }
 c_1477 = {
@@ -181,13 +181,13 @@ c_1612 = {
 d_nordland = {
   2696.1.1 = {
     holder = 1000033
-    liege = 0
+    liege = k_middenland
   }
 }
 c_1263 = {
   2696.1.1 = {
     holder = 1000033
-    liege = 0
+    liege = d_nordland
   }
 }
 c_1264 = {
@@ -217,7 +217,7 @@ c_1223 = {
 c_1224 = {
   2696.1.1 = {
     holder = 1000033
-    liege = 0
+    liege = d_nordland
   }
 }
 c_1225 = {
@@ -241,7 +241,7 @@ c_1227 = {
 c_1228 = {
   2696.1.1 = {
     holder = 1000033
-    liege = 0
+    liege = d_nordland
   }
 }
 c_1229 = {
@@ -253,32 +253,32 @@ c_1229 = {
 c_1230 = {
   2696.1.1 = {
     holder = 1000033
-    liege = 0
+    liege = d_nordland
   }
 }
 
 ##laolunluolunsenlin
 d_loren_forest = {
   2696.1.1 = {
-    holder = 1000034
-    liege = 0
+    holder = 3000043
+    liege = k_middenland
   }
 }
 c_1376 = {
   2696.1.1 = {
-    holder = 1000034
+    holder = 3000065
     liege = 0
   }
 }
 c_1377 = {
   2696.1.1 = {
-    holder = 1000034
+    holder = 3000065
     liege = 0
   }
 }
 c_1378 = {
   2696.1.1 = {
-    holder = 1000034
+    holder = 3000065
     liege = 0
   }
 }
@@ -287,7 +287,7 @@ c_1378 = {
 d_hochland = {
   2696.1.1 = {
     holder = 1000035
-    liege = 0
+    liege = k_middenland
   }
 }
 c_1455 = {
@@ -305,7 +305,7 @@ c_1456 = {
 c_1457 = {
   2696.1.1 = {
     holder = 1000035
-    liege = 0
+    liege = d_hochland
   }
 }
 c_1458 = {
@@ -317,13 +317,13 @@ c_1458 = {
 c_1459 = {
   2696.1.1 = {
     holder = 1000035
-    liege = 0
+    liege = d_hochland
   }
 }
 c_1400 = {
   2696.1.1 = {
     holder = 1000035
-    liege = 0
+    liege = d_hochland
   }
 }
 c_1401 = {
@@ -343,19 +343,19 @@ c_1402 = {
 d_central_mts = {
   2696.1.1 = {
     holder = 1000036
-    liege = 0
+    liege = k_middenland
   }
 }
 c_1356 = {
   2696.1.1 = {
     holder = 1000036
-    liege = 0
+    liege = d_central_mts
   }
 }
 c_1357 = {
   2696.1.1 = {
     holder = 1000036
-    liege = 0
+    liege = d_central_mts
   }
 }
 c_1358 = {
@@ -367,7 +367,7 @@ c_1358 = {
 c_1359 = {
   2696.1.1 = {
     holder = 1000036
-    liege = 0
+    liege = d_central_mts
   }
 }
 c_1360 = {
@@ -387,13 +387,13 @@ c_1361 = {
 d_osterland = {
   2696.1.1 = {
     holder = 1000037
-    liege = 0
+    liege = k_middenland
   }
 }
 c_1217 = {
   2696.1.1 = {
     holder = 1000037
-    liege = 0
+    liege = d_osterland
   }
 }
 c_1218 = {
@@ -417,7 +417,7 @@ c_1220 = {
 c_1221 = {
   2696.1.1 = {
     holder = 1000037
-    liege = 0
+    liege = d_osterland
   }
 }
 c_1222 = {
@@ -441,7 +441,7 @@ c_1295 = {
 c_1296 = {
   2696.1.1 = {
     holder = 1000037
-    liege = 0
+    liege = d_osterland
   }
 }
 c_1297 = {

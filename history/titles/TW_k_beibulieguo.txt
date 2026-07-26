@@ -4,13 +4,13 @@
 ##muzhaouxianag
 d_muzhaouxianag = {
   2696.1.1 = {
-    holder = 1000085
-    liege = 0
+    holder = 3000027
+    liege = k_northern_realms
   }
 }
 c_3243 = {
   2696.1.1 = {
-    holder = 1001155
+    holder = 3000027
     liege = d_muzhaouxianag
   }
 }
@@ -41,7 +41,7 @@ c_3247 = {
 c_3248 = {
   2696.1.1 = {
     holder = 1000085
-    liege = 0
+    liege = d_muzhaouxianag
   }
 }
 c_3249 = {
@@ -143,7 +143,7 @@ c_3178 = {
 c_3179 = {
   2696.1.1 = {
     holder = 1000085
-    liege = 0
+    liege = d_muzhaouxianag
   }
 }
 c_3180 = {
@@ -173,7 +173,7 @@ c_3183 = {
 c_3184 = {
   2696.1.1 = {
     holder = 1000085
-    liege = 0
+    liege = d_muzhaouxianag
   }
 }
 c_3185 = {
@@ -199,7 +199,7 @@ c_3187 = {
 d_emozhiji = {
   2696.1.1 = {
     holder = 1000086
-    liege = 0
+    liege = k_northern_realms
   }
 }
 c_3272 = {
@@ -265,7 +265,7 @@ c_3235 = {
 c_3236 = {
   2696.1.1 = {
     holder = 1000086
-    liege = 0
+    liege = d_emozhiji
   }
 }
 c_3237 = {
@@ -277,7 +277,7 @@ c_3237 = {
 c_3238 = {
   2696.1.1 = {
     holder = 1000086
-    liege = 0
+    liege = d_emozhiji
   }
 }
 c_3239 = {
@@ -313,7 +313,7 @@ c_3265 = {
 c_3266 = {
   2696.1.1 = {
     holder = 1000086
-    liege = 0
+    liege = d_emozhiji
   }
 }
 c_3267 = {
@@ -331,7 +331,7 @@ c_3268 = {
 c_3269 = {
   2696.1.1 = {
     holder = 1000086
-    liege = 0
+    liege = d_emozhiji
   }
 }
 
@@ -339,13 +339,13 @@ c_3269 = {
 d_fire_mournful = {
   2696.1.1 = {
     holder = 1000087
-    liege = 0
+    liege = k_northern_realms
   }
 }
 c_3348 = {
   2696.1.1 = {
-    holder = 1001201
-    liege = d_fire_mournful
+    holder = 3000069
+    liege = d_siliezhidi
   }
 }
 c_3349 = {
@@ -375,7 +375,7 @@ c_3352 = {
 c_555 = {
   2696.1.1 = {
     holder = 1000087
-    liege = 0
+    liege = d_fire_mournful
   }
 }
 c_417 = {
@@ -393,7 +393,7 @@ c_313 = {
 c_562 = {
   2696.1.1 = {
     holder = 1000087
-    liege = 0
+    liege = d_fire_mournful
   }
 }
 c_592 = {
@@ -429,7 +429,7 @@ c_325 = {
 c_227 = {
   2696.1.1 = {
     holder = 1000087
-    liege = 0
+    liege = d_fire_mournful
   }
 }
 c_469 = {
@@ -503,7 +503,7 @@ c_3373 = {
 d_wangzhezhidi = {
   2696.1.1 = {
     holder = 1000088
-    liege = 0
+    liege = k_northern_realms
   }
 }
 c_3321 = {
@@ -527,13 +527,13 @@ c_3323 = {
 c_3324 = {
   2696.1.1 = {
     holder = 1000088
-    liege = 0
+    liege = d_wangzhezhidi
   }
 }
 c_3325 = {
   2696.1.1 = {
     holder = 1000088
-    liege = 0
+    liege = d_wangzhezhidi
   }
 }
 c_3326 = {
@@ -563,7 +563,7 @@ c_3329 = {
 c_3381 = {
   2696.1.1 = {
     holder = 1000088
-    liege = 0
+    liege = d_wangzhezhidi
   }
 }
 c_3382 = {
@@ -611,7 +611,7 @@ c_3332 = {
 c_3333 = {
   2696.1.1 = {
     holder = 1000088
-    liege = 0
+    liege = d_wangzhezhidi
   }
 }
 c_3334 = {
@@ -636,8 +636,8 @@ c_3336 = {
 ##nanshijiebianyuanshanmai
 d_south_worlds_edge = {
   2696.1.1 = {
-    holder = 1000089
-    liege = 0
+    holder = 3000052
+    liege = k_northern_realms
   }
 }
 c_3463 = {
@@ -655,7 +655,7 @@ c_3464 = {
 c_3465 = {
   2696.1.1 = {
     holder = 1000089
-    liege = 0
+    liege = d_south_worlds_edge
   }
 }
 c_3466 = {
@@ -709,13 +709,13 @@ c_3503 = {
 c_3504 = {
   2696.1.1 = {
     holder = 1000089
-    liege = 0
+    liege = d_south_worlds_edge
   }
 }
 c_3505 = {
   2696.1.1 = {
     holder = 1000089
-    liege = 0
+    liege = d_south_worlds_edge
   }
 }
 c_3366 = {
@@ -757,7 +757,7 @@ c_3367 = {
 c_3364 = {
   2696.1.1 = {
     holder = 1000089
-    liege = 0
+    liege = d_south_worlds_edge
   }
 }
 c_3365 = {
@@ -771,7 +771,7 @@ c_3365 = {
 d_beastlands = {
   2696.1.1 = {
     holder = 1000090
-    liege = 0
+    liege = k_northern_realms
   }
 }
 c_3453 = {
@@ -801,7 +801,7 @@ c_3456 = {
 c_3457 = {
   2696.1.1 = {
     holder = 1000090
-    liege = 0
+    liege = d_beastlands
   }
 }
 c_3458 = {
@@ -873,7 +873,7 @@ c_3511 = {
 c_3512 = {
   2696.1.1 = {
     holder = 1000090
-    liege = 0
+    liege = d_beastlands
   }
 }
 c_3513 = {
@@ -903,7 +903,7 @@ c_3516 = {
 c_351 = {
   2696.1.1 = {
     holder = 1000090
-    liege = 0
+    liege = d_beastlands
   }
 }
 c_83 = {

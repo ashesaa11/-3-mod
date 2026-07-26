@@ -4,14 +4,14 @@
 ##wusikehe
 d_usk_river = {
   2696.1.1 = {
-    holder = 1000056
-    liege = 0
+    holder = 3000011
+    liege = k_southern_provinces
   }
 }
 c_1323 = {
   2696.1.1 = {
-    holder = 1000056
-    liege = 0
+    holder = 3000011
+    liege = d_usk_river
   }
 }
 c_1324 = {
@@ -41,7 +41,7 @@ c_1327 = {
 c_1328 = {
   2696.1.1 = {
     holder = 1000056
-    liege = 0
+    liege = d_usk_river
   }
 }
 c_1329 = {
@@ -53,7 +53,7 @@ c_1329 = {
 c_1330 = {
   2696.1.1 = {
     holder = 1000056
-    liege = 0
+    liege = d_usk_river
   }
 }
 
@@ -61,7 +61,7 @@ c_1330 = {
 d_nanfangzhou = {
   2696.1.1 = {
     holder = 1000057
-    liege = 0
+    liege = k_southern_provinces
   }
 }
 c_1302 = {
@@ -127,13 +127,13 @@ c_1445 = {
 c_1446 = {
   2696.1.1 = {
     holder = 1000057
-    liege = 0
+    liege = d_nanfangzhou
   }
 }
 c_1447 = {
   2696.1.1 = {
     holder = 1000057
-    liege = 0
+    liege = d_nanfangzhou
   }
 }
 c_1448 = {
@@ -145,7 +145,7 @@ c_1448 = {
 c_1449 = {
   2696.1.1 = {
     holder = 1000057
-    liege = 0
+    liege = d_nanfangzhou
   }
 }
 c_1450 = {

@@ -4,14 +4,14 @@
 ##binghuopingyuan
 d_binghuopingyuan = {
   2696.1.1 = {
-    holder = 1000182
-    liege = 0
+    holder = 3000070
+    liege = k_south_chaos_wastes
   }
 }
 c_3691 = {
   2696.1.1 = {
-    holder = 1000182
-    liege = 0
+    holder = 3000070
+    liege = d_binghuopingyuan
   }
 }
 c_3692 = {
@@ -23,7 +23,7 @@ c_3692 = {
 c_3693 = {
   2696.1.1 = {
     holder = 1000182
-    liege = 0
+    liege = d_binghuopingyuan
   }
 }
 c_3694 = {
@@ -41,7 +41,7 @@ c_3695 = {
 c_3696 = {
   2696.1.1 = {
     holder = 1000182
-    liege = 0
+    liege = d_binghuopingyuan
   }
 }
 c_418 = {
@@ -157,7 +157,7 @@ c_3695 = {
 d_southern_wastes = {
   2696.1.1 = {
     holder = 1000183
-    liege = 0
+    liege = k_south_chaos_wastes
   }
 }
 c_3681 = {
@@ -223,13 +223,13 @@ c_3690 = {
 c_3659 = {
   2696.1.1 = {
     holder = 1000183
-    liege = 0
+    liege = d_southern_wastes
   }
 }
 c_3660 = {
   2696.1.1 = {
     holder = 1000183
-    liege = 0
+    liege = d_southern_wastes
   }
 }
 c_3661 = {
@@ -241,7 +241,7 @@ c_3661 = {
 c_3662 = {
   2696.1.1 = {
     holder = 1000183
-    liege = 0
+    liege = d_southern_wastes
   }
 }
 c_3663 = {
@@ -307,7 +307,7 @@ c_481 = {
 c_613 = {
   2696.1.1 = {
     holder = 1000183
-    liege = 0
+    liege = d_southern_wastes
   }
 }
 c_616 = {
@@ -357,7 +357,7 @@ c_552 = {
 d_wudibingchuan = {
   2696.1.1 = {
     holder = 1000184
-    liege = 0
+    liege = k_south_chaos_wastes
   }
 }
 c_3708 = {
@@ -369,7 +369,7 @@ c_3708 = {
 c_3709 = {
   2696.1.1 = {
     holder = 1000184
-    liege = 0
+    liege = d_wudibingchuan
   }
 }
 c_3710 = {
@@ -381,7 +381,7 @@ c_3710 = {
 c_3711 = {
   2696.1.1 = {
     holder = 1000184
-    liege = 0
+    liege = d_wudibingchuan
   }
 }
 c_3669 = {
@@ -411,7 +411,7 @@ c_3672 = {
 c_3673 = {
   2696.1.1 = {
     holder = 1000184
-    liege = 0
+    liege = d_wudibingchuan
   }
 }
 c_3674 = {
@@ -519,7 +519,7 @@ c_280 = {
 c_58 = {
   2696.1.1 = {
     holder = 1000184
-    liege = 0
+    liege = d_wudibingchuan
   }
 }
 c_239 = {
@@ -557,7 +557,7 @@ c_3710 = {
 d_demon_forest = {
   2696.1.1 = {
     holder = 1000185
-    liege = 0
+    liege = k_south_chaos_wastes
   }
 }
 c_3697 = {
@@ -587,13 +587,13 @@ c_3700 = {
 c_3701 = {
   2696.1.1 = {
     holder = 1000185
-    liege = 0
+    liege = d_demon_forest
   }
 }
 c_3702 = {
   2696.1.1 = {
     holder = 1000185
-    liege = 0
+    liege = d_demon_forest
   }
 }
 c_3703 = {
@@ -695,13 +695,13 @@ c_300 = {
 c_563 = {
   2696.1.1 = {
     holder = 1000185
-    liege = 0
+    liege = d_demon_forest
   }
 }
 c_612 = {
   2696.1.1 = {
     holder = 1000185
-    liege = 0
+    liege = d_demon_forest
   }
 }
 c_286 = {

@@ -4,13 +4,13 @@
 ##haoyuelin
 d_bright_moon = {
   2696.1.1 = {
-    holder = 1000133
-    liege = 0
+    holder = 3000066
+    liege = k_eastmark
   }
 }
 c_2246 = {
   2696.1.1 = {
-    holder = 1002121
+    holder = 3000066
     liege = d_bright_moon
   }
 }
@@ -23,7 +23,7 @@ c_2247 = {
 c_2248 = {
   2696.1.1 = {
     holder = 1000133
-    liege = 0
+    liege = d_bright_moon
   }
 }
 c_2249 = {
@@ -71,7 +71,7 @@ c_2255 = {
 c_2256 = {
   2696.1.1 = {
     holder = 1000133
-    liege = 0
+    liege = d_bright_moon
   }
 }
 c_2257 = {
@@ -191,7 +191,7 @@ c_2275 = {
 c_2276 = {
   2696.1.1 = {
     holder = 1000133
-    liege = 0
+    liege = d_bright_moon
   }
 }
 c_2277 = {
@@ -215,7 +215,7 @@ c_2447 = {
 c_2448 = {
   2696.1.1 = {
     holder = 1000133
-    liege = 0
+    liege = d_bright_moon
   }
 }
 c_2449 = {
@@ -247,7 +247,7 @@ c_2452 = {
 d_tianhu = {
   2696.1.1 = {
     holder = 1000134
-    liege = 0
+    liege = k_eastmark
   }
 }
 c_2608 = {
@@ -265,7 +265,7 @@ c_2609 = {
 c_2610 = {
   2696.1.1 = {
     holder = 1000134
-    liege = 0
+    liege = d_tianhu
   }
 }
 c_2611 = {
@@ -301,13 +301,13 @@ c_2547 = {
 c_2548 = {
   2696.1.1 = {
     holder = 1000134
-    liege = 0
+    liege = d_tianhu
   }
 }
 c_2549 = {
   2696.1.1 = {
     holder = 1000134
-    liege = 0
+    liege = d_tianhu
   }
 }
 c_2550 = {
@@ -321,7 +321,7 @@ c_2550 = {
 d_yujiangsanjiaozhou = {
   2696.1.1 = {
     holder = 1000135
-    liege = 0
+    liege = k_eastmark
   }
 }
 c_390 = {
@@ -435,7 +435,7 @@ c_166 = {
 c_410 = {
   2696.1.1 = {
     holder = 1000135
-    liege = 0
+    liege = d_yujiangsanjiaozhou
   }
 }
 c_97 = {
@@ -489,13 +489,13 @@ c_147 = {
 c_159 = {
   2696.1.1 = {
     holder = 1000135
-    liege = 0
+    liege = d_yujiangsanjiaozhou
   }
 }
 c_68 = {
   2696.1.1 = {
     holder = 1000135
-    liege = 0
+    liege = d_lishan
   }
 }
 c_537 = {

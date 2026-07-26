@@ -4,14 +4,14 @@
 ##kaochenpingyuan
 d_kaochenpingyuan = {
   2696.1.1 = {
-    holder = 1000179
-    liege = 0
+    holder = 3000041
+    liege = k_lost_kingdom
   }
 }
 c_489 = {
   2696.1.1 = {
-    holder = 1000179
-    liege = 0
+    holder = 3000041
+    liege = d_kaochenpingyuan
   }
 }
 c_205 = {
@@ -23,7 +23,7 @@ c_205 = {
 c_303 = {
   2696.1.1 = {
     holder = 1000179
-    liege = 0
+    liege = d_kaochenpingyuan
   }
 }
 c_92 = {
@@ -65,7 +65,7 @@ c_394 = {
 c_386 = {
   2696.1.1 = {
     holder = 1000179
-    liege = 0
+    liege = d_kaochenpingyuan
   }
 }
 c_515 = {
@@ -121,7 +121,7 @@ c_558 = {
 d_yeshenlinlu = {
   2696.1.1 = {
     holder = 1000180
-    liege = 0
+    liege = k_lost_kingdom
   }
 }
 c_3650 = {
@@ -139,7 +139,7 @@ c_3651 = {
 c_3652 = {
   2696.1.1 = {
     holder = 1000180
-    liege = 0
+    liege = d_yeshenlinlu
   }
 }
 c_3653 = {
@@ -157,19 +157,19 @@ c_380 = {
 c_140 = {
   2696.1.1 = {
     holder = 1000180
-    liege = 0
+    liege = d_yeshenlinlu
   }
 }
 c_123 = {
   2696.1.1 = {
     holder = 1000180
-    liege = 0
+    liege = d_yeshenlinlu
   }
 }
 c_600 = {
   2696.1.1 = {
     holder = 1000180
-    liege = 0
+    liege = d_yeshenlinlu
   }
 }
 
@@ -177,19 +177,19 @@ c_600 = {
 d_posuiqundao = {
   2696.1.1 = {
     holder = 1000181
-    liege = 0
+    liege = k_lost_kingdom
   }
 }
 c_3654 = {
   2696.1.1 = {
     holder = 1000181
-    liege = 0
+    liege = d_posuiqundao
   }
 }
 c_3655 = {
   2696.1.1 = {
     holder = 1000181
-    liege = 0
+    liege = d_posuiqundao
   }
 }
 c_3658 = {
@@ -201,7 +201,7 @@ c_3658 = {
 c_3657 = {
   2696.1.1 = {
     holder = 1000181
-    liege = 0
+    liege = d_posuiqundao
   }
 }
 c_225 = {

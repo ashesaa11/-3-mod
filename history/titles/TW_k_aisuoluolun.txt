@@ -4,14 +4,14 @@
 ##shidaixiangshu
 d_oak_of_ages = {
   2696.1.1 = {
-    holder = 1000008
-    liege = 0
+    holder = 3000048
+    liege = k_loren
   }
 }
 c_2621 = {
   2696.1.1 = {
-    holder = 1000008
-    liege = 0
+    holder = 3000009
+    liege = d_oak_of_ages
   }
 }
 
@@ -19,19 +19,19 @@ c_2621 = {
 d_lordship = {
   2696.1.1 = {
     holder = 1000009
-    liege = 0
+    liege = k_loren
   }
 }
 c_2723 = {
   2696.1.1 = {
     holder = 1000009
-    liege = 0
+    liege = d_lordship
   }
 }
 c_2724 = {
   2696.1.1 = {
     holder = 1000009
-    liege = 0
+    liege = d_lordship
   }
 }
 
@@ -39,13 +39,13 @@ c_2724 = {
 d_valaya_anvil = {
   2696.1.1 = {
     holder = 1000010
-    liege = 0
+    liege = k_loren
   }
 }
 c_2440 = {
   2696.1.1 = {
     holder = 1000010
-    liege = 0
+    liege = d_valaya_anvil
   }
 }
 c_2441 = {
@@ -57,13 +57,13 @@ c_2441 = {
 c_2442 = {
   2696.1.1 = {
     holder = 1000010
-    liege = 0
+    liege = d_valaya_anvil
   }
 }
 c_2443 = {
   2696.1.1 = {
     holder = 1000010
-    liege = 0
+    liege = d_valaya_anvil
   }
 }
 c_2444 = {
@@ -77,19 +77,19 @@ c_2444 = {
 d_flowwater_palace = {
   2696.1.1 = {
     holder = 1000011
-    liege = 0
+    liege = k_loren
   }
 }
 c_2438 = {
   2696.1.1 = {
     holder = 1000011
-    liege = 0
+    liege = d_flowwater_palace
   }
 }
 c_2439 = {
   2696.1.1 = {
     holder = 1000011
-    liege = 0
+    liege = d_flowwater_palace
   }
 }
 
@@ -97,18 +97,18 @@ c_2439 = {
 d_fendoth_hall = {
   2696.1.1 = {
     holder = 1000012
-    liege = 0
+    liege = k_loren
   }
 }
 c_2505 = {
   2696.1.1 = {
     holder = 1000012
-    liege = 0
+    liege = d_fendoth_hall
   }
 }
 c_2506 = {
   2696.1.1 = {
     holder = 1000012
-    liege = 0
+    liege = d_fendoth_hall
   }
 }

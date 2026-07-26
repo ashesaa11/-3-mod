@@ -4,13 +4,13 @@
 ##ailamazhaozhe
 d_elama_summoners = {
   2696.1.1 = {
-    holder = 1000165
-    liege = 0
+    holder = 3000058
+    liege = k_northern_forests
   }
 }
 c_3137 = {
   2696.1.1 = {
-    holder = 1002837
+    holder = 3000040
     liege = d_elama_summoners
   }
 }
@@ -23,7 +23,7 @@ c_3138 = {
 c_3139 = {
   2696.1.1 = {
     holder = 1000165
-    liege = 0
+    liege = d_elama_summoners
   }
 }
 c_3140 = {
@@ -53,7 +53,7 @@ c_3171 = {
 c_3188 = {
   2696.1.1 = {
     holder = 1000165
-    liege = 0
+    liege = d_elama_summoners
   }
 }
 c_3128 = {
@@ -71,7 +71,7 @@ c_316 = {
 c_503 = {
   2696.1.1 = {
     holder = 1000165
-    liege = 0
+    liege = d_elama_summoners
   }
 }
 c_3171 = {
@@ -91,7 +91,7 @@ c_503 = {
 d_ruxingconglin = {
   2696.1.1 = {
     holder = 1000166
-    liege = 0
+    liege = k_northern_forests
   }
 }
 c_3173 = {
@@ -121,13 +121,13 @@ c_3176 = {
 c_571 = {
   2696.1.1 = {
     holder = 1000166
-    liege = 0
+    liege = d_ruxingconglin
   }
 }
 c_3201 = {
   2696.1.1 = {
     holder = 1000166
-    liege = 0
+    liege = d_ruxingconglin
   }
 }
 c_3202 = {
@@ -139,7 +139,7 @@ c_3202 = {
 c_3203 = {
   2696.1.1 = {
     holder = 1000166
-    liege = 0
+    liege = d_ruxingconglin
   }
 }
 c_63 = {
@@ -157,7 +157,7 @@ c_204 = {
 c_62 = {
   2696.1.1 = {
     holder = 1000166
-    liege = 0
+    liege = d_ruxingconglin
   }
 }
 c_350 = {
@@ -171,7 +171,7 @@ c_350 = {
 d_green_mist_jungle = {
   2696.1.1 = {
     holder = 1000167
-    liege = 0
+    liege = k_northern_forests
   }
 }
 c_3189 = {
@@ -201,7 +201,7 @@ c_3192 = {
 c_3193 = {
   2696.1.1 = {
     holder = 1000167
-    liege = 0
+    liege = d_green_mist_jungle
   }
 }
 c_3194 = {
@@ -237,13 +237,13 @@ c_3198 = {
 c_3199 = {
   2696.1.1 = {
     holder = 1000167
-    liege = 0
+    liege = d_green_mist_jungle
   }
 }
 c_3219 = {
   2696.1.1 = {
     holder = 1000167
-    liege = 0
+    liege = d_green_mist_jungle
   }
 }
 c_587 = {
@@ -255,7 +255,7 @@ c_587 = {
 c_570 = {
   2696.1.1 = {
     holder = 1000167
-    liege = 0
+    liege = d_green_mist_jungle
   }
 }
 c_343 = {
@@ -269,7 +269,7 @@ c_343 = {
 d_koujishangu = {
   2696.1.1 = {
     holder = 1000168
-    liege = 0
+    liege = k_northern_forests
   }
 }
 c_3220 = {
@@ -371,7 +371,7 @@ c_3433 = {
 c_3434 = {
   2696.1.1 = {
     holder = 1000168
-    liege = 0
+    liege = d_koujishangu
   }
 }
 c_3423 = {
@@ -407,7 +407,7 @@ c_3427 = {
 c_3280 = {
   2696.1.1 = {
     holder = 1000168
-    liege = 0
+    liege = d_koujishangu
   }
 }
 c_3281 = {
@@ -437,7 +437,7 @@ c_3284 = {
 c_3285 = {
   2696.1.1 = {
     holder = 1000168
-    liege = 0
+    liege = d_koujishangu
   }
 }
 c_3286 = {
@@ -457,13 +457,13 @@ c_3287 = {
 d_piranha_summoners = {
   2696.1.1 = {
     holder = 1000169
-    liege = 0
+    liege = k_northern_forests
   }
 }
 c_3252 = {
   2696.1.1 = {
     holder = 1000169
-    liege = 0
+    liege = d_piranha_summoners
   }
 }
 c_3253 = {
@@ -487,13 +487,13 @@ c_3255 = {
 c_3256 = {
   2696.1.1 = {
     holder = 1000169
-    liege = 0
+    liege = d_piranha_summoners
   }
 }
 c_3257 = {
   2696.1.1 = {
     holder = 1000169
-    liege = 0
+    liege = d_piranha_summoners
   }
 }
 c_3258 = {
@@ -517,7 +517,7 @@ c_3216 = {
 c_3292 = {
   2696.1.1 = {
     holder = 1000169
-    liege = 0
+    liege = d_piranha_summoners
   }
 }
 c_3293 = {

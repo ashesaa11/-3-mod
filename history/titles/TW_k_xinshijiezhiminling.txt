@@ -5,13 +5,13 @@
 d_liedaoxin = {
   2696.1.1 = {
     holder = 1000186
-    liege = 0
+    liege = k_new_world_colonies
   }
 }
 c_3656 = {
   2696.1.1 = {
     holder = 1000186
-    liege = 0
+    liege = d_liedaoxin
   }
 }
 c_3644 = {
@@ -29,7 +29,7 @@ c_3626 = {
 c_3620 = {
   2696.1.1 = {
     holder = 1000186
-    liege = 0
+    liege = d_liedaoxin
   }
 }
 c_3642 = {
@@ -41,7 +41,7 @@ c_3642 = {
 c_3629 = {
   2696.1.1 = {
     holder = 1000186
-    liege = 0
+    liege = d_liedaoxin
   }
 }
 c_3645 = {
@@ -143,7 +143,7 @@ c_505 = {
 c_488 = {
   2696.1.1 = {
     holder = 1000186
-    liege = 0
+    liege = d_liedaoxin
   }
 }
 c_104 = {

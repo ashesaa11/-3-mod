@@ -4,13 +4,13 @@
 ##tailunluoke
 d_tyrion_locke = {
   2696.1.1 = {
-    holder = 1000187
-    liege = 0
+    holder = 3000073
+    liege = k_western_kingdom
   }
 }
 c_2486 = {
   2696.1.1 = {
-    holder = 1003167
+    holder = 3000073
     liege = d_tyrion_locke
   }
 }
@@ -47,7 +47,7 @@ c_2202 = {
 c_2200 = {
   2696.1.1 = {
     holder = 1000187
-    liege = 0
+    liege = d_tyrion_locke
   }
 }
 c_2218 = {
@@ -65,7 +65,7 @@ c_2214 = {
 c_2211 = {
   2696.1.1 = {
     holder = 1000187
-    liege = 0
+    liege = d_tyrion_locke
   }
 }
 c_2217 = {
@@ -95,7 +95,7 @@ c_2217 = {
 c_2219 = {
   2696.1.1 = {
     holder = 1000187
-    liege = 0
+    liege = d_tyrion_locke
   }
 }
 c_2199 = {
@@ -121,7 +121,7 @@ c_2210 = {
 d_caledor = {
   2696.1.1 = {
     holder = 1000188
-    liege = 0
+    liege = k_western_kingdom
   }
 }
 c_576 = {
@@ -133,7 +133,7 @@ c_576 = {
 c_433 = {
   2696.1.1 = {
     holder = 1000188
-    liege = 0
+    liege = d_caledor
   }
 }
 c_118 = {
@@ -145,13 +145,13 @@ c_118 = {
 c_232 = {
   2696.1.1 = {
     holder = 1000188
-    liege = 0
+    liege = d_caledor
   }
 }
 c_263 = {
   2696.1.1 = {
     holder = 1000188
-    liege = 0
+    liege = d_caledor
   }
 }
 c_463 = {

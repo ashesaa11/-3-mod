@@ -4,13 +4,13 @@
 ##najiaruisi
 d_nagarythe = {
   2696.1.1 = {
-    holder = 1000189
-    liege = 0
+    holder = 3000018
+    liege = k_northern_ulthuan
   }
 }
 c_1959 = {
   2696.1.1 = {
-    holder = 1003186
+    holder = 3000017
     liege = d_nagarythe
   }
 }
@@ -28,8 +28,8 @@ c_1961 = {
 }
 c_1962 = {
   2696.1.1 = {
-    holder = 1000189
-    liege = 0
+    holder = 1000193
+    liege = d_nagarythe
   }
 }
 c_2079 = {
@@ -41,7 +41,7 @@ c_2079 = {
 c_1875 = {
   2696.1.1 = {
     holder = 1000189
-    liege = 0
+    liege = d_nagarythe
   }
 }
 c_198 = {
@@ -59,13 +59,13 @@ c_217 = {
 c_496 = {
   2696.1.1 = {
     holder = 1000189
-    liege = 0
+    liege = d_nagarythe
   }
 }
 c_354 = {
   2696.1.1 = {
     holder = 1000189
-    liege = 0
+    liege = d_nagarythe
   }
 }
 c_226 = {
@@ -91,7 +91,7 @@ c_508 = {
 d_kaienshengdian = {
   2696.1.1 = {
     holder = 1000190
-    liege = 0
+    liege = k_northern_ulthuan
   }
 }
 c_1695 = {
@@ -115,13 +115,13 @@ c_1697 = {
 c_1698 = {
   2696.1.1 = {
     holder = 1000190
-    liege = 0
+    liege = d_kaienshengdian
   }
 }
 c_1699 = {
   2696.1.1 = {
     holder = 1000190
-    liege = 0
+    liege = d_kaienshengdian
   }
 }
 c_1676 = {
@@ -139,7 +139,7 @@ c_1764 = {
 c_1858 = {
   2696.1.1 = {
     holder = 1000190
-    liege = 0
+    liege = d_kaienshengdian
   }
 }
 c_1755 = {
@@ -157,7 +157,7 @@ c_1677 = {
 c_1664 = {
   2696.1.1 = {
     holder = 1000190
-    liege = 0
+    liege = d_kaienshengdian
   }
 }
 
@@ -165,7 +165,7 @@ c_1664 = {
 d_charuis = {
   2696.1.1 = {
     holder = 1000191
-    liege = 0
+    liege = k_northern_ulthuan
   }
 }
 c_1886 = {
@@ -183,19 +183,19 @@ c_1887 = {
 c_1888 = {
   2696.1.1 = {
     holder = 1000191
-    liege = 0
+    liege = d_charuis
   }
 }
 c_1889 = {
   2696.1.1 = {
     holder = 1000191
-    liege = 0
+    liege = d_charuis
   }
 }
 c_1945 = {
   2696.1.1 = {
     holder = 1000191
-    liege = 0
+    liege = d_charuis
   }
 }
 c_1946 = {
@@ -243,7 +243,7 @@ c_2056 = {
 c_2057 = {
   2696.1.1 = {
     holder = 1000191
-    liege = 0
+    liege = d_charuis
   }
 }
 c_2058 = {

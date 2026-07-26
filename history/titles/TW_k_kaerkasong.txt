@@ -4,26 +4,26 @@
 ##kaerkasong
 d_carcassonne_duchy = {
   2696.1.1 = {
-    holder = 1000005
-    liege = 0
+    holder = 3000008
+    liege = k_carcassonne
   }
 }
 c_2487 = {
   2696.1.1 = {
-    holder = 1000243
+    holder = 3000008
     liege = d_carcassonne_duchy
   }
 }
 c_2488 = {
   2696.1.1 = {
     holder = 1000005
-    liege = 0
+    liege = d_carcassonne_duchy
   }
 }
 c_2489 = {
   2696.1.1 = {
     holder = 1000005
-    liege = 0
+    liege = d_carcassonne_duchy
   }
 }
 c_2490 = {
@@ -53,7 +53,7 @@ c_2623 = {
 c_2624 = {
   2696.1.1 = {
     holder = 1000005
-    liege = 0
+    liege = d_carcassonne_duchy
   }
 }
 c_2625 = {
@@ -109,13 +109,13 @@ c_2632 = {
 d_chalons = {
   2696.1.1 = {
     holder = 1000006
-    liege = 0
+    liege = k_carcassonne
   }
 }
 c_2478 = {
   2696.1.1 = {
     holder = 1000006
-    liege = 0
+    liege = d_chalons
   }
 }
 c_2479 = {
@@ -127,13 +127,13 @@ c_2479 = {
 c_2480 = {
   2696.1.1 = {
     holder = 1000006
-    liege = 0
+    liege = d_chalons
   }
 }
 c_2481 = {
   2696.1.1 = {
     holder = 1000006
-    liege = 0
+    liege = d_chalons
   }
 }
 
@@ -141,24 +141,24 @@ c_2481 = {
 d_corveone = {
   2696.1.1 = {
     holder = 1000007
-    liege = 0
+    liege = k_carcassonne
   }
 }
 c_2421 = {
   2696.1.1 = {
     holder = 1000007
-    liege = 0
+    liege = d_corveone
   }
 }
 c_2422 = {
   2696.1.1 = {
     holder = 1000007
-    liege = 0
+    liege = d_corveone
   }
 }
 c_2423 = {
   2696.1.1 = {
     holder = 1000007
-    liege = 0
+    liege = d_corveone
   }
 }

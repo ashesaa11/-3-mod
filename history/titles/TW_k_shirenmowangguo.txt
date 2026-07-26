@@ -4,13 +4,13 @@
 ##yuangujurenzhidi
 d_ancient_giant_land = {
   2696.1.1 = {
-    holder = 1000121
-    liege = 0
+    holder = 3000054
+    liege = k_ogre_kingdoms
   }
 }
 c_1859 = {
   2696.1.1 = {
-    holder = 1001831
+    holder = 3000031
     liege = d_ancient_giant_land
   }
 }
@@ -65,7 +65,7 @@ c_1892 = {
 c_1893 = {
   2696.1.1 = {
     holder = 1000121
-    liege = 0
+    liege = d_ancient_giant_land
   }
 }
 c_1894 = {
@@ -95,7 +95,7 @@ c_1897 = {
 c_1898 = {
   2696.1.1 = {
     holder = 1000121
-    liege = 0
+    liege = d_ancient_giant_land
   }
 }
 c_1899 = {
@@ -107,7 +107,7 @@ c_1899 = {
 c_1900 = {
   2696.1.1 = {
     holder = 1000121
-    liege = 0
+    liege = d_ancient_giant_land
   }
 }
 c_1901 = {
@@ -187,7 +187,7 @@ c_1861 = {
 d_bone_road = {
   2696.1.1 = {
     holder = 1000122
-    liege = 0
+    liege = k_ogre_kingdoms
   }
 }
 c_1972 = {
@@ -217,7 +217,7 @@ c_1975 = {
 c_1976 = {
   2696.1.1 = {
     holder = 1000122
-    liege = 0
+    liege = d_bone_road
   }
 }
 c_1977 = {
@@ -325,7 +325,7 @@ c_1993 = {
 c_2353 = {
   2696.1.1 = {
     holder = 1000122
-    liege = 0
+    liege = d_bone_road
   }
 }
 c_2354 = {
@@ -391,7 +391,7 @@ c_2363 = {
 c_2364 = {
   2696.1.1 = {
     holder = 1000122
-    liege = 0
+    liege = d_bone_road
   }
 }
 c_2365 = {
@@ -489,7 +489,7 @@ c_2379 = {
 d_aiton_mts = {
   2696.1.1 = {
     holder = 1000123
-    liege = 0
+    liege = k_ogre_kingdoms
   }
 }
 c_2302 = {
@@ -531,7 +531,7 @@ c_2348 = {
 c_2327 = {
   2696.1.1 = {
     holder = 1000123
-    liege = 0
+    liege = d_aiton_mts
   }
 }
 c_2350 = {
@@ -573,7 +573,7 @@ c_2340 = {
 c_2345 = {
   2696.1.1 = {
     holder = 1000123
-    liege = 0
+    liege = d_aiton_mts
   }
 }
 c_2311 = {
@@ -603,7 +603,7 @@ c_2318 = {
 c_2325 = {
   2696.1.1 = {
     holder = 1000123
-    liege = 0
+    liege = d_aiton_mts
   }
 }
 c_2339 = {

@@ -4,13 +4,13 @@
 ##xuezhao
 d_xuezhao = {
   2696.1.1 = {
-    holder = 1000113
-    liege = 0
+    holder = 3000055
+    liege = k_central_wastes
   }
 }
 c_743 = {
   2696.1.1 = {
-    holder = 1001587
+    holder = 3000033
     liege = d_xuezhao
   }
 }
@@ -95,7 +95,7 @@ c_756 = {
 c_674 = {
   2696.1.1 = {
     holder = 1000113
-    liege = 0
+    liege = d_xuezhao
   }
 }
 c_675 = {
@@ -203,7 +203,7 @@ c_807 = {
 c_808 = {
   2696.1.1 = {
     holder = 1000113
-    liege = 0
+    liege = d_xuezhao
   }
 }
 c_809 = {
@@ -227,7 +227,7 @@ c_811 = {
 c_812 = {
   2696.1.1 = {
     holder = 1000113
-    liege = 0
+    liege = d_xuezhao
   }
 }
 
@@ -235,7 +235,7 @@ c_812 = {
 d_ancient_sea_road = {
   2696.1.1 = {
     holder = 1000114
-    liege = 0
+    liege = k_central_wastes
   }
 }
 c_900 = {
@@ -313,7 +313,7 @@ c_861 = {
 c_862 = {
   2696.1.1 = {
     holder = 1000114
-    liege = 0
+    liege = d_ancient_sea_road
   }
 }
 c_863 = {
@@ -343,7 +343,7 @@ c_866 = {
 c_867 = {
   2696.1.1 = {
     holder = 1000114
-    liege = 0
+    liege = d_ancient_sea_road
   }
 }
 c_868 = {
@@ -481,7 +481,7 @@ c_1070 = {
 c_1071 = {
   2696.1.1 = {
     holder = 1000114
-    liege = 0
+    liege = d_ancient_sea_road
   }
 }
 c_1072 = {
@@ -505,7 +505,7 @@ c_1074 = {
 c_1075 = {
   2696.1.1 = {
     holder = 1000114
-    liege = 0
+    liege = d_ancient_sea_road
   }
 }
 c_1076 = {
@@ -519,7 +519,7 @@ c_1076 = {
 d_kadesh = {
   2696.1.1 = {
     holder = 1000115
-    liege = 0
+    liege = k_central_wastes
   }
 }
 c_726 = {
@@ -531,7 +531,7 @@ c_726 = {
 c_727 = {
   2696.1.1 = {
     holder = 1000115
-    liege = 0
+    liege = d_kadesh
   }
 }
 c_728 = {
@@ -603,13 +603,13 @@ c_738 = {
 c_739 = {
   2696.1.1 = {
     holder = 1000115
-    liege = 0
+    liege = d_kadesh
   }
 }
 c_740 = {
   2696.1.1 = {
     holder = 1000115
-    liege = 0
+    liege = d_kadesh
   }
 }
 c_741 = {
@@ -621,7 +621,7 @@ c_741 = {
 c_742 = {
   2696.1.1 = {
     holder = 1000115
-    liege = 0
+    liege = d_kadesh
   }
 }
 c_922 = {
@@ -701,7 +701,7 @@ c_933 = {
 d_chimera_heights = {
   2696.1.1 = {
     holder = 1000116
-    liege = 0
+    liege = k_central_wastes
   }
 }
 c_961 = {
@@ -725,7 +725,7 @@ c_963 = {
 c_964 = {
   2696.1.1 = {
     holder = 1000116
-    liege = 0
+    liege = d_chimera_heights
   }
 }
 c_965 = {
@@ -755,7 +755,7 @@ c_968 = {
 c_969 = {
   2696.1.1 = {
     holder = 1000116
-    liege = 0
+    liege = d_chimera_heights
   }
 }
 c_970 = {
@@ -857,7 +857,7 @@ c_1233 = {
 c_1234 = {
   2696.1.1 = {
     holder = 1000116
-    liege = 0
+    liege = d_chimera_heights
   }
 }
 
@@ -865,7 +865,7 @@ c_1234 = {
 d_east_road = {
   2696.1.1 = {
     holder = 1000117
-    liege = 0
+    liege = k_central_wastes
   }
 }
 c_1130 = {
@@ -907,7 +907,7 @@ c_1135 = {
 c_1136 = {
   2696.1.1 = {
     holder = 1000117
-    liege = 0
+    liege = d_east_road
   }
 }
 c_1137 = {
@@ -985,7 +985,7 @@ c_1148 = {
 c_1149 = {
   2696.1.1 = {
     holder = 1000117
-    liege = 0
+    liege = d_east_road
   }
 }
 c_1150 = {
@@ -1081,7 +1081,7 @@ c_1511 = {
 c_1512 = {
   2696.1.1 = {
     holder = 1000117
-    liege = 0
+    liege = d_east_road
   }
 }
 c_1513 = {
@@ -1111,7 +1111,7 @@ c_1516 = {
 c_1517 = {
   2696.1.1 = {
     holder = 1000117
-    liege = 0
+    liege = d_east_road
   }
 }
 c_1518 = {

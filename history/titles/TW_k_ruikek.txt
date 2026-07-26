@@ -4,13 +4,13 @@
 ##ruikeling
 d_reikland = {
   2696.1.1 = {
-    holder = 1000038
-    liege = 0
+    holder = 3000001
+    liege = k_reikland
   }
 }
 c_1925 = {
   2696.1.1 = {
-    holder = 1000505
+    holder = 3000001
     liege = d_reikland
   }
 }
@@ -23,7 +23,7 @@ c_1926 = {
 c_1927 = {
   2696.1.1 = {
     holder = 1000038
-    liege = 0
+    liege = d_reikland
   }
 }
 c_1928 = {
@@ -35,13 +35,13 @@ c_1928 = {
 c_1929 = {
   2696.1.1 = {
     holder = 1000038
-    liege = 0
+    liege = d_reikland
   }
 }
 c_2132 = {
   2696.1.1 = {
     holder = 1000038
-    liege = 0
+    liege = d_reikland
   }
 }
 c_1911 = {
@@ -77,7 +77,7 @@ c_1915 = {
 c_2009 = {
   2696.1.1 = {
     holder = 1000038
-    liege = 0
+    liege = d_reikland
   }
 }
 c_2010 = {
@@ -102,14 +102,14 @@ c_2012 = {
 ##wuboruikeyaosai
 d_uborik_fortress = {
   2696.1.1 = {
-    holder = 1000039
-    liege = 0
+    holder = 3000042
+    liege = k_reikland
   }
 }
 c_2158 = {
   2696.1.1 = {
     holder = 1000039
-    liege = 0
+    liege = d_uborik_fortress
   }
 }
 
@@ -117,13 +117,13 @@ c_2158 = {
 d_stirland = {
   2696.1.1 = {
     holder = 1000040
-    liege = 0
+    liege = k_reikland
   }
 }
 c_2020 = {
   2696.1.1 = {
     holder = 1000040
-    liege = 0
+    liege = d_stirland
   }
 }
 c_2021 = {
@@ -165,7 +165,7 @@ c_1936 = {
 c_1937 = {
   2696.1.1 = {
     holder = 1000040
-    liege = 0
+    liege = d_stirland
   }
 }
 c_1938 = {
@@ -189,7 +189,7 @@ c_1940 = {
 c_1866 = {
   2696.1.1 = {
     holder = 1000040
-    liege = 0
+    liege = d_stirland
   }
 }
 c_1867 = {

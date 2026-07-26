@@ -4,13 +4,13 @@
 ##kesikui
 d_kesikui = {
   2696.1.1 = {
-    holder = 1000192
-    liege = 0
+    holder = 3000016
+    liege = k_eastern_kingdom
   }
 }
 c_2062 = {
   2696.1.1 = {
-    holder = 1003214
+    holder = 3000016
     liege = d_kesikui
   }
 }
@@ -34,8 +34,8 @@ c_1970 = {
 }
 c_1971 = {
   2696.1.1 = {
-    holder = 1000192
-    liege = 0
+    holder = 1000194
+    liege = d_kesikui
   }
 }
 c_2062 = {
@@ -71,7 +71,7 @@ c_471 = {
 c_405 = {
   2696.1.1 = {
     holder = 1000192
-    liege = 0
+    liege = d_kesikui
   }
 }
 c_340 = {
@@ -95,7 +95,7 @@ c_375 = {
 c_358 = {
   2696.1.1 = {
     holder = 1000192
-    liege = 0
+    liege = d_kesikui
   }
 }
 
@@ -103,7 +103,7 @@ c_358 = {
 d_north_yrvys = {
   2696.1.1 = {
     holder = 1000193
-    liege = 0
+    liege = k_eastern_kingdom
   }
 }
 c_2380 = {
@@ -175,7 +175,7 @@ c_242 = {
 c_165 = {
   2696.1.1 = {
     holder = 1000193
-    liege = 0
+    liege = d_north_yrvys
   }
 }
 c_533 = {
@@ -199,7 +199,7 @@ c_490 = {
 c_437 = {
   2696.1.1 = {
     holder = 1000193
-    liege = 0
+    liege = d_north_yrvys
   }
 }
 c_220 = {
@@ -217,7 +217,7 @@ c_82 = {
 c_165 = {
   2696.1.1 = {
     holder = 1000193
-    liege = 0
+    liege = d_north_yrvys
   }
 }
 c_129 = {
@@ -247,7 +247,7 @@ c_368 = {
 c_430 = {
   2696.1.1 = {
     holder = 1000193
-    liege = 0
+    liege = d_north_yrvys
   }
 }
 c_396 = {
@@ -273,13 +273,13 @@ c_2622 = {
 d_south_yrvys = {
   2696.1.1 = {
     holder = 1000194
-    liege = 0
+    liege = k_eastern_kingdom
   }
 }
 c_2773 = {
   2696.1.1 = {
     holder = 1000194
-    liege = 0
+    liege = d_south_yrvys
   }
 }
 c_2790 = {
@@ -291,7 +291,7 @@ c_2790 = {
 c_2789 = {
   2696.1.1 = {
     holder = 1000194
-    liege = 0
+    liege = d_south_yrvys
   }
 }
 c_2772 = {
@@ -321,7 +321,7 @@ c_2788 = {
 c_2806 = {
   2696.1.1 = {
     holder = 1000194
-    liege = 0
+    liege = d_south_yrvys
   }
 }
 c_88 = {
@@ -357,13 +357,13 @@ c_526 = {
 c_222 = {
   2696.1.1 = {
     holder = 1000194
-    liege = 0
+    liege = d_south_yrvys
   }
 }
 c_2773 = {
   2696.1.1 = {
     holder = 1000194
-    liege = 0
+    liege = d_south_yrvys
   }
 }
 c_526 = {
@@ -375,7 +375,7 @@ c_526 = {
 c_222 = {
   2696.1.1 = {
     holder = 1000194
-    liege = 0
+    liege = d_south_yrvys
   }
 }
 c_321 = {

@@ -4,13 +4,13 @@
 ##jurenzhixiangshanmai
 d_giant_home_mts = {
   2696.1.1 = {
-    holder = 1000058
-    liege = 0
+    holder = 3000030
+    liege = k_troll_country
   }
 }
 c_828 = {
   2696.1.1 = {
-    holder = 1000685
+    holder = 3000030
     liege = d_giant_home_mts
   }
 }
@@ -23,7 +23,7 @@ c_829 = {
 c_830 = {
   2696.1.1 = {
     holder = 1000058
-    liege = 0
+    liege = d_giant_home_mts
   }
 }
 c_831 = {
@@ -35,7 +35,7 @@ c_831 = {
 c_832 = {
   2696.1.1 = {
     holder = 1000058
-    liege = 0
+    liege = d_giant_home_mts
   }
 }
 c_875 = {
@@ -65,7 +65,7 @@ c_878 = {
 c_879 = {
   2696.1.1 = {
     holder = 1000058
-    liege = 0
+    liege = d_giant_home_mts
   }
 }
 c_943 = {
@@ -101,7 +101,7 @@ c_947 = {
 c_948 = {
   2696.1.1 = {
     holder = 1000058
-    liege = 0
+    liege = d_giant_home_mts
   }
 }
 c_949 = {
@@ -127,7 +127,7 @@ c_908 = {
 d_troll_mts = {
   2696.1.1 = {
     holder = 1000059
-    liege = 0
+    liege = k_troll_country
   }
 }
 c_850 = {
@@ -181,7 +181,7 @@ c_838 = {
 c_839 = {
   2696.1.1 = {
     holder = 1000059
-    liege = 0
+    liege = d_troll_mts
   }
 }
 c_840 = {
@@ -211,7 +211,7 @@ c_952 = {
 c_953 = {
   2696.1.1 = {
     holder = 1000059
-    liege = 0
+    liege = d_troll_mts
   }
 }
 c_954 = {
@@ -223,7 +223,7 @@ c_954 = {
 c_955 = {
   2696.1.1 = {
     holder = 1000059
-    liege = 0
+    liege = d_troll_mts
   }
 }
 
@@ -231,13 +231,13 @@ c_955 = {
 d_hell_mts = {
   2696.1.1 = {
     holder = 1000060
-    liege = 0
+    liege = k_troll_country
   }
 }
 c_694 = {
   2696.1.1 = {
     holder = 1000060
-    liege = 0
+    liege = d_hell_mts
   }
 }
 c_695 = {
@@ -267,7 +267,7 @@ c_763 = {
 c_764 = {
   2696.1.1 = {
     holder = 1000060
-    liege = 0
+    liege = d_hell_mts
   }
 }
 c_765 = {
@@ -321,6 +321,6 @@ c_796 = {
 c_797 = {
   2696.1.1 = {
     holder = 1000060
-    liege = 0
+    liege = d_hell_mts
   }
 }

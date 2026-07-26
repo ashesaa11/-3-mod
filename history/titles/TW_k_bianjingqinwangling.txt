@@ -5,7 +5,7 @@
 d_west_border_princes = {
   2696.1.1 = {
     holder = 1000017
-    liege = 0
+    liege = k_border_princes
   }
 }
 c_2774 = {
@@ -65,7 +65,7 @@ c_2925 = {
 c_2926 = {
   2696.1.1 = {
     holder = 1000017
-    liege = 0
+    liege = d_west_border_princes
   }
 }
 c_2927 = {
@@ -101,19 +101,19 @@ c_3022 = {
 c_3023 = {
   2696.1.1 = {
     holder = 1000017
-    liege = 0
+    liege = d_west_border_princes
   }
 }
 c_3024 = {
   2696.1.1 = {
     holder = 1000017
-    liege = 0
+    liege = d_west_border_princes
   }
 }
 c_3025 = {
   2696.1.1 = {
     holder = 1000017
-    liege = 0
+    liege = d_west_border_princes
   }
 }
 c_3103 = {
@@ -127,7 +127,7 @@ c_3103 = {
 d_east_border_princes = {
   2696.1.1 = {
     holder = 1000018
-    liege = 0
+    liege = k_border_princes
   }
 }
 c_2648 = {
@@ -139,7 +139,7 @@ c_2648 = {
 c_2649 = {
   2696.1.1 = {
     holder = 1000018
-    liege = 0
+    liege = d_black_mts_duchy
   }
 }
 c_2650 = {
@@ -187,7 +187,7 @@ c_2656 = {
 c_2657 = {
   2696.1.1 = {
     holder = 1000018
-    liege = 0
+    liege = d_east_border_princes
   }
 }
 c_2508 = {
@@ -199,7 +199,7 @@ c_2508 = {
 c_2509 = {
   2696.1.1 = {
     holder = 1000018
-    liege = 0
+    liege = d_east_border_princes
   }
 }
 c_2510 = {

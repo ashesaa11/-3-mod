@@ -4,13 +4,13 @@
 ##kumulin
 d_kumu_forest = {
   2696.1.1 = {
-    holder = 1000145
-    liege = 0
+    holder = 3000019
+    liege = k_wastelands
   }
 }
 c_798 = {
   2696.1.1 = {
-    holder = 1002431
+    holder = 3000019
     liege = d_kumu_forest
   }
 }
@@ -47,7 +47,7 @@ c_258 = {
 c_546 = {
   2696.1.1 = {
     holder = 1000145
-    liege = 0
+    liege = d_kumu_forest
   }
 }
 c_624 = {
@@ -59,7 +59,7 @@ c_624 = {
 c_174 = {
   2696.1.1 = {
     holder = 1000145
-    liege = 0
+    liege = d_kumu_forest
   }
 }
 c_545 = {
@@ -83,21 +83,21 @@ c_522 = {
 c_339 = {
   2696.1.1 = {
     holder = 1000145
-    liege = 0
+    liege = d_kumu_forest
   }
 }
 c_472 = {
   2696.1.1 = {
     holder = 1000145
-    liege = 0
+    liege = d_kumu_forest
   }
 }
 
 ##luguzhilu
 d_ancient_path = {
   2696.1.1 = {
-    holder = 1000146
-    liege = 0
+    holder = 1002518
+    liege = k_wastelands
   }
 }
 c_698 = {
@@ -145,7 +145,7 @@ c_704 = {
 c_714 = {
   2696.1.1 = {
     holder = 1000146
-    liege = 0
+    liege = d_ancient_path
   }
 }
 c_715 = {
@@ -199,7 +199,7 @@ c_722 = {
 c_723 = {
   2696.1.1 = {
     holder = 1000146
-    liege = 0
+    liege = d_ancient_path
   }
 }
 c_724 = {
@@ -217,7 +217,7 @@ c_725 = {
 c_880 = {
   2696.1.1 = {
     holder = 1000146
-    liege = 0
+    liege = d_ancient_path
   }
 }
 c_881 = {
@@ -237,7 +237,7 @@ c_882 = {
 d_xianequnfeng = {
   2696.1.1 = {
     holder = 1000147
-    liege = 0
+    liege = k_wastelands
   }
 }
 c_767 = {
@@ -261,13 +261,13 @@ c_769 = {
 c_770 = {
   2696.1.1 = {
     holder = 1000147
-    liege = 0
+    liege = d_xianequnfeng
   }
 }
 c_771 = {
   2696.1.1 = {
     holder = 1000147
-    liege = 0
+    liege = d_xianequnfeng
   }
 }
 c_772 = {
@@ -285,7 +285,7 @@ c_773 = {
 c_774 = {
   2696.1.1 = {
     holder = 1000147
-    liege = 0
+    liege = d_xianequnfeng
   }
 }
 c_775 = {
@@ -303,7 +303,7 @@ c_846 = {
 c_847 = {
   2696.1.1 = {
     holder = 1000147
-    liege = 0
+    liege = d_xianequnfeng
   }
 }
 c_848 = {
@@ -352,20 +352,20 @@ c_894 = {
 ##gangtieaiqiu
 d_gangtieaiqiu = {
   2696.1.1 = {
-    holder = 1000148
-    liege = 0
+    holder = 1002517
+    liege = k_wastelands
   }
 }
 c_934 = {
   2696.1.1 = {
     holder = 1000148
-    liege = 0
+    liege = d_gangtieaiqiu
   }
 }
 c_935 = {
   2696.1.1 = {
     holder = 1000148
-    liege = 0
+    liege = d_gangtieaiqiu
   }
 }
 c_936 = {
@@ -377,12 +377,12 @@ c_936 = {
 c_937 = {
   2696.1.1 = {
     holder = 1000148
-    liege = 0
+    liege = d_gangtieaiqiu
   }
 }
 c_938 = {
   2696.1.1 = {
     holder = 1000148
-    liege = 0
+    liege = d_gangtieaiqiu
   }
 }

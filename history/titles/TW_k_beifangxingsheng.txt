@@ -4,26 +4,26 @@
 ##linsikehe
 d_linsky_river = {
   2696.1.1 = {
-    holder = 1000051
-    liege = 0
+    holder = 3000010
+    liege = k_northern_provinces
   }
 }
 c_1123 = {
   2696.1.1 = {
-    holder = 1000615
+    holder = 3000010
     liege = d_linsky_river
   }
 }
 c_1124 = {
   2696.1.1 = {
     holder = 1000051
-    liege = 0
+    liege = d_linsky_river
   }
 }
 c_1125 = {
   2696.1.1 = {
     holder = 1000051
-    liege = 0
+    liege = d_linsky_river
   }
 }
 c_1126 = {
@@ -41,7 +41,7 @@ c_1127 = {
 c_1128 = {
   2696.1.1 = {
     holder = 1000051
-    liege = 0
+    liege = d_linsky_river
   }
 }
 c_1129 = {
@@ -55,7 +55,7 @@ c_1129 = {
 d_ogre_country = {
   2696.1.1 = {
     holder = 1000052
-    liege = 0
+    liege = k_northern_provinces
   }
 }
 c_1008 = {
@@ -133,7 +133,7 @@ c_1029 = {
 c_1030 = {
   2696.1.1 = {
     holder = 1000052
-    liege = 0
+    liege = d_ogre_country
   }
 }
 c_1031 = {
@@ -157,7 +157,7 @@ c_1033 = {
 c_1034 = {
   2696.1.1 = {
     holder = 1000052
-    liege = 0
+    liege = d_ogre_country
   }
 }
 c_1035 = {
@@ -187,7 +187,7 @@ c_1038 = {
 c_1039 = {
   2696.1.1 = {
     holder = 1000052
-    liege = 0
+    liege = d_ogre_country
   }
 }
 c_1040 = {
@@ -237,25 +237,25 @@ c_997 = {
 d_hell_pit = {
   2696.1.1 = {
     holder = 1000053
-    liege = 0
+    liege = k_northern_provinces
   }
 }
 c_1020 = {
   2696.1.1 = {
     holder = 1000053
-    liege = 0
+    liege = d_hell_pit
   }
 }
 c_1021 = {
   2696.1.1 = {
     holder = 1000053
-    liege = 0
+    liege = d_hell_pit
   }
 }
 c_1022 = {
   2696.1.1 = {
     holder = 1000053
-    liege = 0
+    liege = d_hell_pit
   }
 }
 
@@ -263,7 +263,7 @@ c_1022 = {
 d_cursed_city = {
   2696.1.1 = {
     holder = 1000054
-    liege = 0
+    liege = k_northern_provinces
   }
 }
 c_1077 = {
@@ -287,19 +287,19 @@ c_1079 = {
 c_1080 = {
   2696.1.1 = {
     holder = 1000054
-    liege = 0
+    liege = d_cursed_city
   }
 }
 c_1081 = {
   2696.1.1 = {
     holder = 1000054
-    liege = 0
+    liege = d_cursed_city
   }
 }
 c_1082 = {
   2696.1.1 = {
     holder = 1000054
-    liege = 0
+    liege = d_cursed_city
   }
 }
 c_1083 = {
@@ -311,7 +311,7 @@ c_1083 = {
 c_1084 = {
   2696.1.1 = {
     holder = 1000054
-    liege = 0
+    liege = d_cursed_city
   }
 }
 
@@ -319,7 +319,7 @@ c_1084 = {
 d_dongfangzhou = {
   2696.1.1 = {
     holder = 1000055
-    liege = 0
+    liege = k_northern_provinces
   }
 }
 c_1015 = {
@@ -337,7 +337,7 @@ c_1016 = {
 c_1017 = {
   2696.1.1 = {
     holder = 1000055
-    liege = 0
+    liege = d_dongfangzhou
   }
 }
 c_1018 = {
@@ -349,7 +349,7 @@ c_1018 = {
 c_1299 = {
   2696.1.1 = {
     holder = 1000055
-    liege = 0
+    liege = d_dongfangzhou
   }
 }
 c_1300 = {
@@ -361,7 +361,7 @@ c_1300 = {
 c_1301 = {
   2696.1.1 = {
     holder = 1000055
-    liege = 0
+    liege = d_dongfangzhou
   }
 }
 c_1109 = {
@@ -397,7 +397,7 @@ c_1113 = {
 c_1114 = {
   2696.1.1 = {
     holder = 1000055
-    liege = 0
+    liege = d_dongfangzhou
   }
 }
 c_1156 = {

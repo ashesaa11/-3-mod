@@ -4,13 +4,13 @@
 ##nanedi
 d_south_badlands = {
   2696.1.1 = {
-    holder = 1000079
-    liege = 0
+    holder = 3000025
+    liege = k_edict
   }
 }
 c_577 = {
   2696.1.1 = {
-    holder = 1001051
+    holder = 3000025
     liege = d_south_badlands
   }
 }
@@ -95,7 +95,7 @@ c_277 = {
 c_527 = {
   2696.1.1 = {
     holder = 1000079
-    liege = 0
+    liege = d_south_badlands
   }
 }
 c_464 = {
@@ -113,13 +113,13 @@ c_209 = {
 c_256 = {
   2696.1.1 = {
     holder = 1000079
-    liege = 0
+    liege = d_south_badlands
   }
 }
 c_569 = {
   2696.1.1 = {
     holder = 1000079
-    liege = 0
+    liege = d_south_badlands
   }
 }
 c_315 = {
@@ -131,7 +131,7 @@ c_315 = {
 c_95 = {
   2696.1.1 = {
     holder = 1000079
-    liege = 0
+    liege = d_south_badlands
   }
 }
 c_495 = {
@@ -163,7 +163,7 @@ c_494 = {
 d_east_badlands = {
   2696.1.1 = {
     holder = 1000080
-    liege = 0
+    liege = k_edict
   }
 }
 c_3041 = {
@@ -175,13 +175,13 @@ c_3041 = {
 c_3042 = {
   2696.1.1 = {
     holder = 1000080
-    liege = 0
+    liege = d_east_badlands
   }
 }
 c_3043 = {
   2696.1.1 = {
     holder = 1000080
-    liege = 0
+    liege = d_east_badlands
   }
 }
 c_3044 = {
@@ -193,7 +193,7 @@ c_3044 = {
 c_3045 = {
   2696.1.1 = {
     holder = 1000080
-    liege = 0
+    liege = d_east_badlands
   }
 }
 c_3046 = {
@@ -223,7 +223,7 @@ c_3049 = {
 c_3050 = {
   2696.1.1 = {
     holder = 1000080
-    liege = 0
+    liege = d_east_badlands
   }
 }
 
@@ -231,7 +231,7 @@ c_3050 = {
 d_duanya = {
   2696.1.1 = {
     holder = 1000081
-    liege = 0
+    liege = k_edict
   }
 }
 c_3060 = {
@@ -243,7 +243,7 @@ c_3060 = {
 c_3061 = {
   2696.1.1 = {
     holder = 1000081
-    liege = 0
+    liege = d_duanya
   }
 }
 c_3062 = {
@@ -273,7 +273,7 @@ c_3065 = {
 c_3066 = {
   2696.1.1 = {
     holder = 1000081
-    liege = 0
+    liege = d_duanya
   }
 }
 c_3067 = {
@@ -321,7 +321,7 @@ c_3174 = {
 c_3175 = {
   2696.1.1 = {
     holder = 1000081
-    liege = 0
+    liege = d_ruxingconglin
   }
 }
 c_3176 = {
@@ -377,7 +377,7 @@ c_3200 = {
 d_fording_river = {
   2696.1.1 = {
     holder = 1000082
-    liege = 0
+    liege = k_edict
   }
 }
 c_3129 = {
@@ -395,7 +395,7 @@ c_3130 = {
 c_3131 = {
   2696.1.1 = {
     holder = 1000082
-    liege = 0
+    liege = d_fording_river
   }
 }
 c_3132 = {
@@ -407,7 +407,7 @@ c_3132 = {
 c_3133 = {
   2696.1.1 = {
     holder = 1000082
-    liege = 0
+    liege = d_fording_river
   }
 }
 c_3134 = {
@@ -419,7 +419,7 @@ c_3134 = {
 c_3135 = {
   2696.1.1 = {
     holder = 1000082
-    liege = 0
+    liege = d_fording_river
   }
 }
 c_3136 = {
@@ -479,7 +479,7 @@ c_512 = {
 c_143 = {
   2696.1.1 = {
     holder = 1000082
-    liege = 0
+    liege = d_fording_river
   }
 }
 c_71 = {

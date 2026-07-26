@@ -5,13 +5,13 @@
 d_yllana_mts = {
   2696.1.1 = {
     holder = 1000013
-    liege = 0
+    liege = k_estalia
   }
 }
 c_2834 = {
   2696.1.1 = {
     holder = 1000013
-    liege = 0
+    liege = d_yllana_mts
   }
 }
 c_2835 = {
@@ -23,7 +23,7 @@ c_2835 = {
 c_2836 = {
   2696.1.1 = {
     holder = 1000013
-    liege = 0
+    liege = d_yllana_mts
   }
 }
 c_2837 = {
@@ -41,7 +41,7 @@ c_2944 = {
 c_2945 = {
   2696.1.1 = {
     holder = 1000013
-    liege = 0
+    liege = d_yllana_mts
   }
 }
 c_2946 = {
@@ -53,7 +53,7 @@ c_2946 = {
 c_2947 = {
   2696.1.1 = {
     holder = 1000013
-    liege = 0
+    liege = d_yllana_mts
   }
 }
 
@@ -61,13 +61,13 @@ c_2947 = {
 d_aisitaliya = {
   2696.1.1 = {
     holder = 1000014
-    liege = 0
+    liege = k_estalia
   }
 }
 c_3017 = {
   2696.1.1 = {
     holder = 1000014
-    liege = 0
+    liege = d_aisitaliya
   }
 }
 c_3018 = {
@@ -121,7 +121,7 @@ c_3009 = {
 c_3010 = {
   2696.1.1 = {
     holder = 1000014
-    liege = 0
+    liege = d_aisitaliya
   }
 }
 c_3011 = {
@@ -181,7 +181,7 @@ c_3104 = {
 c_3087 = {
   2696.1.1 = {
     holder = 1000014
-    liege = 0
+    liege = d_aisitaliya
   }
 }
 
@@ -189,7 +189,7 @@ c_3087 = {
 d_kuweizaoze = {
   2696.1.1 = {
     holder = 1000015
-    liege = 0
+    liege = k_estalia
   }
 }
 c_2862 = {
@@ -201,7 +201,7 @@ c_2862 = {
 c_2863 = {
   2696.1.1 = {
     holder = 1000015
-    liege = 0
+    liege = d_kuweizaoze
   }
 }
 c_2864 = {
@@ -219,7 +219,7 @@ c_2865 = {
 c_2866 = {
   2696.1.1 = {
     holder = 1000015
-    liege = 0
+    liege = d_kuweizaoze
   }
 }
 c_2867 = {
@@ -231,6 +231,6 @@ c_2867 = {
 c_2868 = {
   2696.1.1 = {
     holder = 1000015
-    liege = 0
+    liege = d_kuweizaoze
   }
 }

@@ -4,13 +4,13 @@
 ##suotigezhiji
 d_suotigezhiji = {
   2696.1.1 = {
-    holder = 1000175
-    liege = 0
+    holder = 3000039
+    liege = k_south_forest_kingdom
   }
 }
 c_3588 = {
   2696.1.1 = {
-    holder = 1002981
+    holder = 3000039
     liege = d_suotigezhiji
   }
 }
@@ -23,7 +23,7 @@ c_3589 = {
 c_3590 = {
   2696.1.1 = {
     holder = 1000175
-    liege = 0
+    liege = d_suotigezhiji
   }
 }
 c_3591 = {
@@ -41,7 +41,7 @@ c_3592 = {
 c_3593 = {
   2696.1.1 = {
     holder = 1000175
-    liege = 0
+    liege = d_suotigezhiji
   }
 }
 c_3517 = {
@@ -53,7 +53,7 @@ c_3517 = {
 c_3518 = {
   2696.1.1 = {
     holder = 1000175
-    liege = 0
+    liege = d_suotigezhiji
   }
 }
 c_3519 = {
@@ -79,7 +79,7 @@ c_3521 = {
 d_brass_desert = {
   2696.1.1 = {
     holder = 1000176
-    liege = 0
+    liege = k_south_forest_kingdom
   }
 }
 c_3537 = {
@@ -103,25 +103,25 @@ c_3539 = {
 c_3540 = {
   2696.1.1 = {
     holder = 1000176
-    liege = 0
+    liege = d_brass_desert
   }
 }
 c_3541 = {
   2696.1.1 = {
     holder = 1000176
-    liege = 0
+    liege = d_brass_desert
   }
 }
 c_3603 = {
   2696.1.1 = {
     holder = 1000176
-    liege = 0
+    liege = d_brass_desert
   }
 }
 c_3604 = {
   2696.1.1 = {
     holder = 1000176
-    liege = 0
+    liege = d_brass_desert
   }
 }
 c_3623 = {
@@ -165,7 +165,7 @@ c_441 = {
 d_lost_valley = {
   2696.1.1 = {
     holder = 1000177
-    liege = 0
+    liege = k_south_forest_kingdom
   }
 }
 c_3578 = {
@@ -189,7 +189,7 @@ c_3580 = {
 c_3581 = {
   2696.1.1 = {
     holder = 1000177
-    liege = 0
+    liege = d_lost_valley
   }
 }
 c_3582 = {
@@ -201,7 +201,7 @@ c_3582 = {
 c_3583 = {
   2696.1.1 = {
     holder = 1000177
-    liege = 0
+    liege = d_lost_valley
   }
 }
 c_3584 = {
@@ -213,7 +213,7 @@ c_3584 = {
 c_3612 = {
   2696.1.1 = {
     holder = 1000177
-    liege = 0
+    liege = d_lost_valley
   }
 }
 c_3613 = {
@@ -231,7 +231,7 @@ c_3614 = {
 c_3615 = {
   2696.1.1 = {
     holder = 1000177
-    liege = 0
+    liege = d_lost_valley
   }
 }
 c_3616 = {
@@ -287,7 +287,7 @@ c_3565 = {
 d_headhunter_jungle = {
   2696.1.1 = {
     holder = 1000178
-    liege = 0
+    liege = k_south_forest_kingdom
   }
 }
 c_513 = {
@@ -299,7 +299,7 @@ c_513 = {
 c_324 = {
   2696.1.1 = {
     holder = 1000178
-    liege = 0
+    liege = d_headhunter_jungle
   }
 }
 c_199 = {
@@ -323,7 +323,7 @@ c_274 = {
 c_628 = {
   2696.1.1 = {
     holder = 1000178
-    liege = 0
+    liege = d_headhunter_jungle
   }
 }
 c_580 = {
@@ -347,7 +347,7 @@ c_530 = {
 c_161 = {
   2696.1.1 = {
     holder = 1000178
-    liege = 0
+    liege = d_headhunter_jungle
   }
 }
 c_331 = {

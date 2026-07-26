@@ -4,13 +4,13 @@
 ##haiguiqundao
 d_haiguiqundao = {
   2696.1.1 = {
-    holder = 1000170
-    liege = 0
+    holder = 3000059
+    liege = k_central_lush_kingdom
   }
 }
 c_3337 = {
   2696.1.1 = {
-    holder = 1002909
+    holder = 3000038
     liege = d_haiguiqundao
   }
 }
@@ -41,13 +41,13 @@ c_3341 = {
 c_3342 = {
   2696.1.1 = {
     holder = 1000170
-    liege = 0
+    liege = d_haiguiqundao
   }
 }
 c_3343 = {
   2696.1.1 = {
     holder = 1000170
-    liege = 0
+    liege = d_haiguiqundao
   }
 }
 c_3344 = {
@@ -131,7 +131,7 @@ c_3431 = {
 c_3494 = {
   2696.1.1 = {
     holder = 1000170
-    liege = 0
+    liege = d_haiguiqundao
   }
 }
 c_3495 = {
@@ -205,7 +205,7 @@ c_3494 = {
 d_kuiweizhahe = {
   2696.1.1 = {
     holder = 1000171
-    liege = 0
+    liege = k_central_lush_kingdom
   }
 }
 c_3438 = {
@@ -265,7 +265,7 @@ c_3446 = {
 c_3447 = {
   2696.1.1 = {
     holder = 1000171
-    liege = 0
+    liege = d_kuiweizhahe
   }
 }
 c_3448 = {
@@ -277,7 +277,7 @@ c_3448 = {
 c_3449 = {
   2696.1.1 = {
     holder = 1000171
-    liege = 0
+    liege = d_kuiweizhahe
   }
 }
 c_3450 = {
@@ -307,7 +307,7 @@ c_3530 = {
 c_3531 = {
   2696.1.1 = {
     holder = 1000171
-    liege = 0
+    liege = d_kuiweizhahe
   }
 }
 c_3532 = {
@@ -331,7 +331,7 @@ c_3534 = {
 c_3535 = {
   2696.1.1 = {
     holder = 1000171
-    liege = 0
+    liege = d_kuiweizhahe
   }
 }
 
@@ -339,7 +339,7 @@ c_3535 = {
 d_blood_summoners = {
   2696.1.1 = {
     holder = 1000172
-    liege = 0
+    liege = k_central_lush_kingdom
   }
 }
 c_3400 = {
@@ -357,7 +357,7 @@ c_3401 = {
 c_3402 = {
   2696.1.1 = {
     holder = 1000172
-    liege = 0
+    liege = d_blood_summoners
   }
 }
 c_3403 = {
@@ -429,13 +429,13 @@ c_3498 = {
 c_3499 = {
   2696.1.1 = {
     holder = 1000172
-    liege = 0
+    liege = d_blood_summoners
   }
 }
 c_439 = {
   2696.1.1 = {
     holder = 1000172
-    liege = 0
+    liege = d_blood_summoners
   }
 }
 c_518 = {
@@ -461,25 +461,25 @@ c_353 = {
 d_huoshanqundao = {
   2696.1.1 = {
     holder = 1000173
-    liege = 0
+    liege = k_central_lush_kingdom
   }
 }
 c_454 = {
   2696.1.1 = {
     holder = 1000173
-    liege = 0
+    liege = d_huoshanqundao
   }
 }
 c_248 = {
   2696.1.1 = {
     holder = 1000173
-    liege = 0
+    liege = d_huoshanqundao
   }
 }
 c_265 = {
   2696.1.1 = {
     holder = 1000173
-    liege = 0
+    liege = d_huoshanqundao
   }
 }
 
@@ -487,7 +487,7 @@ c_265 = {
 d_kings_jungle = {
   2696.1.1 = {
     holder = 1000174
-    liege = 0
+    liege = k_central_lush_kingdom
   }
 }
 c_3374 = {
@@ -517,7 +517,7 @@ c_3377 = {
 c_3378 = {
   2696.1.1 = {
     holder = 1000174
-    liege = 0
+    liege = d_kings_jungle
   }
 }
 c_3379 = {
@@ -541,7 +541,7 @@ c_3435 = {
 c_3436 = {
   2696.1.1 = {
     holder = 1000174
-    liege = 0
+    liege = d_kings_jungle
   }
 }
 c_3437 = {
@@ -565,7 +565,7 @@ c_3356 = {
 c_91 = {
   2696.1.1 = {
     holder = 1000174
-    liege = 0
+    liege = d_kings_jungle
   }
 }
 c_70 = {

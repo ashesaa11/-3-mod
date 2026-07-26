@@ -4,13 +4,13 @@
 ##gangtieshanmai
 d_iron_mts = {
   2696.1.1 = {
-    holder = 1000149
-    liege = 0
+    holder = 3000020
+    liege = k_realms_of_terror
   }
 }
 c_883 = {
   2696.1.1 = {
-    holder = 1002475
+    holder = 3000020
     liege = d_iron_mts
   }
 }
@@ -41,13 +41,13 @@ c_887 = {
 c_888 = {
   2696.1.1 = {
     holder = 1000149
-    liege = 0
+    liege = d_iron_mts
   }
 }
 c_889 = {
   2696.1.1 = {
     holder = 1000149
-    liege = 0
+    liege = d_iron_mts
   }
 }
 c_890 = {
@@ -95,13 +95,13 @@ c_1102 = {
 c_1103 = {
   2696.1.1 = {
     holder = 1000149
-    liege = 0
+    liege = d_iron_mts
   }
 }
 c_1104 = {
   2696.1.1 = {
     holder = 1000149
-    liege = 0
+    liege = d_iron_mts
   }
 }
 c_1105 = {
@@ -121,7 +121,7 @@ c_1106 = {
 d_black_prison = {
   2696.1.1 = {
     holder = 1000150
-    liege = 0
+    liege = k_realms_of_terror
   }
 }
 c_1092 = {
@@ -193,7 +193,7 @@ c_142 = {
 c_126 = {
   2696.1.1 = {
     holder = 1000150
-    liege = 0
+    liege = d_black_prison
   }
 }
 c_476 = {
@@ -259,7 +259,7 @@ c_1241 = {
 c_1242 = {
   2696.1.1 = {
     holder = 1000150
-    liege = 0
+    liege = d_black_prison
   }
 }
 c_1243 = {
@@ -319,7 +319,7 @@ c_1251 = {
 c_1252 = {
   2696.1.1 = {
     holder = 1000150
-    liege = 0
+    liege = d_black_prison
   }
 }
 c_1253 = {
@@ -501,7 +501,7 @@ c_1657 = {
 d_lizhuahaian = {
   2696.1.1 = {
     holder = 1000151
-    liege = 0
+    liege = k_realms_of_terror
   }
 }
 c_1403 = {
@@ -537,7 +537,7 @@ c_1407 = {
 c_1489 = {
   2696.1.1 = {
     holder = 1000151
-    liege = 0
+    liege = d_lizhuahaian
   }
 }
 c_1490 = {
@@ -579,7 +579,7 @@ c_1495 = {
 c_1496 = {
   2696.1.1 = {
     holder = 1000151
-    liege = 0
+    liege = d_lizhuahaian
   }
 }
 c_1349 = {
@@ -603,7 +603,7 @@ c_1351 = {
 c_1352 = {
   2696.1.1 = {
     holder = 1000151
-    liege = 0
+    liege = d_lizhuahaian
   }
 }
 c_1353 = {
@@ -635,7 +635,7 @@ c_1656 = {
 d_liedao = {
   2696.1.1 = {
     holder = 1000152
-    liege = 0
+    liege = k_realms_of_terror
   }
 }
 c_1368 = {
@@ -659,7 +659,7 @@ c_1364 = {
 c_1408 = {
   2696.1.1 = {
     holder = 1000152
-    liege = 0
+    liege = d_liedao
   }
 }
 c_1520 = {
@@ -671,7 +671,7 @@ c_1520 = {
 c_1365 = {
   2696.1.1 = {
     holder = 1000152
-    liege = 0
+    liege = d_liedao
   }
 }
 c_1366 = {
@@ -683,7 +683,7 @@ c_1366 = {
 c_1367 = {
   2696.1.1 = {
     holder = 1000152
-    liege = 0
+    liege = d_liedao
   }
 }
 
@@ -691,7 +691,7 @@ c_1367 = {
 d_pobaizhidi = {
   2696.1.1 = {
     holder = 1000153
-    liege = 0
+    liege = k_realms_of_terror
   }
 }
 c_1001 = {
@@ -721,7 +721,7 @@ c_1004 = {
 c_1005 = {
   2696.1.1 = {
     holder = 1000153
-    liege = 0
+    liege = d_pobaizhidi
   }
 }
 c_1006 = {
@@ -751,7 +751,7 @@ c_1211 = {
 c_1212 = {
   2696.1.1 = {
     holder = 1000153
-    liege = 0
+    liege = d_pobaizhidi
   }
 }
 c_1213 = {
@@ -781,7 +781,7 @@ c_130 = {
 c_450 = {
   2696.1.1 = {
     holder = 1000153
-    liege = 0
+    liege = d_pobaizhidi
   }
 }
 c_594 = {
@@ -795,13 +795,13 @@ c_594 = {
 d_huagangyanqiuling = {
   2696.1.1 = {
     holder = 1000154
-    liege = 0
+    liege = k_realms_of_terror
   }
 }
 c_1158 = {
   2696.1.1 = {
     holder = 1000154
-    liege = 0
+    liege = d_huagangyanqiuling
   }
 }
 c_1159 = {
@@ -813,7 +813,7 @@ c_1159 = {
 c_1160 = {
   2696.1.1 = {
     holder = 1000154
-    liege = 0
+    liege = d_huagangyanqiuling
   }
 }
 c_1161 = {
@@ -837,13 +837,13 @@ c_1163 = {
 c_1164 = {
   2696.1.1 = {
     holder = 1000154
-    liege = 0
+    liege = d_huagangyanqiuling
   }
 }
 c_1165 = {
   2696.1.1 = {
     holder = 1000154
-    liege = 0
+    liege = d_huagangyanqiuling
   }
 }
 c_1023 = {
@@ -911,7 +911,7 @@ c_502 = {
 d_morilindi = {
   2696.1.1 = {
     holder = 1000155
-    liege = 0
+    liege = k_realms_of_terror
   }
 }
 c_1685 = {
@@ -1031,7 +1031,7 @@ c_1671 = {
 c_1672 = {
   2696.1.1 = {
     holder = 1000155
-    liege = 0
+    liege = d_morilindi
   }
 }
 c_1673 = {
@@ -1079,7 +1079,7 @@ c_1573 = {
 c_1574 = {
   2696.1.1 = {
     holder = 1000155
-    liege = 0
+    liege = d_morilindi
   }
 }
 c_1969 = {
@@ -1109,7 +1109,7 @@ c_1836 = {
 c_1829 = {
   2696.1.1 = {
     holder = 1000155
-    liege = 0
+    liege = d_morilindi
   }
 }
 c_1780 = {
@@ -1151,6 +1151,6 @@ c_1923 = {
 c_1924 = {
   2696.1.1 = {
     holder = 1000155
-    liege = 0
+    liege = d_morilindi
   }
 }

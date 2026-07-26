@@ -4,13 +4,13 @@
 ##yantianaiqiu
 d_yantianaiqiu = {
   2696.1.1 = {
-    holder = 1000118
-    liege = 0
+    holder = 3000035
+    liege = k_eastern_wastes
   }
 }
 c_1174 = {
   2696.1.1 = {
-    holder = 1001749
+    holder = 3000035
     liege = d_yantianaiqiu
   }
 }
@@ -23,7 +23,7 @@ c_1175 = {
 c_1176 = {
   2696.1.1 = {
     holder = 1000118
-    liege = 0
+    liege = d_yantianaiqiu
   }
 }
 c_1177 = {
@@ -47,7 +47,7 @@ c_1179 = {
 c_1180 = {
   2696.1.1 = {
     holder = 1000118
-    liege = 0
+    liege = d_yantianaiqiu
   }
 }
 c_1181 = {
@@ -71,7 +71,7 @@ c_1183 = {
 c_1184 = {
   2696.1.1 = {
     holder = 1000118
-    liege = 0
+    liege = d_yantianaiqiu
   }
 }
 c_1185 = {
@@ -265,7 +265,7 @@ c_1344 = {
 d_dongbucaoyuan = {
   2696.1.1 = {
     holder = 1000119
-    liege = 0
+    liege = k_eastern_wastes
   }
 }
 c_1369 = {
@@ -277,13 +277,13 @@ c_1369 = {
 c_1370 = {
   2696.1.1 = {
     holder = 1000119
-    liege = 0
+    liege = d_dongbucaoyuan
   }
 }
 c_1371 = {
   2696.1.1 = {
     holder = 1000119
-    liege = 0
+    liege = d_dongbucaoyuan
   }
 }
 c_1372 = {
@@ -343,7 +343,7 @@ c_1464 = {
 c_1465 = {
   2696.1.1 = {
     holder = 1000119
-    liege = 0
+    liege = d_dongbucaoyuan
   }
 }
 c_1466 = {
@@ -417,7 +417,7 @@ c_1476 = {
 d_red_earth_wastes = {
   2696.1.1 = {
     holder = 1000120
-    liege = 0
+    liege = k_eastern_wastes
   }
 }
 c_1521 = {
@@ -435,7 +435,7 @@ c_1522 = {
 c_1523 = {
   2696.1.1 = {
     holder = 1000120
-    liege = 0
+    liege = d_red_earth_wastes
   }
 }
 c_1524 = {
@@ -525,7 +525,7 @@ c_524 = {
 c_194 = {
   2696.1.1 = {
     holder = 1000120
-    liege = 0
+    liege = d_red_earth_wastes
   }
 }
 c_334 = {
@@ -537,13 +537,13 @@ c_334 = {
 c_549 = {
   2696.1.1 = {
     holder = 1000120
-    liege = 0
+    liege = d_red_earth_wastes
   }
 }
 c_254 = {
   2696.1.1 = {
     holder = 1000120
-    liege = 0
+    liege = d_red_earth_wastes
   }
 }
 c_549 = {
