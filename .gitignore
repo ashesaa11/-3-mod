@@ -18,3 +18,8 @@
 # OS files
 .DS_Store
 Thumbs.db
+
+# Dev tools (not part of mod)
+tools/
+__pycache__/
+*.pyc
