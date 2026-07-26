@@ -110,6 +110,11 @@ gfx/map/map_object_data, map_data
 | **本地化文件缺少语言头崩溃** | yml 文件有 BOM 但缺少 `l_simp_chinese:` 首行，引擎报 "outside of a language" 后崩溃 | 确保每个 yml 文件第一行（BOM 后）是 `l_simp_chinese:` 或 `l_english:`，无前导空格 |
 | **flavorization 不支持 `cultures =` 字段** | 头衔 flavorization 只认 `heritages =`，写 `cultures =` 会被静默忽略，头衔回退为默认"伯爵" | 所有 flavorization 条目必须用 `heritages = { heritage_X }`；若需按文化区分，必须给每个文化独立 heritage |
 | **剧本选择页空白** | bookmark 背景图命名必须是 `bm_[bookmark_key].dds`（如 `bm_end_times.dds`），放在 `gfx/interface/bookmarks/`；vanilla 的 `_default.dds` 只有 384 字节是透明占位，不能用 | 复制一个真实的 vanilla bookmark .dds（~1MB）作为占位图 |
+| **头衔历史日期 ≥ 角色出生日期导致崩溃** | 角色 2695.4.21 出生，但头衔历史写 2695.1.1 holder=该角色，引擎在角色不存在时解引用空指针 | 头衔 holder 日期必须**严格晚于**角色出生日期；建议公爵/伯爵用游戏开始日期（2696.1.1），帝国/王国用更早日期（2694.1.1） |
+| **liege 目标头衔无持有者导致附庸独立** | 公爵写 `liege = k_xxx`，但 k_xxx 没有 holder 或 holder 日期晚于公爵日期，引擎无法建立附庸链 | liege 指向的头衔必须有 holder 且日期**早于**附庸的日期；或者 liege 直接指向帝国/霸权级别（跳过王国） |
+| **ZZ 覆盖机制不可靠** | `zz_` 前缀文件理论上后加载覆盖 `TW_` 文件，但实际游戏中部分覆盖不生效（原因不明），导致公爵 liege=0 未被修正 | 不要依赖 ZZ 覆盖修正 TW 源文件的数据；直接在 TW 源文件写正确的 holder/liege |
+| **language pillar 缺少 color 字段崩溃** | 自定义 language pillar 没有 `color = X` 字段，引擎在 culture_trait.cpp:597 报 "Pillar is a language so it should have a color" 后崩溃 | 所有 language 类型 pillar 必须有 `color = X`（用 vanilla 已有的颜色名如 chinese/greek/norse 等）；heritage 类型不需要 |
+| **角色文件括号不平衡导致后续角色全部丢失** | 一个角色块缺少关闭 `}`，解析器把后续所有角色当作该块内容吞掉，error.log 报 "no such character" | 修改 zzz_lore_characters.txt 后必须验证括号平衡（opens == closes）；特别注意含 employer/death 等子块的角色 |
 | **tradition 本地化显示为 key** | tradition 本地化 key 格式必须是 `tradition_X_name`（带 `_name` 后缀），不是 `tradition_X` | 对照 vanilla：`tradition_chivalry_name: "骑士精神"` |
 | **帝国/王国不显示** | title history 中 kingdom 写了 `liege = 0`（强制独立），导致其 parent empire 无附庸、不显示 | kingdom 的 liege 应指向其 parent empire（如 `liege = e_naggaroth`），或删除 liege 字段让 landed_titles 层级自动生效 |
 | **种族特质/王朝传承显示为 key** | 新增的 creature_X trait 和 dynasty perk track 从未添加本地化条目 | 每新增一个 trait/perk 必须同步添加 `trait_X: "名称"` 和 `track_key: "名称"` 到本地化 yml |
