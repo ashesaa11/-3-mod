@@ -229,6 +229,7 @@
 	trait = calm
 	trait = patient
 	trait = diligent
+	trait = immortal
 	1500.1.1 = {
 		birth = yes
 	}
@@ -248,6 +249,7 @@
 	trait = creaturh_china
 	trait = brave
 	trait = diligent
+	trait = immortal
 	1800.1.1 = {
 		birth = yes
 	}
@@ -267,6 +269,7 @@
 	trait = creaturh_china
 	trait = gregarious
 	trait = diligent
+	trait = immortal
 	1800.1.1 = {
 		birth = yes
 	}
@@ -1259,6 +1262,7 @@
 	trait = creaturh_china
 	trait = calm
 	trait = diligent
+	trait = immortal
 	1800.1.1 = {
 		birth = yes
 	}
@@ -1278,6 +1282,7 @@
 	trait = creaturh_china
 	trait = wrathful
 	trait = brave
+	trait = immortal
 	1800.1.1 = {
 		birth = yes
 	}
