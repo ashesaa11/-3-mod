@@ -114,6 +114,7 @@ gfx/map/map_object_data, map_data
 | **帝国/王国不显示** | title history 中 kingdom 写了 `liege = 0`（强制独立），导致其 parent empire 无附庸、不显示 | kingdom 的 liege 应指向其 parent empire（如 `liege = e_naggaroth`），或删除 liege 字段让 landed_titles 层级自动生效 |
 | **种族特质/王朝传承显示为 key** | 新增的 creature_X trait 和 dynasty perk track 从未添加本地化条目 | 每新增一个 trait/perk 必须同步添加 `trait_X: "名称"` 和 `track_key: "名称"` 到本地化 yml |
 | **宗教缺少圣地定义导致运行 bug** | faith 引用的 holy_site 在 `common/religion/holy_sites/` 中未定义，引擎访问空指针 | 每个 faith 引用的 holy_site 必须在 holy_sites 目录有对应定义（含 county 和 character_modifier）；新增 faith 时必须同步创建圣地 |
+| **宗教名称显示为 key（缺 _adj）** | 宗教本地化需要 `_name` + `_adj` + `_desc` 三个 key，缺 `_adj` 会在宗教界面显示 raw key | 每个 religion 和 faith 都必须有 `X: "名称"` + `X_adj: "形容词"` + `X_desc: "描述"` 三条本地化 |
 | **dynasty perk 本地化 key 格式** | 游戏期望 `track_name`/`track_desc`/`perk_X_name`/`perk_X_desc` 后缀，不带后缀的 key 无效 | 对照 vanilla：`ep1_culture_legacy_track_name`、`ep1_culture_legacy_1_name`；图标放在 `gfx/interface/icons/dynasty/[track_name].dds` |
 
 ### 已知非阻塞错误（可安全忽略）
