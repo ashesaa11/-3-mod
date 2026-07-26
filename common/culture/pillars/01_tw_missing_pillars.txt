@@ -130,35 +130,123 @@ heritage_chaos_dwarf = {
 	audio_parameter = european
 }
 
-
-	color = chinese
+language_cathay = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_cathay
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = chinese
+}
 
-
-	color = greek
+language_elf = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_elf
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = greek
+}
 
-
-	color = ancient_egyptian
+language_tomb_kings = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_tomb_kings
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = ancient_egyptian
+}
 
-
-	color = romanian
+language_vampire_coast = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_vampire_coast
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = romanian
+}
 
-
-	color = nahuatl
+language_lizardmen = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_lizardmen
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = nahuatl
+}
 
-
-	color = french
+language_bretonnia = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_bretonnia
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = french
+}
 
-
-	color = mongol
+language_ogre = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_ogre
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = mongol
+}
 
-
-	color = norse
+language_khorne = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_khorne
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = norse
+}
 
-
-	color = greek
+language_slaanesh = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_slaanesh
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = greek
+}
 
-
-	color = latin
+language_chaos_daemon = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_chaos_daemon
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = latin
+}
 
-
-	color = assyrian
+language_chaos_dwarf = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_chaos_dwarf
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = assyrian
+}
