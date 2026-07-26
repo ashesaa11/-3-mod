@@ -5,7 +5,7 @@
 d_yantianaiqiu = {
   2696.1.1 = {
     holder = 3000035
-    liege = k_eastern_wastes
+    liege = e_chaos_wastes
   }
 }
 c_1174 = {
@@ -265,7 +265,7 @@ c_1344 = {
 d_dongbucaoyuan = {
   2696.1.1 = {
     holder = 1000119
-    liege = k_eastern_wastes
+    liege = e_chaos_wastes
   }
 }
 c_1369 = {
@@ -417,7 +417,7 @@ c_1476 = {
 d_red_earth_wastes = {
   2696.1.1 = {
     holder = 1000120
-    liege = k_eastern_wastes
+    liege = e_chaos_wastes
   }
 }
 c_1521 = {

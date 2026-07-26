@@ -4,8 +4,8 @@
 ##awalong
 d_avalon = {
   2696.1.1 = {
-    holder = 3000047
-    liege = k_central_kingdom
+    holder = 3000015
+    liege = e_ulthuan
   }
 }
 c_2241 = {
@@ -103,7 +103,7 @@ c_2153 = {
 d_ailiang = {
   2696.1.1 = {
     holder = 1000196
-    liege = k_central_kingdom
+    liege = e_ulthuan
   }
 }
 c_2278 = {
@@ -189,7 +189,7 @@ c_2220 = {
 d_yitaien = {
   2696.1.1 = {
     holder = 1000197
-    liege = k_central_kingdom
+    liege = e_ulthuan
   }
 }
 c_355 = {
@@ -281,7 +281,7 @@ c_542 = {
 d_safurui = {
   2696.1.1 = {
     holder = 1000198
-    liege = k_central_kingdom
+    liege = e_ulthuan
   }
 }
 c_2518 = {
@@ -421,7 +421,7 @@ c_2522 = {
 d_menwei = {
   2696.1.1 = {
     holder = 1000199
-    liege = k_central_kingdom
+    liege = e_ulthuan
   }
 }
 c_2207 = {

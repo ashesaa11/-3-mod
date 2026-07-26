@@ -5,7 +5,7 @@
 d_warpstone_desert = {
   2696.1.1 = {
     holder = 3000014
-    liege = k_western_protectorate
+    liege = h_china
   }
 }
 c_2082 = {
@@ -223,7 +223,7 @@ c_2116 = {
 d_golden_wastes = {
   2696.1.1 = {
     holder = 1000137
-    liege = k_western_protectorate
+    liege = h_china
   }
 }
 c_2532 = {
@@ -519,7 +519,7 @@ c_2572 = {
 d_tianlilietu = {
   2696.1.1 = {
     holder = 1000138
-    liege = k_western_protectorate
+    liege = h_china
   }
 }
 c_2930 = {

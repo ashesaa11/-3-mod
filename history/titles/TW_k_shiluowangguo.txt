@@ -5,7 +5,7 @@
 d_kaochenpingyuan = {
   2696.1.1 = {
     holder = 3000041
-    liege = k_lost_kingdom
+    liege = e_lustria
   }
 }
 c_489 = {
@@ -121,7 +121,7 @@ c_558 = {
 d_yeshenlinlu = {
   2696.1.1 = {
     holder = 1000180
-    liege = k_lost_kingdom
+    liege = e_lustria
   }
 }
 c_3650 = {
@@ -177,7 +177,7 @@ c_600 = {
 d_posuiqundao = {
   2696.1.1 = {
     holder = 1000181
-    liege = k_lost_kingdom
+    liege = e_lustria
   }
 }
 c_3654 = {

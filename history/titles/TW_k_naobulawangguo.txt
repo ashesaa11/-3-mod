@@ -5,7 +5,7 @@
 d_long_tusk_road = {
   2696.1.1 = {
     holder = 3000032
-    liege = k_nagash_izar
+    liege = e_ogre_kingdoms
   }
 }
 c_2583 = {
@@ -243,7 +243,7 @@ d_guntansanjiaozhou = {
 d_nagash_country = {
   2696.1.1 = {
     holder = 1000126
-    liege = k_nagash_izar
+    liege = e_ogre_kingdoms
   }
 }
 c_2812 = {
@@ -563,7 +563,7 @@ c_479 = {
 d_dragon_isles = {
   2696.1.1 = {
     holder = 1000127
-    liege = k_nagash_izar
+    liege = e_ogre_kingdoms
   }
 }
 c_3288 = {

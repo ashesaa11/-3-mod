@@ -4,8 +4,8 @@
 ##tilier
 d_tilea_duchy = {
   2696.1.1 = {
-    holder = 1000016
-    liege = k_tilea
+    holder = 1000014
+    liege = e_southern_realms
   }
 }
 c_2886 = {

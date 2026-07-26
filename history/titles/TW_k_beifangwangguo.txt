@@ -5,7 +5,7 @@
 d_naglfari_mts = {
   2696.1.1 = {
     holder = 3000029
-    liege = k_northern_kingdom
+    liege = e_norsca
   }
 }
 c_853 = {
@@ -103,7 +103,7 @@ c_790 = {
 d_hell_peaks = {
   2696.1.1 = {
     holder = 1000062
-    liege = k_northern_kingdom
+    liege = e_norsca
   }
 }
 c_792 = {
@@ -183,7 +183,7 @@ c_713 = {
 d_vanaheim_mts = {
   2696.1.1 = {
     holder = 1000063
-    liege = k_northern_kingdom
+    liege = e_norsca
   }
 }
 c_813 = {
@@ -413,7 +413,7 @@ c_874 = {
 d_ice_fang_mts = {
   2696.1.1 = {
     holder = 1000064
-    liege = k_northern_kingdom
+    liege = e_norsca
   }
 }
 c_1206 = {

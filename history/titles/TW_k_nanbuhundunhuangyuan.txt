@@ -5,7 +5,7 @@
 d_binghuopingyuan = {
   2696.1.1 = {
     holder = 3000070
-    liege = k_south_chaos_wastes
+    liege = e_south_chaos_wastes
   }
 }
 c_3691 = {
@@ -157,7 +157,7 @@ c_3695 = {
 d_southern_wastes = {
   2696.1.1 = {
     holder = 1000183
-    liege = k_south_chaos_wastes
+    liege = e_south_chaos_wastes
   }
 }
 c_3681 = {
@@ -357,7 +357,7 @@ c_552 = {
 d_wudibingchuan = {
   2696.1.1 = {
     holder = 1000184
-    liege = k_south_chaos_wastes
+    liege = e_south_chaos_wastes
   }
 }
 c_3708 = {
@@ -557,7 +557,7 @@ c_3710 = {
 d_demon_forest = {
   2696.1.1 = {
     holder = 1000185
-    liege = k_south_chaos_wastes
+    liege = e_south_chaos_wastes
   }
 }
 c_3697 = {

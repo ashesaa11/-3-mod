@@ -4,8 +4,8 @@
 ##xuezhao
 d_xuezhao = {
   2696.1.1 = {
-    holder = 3000055
-    liege = k_central_wastes
+    holder = 3000033
+    liege = e_chaos_wastes
   }
 }
 c_743 = {
@@ -235,7 +235,7 @@ c_812 = {
 d_ancient_sea_road = {
   2696.1.1 = {
     holder = 1000114
-    liege = k_central_wastes
+    liege = e_chaos_wastes
   }
 }
 c_900 = {
@@ -519,7 +519,7 @@ c_1076 = {
 d_kadesh = {
   2696.1.1 = {
     holder = 1000115
-    liege = k_central_wastes
+    liege = e_chaos_wastes
   }
 }
 c_726 = {
@@ -701,7 +701,7 @@ c_933 = {
 d_chimera_heights = {
   2696.1.1 = {
     holder = 1000116
-    liege = k_central_wastes
+    liege = e_chaos_wastes
   }
 }
 c_961 = {
@@ -865,7 +865,7 @@ c_1234 = {
 d_east_road = {
   2696.1.1 = {
     holder = 1000117
-    liege = k_central_wastes
+    liege = e_chaos_wastes
   }
 }
 c_1130 = {

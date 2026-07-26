@@ -5,7 +5,7 @@
 d_giant_home_mts = {
   2696.1.1 = {
     holder = 3000030
-    liege = k_troll_country
+    liege = e_norsca
   }
 }
 c_828 = {
@@ -127,7 +127,7 @@ c_908 = {
 d_troll_mts = {
   2696.1.1 = {
     holder = 1000059
-    liege = k_troll_country
+    liege = e_norsca
   }
 }
 c_850 = {
@@ -231,7 +231,7 @@ c_955 = {
 d_hell_mts = {
   2696.1.1 = {
     holder = 1000060
-    liege = k_troll_country
+    liege = e_norsca
   }
 }
 c_694 = {

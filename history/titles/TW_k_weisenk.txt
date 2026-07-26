@@ -5,7 +5,7 @@
 d_wissenland = {
   2696.1.1 = {
     holder = 3000004
-    liege = k_wissenland
+    liege = e_hre
   }
 }
 c_2173 = {
@@ -61,7 +61,7 @@ c_2383 = {
 d_aveheim = {
   2696.1.1 = {
     holder = 3000044
-    liege = k_wissenland
+    liege = e_hre
   }
 }
 c_2222 = {
@@ -141,7 +141,7 @@ c_2388 = {
 d_solland = {
   2696.1.1 = {
     holder = 1000046
-    liege = k_wissenland
+    liege = e_hre
   }
 }
 c_2414 = {
@@ -185,7 +185,7 @@ c_2420 = {
 d_suoeryaosai = {
   2696.1.1 = {
     holder = 1000047
-    liege = k_wissenland
+    liege = e_hre
   }
 }
 c_2507 = {
@@ -199,7 +199,7 @@ c_2507 = {
 d_moot = {
   2696.1.1 = {
     holder = 1000048
-    liege = k_wissenland
+    liege = e_hre
   }
 }
 c_2154 = {

@@ -5,7 +5,7 @@
 d_bright_moon = {
   2696.1.1 = {
     holder = 3000066
-    liege = k_eastmark
+    liege = h_china
   }
 }
 c_2246 = {
@@ -247,7 +247,7 @@ c_2452 = {
 d_tianhu = {
   2696.1.1 = {
     holder = 1000134
-    liege = k_eastmark
+    liege = h_china
   }
 }
 c_2608 = {
@@ -321,7 +321,7 @@ c_2550 = {
 d_yujiangsanjiaozhou = {
   2696.1.1 = {
     holder = 1000135
-    liege = k_eastmark
+    liege = h_china
   }
 }
 c_390 = {

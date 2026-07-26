@@ -5,7 +5,7 @@
 d_north_sylvania = {
   2696.1.1 = {
     holder = 3000006
-    liege = k_sylvania
+    liege = e_hre
   }
 }
 c_1996 = {
@@ -85,7 +85,7 @@ c_1857 = {
 d_south_sylvania = {
   2696.1.1 = {
     holder = 3000046
-    liege = k_sylvania
+    liege = e_hre
   }
 }
 c_2284 = {

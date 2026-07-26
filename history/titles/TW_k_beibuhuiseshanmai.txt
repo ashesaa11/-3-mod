@@ -4,8 +4,8 @@
 ##jianfengaikou
 d_peak_pass = {
   2696.1.1 = {
-    holder = 3000050
-    liege = k_north_gray_mts
+    holder = 3000023
+    liege = e_worlds_edge_mts
   }
 }
 c_1849 = {
@@ -61,7 +61,7 @@ c_1910 = {
 d_north_worlds_edge = {
   2696.1.1 = {
     holder = 1000028
-    liege = k_north_gray_mts
+    liege = e_worlds_edge_mts
   }
 }
 c_1599 = {
@@ -267,7 +267,7 @@ c_1283 = {
 d_grom_mts = {
   2696.1.1 = {
     holder = 3000051
-    liege = k_north_gray_mts
+    liege = e_worlds_edge_mts
   }
 }
 c_956 = {

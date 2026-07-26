@@ -5,7 +5,7 @@
 d_mad_summoners = {
   2696.1.1 = {
     holder = 3000026
-    liege = k_nordland
+    liege = e_badlands
   }
 }
 c_3106 = {
@@ -127,7 +127,7 @@ c_3124 = {
 d_evil_lands = {
   2696.1.1 = {
     holder = 1000084
-    liege = k_nordland
+    liege = e_badlands
   }
 }
 c_2695 = {

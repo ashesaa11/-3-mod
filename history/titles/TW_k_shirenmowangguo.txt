@@ -4,8 +4,8 @@
 ##yuangujurenzhidi
 d_ancient_giant_land = {
   2696.1.1 = {
-    holder = 3000054
-    liege = k_ogre_kingdoms
+    holder = 3000031
+    liege = e_ogre_kingdoms
   }
 }
 c_1859 = {
@@ -187,7 +187,7 @@ c_1861 = {
 d_bone_road = {
   2696.1.1 = {
     holder = 1000122
-    liege = k_ogre_kingdoms
+    liege = e_ogre_kingdoms
   }
 }
 c_1972 = {
@@ -489,7 +489,7 @@ c_2379 = {
 d_aiton_mts = {
   2696.1.1 = {
     holder = 1000123
-    liege = k_ogre_kingdoms
+    liege = e_ogre_kingdoms
   }
 }
 c_2302 = {

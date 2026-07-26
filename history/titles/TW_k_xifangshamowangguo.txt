@@ -5,7 +5,7 @@
 d_bintiehaian = {
   2696.1.1 = {
     holder = 3000021
-    liege = k_western_desert
+    liege = e_naggaroth
   }
 }
 c_843 = {
@@ -175,7 +175,7 @@ c_1293 = {
 d_red_sands = {
   2696.1.1 = {
     holder = 1000157
-    liege = k_western_desert
+    liege = e_naggaroth
   }
 }
 c_1316 = {
@@ -375,7 +375,7 @@ c_1930 = {
 d_iron_sands = {
   2696.1.1 = {
     holder = 1000158
-    liege = k_western_desert
+    liege = e_naggaroth
   }
 }
 c_1963 = {

@@ -4,8 +4,8 @@
 ##haiguiqundao
 d_haiguiqundao = {
   2696.1.1 = {
-    holder = 3000059
-    liege = k_central_lush_kingdom
+    holder = 3000038
+    liege = e_lustria
   }
 }
 c_3337 = {
@@ -205,7 +205,7 @@ c_3494 = {
 d_kuiweizhahe = {
   2696.1.1 = {
     holder = 1000171
-    liege = k_central_lush_kingdom
+    liege = e_lustria
   }
 }
 c_3438 = {
@@ -339,7 +339,7 @@ c_3535 = {
 d_blood_summoners = {
   2696.1.1 = {
     holder = 1000172
-    liege = k_central_lush_kingdom
+    liege = e_lustria
   }
 }
 c_3400 = {
@@ -461,7 +461,7 @@ c_353 = {
 d_huoshanqundao = {
   2696.1.1 = {
     holder = 1000173
-    liege = k_central_lush_kingdom
+    liege = e_lustria
   }
 }
 c_454 = {
@@ -487,7 +487,7 @@ c_265 = {
 d_kings_jungle = {
   2696.1.1 = {
     holder = 1000174
-    liege = k_central_lush_kingdom
+    liege = e_lustria
   }
 }
 c_3374 = {

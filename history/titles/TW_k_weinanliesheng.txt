@@ -5,7 +5,7 @@
 d_tiantingheyuan = {
   2696.1.1 = {
     holder = 3000067
-    liege = k_southmark
+    liege = h_china
   }
 }
 c_2551 = {
@@ -217,7 +217,7 @@ c_2885 = {
 d_nongchangpendi = {
   2696.1.1 = {
     holder = 1000140
-    liege = k_southmark
+    liege = h_china
   }
 }
 c_2725 = {
@@ -513,7 +513,7 @@ c_106 = {
 d_lishan = {
   2696.1.1 = {
     holder = 1000141
-    liege = k_southmark
+    liege = h_china
   }
 }
 c_3029 = {

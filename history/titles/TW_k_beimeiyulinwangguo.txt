@@ -5,7 +5,7 @@
 d_titan_peaks = {
   2696.1.1 = {
     holder = 3000021
-    liege = k_north_lush_kingdom
+    liege = e_naggaroth
   }
 }
 c_2482 = {
@@ -289,7 +289,7 @@ c_312 = {
 d_qilianghaian = {
   2696.1.1 = {
     holder = 1000160
-    liege = k_north_lush_kingdom
+    liege = e_naggaroth
   }
 }
 c_2013 = {
@@ -495,7 +495,7 @@ c_382 = {
 d_huibaihaian = {
   2696.1.1 = {
     holder = 1002516
-    liege = k_north_lush_kingdom
+    liege = e_naggaroth
   }
 }
 c_2180 = {
@@ -659,7 +659,7 @@ c_2429 = {
 d_lusiqiyadixia = {
   2696.1.1 = {
     holder = 1000162
-    liege = k_north_lush_kingdom
+    liege = e_naggaroth
   }
 }
 c_2921 = {
@@ -775,7 +775,7 @@ c_383 = {
 d_dixiahaiang = {
   2696.1.1 = {
     holder = 1002515
-    liege = k_north_lush_kingdom
+    liege = e_naggaroth
   }
 }
 c_2807 = {
@@ -867,7 +867,7 @@ c_419 = {
 d_pahuaxia_jungle = {
   2696.1.1 = {
     holder = 1000164
-    liege = k_north_lush_kingdom
+    liege = e_naggaroth
   }
 }
 c_3004 = {

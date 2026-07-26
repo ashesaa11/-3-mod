@@ -5,7 +5,7 @@
 d_great_wall = {
   2696.1.1 = {
     holder = 3000013
-    liege = k_westmark
+    liege = h_china
   }
 }
 c_1799 = {
@@ -49,7 +49,7 @@ c_1783 = {
 d_yanbingyuan = {
   2696.1.1 = {
     holder = 1000129
-    liege = k_westmark
+    liege = h_china
   }
 }
 c_1788 = {
@@ -231,7 +231,7 @@ c_2131 = {
 d_jinjilu = {
   2696.1.1 = {
     holder = 1000130
-    liege = k_westmark
+    liege = h_china
   }
 }
 c_1837 = {
@@ -425,7 +425,7 @@ c_2078 = {
 d_xuanyuan = {
   2696.1.1 = {
     holder = 1000131
-    liege = k_westmark
+    liege = h_china
   }
 }
 c_413 = {
@@ -595,7 +595,7 @@ c_436 = {
 d_xiaoliulu = {
   2696.1.1 = {
     holder = 1000132
-    liege = k_westmark
+    liege = h_china
   }
 }
 c_1801 = {

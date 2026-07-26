@@ -5,7 +5,7 @@
 d_siliezhidi = {
   2696.1.1 = {
     holder = 3000069
-    liege = k_arabia
+    liege = e_nehekhara
   }
 }
 c_3348 = {
@@ -127,7 +127,7 @@ c_3430 = {
 d_arabian_coast = {
   2696.1.1 = {
     holder = 1000096
-    liege = k_arabia
+    liege = e_nehekhara
   }
 }
 c_3260 = {
@@ -201,7 +201,7 @@ c_90 = {
 d_assassin_land = {
   2696.1.1 = {
     holder = 1000097
-    liege = k_arabia
+    liege = e_nehekhara
   }
 }
 c_3290 = {
@@ -317,7 +317,7 @@ c_3422 = {
 d_arabian_desert = {
   2696.1.1 = {
     holder = 1000098
-    liege = k_arabia
+    liege = e_nehekhara
   }
 }
 c_3386 = {
@@ -409,7 +409,7 @@ c_3399 = {
 d_atalan_mts = {
   2696.1.1 = {
     holder = 1000099
-    liege = k_arabia
+    liege = e_nehekhara
   }
 }
 c_3306 = {

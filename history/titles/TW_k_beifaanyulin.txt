@@ -4,8 +4,8 @@
 ##ailamazhaozhe
 d_elama_summoners = {
   2696.1.1 = {
-    holder = 3000058
-    liege = k_northern_forests
+    holder = 3000040
+    liege = e_lustria
   }
 }
 c_3137 = {
@@ -91,7 +91,7 @@ c_503 = {
 d_ruxingconglin = {
   2696.1.1 = {
     holder = 1000166
-    liege = k_northern_forests
+    liege = e_lustria
   }
 }
 c_3173 = {
@@ -171,7 +171,7 @@ c_350 = {
 d_green_mist_jungle = {
   2696.1.1 = {
     holder = 1000167
-    liege = k_northern_forests
+    liege = e_lustria
   }
 }
 c_3189 = {
@@ -269,7 +269,7 @@ c_343 = {
 d_koujishangu = {
   2696.1.1 = {
     holder = 1000168
-    liege = k_northern_forests
+    liege = e_lustria
   }
 }
 c_3220 = {
@@ -457,7 +457,7 @@ c_3287 = {
 d_piranha_summoners = {
   2696.1.1 = {
     holder = 1000169
-    liege = k_northern_forests
+    liege = e_lustria
   }
 }
 c_3252 = {

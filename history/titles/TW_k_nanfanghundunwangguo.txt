@@ -5,7 +5,7 @@
 d_langye = {
   2696.1.1 = {
     holder = 3000037
-    liege = k_south_chaos_kingdom
+    liege = e_gash_kadarak
   }
 }
 c_2303 = {
@@ -169,7 +169,7 @@ c_2351 = {
 d_fallen_star_wastes = {
   2696.1.1 = {
     holder = 1000071
-    liege = k_south_chaos_kingdom
+    liege = e_gash_kadarak
   }
 }
 c_2469 = {
@@ -315,7 +315,7 @@ c_2671 = {
 d_tiger_wastes = {
   2696.1.1 = {
     holder = 1000072
-    liege = k_south_chaos_kingdom
+    liege = e_gash_kadarak
   }
 }
 c_2672 = {
@@ -461,7 +461,7 @@ c_2694 = {
 d_haigupingyuan = {
   2696.1.1 = {
     holder = 1000073
-    liege = k_south_chaos_kingdom
+    liege = e_gash_kadarak
   }
 }
 c_2916 = {
@@ -577,7 +577,7 @@ c_371 = {
 d_siyanliekou = {
   2696.1.1 = {
     holder = 1000074
-    liege = k_south_chaos_kingdom
+    liege = e_gash_kadarak
   }
 }
 c_2192 = {

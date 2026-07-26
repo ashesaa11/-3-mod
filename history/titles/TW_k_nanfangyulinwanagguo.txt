@@ -5,7 +5,7 @@
 d_suotigezhiji = {
   2696.1.1 = {
     holder = 3000039
-    liege = k_south_forest_kingdom
+    liege = e_lustria
   }
 }
 c_3588 = {
@@ -79,7 +79,7 @@ c_3521 = {
 d_brass_desert = {
   2696.1.1 = {
     holder = 1000176
-    liege = k_south_forest_kingdom
+    liege = e_lustria
   }
 }
 c_3537 = {
@@ -165,7 +165,7 @@ c_441 = {
 d_lost_valley = {
   2696.1.1 = {
     holder = 1000177
-    liege = k_south_forest_kingdom
+    liege = e_lustria
   }
 }
 c_3578 = {
@@ -287,7 +287,7 @@ c_3565 = {
 d_headhunter_jungle = {
   2696.1.1 = {
     holder = 1000178
-    liege = k_south_forest_kingdom
+    liege = e_lustria
   }
 }
 c_513 = {

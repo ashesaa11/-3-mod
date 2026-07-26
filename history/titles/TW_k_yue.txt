@@ -5,7 +5,7 @@
 d_grand_canal = {
   2696.1.1 = {
     holder = 3000012
-    liege = k_yue
+    liege = h_china
   }
 }
 c_3051 = {
@@ -127,7 +127,7 @@ c_3165 = {
 d_jianzhilin = {
   2696.1.1 = {
     holder = 1000143
-    liege = k_yue
+    liege = h_china
   }
 }
 c_3167 = {
@@ -159,7 +159,7 @@ c_3170 = {
 d_jushehekou = {
   2696.1.1 = {
     holder = 1000144
-    liege = k_yue
+    liege = h_china
   }
 }
 c_3143 = {

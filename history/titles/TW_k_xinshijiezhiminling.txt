@@ -5,7 +5,7 @@
 d_liedaoxin = {
   2696.1.1 = {
     holder = 1000186
-    liege = k_new_world_colonies
+    liege = e_new_world_colonies
   }
 }
 c_3656 = {

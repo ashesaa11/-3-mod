@@ -5,7 +5,7 @@
 d_linsky_river = {
   2696.1.1 = {
     holder = 3000010
-    liege = k_northern_provinces
+    liege = e_kislev
   }
 }
 c_1123 = {
@@ -55,7 +55,7 @@ c_1129 = {
 d_ogre_country = {
   2696.1.1 = {
     holder = 1000052
-    liege = k_northern_provinces
+    liege = e_kislev
   }
 }
 c_1008 = {
@@ -237,7 +237,7 @@ c_997 = {
 d_hell_pit = {
   2696.1.1 = {
     holder = 1000053
-    liege = k_northern_provinces
+    liege = e_kislev
   }
 }
 c_1020 = {
@@ -263,7 +263,7 @@ c_1022 = {
 d_cursed_city = {
   2696.1.1 = {
     holder = 1000054
-    liege = k_northern_provinces
+    liege = e_kislev
   }
 }
 c_1077 = {
@@ -319,7 +319,7 @@ c_1084 = {
 d_dongfangzhou = {
   2696.1.1 = {
     holder = 1000055
-    liege = k_northern_provinces
+    liege = e_kislev
   }
 }
 c_1015 = {

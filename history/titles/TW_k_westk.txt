@@ -5,7 +5,7 @@
 d_weisite = {
   2696.1.1 = {
     holder = 3000005
-    liege = k_western_marches
+    liege = e_hre
   }
 }
 c_1418 = {
@@ -85,7 +85,7 @@ c_1787 = {
 d_mist_hills = {
   2696.1.1 = {
     holder = 3000045
-    liege = k_western_marches
+    liege = e_hre
   }
 }
 c_1331 = {

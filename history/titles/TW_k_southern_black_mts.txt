@@ -4,8 +4,8 @@
 ##baiyinzhilu
 d_silver_road = {
   2696.1.1 = {
-    holder = 3000049
-    liege = k_southern_black_mts
+    holder = 3000022
+    liege = e_worlds_edge_mts
   }
 }
 c_2424 = {
@@ -127,7 +127,7 @@ c_2495 = {
 d_black_mts_duchy = {
   2696.1.1 = {
     holder = 1000024
-    liege = k_southern_black_mts
+    liege = e_worlds_edge_mts
   }
 }
 c_2454 = {
@@ -219,7 +219,7 @@ c_2650 = {
 d_blackwater = {
   2696.1.1 = {
     holder = 1000025
-    liege = k_southern_black_mts
+    liege = e_worlds_edge_mts
   }
 }
 c_2430 = {
@@ -251,7 +251,7 @@ c_2445 = {
 d_thunder_valley = {
   2696.1.1 = {
     holder = 1000026
-    liege = k_southern_black_mts
+    liege = e_worlds_edge_mts
   }
 }
 c_2233 = {

@@ -5,7 +5,7 @@
 d_reikland = {
   2696.1.1 = {
     holder = 3000001
-    liege = k_reikland
+    liege = e_hre
   }
 }
 c_1925 = {
@@ -103,7 +103,7 @@ c_2012 = {
 d_uborik_fortress = {
   2696.1.1 = {
     holder = 3000042
-    liege = k_reikland
+    liege = e_hre
   }
 }
 c_2158 = {
@@ -117,7 +117,7 @@ c_2158 = {
 d_stirland = {
   2696.1.1 = {
     holder = 1000040
-    liege = k_reikland
+    liege = e_hre
   }
 }
 c_2020 = {

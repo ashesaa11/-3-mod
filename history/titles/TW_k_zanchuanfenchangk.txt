@@ -5,7 +5,7 @@
 d_ship_graveyard_d = {
   2696.1.1 = {
     holder = 3000064
-    liege = k_ship_graveyard
+    liege = e_ulthuan
   }
 }
 c_2968 = {

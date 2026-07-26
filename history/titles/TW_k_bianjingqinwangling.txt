@@ -4,8 +4,8 @@
 ##xibianjingqinwangling
 d_west_border_princes = {
   2696.1.1 = {
-    holder = 1000017
-    liege = k_border_princes
+    holder = 1000015
+    liege = e_southern_realms
   }
 }
 c_2774 = {
@@ -127,7 +127,7 @@ c_3103 = {
 d_east_border_princes = {
   2696.1.1 = {
     holder = 1000018
-    liege = k_border_princes
+    liege = e_southern_realms
   }
 }
 c_2648 = {

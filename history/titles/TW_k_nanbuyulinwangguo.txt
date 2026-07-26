@@ -4,8 +4,8 @@
 ##conglinzhixin
 d_jungle_heart = {
   2696.1.1 = {
-    holder = 3000059
-    liege = k_south_lush_kingdom
+    holder = 3000053
+    liege = e_nehekhara
   }
 }
 c_3542 = {
@@ -43,7 +43,7 @@ c_3546 = {
 d_central_rainforest = {
   2696.1.1 = {
     holder = 1000101
-    liege = k_south_lush_kingdom
+    liege = e_nehekhara
   }
 }
 c_3566 = {
@@ -213,7 +213,7 @@ c_105 = {
 d_western_jungle = {
   2696.1.1 = {
     holder = 1000102
-    liege = k_south_lush_kingdom
+    liege = e_nehekhara
   }
 }
 c_3554 = {
@@ -365,7 +365,7 @@ c_367 = {
 d_god_jungle = {
   2696.1.1 = {
     holder = 1000103
-    liege = k_south_lush_kingdom
+    liege = e_nehekhara
   }
 }
 c_3630 = {
@@ -559,7 +559,7 @@ c_93 = {
 d_southern_jungle = {
   2696.1.1 = {
     holder = 1000104
-    liege = k_south_lush_kingdom
+    liege = e_nehekhara
   }
 }
 c_631 = {
@@ -657,7 +657,7 @@ c_3649 = {
 d_limintan = {
   2696.1.1 = {
     holder = 1000105
-    liege = k_south_lush_kingdom
+    liege = e_nehekhara
   }
 }
 c_336 = {

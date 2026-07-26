@@ -5,7 +5,7 @@
 d_kumu_forest = {
   2696.1.1 = {
     holder = 3000019
-    liege = k_wastelands
+    liege = e_naggaroth
   }
 }
 c_798 = {
@@ -97,7 +97,7 @@ c_472 = {
 d_ancient_path = {
   2696.1.1 = {
     holder = 1002518
-    liege = k_wastelands
+    liege = e_naggaroth
   }
 }
 c_698 = {
@@ -237,7 +237,7 @@ c_882 = {
 d_xianequnfeng = {
   2696.1.1 = {
     holder = 1000147
-    liege = k_wastelands
+    liege = e_naggaroth
   }
 }
 c_767 = {
@@ -353,7 +353,7 @@ c_894 = {
 d_gangtieaiqiu = {
   2696.1.1 = {
     holder = 1002517
-    liege = k_wastelands
+    liege = e_naggaroth
   }
 }
 c_934 = {

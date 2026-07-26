@@ -5,7 +5,7 @@
 d_tyrion_locke = {
   2696.1.1 = {
     holder = 3000073
-    liege = k_western_kingdom
+    liege = e_ulthuan
   }
 }
 c_2486 = {
@@ -121,7 +121,7 @@ c_2210 = {
 d_caledor = {
   2696.1.1 = {
     holder = 1000188
-    liege = k_western_kingdom
+    liege = e_ulthuan
   }
 }
 c_576 = {

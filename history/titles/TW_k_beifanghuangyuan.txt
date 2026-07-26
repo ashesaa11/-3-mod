@@ -5,7 +5,7 @@
 d_haigugaoyuan = {
   2696.1.1 = {
     holder = 3000036
-    liege = k_northern_wastes
+    liege = e_gash_kadarak
   }
 }
 c_1379 = {
@@ -187,7 +187,7 @@ c_1593 = {
 d_ancestor_wastes = {
   2696.1.1 = {
     holder = 1000067
-    liege = k_northern_wastes
+    liege = e_gash_kadarak
   }
 }
 c_1724 = {
@@ -375,7 +375,7 @@ c_1753 = {
 d_zhaerpingyuan = {
   2696.1.1 = {
     holder = 1000068
-    liege = k_northern_wastes
+    liege = e_gash_kadarak
   }
 }
 c_1700 = {
@@ -521,7 +521,7 @@ c_1722 = {
 d_jiashikadelake = {
   2696.1.1 = {
     holder = 1000069
-    liege = k_northern_wastes
+    liege = e_gash_kadarak
   }
 }
 c_1649 = {

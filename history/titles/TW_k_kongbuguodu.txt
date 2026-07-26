@@ -5,7 +5,7 @@
 d_iron_mts = {
   2696.1.1 = {
     holder = 3000020
-    liege = k_realms_of_terror
+    liege = e_naggaroth
   }
 }
 c_883 = {
@@ -121,7 +121,7 @@ c_1106 = {
 d_black_prison = {
   2696.1.1 = {
     holder = 1000150
-    liege = k_realms_of_terror
+    liege = e_naggaroth
   }
 }
 c_1092 = {
@@ -501,7 +501,7 @@ c_1657 = {
 d_lizhuahaian = {
   2696.1.1 = {
     holder = 1000151
-    liege = k_realms_of_terror
+    liege = e_naggaroth
   }
 }
 c_1403 = {
@@ -635,7 +635,7 @@ c_1656 = {
 d_liedao = {
   2696.1.1 = {
     holder = 1000152
-    liege = k_realms_of_terror
+    liege = e_naggaroth
   }
 }
 c_1368 = {
@@ -691,7 +691,7 @@ c_1367 = {
 d_pobaizhidi = {
   2696.1.1 = {
     holder = 1000153
-    liege = k_realms_of_terror
+    liege = e_naggaroth
   }
 }
 c_1001 = {
@@ -795,7 +795,7 @@ c_594 = {
 d_huagangyanqiuling = {
   2696.1.1 = {
     holder = 1000154
-    liege = k_realms_of_terror
+    liege = e_naggaroth
   }
 }
 c_1158 = {
@@ -911,7 +911,7 @@ c_502 = {
 d_morilindi = {
   2696.1.1 = {
     holder = 1000155
-    liege = k_realms_of_terror
+    liege = e_naggaroth
   }
 }
 c_1685 = {

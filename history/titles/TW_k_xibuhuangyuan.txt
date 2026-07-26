@@ -4,8 +4,8 @@
 ##posuizhidi
 d_shattered_realm = {
   2696.1.1 = {
-    holder = 3000056
-    liege = k_western_wastes
+    holder = 3000034
+    liege = e_chaos_wastes
   }
 }
 c_899 = {
@@ -79,7 +79,7 @@ c_231 = {
 d_north_chaos_wastes = {
   2696.1.1 = {
     holder = 3000057
-    liege = k_western_wastes
+    liege = e_chaos_wastes
   }
 }
 c_40 = {
@@ -207,7 +207,7 @@ c_648 = {
 d_lengzhe = {
   2696.1.1 = {
     holder = 1000108
-    liege = k_western_wastes
+    liege = e_chaos_wastes
   }
 }
 c_697 = {
@@ -347,7 +347,7 @@ c_465 = {
 d_eternal_circle = {
   2696.1.1 = {
     holder = 1000109
-    liege = k_western_wastes
+    liege = e_chaos_wastes
   }
 }
 c_1 = {
@@ -463,7 +463,7 @@ c_247 = {
 d_fetid_midstream = {
   2696.1.1 = {
     holder = 1000110
-    liege = k_western_wastes
+    liege = e_chaos_wastes
   }
 }
 c_686 = {
@@ -567,7 +567,7 @@ c_653 = {
 d_huanxiangpingyuan = {
   2696.1.1 = {
     holder = 1000111
-    liege = k_western_wastes
+    liege = e_chaos_wastes
   }
 }
 c_16 = {
@@ -713,7 +713,7 @@ c_573 = {
 d_xuehuopubu = {
   2696.1.1 = {
     holder = 1000112
-    liege = k_western_wastes
+    liege = e_chaos_wastes
   }
 }
 c_632 = {

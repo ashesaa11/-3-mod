@@ -5,7 +5,7 @@
 d_talabecland = {
   2696.1.1 = {
     holder = 3000003
-    liege = k_talabecland
+    liege = e_hre
   }
 }
 c_1678 = {
@@ -187,7 +187,7 @@ c_1444 = {
 d_ostermark = {
   2696.1.1 = {
     holder = 1000042
-    liege = k_talabecland
+    liege = e_hre
   }
 }
 c_1505 = {
@@ -315,7 +315,7 @@ c_1662 = {
 d_shijiulin = {
   2696.1.1 = {
     holder = 1000043
-    liege = k_talabecland
+    liege = e_hre
   }
 }
 c_1635 = {

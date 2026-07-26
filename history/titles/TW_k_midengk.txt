@@ -5,7 +5,7 @@
 d_middenland = {
   2696.1.1 = {
     holder = 3000002
-    liege = k_middenland
+    liege = e_hre
   }
 }
 c_1756 = {
@@ -181,7 +181,7 @@ c_1612 = {
 d_nordland = {
   2696.1.1 = {
     holder = 1000033
-    liege = k_middenland
+    liege = e_hre
   }
 }
 c_1263 = {
@@ -261,7 +261,7 @@ c_1230 = {
 d_loren_forest = {
   2696.1.1 = {
     holder = 3000043
-    liege = k_middenland
+    liege = e_hre
   }
 }
 c_1376 = {
@@ -287,7 +287,7 @@ c_1378 = {
 d_hochland = {
   2696.1.1 = {
     holder = 1000035
-    liege = k_middenland
+    liege = e_hre
   }
 }
 c_1455 = {
@@ -343,7 +343,7 @@ c_1402 = {
 d_central_mts = {
   2696.1.1 = {
     holder = 1000036
-    liege = k_middenland
+    liege = e_hre
   }
 }
 c_1356 = {
@@ -387,7 +387,7 @@ c_1361 = {
 d_osterland = {
   2696.1.1 = {
     holder = 1000037
-    liege = k_middenland
+    liege = e_hre
   }
 }
 c_1217 = {

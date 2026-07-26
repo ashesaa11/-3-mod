@@ -5,7 +5,7 @@
 d_xuehegu = {
   2696.1.1 = {
     holder = 3000024
-    liege = k_north_badlands
+    liege = e_badlands
   }
 }
 c_2594 = {
@@ -97,7 +97,7 @@ c_2607 = {
 d_death_pass = {
   2696.1.1 = {
     holder = 1000076
-    liege = k_north_badlands
+    liege = e_badlands
   }
 }
 c_2573 = {
@@ -291,7 +291,7 @@ c_2796 = {
 d_eight_peaks = {
   2696.1.1 = {
     holder = 1000077
-    liege = k_north_badlands
+    liege = e_badlands
   }
 }
 c_2869 = {
@@ -419,7 +419,7 @@ c_2967 = {
 d_south_worlds_edge = {
   2696.1.1 = {
     holder = 3000052
-    liege = k_northern_realms
+    liege = e_nehekhara
   }
 }
 c_3012 = {

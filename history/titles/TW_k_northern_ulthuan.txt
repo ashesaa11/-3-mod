@@ -4,8 +4,8 @@
 ##najiaruisi
 d_nagarythe = {
   2696.1.1 = {
-    holder = 3000018
-    liege = k_northern_ulthuan
+    holder = 3000017
+    liege = e_ulthuan
   }
 }
 c_1959 = {
@@ -91,7 +91,7 @@ c_508 = {
 d_kaienshengdian = {
   2696.1.1 = {
     holder = 1000190
-    liege = k_northern_ulthuan
+    liege = e_ulthuan
   }
 }
 c_1695 = {
@@ -165,7 +165,7 @@ c_1664 = {
 d_charuis = {
   2696.1.1 = {
     holder = 1000191
-    liege = k_northern_ulthuan
+    liege = e_ulthuan
   }
 }
 c_1886 = {

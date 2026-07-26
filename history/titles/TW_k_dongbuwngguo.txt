@@ -5,7 +5,7 @@
 d_kesikui = {
   2696.1.1 = {
     holder = 3000016
-    liege = k_eastern_kingdom
+    liege = e_ulthuan
   }
 }
 c_2062 = {
@@ -103,7 +103,7 @@ c_358 = {
 d_north_yrvys = {
   2696.1.1 = {
     holder = 1000193
-    liege = k_eastern_kingdom
+    liege = e_ulthuan
   }
 }
 c_2380 = {
@@ -273,7 +273,7 @@ c_2622 = {
 d_south_yrvys = {
   2696.1.1 = {
     holder = 1000194
-    liege = k_eastern_kingdom
+    liege = e_ulthuan
   }
 }
 c_2773 = {

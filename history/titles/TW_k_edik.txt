@@ -5,7 +5,7 @@
 d_south_badlands = {
   2696.1.1 = {
     holder = 3000025
-    liege = k_edict
+    liege = e_badlands
   }
 }
 c_577 = {
@@ -163,7 +163,7 @@ c_494 = {
 d_east_badlands = {
   2696.1.1 = {
     holder = 1000080
-    liege = k_edict
+    liege = e_badlands
   }
 }
 c_3041 = {
@@ -231,7 +231,7 @@ c_3050 = {
 d_duanya = {
   2696.1.1 = {
     holder = 1000081
-    liege = k_edict
+    liege = e_badlands
   }
 }
 c_3060 = {
@@ -377,7 +377,7 @@ c_3200 = {
 d_fording_river = {
   2696.1.1 = {
     holder = 1000082
-    liege = k_edict
+    liege = e_badlands
   }
 }
 c_3129 = {

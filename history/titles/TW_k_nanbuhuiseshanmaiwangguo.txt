@@ -5,7 +5,7 @@
 d_south_gray_mts = {
   2696.1.1 = {
     holder = 3000071
-    liege = k_south_gray_mts_kingdom
+    liege = e_gray_mountains
   }
 }
 c_2175 = {
@@ -109,7 +109,7 @@ c_2504 = {
 d_underway_caverns = {
   2696.1.1 = {
     holder = 1000022
-    liege = k_south_gray_mts_kingdom
+    liege = e_gray_mountains
   }
 }
 c_2633 = {

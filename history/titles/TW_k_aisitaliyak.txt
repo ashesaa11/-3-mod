@@ -5,7 +5,7 @@
 d_yllana_mts = {
   2696.1.1 = {
     holder = 1000013
-    liege = k_estalia
+    liege = e_southern_realms
   }
 }
 c_2834 = {
@@ -61,7 +61,7 @@ c_2947 = {
 d_aisitaliya = {
   2696.1.1 = {
     holder = 1000014
-    liege = k_estalia
+    liege = e_southern_realms
   }
 }
 c_3017 = {
@@ -189,7 +189,7 @@ c_3087 = {
 d_kuweizaoze = {
   2696.1.1 = {
     holder = 1000015
-    liege = k_estalia
+    liege = e_southern_realms
   }
 }
 c_2862 = {
