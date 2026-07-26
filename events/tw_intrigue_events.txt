@@ -1,0 +1,268 @@
+namespace = TW_INTRIGUE
+
+# TW_INTRIGUE.100 - Skaven assassination attempt
+TW_INTRIGUE.100 = {
+	type = character_event
+	title = TW_INTRIGUE.100.t
+	desc = TW_INTRIGUE.100.desc
+	theme = intrigue
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { culture = { has_cultural_pillar = heritage_skaven } }
+		intrigue >= 6
+		NOT = { has_character_flag = tw_skaven_assassin_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+		modifier = {
+			add = 1
+			any_neighboring_and_across_water_realm_owner = {
+				culture = { has_cultural_pillar = heritage_skaven }
+			}
+		}
+	}
+
+	immediate = {
+		set_character_flag = tw_skaven_assassin_fired
+	}
+
+	option = {
+		name = TW_INTRIGUE.100.a
+		random_list = {
+			70 = {
+				add_prestige = 150
+				add_dread = 10
+			}
+			30 = {
+				add_health = -1
+				add_prestige = -50
+			}
+		}
+	}
+
+	option = {
+		name = TW_INTRIGUE.100.b
+		add_intrigue_skill = 1
+		add_gold = -50
+	}
+}
+
+# TW_INTRIGUE.200 - Court spy network
+TW_INTRIGUE.200 = {
+	type = character_event
+	title = TW_INTRIGUE.200.t
+	desc = TW_INTRIGUE.200.desc
+	theme = intrigue
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		intrigue >= 10
+		NOT = { has_character_flag = tw_spy_network_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_spy_network_fired
+	}
+
+	option = {
+		name = TW_INTRIGUE.200.a
+		add_character_modifier = {
+			modifier = tw_spy_network
+			years = 10
+		}
+		add_gold = -100
+	}
+
+	option = {
+		name = TW_INTRIGUE.200.b
+		add_intrigue_skill = 1
+		add_prestige = 100
+	}
+}
+
+# TW_INTRIGUE.300 - Rival plot uncovered
+TW_INTRIGUE.300 = {
+	type = character_event
+	title = TW_INTRIGUE.300.t
+	desc = TW_INTRIGUE.300.desc
+	theme = intrigue
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		any_rival = {
+			is_ruler = yes
+		}
+		NOT = { has_character_flag = tw_rival_plot_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_rival_plot_fired
+		random_rival = {
+			limit = { is_ruler = yes }
+			save_scope_as = tw_rival
+		}
+	}
+
+	option = {
+		name = TW_INTRIGUE.300.a
+		add_dread = 20
+		add_prestige = 150
+		scope:tw_rival = {
+			add_opinion = {
+				target = root
+				modifier = tw_grudge_recorded
+			}
+		}
+	}
+
+	option = {
+		name = TW_INTRIGUE.300.b
+		add_intrigue_skill = 1
+		add_gold = 100
+	}
+}
+
+# TW_INTRIGUE.400 - Diplomatic marriage proposal
+TW_INTRIGUE.400 = {
+	type = character_event
+	title = TW_INTRIGUE.400.t
+	desc = TW_INTRIGUE.400.desc
+	theme = diplomacy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		is_married = no
+		any_neighboring_and_across_water_realm_owner = {
+			is_ruler = yes
+			NOT = { is_at_war_with = root }
+		}
+		NOT = { has_character_flag = tw_marriage_proposal_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_marriage_proposal_fired
+	}
+
+	option = {
+		name = TW_INTRIGUE.400.a
+		add_prestige = 200
+		add_diplomacy_skill = 1
+	}
+
+	option = {
+		name = TW_INTRIGUE.400.b
+		add_prestige = -50
+		add_prowess = 1
+	}
+}
+
+# TW_INTRIGUE.500 - Vassal demands autonomy
+TW_INTRIGUE.500 = {
+	type = character_event
+	title = TW_INTRIGUE.500.t
+	desc = TW_INTRIGUE.500.desc
+	theme = crown
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		any_vassal = {
+			is_ai = yes
+			opinion = {
+				target = root
+				value < 0
+			}
+		}
+		NOT = { has_character_flag = tw_vassal_demands_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_vassal_demands_fired
+	}
+
+	option = {
+		name = TW_INTRIGUE.500.a
+		add_dread = 15
+		add_prestige = 100
+		every_vassal = {
+			limit = { is_ai = yes }
+			add_opinion = {
+				target = root
+				opinion = -10
+			}
+		}
+	}
+
+	option = {
+		name = TW_INTRIGUE.500.b
+		add_prestige = -100
+		every_vassal = {
+			limit = { is_ai = yes }
+			add_opinion = {
+				target = root
+				opinion = 15
+			}
+		}
+	}
+}
+
+# TW_INTRIGUE.600 - Secret alliance offer
+TW_INTRIGUE.600 = {
+	type = character_event
+	title = TW_INTRIGUE.600.t
+	desc = TW_INTRIGUE.600.desc
+	theme = diplomacy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		any_neighboring_and_across_water_realm_owner = {
+			is_ruler = yes
+			NOT = { is_allied_to = root }
+			NOT = { is_at_war_with = root }
+		}
+		NOT = { has_character_flag = tw_secret_alliance_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.8
+	}
+
+	immediate = {
+		set_character_flag = tw_secret_alliance_fired
+	}
+
+	option = {
+		name = TW_INTRIGUE.600.a
+		add_prestige = 150
+		add_diplomacy_skill = 1
+	}
+
+	option = {
+		name = TW_INTRIGUE.600.b
+		add_gold = 100
+		add_prestige = 50
+	}
+}

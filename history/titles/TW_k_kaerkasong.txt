@@ -1,0 +1,164 @@
+﻿####bretonnia
+###kaerkasong
+
+##kaerkasong
+d_carcassonne_duchy = {
+  2696.1.1 = {
+    holder = 3000008
+    liege = k_carcassonne
+  }
+}
+c_2487 = {
+  2696.1.1 = {
+    holder = 3000008
+    liege = d_carcassonne_duchy
+  }
+}
+c_2488 = {
+  2696.1.1 = {
+    holder = 1000005
+    liege = d_carcassonne_duchy
+  }
+}
+c_2489 = {
+  2696.1.1 = {
+    holder = 1000005
+    liege = d_carcassonne_duchy
+  }
+}
+c_2490 = {
+  2696.1.1 = {
+    holder = 1000244
+    liege = d_carcassonne_duchy
+  }
+}
+c_2491 = {
+  2696.1.1 = {
+    holder = 1000245
+    liege = d_carcassonne_duchy
+  }
+}
+c_2492 = {
+  2696.1.1 = {
+    holder = 1000246
+    liege = d_carcassonne_duchy
+  }
+}
+c_2623 = {
+  2696.1.1 = {
+    holder = 1000247
+    liege = d_carcassonne_duchy
+  }
+}
+c_2624 = {
+  2696.1.1 = {
+    holder = 1000005
+    liege = d_carcassonne_duchy
+  }
+}
+c_2625 = {
+  2696.1.1 = {
+    holder = 1000248
+    liege = d_carcassonne_duchy
+  }
+}
+c_2626 = {
+  2696.1.1 = {
+    holder = 1000249
+    liege = d_carcassonne_duchy
+  }
+}
+c_2627 = {
+  2696.1.1 = {
+    holder = 1000250
+    liege = d_carcassonne_duchy
+  }
+}
+c_2628 = {
+  2696.1.1 = {
+    holder = 1000251
+    liege = d_carcassonne_duchy
+  }
+}
+c_2629 = {
+  2696.1.1 = {
+    holder = 1000252
+    liege = d_carcassonne_duchy
+  }
+}
+c_2630 = {
+  2696.1.1 = {
+    holder = 1000253
+    liege = d_carcassonne_duchy
+  }
+}
+c_2631 = {
+  2696.1.1 = {
+    holder = 1000254
+    liege = d_carcassonne_duchy
+  }
+}
+c_2632 = {
+  2696.1.1 = {
+    holder = 1000255
+    liege = d_carcassonne_duchy
+  }
+}
+
+##xialong
+d_chalons = {
+  2696.1.1 = {
+    holder = 1000006
+    liege = k_carcassonne
+  }
+}
+c_2478 = {
+  2696.1.1 = {
+    holder = 1000006
+    liege = d_chalons
+  }
+}
+c_2479 = {
+  2696.1.1 = {
+    holder = 1000256
+    liege = d_chalons
+  }
+}
+c_2480 = {
+  2696.1.1 = {
+    holder = 1000006
+    liege = d_chalons
+  }
+}
+c_2481 = {
+  2696.1.1 = {
+    holder = 1000006
+    liege = d_chalons
+  }
+}
+
+##keweiluo
+d_corveone = {
+  2696.1.1 = {
+    holder = 1000007
+    liege = k_carcassonne
+  }
+}
+c_2421 = {
+  2696.1.1 = {
+    holder = 1000007
+    liege = d_corveone
+  }
+}
+c_2422 = {
+  2696.1.1 = {
+    holder = 1000007
+    liege = d_corveone
+  }
+}
+c_2423 = {
+  2696.1.1 = {
+    holder = 1000007
+    liege = d_corveone
+  }
+}

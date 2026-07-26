@@ -1,0 +1,830 @@
+### Generated history for k_eastmark (h_china)
+## culture=cathay, religion=cathayan_pantheon
+
+4081 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4122 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4146 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4148 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4174 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4238 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4281 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4288 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4296 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4302 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4303 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4312 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4331 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4367 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4368 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4397 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4398 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4427 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4433 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4434 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4483 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4484 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4497 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4513 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4549 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4560 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4561 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4571 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4581 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4582 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4589 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4613 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4614 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4624 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4632 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4646 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4655 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4661 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4670 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4710 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4733 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4746 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4747 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4756 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4772 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4773 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4791 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4792 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4813 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4854 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4858 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4869 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4882 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4887 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4895 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4902 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4911 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4942 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4943 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4945 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+4969 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+4977 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5015 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5034 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5035 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5044 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5054 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5056 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5072 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5079 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5088 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5089 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5116 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5134 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5135 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5157 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5158 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5163 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5164 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5184 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5193 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5200 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5208 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5239 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5248 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5267 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5272 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5276 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5286 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5330 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5344 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5345 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5346 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5347 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5354 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5379 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5389 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5411 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5421 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5427 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5443 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5451 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5452 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5471 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5472 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5473 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5505 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5511 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5518 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5520 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5529 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5547 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5562 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5600 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5601 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5608 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5647 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5648 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5649 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+
+5656 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5667 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5672 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5704 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5712 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5745 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5751 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5752 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5769 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5791 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5792 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5824 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5846 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+5847 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+5865 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+6021 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+6103 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+
+6122 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+
+6157 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}

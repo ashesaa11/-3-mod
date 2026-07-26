@@ -1,0 +1,309 @@
+﻿# Warhammer Fantasy Casus Belli Types for ThumbWar mod
+
+# WAAAGH! - Greenskin invasion CB
+tw_waaagh_war = {
+	group = conquest
+
+	combine_into_one = yes
+	allowed_for_character = {
+		culture = { has_cultural_pillar = heritage_orcs }
+		is_ruler = yes
+	}
+
+	allowed_against_character = {
+		NOT = { culture = { has_cultural_pillar = heritage_orcs } }
+	}
+
+	target_titles = neighbor_land_or_water
+	target_title_tier = all
+	target_de_jure_regions_above = yes
+	ignore_effect = change_title_holder
+
+	ai_score_mult = {
+		value = 2
+	}
+
+	cost = {
+		prestige = 200
+	}
+
+	on_declaration = {
+		on_declared_war = yes
+	}
+
+	on_victory_desc = {
+		desc = tw_waaagh_war_victory_desc
+	}
+
+	on_victory = {
+		scope:attacker = { show_pow_release_message_effect = yes }
+		create_title_and_vassal_change = {
+			type = conquest
+			save_scope_as = change
+			add_claim_on_loss = yes
+		}
+		every_in_list = {
+			list = target_titles
+			change_title_holder_include_vassals = {
+				holder = scope:attacker
+				change = scope:change
+			}
+		}
+		resolve_title_and_vassal_change = scope:change
+		add_truce_attacker_victory_effect = yes
+	}
+
+	on_white_peace_desc = {
+		desc = tw_waaagh_war_white_peace_desc
+	}
+
+	on_white_peace = {
+		scope:attacker = { show_pow_release_message_effect = yes }
+		add_truce_white_peace_effect = yes
+	}
+
+	on_defeat_desc = {
+		desc = tw_waaagh_war_defeat_desc
+	}
+
+	on_defeat = {
+		scope:attacker = { show_pow_release_message_effect = yes }
+		scope:attacker = {
+			pay_war_reparations = {
+				value = standard_war_reparations
+			}
+		}
+		add_truce_attacker_defeat_effect = yes
+	}
+}
+
+# Grail Quest - Bretonnian holy war
+tw_grail_quest_war = {
+	group = religious
+
+	allowed_for_character = {
+		culture = { this = culture:bretonnia }
+		is_ruler = yes
+		piety_level >= 2
+	}
+
+	allowed_against_character = {
+		NOT = { faith = scope:attacker.faith }
+	}
+
+	target_titles = neighbor_land_or_water
+	target_title_tier = all
+	target_de_jure_regions_above = yes
+	ignore_effect = change_title_holder
+
+	cost = {
+		piety = 300
+	}
+
+	on_declaration = {
+		on_declared_war = yes
+	}
+
+	on_victory_desc = {
+		desc = tw_grail_quest_war_victory_desc
+	}
+
+	on_victory = {
+		scope:attacker = { show_pow_release_message_effect = yes }
+		create_title_and_vassal_change = {
+			type = conquest
+			save_scope_as = change
+			add_claim_on_loss = yes
+		}
+		every_in_list = {
+			list = target_titles
+			change_title_holder_include_vassals = {
+				holder = scope:attacker
+				change = scope:change
+			}
+		}
+		resolve_title_and_vassal_change = scope:change
+		add_truce_attacker_victory_effect = yes
+	}
+
+	on_white_peace_desc = {
+		desc = tw_grail_quest_war_white_peace_desc
+	}
+
+	on_white_peace = {
+		scope:attacker = { show_pow_release_message_effect = yes }
+		add_truce_white_peace_effect = yes
+	}
+
+	on_defeat_desc = {
+		desc = tw_grail_quest_war_defeat_desc
+	}
+
+	on_defeat = {
+		scope:attacker = { show_pow_release_message_effect = yes }
+		scope:attacker = {
+			pay_war_reparations = {
+				value = standard_war_reparations
+			}
+		}
+		add_truce_attacker_defeat_effect = yes
+	}
+}
+
+# Dark Crusade - Chaos invasion
+tw_chaos_crusade = {
+	group = religious
+
+	combine_into_one = yes
+	allowed_for_character = {
+		faith = { religion_tag = chaos_religion }
+		is_ruler = yes
+	}
+
+	allowed_against_character = {
+		NOT = { faith = { religion_tag = chaos_religion } }
+	}
+
+	target_titles = neighbor_land_or_water
+	target_title_tier = all
+	target_de_jure_regions_above = yes
+	ignore_effect = change_title_holder
+
+	ai_score_mult = {
+		value = 3
+	}
+
+	cost = {
+		piety = 200
+		prestige = 200
+	}
+
+	on_declaration = {
+		on_declared_war = yes
+	}
+
+	on_victory_desc = {
+		desc = tw_chaos_crusade_victory_desc
+	}
+
+	on_victory = {
+		scope:attacker = { show_pow_release_message_effect = yes }
+		create_title_and_vassal_change = {
+			type = conquest
+			save_scope_as = change
+			add_claim_on_loss = yes
+		}
+		every_in_list = {
+			list = target_titles
+			change_title_holder_include_vassals = {
+				holder = scope:attacker
+				change = scope:change
+			}
+		}
+		resolve_title_and_vassal_change = scope:change
+		add_truce_attacker_victory_effect = yes
+	}
+
+	on_white_peace_desc = {
+		desc = tw_chaos_crusade_white_peace_desc
+	}
+
+	on_white_peace = {
+		scope:attacker = { show_pow_release_message_effect = yes }
+		add_truce_white_peace_effect = yes
+	}
+
+	on_defeat_desc = {
+		desc = tw_chaos_crusade_defeat_desc
+	}
+
+	on_defeat = {
+		scope:attacker = { show_pow_release_message_effect = yes }
+		scope:attacker = {
+			pay_war_reparations = {
+				value = standard_war_reparations
+			}
+		}
+		add_truce_attacker_defeat_effect = yes
+	}
+}
+
+# Undead Expansion - Vampire/Tomb Kings conquest
+tw_undead_expansion = {
+	group = conquest
+
+	combine_into_one = yes
+	allowed_for_character = {
+		OR = {
+			culture = { has_cultural_pillar = heritage_vampire }
+			culture = { has_cultural_pillar = heritage_tomb_kings }
+		}
+		is_ruler = yes
+	}
+
+	allowed_against_character = {
+		NOT = {
+			culture = { has_cultural_pillar = heritage_vampire }
+			culture = { has_cultural_pillar = heritage_tomb_kings }
+		}
+	}
+
+	target_titles = neighbor_land_or_water
+	target_title_tier = all
+	target_de_jure_regions_above = yes
+	ignore_effect = change_title_holder
+
+	cost = {
+		prestige = 150
+		piety = 100
+	}
+
+	on_declaration = {
+		on_declared_war = yes
+	}
+
+	on_victory_desc = {
+		desc = tw_undead_expansion_victory_desc
+	}
+
+	on_victory = {
+		scope:attacker = { show_pow_release_message_effect = yes }
+		create_title_and_vassal_change = {
+			type = conquest
+			save_scope_as = change
+			add_claim_on_loss = yes
+		}
+		every_in_list = {
+			list = target_titles
+			change_title_holder_include_vassals = {
+				holder = scope:attacker
+				change = scope:change
+			}
+		}
+		resolve_title_and_vassal_change = scope:change
+		add_truce_attacker_victory_effect = yes
+	}
+
+	on_white_peace_desc = {
+		desc = tw_undead_expansion_white_peace_desc
+	}
+
+	on_white_peace = {
+		scope:attacker = { show_pow_release_message_effect = yes }
+		add_truce_white_peace_effect = yes
+	}
+
+	on_defeat_desc = {
+		desc = tw_undead_expansion_defeat_desc
+	}
+
+	on_defeat = {
+		scope:attacker = { show_pow_release_message_effect = yes }
+		scope:attacker = {
+			pay_war_reparations = {
+				value = standard_war_reparations
+			}
+		}
+		add_truce_attacker_defeat_effect = yes
+	}
+}

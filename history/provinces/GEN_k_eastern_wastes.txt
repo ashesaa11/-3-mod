@@ -1,0 +1,632 @@
+### Generated history for k_eastern_wastes (e_chaos_wastes)
+## culture=chaos_daemon, religion=chaos_undivided
+
+1541 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+1574 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+1728 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+1766 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+1846 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = city_holding
+}
+
+1847 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = city_holding
+}
+
+1895 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = temple_holding
+}
+
+1903 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+1919 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+1961 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+1996 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2047 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2109 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2117 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2126 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2146 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2155 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2157 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2164 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2173 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2179 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2180 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2188 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2203 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2204 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2216 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2223 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2227 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2276 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2277 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2293 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2294 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2302 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2328 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2329 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2335 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2354 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2364 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2365 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2370 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2381 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2394 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2410 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2418 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2424 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2425 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2437 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2452 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2459 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2483 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2484 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2490 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2491 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2496 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2497 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2512 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2513 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2530 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2541 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2542 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2543 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2553 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2563 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2570 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2579 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2580 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2592 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2599 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2600 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2609 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2610 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2611 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2637 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2648 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2653 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2674 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2679 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2687 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2702 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2703 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2713 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2730 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2740 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = city_holding
+}
+
+2752 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2756 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2757 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = temple_holding
+}
+
+2800 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2819 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2833 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2867 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2875 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2876 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2880 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = city_holding
+}
+
+2882 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2897 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2909 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2918 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = temple_holding
+}
+
+2955 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+2956 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = city_holding
+}
+
+2995 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+3019 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+3061 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+3094 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+3154 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}
+
+3195 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = tribal_holding
+}

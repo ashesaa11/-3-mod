@@ -1,0 +1,304 @@
+﻿### jumowangguo
+## jurenzhixiangshanmai
+#828
+480 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#829
+635 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#830
+559 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#831
+694 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#832
+642 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#875
+839 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#876
+623 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#877
+739 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#878
+795 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#879
+734 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#943
+814 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#944
+949 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#945
+765 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#946
+731 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#947
+879 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#948
+822 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#949
+1090 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#950
+823 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#908
+668 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+## jumoshanmai
+#850
+720 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#851
+568 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#852
+545 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#834
+657 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#835
+629 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#836
+713 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#837
+505 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#838
+632 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#839
+650 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#840
+724 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#841
+542 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#842
+750 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#952
+821 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#953
+837 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#954
+767 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#955
+749 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+## diyushanmai
+#694
+251 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#695
+235 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#696
+295 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#762
+311 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#763
+421 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#764
+441 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#765
+372 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#766
+451 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#776
+365 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#777
+323 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#778
+392 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#779
+341 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#795
+446 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#796
+467 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}
+#797
+414 = {
+	culture = norscan_troll
+	religion = dark_gods
+	holding = castle_holding
+}

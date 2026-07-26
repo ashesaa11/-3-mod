@@ -1,0 +1,1538 @@
+### Generated history for k_north_lush_kingdom (e_naggaroth)
+## culture=dark_elves, religion=khaine
+
+3288 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3335 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3378 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3404 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3474 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3475 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3476 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3523 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3535 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3536 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3537 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3553 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3575 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3576 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3577 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3600 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3629 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3630 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3667 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3681 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3692 = {
+	culture = dark_elves
+	religion = khaine
+	holding = temple_holding
+}
+
+3704 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3748 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3749 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3763 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3789 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3822 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3852 = {
+	culture = dark_elves
+	religion = khaine
+	holding = city_holding
+}
+
+3853 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3861 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3897 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3905 = {
+	culture = dark_elves
+	religion = khaine
+	holding = city_holding
+}
+
+3906 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3907 = {
+	culture = dark_elves
+	religion = khaine
+	holding = temple_holding
+}
+
+3908 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3926 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3956 = {
+	culture = dark_elves
+	religion = khaine
+	holding = city_holding
+}
+
+3971 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+3980 = {
+	culture = dark_elves
+	religion = khaine
+	holding = temple_holding
+}
+
+3981 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4010 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4011 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4012 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4038 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4039 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4040 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4042 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4055 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4056 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4083 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4107 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4113 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4115 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4152 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4159 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4175 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4184 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4197 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4198 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4229 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4256 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4289 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4298 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4299 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4305 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4321 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4375 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4376 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4377 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4378 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4386 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4387 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4389 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4401 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4452 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4453 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4454 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4499 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4505 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4520 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4521 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4528 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4551 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4552 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4553 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4573 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4574 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4625 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4626 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4633 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4634 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4648 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4657 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4692 = {
+	culture = dark_elves
+	religion = khaine
+	holding = temple_holding
+}
+
+4693 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4712 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4720 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4735 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4748 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4759 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4760 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4761 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4774 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4794 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4800 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4801 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4802 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4824 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4870 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4896 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4946 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4947 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4953 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4954 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4961 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4962 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4970 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4978 = {
+	culture = dark_elves
+	religion = khaine
+	holding = city_holding
+}
+
+4979 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+4987 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5004 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5017 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5018 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5019 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5036 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5060 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5073 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5090 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5113 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5137 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5160 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5165 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5166 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5185 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5186 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5209 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5210 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5222 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5227 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5250 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5251 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5278 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5287 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5318 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5348 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5383 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5394 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5402 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5403 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5453 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5474 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5482 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5521 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5530 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5539 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5552 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5553 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5564 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5565 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5566 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5590 = {
+	culture = dark_elves
+	religion = khaine
+	holding = temple_holding
+}
+
+5609 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5610 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5616 = {
+	culture = dark_elves
+	religion = khaine
+	holding = city_holding
+}
+
+5633 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5639 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5661 = {
+	culture = dark_elves
+	religion = khaine
+	holding = temple_holding
+}
+
+5694 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5695 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5705 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5706 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5719 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5729 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5746 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5753 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5784 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5826 = {
+	culture = dark_elves
+	religion = khaine
+	holding = city_holding
+}
+
+5840 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5875 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5883 = {
+	culture = dark_elves
+	religion = khaine
+	holding = temple_holding
+}
+
+5904 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5953 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5996 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+5997 = {
+	culture = dark_elves
+	religion = khaine
+	holding = city_holding
+}
+
+6008 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6022 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6037 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6068 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6081 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6090 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6097 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6138 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6149 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6171 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6180 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6219 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6220 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6227 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6239 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6277 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6300 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6301 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6335 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6346 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6347 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6370 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6377 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6418 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6445 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6489 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6493 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6504 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6513 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6521 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6522 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6561 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6566 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6577 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6603 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6613 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6629 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6635 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6636 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6653 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6654 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6667 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6668 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6680 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6681 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6692 = {
+	culture = dark_elves
+	religion = khaine
+	holding = temple_holding
+}
+
+6715 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6724 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6745 = {
+	culture = dark_elves
+	religion = khaine
+	holding = city_holding
+}
+
+6762 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6771 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6798 = {
+	culture = dark_elves
+	religion = khaine
+	holding = city_holding
+}
+
+6803 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6810 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6811 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6842 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6856 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6865 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6866 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6874 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6875 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6881 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6905 = {
+	culture = dark_elves
+	religion = khaine
+	holding = city_holding
+}
+
+6928 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6949 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6974 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6980 = {
+	culture = dark_elves
+	religion = khaine
+	holding = temple_holding
+}
+
+6986 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+6991 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+7029 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+7030 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}
+
+7106 = {
+	culture = dark_elves
+	religion = khaine
+	holding = castle_holding
+}

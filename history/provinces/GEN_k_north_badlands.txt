@@ -1,0 +1,698 @@
+### Generated history for k_north_badlands (e_badlands)
+## culture=orcs, religion=gork_mork
+
+5310 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5311 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5333 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+5339 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5371 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5372 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+5385 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5408 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5448 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5457 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+5458 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5500 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5514 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+5533 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+5545 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+5557 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5585 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5604 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5620 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+5643 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+5657 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+5679 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+5690 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5691 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5701 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5739 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+5776 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+5805 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+5810 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5820 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5844 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5853 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5895 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+5897 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5905 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5906 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+5928 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+5948 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+5954 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+5971 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6003 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6010 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6018 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6032 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6039 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6060 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6077 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6083 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6092 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6099 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6110 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6111 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6146 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6153 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6160 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6176 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6182 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6190 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6197 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6203 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6205 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6273 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6289 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6290 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6316 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6321 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6328 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6380 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6413 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6443 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6447 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6454 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6460 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6467 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6482 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6501 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6505 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6506 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6529 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6530 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6531 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6541 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6562 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6579 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6580 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6587 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6598 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6608 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6620 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6632 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6638 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6656 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6670 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6684 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6709 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6717 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6720 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6726 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6727 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6728 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6739 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6754 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6764 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6775 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6776 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6790 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6813 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6814 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6820 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6821 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6822 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6891 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6911 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6915 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+6916 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}
+
+7012 = {
+	culture = orcs
+	religion = gork_mork
+	holding = city_holding
+}

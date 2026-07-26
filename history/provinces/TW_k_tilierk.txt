@@ -1,0 +1,81 @@
+﻿### tilierk
+## tilier
+#2886
+6495 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2887
+6465 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2888
+6683 = {
+	culture = clan_skryre
+	religion = great_horned_rat
+	holding = castle_holding
+}
+#2889
+6280 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2890
+6410 = {
+	culture = clan_skryre
+	religion = great_horned_rat
+	holding = castle_holding
+}
+#2973
+6945 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = city_holding
+}
+#2974
+6879 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2975
+6595 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#3099
+7243 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#3100
+7087 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#3101
+7292 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#252
+7261 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = city_holding
+}
+#237
+7299 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#252

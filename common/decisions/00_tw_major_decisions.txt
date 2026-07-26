@@ -1,0 +1,600 @@
+﻿# Warhammer Fantasy Major Decisions for ThumbWar mod
+
+# WAAAGH! - Greenskin rulers declare a massive war mobilization
+tw_waaagh_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 60
+		kingdom = 60
+		empire = 60
+	}
+	desc = tw_waaagh_decision_desc
+
+	is_shown = {
+		culture = { has_cultural_pillar = heritage_orcs }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_waaagh_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { has_cultural_pillar = heritage_orcs }
+		prestige_level >= 3
+		gold >= 200
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+		is_at_war = no
+	}
+
+	cost = {
+		gold = 200
+		prestige = 500
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_waaagh_decision
+		}
+		add_character_modifier = {
+			modifier = tw_waaagh_frenzy
+			years = 5
+		}
+		add_prestige = 1000
+		every_vassal = {
+			limit = { culture = { has_cultural_pillar = heritage_orcs } }
+			add_character_modifier = {
+				modifier = tw_waaagh_frenzy
+				years = 5
+			}
+		}
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 80
+	}
+}
+
+# Grail Vow - Bretonnian knights seek the Lady's blessing
+tw_grail_vow_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 60
+		duchy = 60
+		kingdom = 120
+		empire = 120
+	}
+	desc = tw_grail_vow_decision_desc
+
+	is_shown = {
+		culture = { this = culture:bretonnia }
+		NOT = { has_trait = tw_grail_knight }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_grail_vow_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { this = culture:bretonnia }
+		piety_level >= 3
+		prowess >= 12
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+		is_adult = yes
+	}
+
+	cost = {
+		piety = 500
+		prestige = 300
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_grail_vow_decision
+		}
+		add_trait = tw_grail_knight
+		add_prestige = 500
+		add_piety = 300
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 70
+	}
+}
+
+# Blood for the Blood God - Khorne followers perform a grand blood sacrifice
+tw_blood_sacrifice_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 60
+		kingdom = 60
+		empire = 60
+	}
+	desc = tw_blood_sacrifice_decision_desc
+
+	is_shown = {
+		faith = { religion_tag = chaos_religion }
+		has_trait = creature_chaosdaemon
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_blood_sacrifice_decision
+			}
+		}
+	}
+
+	is_valid = {
+		faith = { religion_tag = chaos_religion }
+		prestige_level >= 2
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+		is_at_war = yes
+	}
+
+	cost = {
+		prestige = 300
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_blood_sacrifice_decision
+		}
+		add_character_modifier = {
+			modifier = tw_blood_god_favor
+			years = 10
+		}
+		add_dread = 50
+		add_prestige = 500
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 90
+	}
+}
+
+# Nurgle's Blessing - Nurgle followers spread a great plague
+tw_nurgle_plague_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 60
+		kingdom = 60
+		empire = 60
+	}
+	desc = tw_nurgle_plague_decision_desc
+
+	is_shown = {
+		faith = { religion_tag = chaos_religion }
+		culture = { has_cultural_pillar = heritage_nurgle }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_nurgle_plague_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { has_cultural_pillar = heritage_nurgle }
+		piety_level >= 2
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+	}
+
+	cost = {
+		piety = 400
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_nurgle_plague_decision
+		}
+		add_character_modifier = {
+			modifier = tw_nurgle_blessing
+			years = 10
+		}
+		add_dread = 30
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 80
+	}
+}
+
+# Tzeentch's Grand Scheme - Tzeentch followers enact a master plan
+tw_tzeentch_scheme_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 60
+		kingdom = 60
+		empire = 60
+	}
+	desc = tw_tzeentch_scheme_decision_desc
+
+	is_shown = {
+		faith = { religion_tag = chaos_religion }
+		culture = { has_cultural_pillar = heritage_tzeentch }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_tzeentch_scheme_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { has_cultural_pillar = heritage_tzeentch }
+		intrigue >= 12
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+	}
+
+	cost = {
+		prestige = 300
+		piety = 200
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_tzeentch_scheme_decision
+		}
+		add_character_modifier = {
+			modifier = tw_tzeentch_scheming
+			years = 10
+		}
+		add_intrigue_skill = 3
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 75
+	}
+}
+
+# Raise the Dead - Vampire Counts perform a grand necromantic ritual
+tw_raise_dead_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 60
+		kingdom = 60
+		empire = 60
+	}
+	desc = tw_raise_dead_decision_desc
+
+	is_shown = {
+		culture = { has_cultural_pillar = heritage_vampire }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_raise_dead_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { has_cultural_pillar = heritage_vampire }
+		piety_level >= 2
+		learning >= 10
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+	}
+
+	cost = {
+		piety = 300
+		gold = 150
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_raise_dead_decision
+		}
+		add_character_modifier = {
+			modifier = tw_necromantic_surge
+			years = 10
+		}
+		spawn_army = {
+			levies = 2000
+			location = capital_province
+			origin = capital_province
+		}
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 85
+	}
+}
+
+# Skaven Under-Empire - Skaven rulers expand their tunnel network
+tw_skaven_tunnels_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 60
+		kingdom = 60
+		empire = 60
+	}
+	desc = tw_skaven_tunnels_decision_desc
+
+	is_shown = {
+		culture = { has_cultural_pillar = heritage_skaven }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_skaven_tunnels_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { has_cultural_pillar = heritage_skaven }
+		gold >= 300
+		intrigue >= 10
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+	}
+
+	cost = {
+		gold = 300
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_skaven_tunnels_decision
+		}
+		add_character_modifier = {
+			modifier = tw_under_empire
+			years = 15
+		}
+		add_intrigue_skill = 2
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 80
+	}
+}
+
+# Empire of Man - Elector Count unites the Empire provinces
+tw_unite_empire_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 0
+		kingdom = 120
+		empire = 120
+	}
+	desc = tw_unite_empire_decision_desc
+
+	is_shown = {
+		culture = { this = culture:empire }
+		highest_held_title_tier >= tier_kingdom
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_unite_empire_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { this = culture:empire }
+		prestige_level >= 4
+		piety_level >= 2
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+		is_at_war = no
+	}
+
+	cost = {
+		prestige = 1000
+		piety = 500
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_unite_empire_decision
+		}
+		add_character_modifier = {
+			modifier = tw_emperor_crowned
+			years = 20
+		}
+		add_prestige = 2000
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 60
+	}
+}
+
+# Tomb Kings Awakening - Nehekharan kings perform the Great Awakening
+tw_tomb_awakening_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 60
+		kingdom = 60
+		empire = 60
+	}
+	desc = tw_tomb_awakening_decision_desc
+
+	is_shown = {
+		culture = { has_cultural_pillar = heritage_tomb_kings }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_tomb_awakening_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { has_cultural_pillar = heritage_tomb_kings }
+		piety_level >= 3
+		gold >= 250
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+	}
+
+	cost = {
+		piety = 400
+		gold = 250
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_tomb_awakening_decision
+		}
+		add_character_modifier = {
+			modifier = tw_great_awakening
+			years = 15
+		}
+		spawn_army = {
+			levies = 3000
+			location = capital_province
+			origin = capital_province
+		}
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 75
+	}
+}
+
+# Cathay Harmony - Cathayan rulers restore the Great Bastion
+tw_cathay_harmony_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_realm.dds"
+	}
+	decision_group_type = major
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 0
+		kingdom = 120
+		empire = 120
+	}
+	desc = tw_cathay_harmony_decision_desc
+
+	is_shown = {
+		culture = { this = culture:cathay }
+		highest_held_title_tier >= tier_kingdom
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:tw_cathay_harmony_decision
+			}
+		}
+	}
+
+	is_valid = {
+		culture = { this = culture:cathay }
+		prestige_level >= 3
+		learning >= 12
+	}
+
+	is_valid_showing_failures_only = {
+		is_landed = yes
+		is_at_war = no
+	}
+
+	cost = {
+		prestige = 800
+		gold = 400
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:tw_cathay_harmony_decision
+		}
+		add_character_modifier = {
+			modifier = tw_harmony_restored
+			years = 20
+		}
+		add_learning_skill = 3
+	}
+
+	ai_check_interval = 120
+	ai_will_do = {
+		base = 70
+	}
+}

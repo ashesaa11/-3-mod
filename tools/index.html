@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>CK3 政治地图 - 独立领主映射</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Microsoft YaHei',sans-serif;background:#111;color:#eee;overflow:hidden;height:100vh}
+#app{display:flex;height:100vh}
+#sidebar{width:320px;background:#1a1a2e;border-right:1px solid #333;display:flex;flex-direction:column;overflow:hidden}
+#map-area{flex:1;position:relative;overflow:hidden}
+canvas{position:absolute;top:0;left:0}
+#map-canvas{cursor:grab}
+#map-canvas:active{cursor:grabbing}
+#overlay-canvas{pointer-events:none}
+#click-canvas{cursor:crosshair}
+
+.sh{padding:8px 10px;border-bottom:1px solid #333}
+.sh h2{font-size:13px;color:#e94560;margin-bottom:4px}
+.sh .stats{font-size:11px;color:#888}
+.sh .stats span{color:#e94560;font-weight:bold}
+#search{width:100%;padding:5px 8px;margin-top:4px;background:#0a0a1a;border:1px solid #333;color:#eee;border-radius:3px;font-size:12px}
+#view-row{display:flex;gap:4px;margin-top:4px}
+#view-row button{flex:1;padding:3px;font-size:11px;background:#0f3460;border:1px solid #444;color:#aaa;border-radius:3px;cursor:pointer}
+#view-row button.active{background:#e94560;color:#fff;border-color:#e94560}
+#ruler-list{flex:1;overflow-y:auto;font-size:12px}
+.ri{padding:4px 10px;cursor:pointer;border-bottom:1px solid #0a0a1a;display:flex;align-items:center;gap:6px}
+.ri:hover{background:#1a3a5c}
+.ri.sel{background:#2a4a6c}
+.ri .swatch{width:12px;height:12px;border-radius:2px;flex-shrink:0}
+.ri .nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ri .cnt{color:#666;font-size:10px}
+.ri .tier{color:#555;font-size:9px;width:14px;text-align:center}
+.tree-children{margin-left:16px;display:none}
+.tree-children.open{display:block}
+.ri .toggle{width:14px;color:#666;cursor:pointer;font-size:10px}
+
+#toolbar{position:absolute;top:6px;left:6px;display:flex;gap:4px;z-index:10}
+#toolbar button{padding:4px 8px;background:#0f3460;border:1px solid #444;color:#eee;border-radius:3px;cursor:pointer;font-size:11px}
+#toolbar button:hover{background:#1a5276}
+
+#info-panel{position:absolute;top:6px;right:6px;background:rgba(20,20,40,0.95);border:1px solid #555;border-radius:5px;padding:10px;width:240px;z-index:10;display:none}
+#info-panel h3{color:#e94560;font-size:12px;margin-bottom:6px}
+#info-panel .row{margin:3px 0;font-size:11px;color:#ccc}
+#info-panel .row span{color:#888}
+
+#minimap{position:absolute;bottom:26px;right:6px;width:160px;height:80px;border:1px solid #444;background:#000;cursor:pointer;z-index:10}
+#minimap canvas{width:100%;height:100%}
+#mvp{position:absolute;border:1px solid #0f0;pointer-events:none}
+
+#status{position:absolute;bottom:0;left:0;right:0;height:22px;background:#0a0a1a;border-top:1px solid #333;display:flex;align-items:center;padding:0 8px;font-size:10px;color:#666;gap:12px}
+
+#loading{position:fixed;inset:0;background:rgba(0,0,0,0.95);display:flex;align-items:center;justify-content:center;z-index:9999;font-size:14px;color:#e94560}
+</style>
+</head>
+<body>
+<div id="loading">加载中...</div>
+<div id="app">
+<div id="sidebar">
+  <div class="sh">
+    <h2>政治地图 - 独立领主</h2>
+    <div class="stats">共 <span id="s-rulers">0</span> 独立势力，<span id="s-provs">0</span> 省份已着色</div>
+    <input type="text" id="search" placeholder="搜索领主名称...">
+    <div id="view-row">
+      <button id="v-sovereign" class="active">宗主</button>
+      <button id="v-kingdom">王国</button>
+      <button id="v-duchy">公国</button>
+    </div>
+  </div>
+  <div id="ruler-list"></div>
+</div>
+<div id="map-area">
+  <canvas id="map-canvas"></canvas>
+  <canvas id="overlay-canvas"></canvas>
+  <canvas id="click-canvas"></canvas>
+  <div id="toolbar">
+    <button id="btn-fit">适应</button>
+    <button id="btn-reset">重置</button>
+  </div>
+  <div id="info-panel">
+    <h3 id="ip-title">-</h3>
+    <div class="row"><span>Key:</span> <span id="ip-key">-</span></div>
+    <div class="row"><span>层级:</span> <span id="ip-tier">-</span></div>
+    <div class="row"><span>持有者:</span> <span id="ip-holder">-</span></div>
+    <div class="row"><span>省份数:</span> <span id="ip-provs">-</span></div>
+    <div class="row"><span>附庸:</span> <span id="ip-vassals">-</span></div>
+  </div>
+  <div id="minimap"><canvas id="mm-c" width="160" height="80"></canvas><div id="mvp"></div></div>
+  <div id="status"><span id="st-z">100%</span><span id="st-h">-</span></div>
+</div>
+</div>
+<script>
+const MW=8192,MH=4096;
+let DATA=null,RGB2ID=null,mapImg=null;
+let vx=0,vy=0,vs=0.12;
+let selKey=null,viewMode='sovereign';
+let mapC,mapX,ovC,ovX,clC,clX,mmC,mmX;
+const $=id=>document.getElementById(id);
+
+async function init(){
+  mapC=$('map-canvas');mapX=mapC.getContext('2d');
+  ovC=$('overlay-canvas');ovX=ovC.getContext('2d');
+  clC=$('click-canvas');clX=clC.getContext('2d');
+  mmC=$('mm-c');mmX=mmC.getContext('2d');
+  resize();window.addEventListener('resize',resize);
+
+  $('loading').textContent='加载政治数据...';
+  DATA=await fetch('/api/political').then(r=>r.json());
+
+  $('loading').textContent='加载地图...';
+  mapImg=new Image();
+  mapImg.onload=()=>{
+    $('loading').style.display='none';
+    mmX.drawImage(mapImg,0,0,160,80);
+    render();buildList();setup();
+  };
+  mapImg.src='/api/provinces.png';
+
+  fetch('/api/definition').then(r=>r.json()).then(d=>{RGB2ID=d;render();});
+}
+
+function resize(){
+  const a=$('map-area'),w=a.clientWidth,h=a.clientHeight-22;
+  [mapC,ovC,clC].forEach(c=>{c.width=w;c.height=h});
+  render();
+}
+
+function render(){
+  if(!mapImg)return;
+  const w=mapC.width,h=mapC.height;
+  mapX.fillStyle='#111';mapX.fillRect(0,0,w,h);
+  mapX.save();mapX.translate(vx,vy);mapX.scale(vs,vs);
+  mapX.drawImage(mapImg,0,0);mapX.restore();
+  drawOverlay();updMMVP();
+}
+
+function drawOverlay(){
+  if(!RGB2ID||!mapImg||!DATA)return;
+  const w=ovC.width,h=ovC.height;
+  ovX.clearRect(0,0,w,h);
+  const sc=0.2,ow=Math.floor(MW*sc),oh=Math.floor(MH*sc);
+  const tmp=document.createElement('canvas');tmp.width=ow;tmp.height=oh;
+  const tx=tmp.getContext('2d');tx.drawImage(mapImg,0,0,ow,oh);
+  const id=tx.getImageData(0,0,ow,oh),px=id.data;
+  const od=tx.createImageData(ow,oh),op=od.data;
+
+  const colorMap=DATA.prov_color[viewMode]||{};
+  const selColor=selKey?DATA.rulers.find(r=>r.key===selKey)?.color:null;
+
+  for(let i=0;i<px.length;i+=4){
+    const k=`${px[i]},${px[i+1]},${px[i+2]}`;
+    const pid=RGB2ID[k];
+    if(pid&&colorMap[pid]){
+      const c=colorMap[pid];
+      if(selColor&&c[0]===selColor[0]&&c[1]===selColor[1]&&c[2]===selColor[2]){
+        op[i]=c[0];op[i+1]=c[1];op[i+2]=c[2];op[i+3]=200;
+      } else {
+        op[i]=c[0];op[i+1]=c[1];op[i+2]=c[2];op[i+3]=selKey?60:140;
+      }
+    }
+  }
+  tx.putImageData(od,0,0);
+  ovX.save();ovX.translate(vx,vy);ovX.scale(vs/sc,vs/sc);
+  ovX.drawImage(tmp,0,0);ovX.restore();
+}
+
+function updMMVP(){
+  const vp=$('mvp'),sx=160/MW,sy=80/MH;
+  vp.style.left=(-vx/vs)*sx+'px';vp.style.top=(-vy/vs)*sy+'px';
+  vp.style.width=(mapC.width/vs)*sx+'px';vp.style.height=(mapC.height/vs)*sy+'px';
+}
+
+function buildList(){
+  const list=$('ruler-list');
+  const q=($('search').value||'').toLowerCase();
+  let rulers=DATA.rulers;
+  if(q)rulers=rulers.filter(r=>r.key.toLowerCase().includes(q)||r.name.toLowerCase().includes(q));
+
+  $('s-rulers').textContent=DATA.rulers.length;
+  $('s-provs').textContent=Object.keys(DATA.prov_color.sovereign).length;
+
+  const tierLabel={e:'帝',h:'霸',k:'王',d:'公'};
+  list.innerHTML=rulers.map(r=>{
+    const c=r.color;
+    const cls='ri'+(r.key===selKey?' sel':'');
+    return `<div class="${cls}" data-k="${r.key}">
+      <span class="toggle">${r.vassals.length?'▶':''}</span>
+      <span class="swatch" style="background:rgb(${c[0]},${c[1]},${c[2]})"></span>
+      <span class="tier">${tierLabel[r.tier]||r.tier}</span>
+      <span class="nm">${r.name}</span>
+      <span class="cnt">${r.provinces}</span>
+    </div>`;
+  }).join('');
+}
+
+function setup(){
+  let drag=false,lx,ly;
+  clC.addEventListener('mousedown',e=>{drag=true;lx=e.offsetX;ly=e.offsetY;clC.style.cursor='grabbing'});
+  clC.addEventListener('mousemove',e=>{
+    if(drag){vx+=e.offsetX-lx;vy+=e.offsetY-ly;lx=e.offsetX;ly=e.offsetY;render()}
+    else hover(e.offsetX,e.offsetY);
+  });
+  clC.addEventListener('mouseup',e=>{
+    if(drag&&Math.abs(e.offsetX-lx)<3&&Math.abs(e.offsetY-ly)<3)click(e.offsetX,e.offsetY);
+    drag=false;clC.style.cursor='crosshair';
+  });
+  clC.addEventListener('wheel',e=>{
+    e.preventDefault();
+    const f=e.deltaY<0?1.2:0.8,ns=Math.max(0.02,Math.min(6,vs*f));
+    vx=e.offsetX-(e.offsetX-vx)*(ns/vs);vy=e.offsetY-(e.offsetY-vy)*(ns/vs);vs=ns;
+    render();$('st-z').textContent=Math.round(vs*100)+'%';
+  });
+  $('minimap').addEventListener('click',e=>{
+    const r=e.target.getBoundingClientRect();
+    const mx=(e.clientX-r.left)/160*MW,my=(e.clientY-r.top)/80*MH;
+    vx=mapC.width/2-mx*vs;vy=mapC.height/2-my*vs;render();
+  });
+  $('search').addEventListener('input',buildList);
+  $('ruler-list').addEventListener('click',e=>{
+    const el=e.target.closest('.ri');
+    if(el)selectRuler(el.dataset.k);
+  });
+  $('v-sovereign').addEventListener('click',()=>setView('sovereign'));
+  $('v-kingdom').addEventListener('click',()=>setView('kingdom'));
+  $('v-duchy').addEventListener('click',()=>setView('duchy'));
+  $('btn-fit').addEventListener('click',fitMap);
+  $('btn-reset').addEventListener('click',()=>{vx=0;vy=0;vs=0.12;render();$('st-z').textContent='12%'});
+}
+
+function setView(mode){
+  viewMode=mode;
+  document.querySelectorAll('#view-row button').forEach(b=>b.classList.remove('active'));
+  $('v-'+mode).classList.add('active');
+  render();
+}
+
+function fitMap(){
+  const w=mapC.width,h=mapC.height;
+  vs=Math.min(w/MW,h/MH)*0.95;
+  vx=(w-MW*vs)/2;vy=(h-MH*vs)/2;
+  render();$('st-z').textContent=Math.round(vs*100)+'%';
+}
+
+function hover(sx,sy){
+  const mx=Math.floor((sx-vx)/vs),my=Math.floor((sy-vy)/vs);
+  if(mx<0||mx>=MW||my<0||my>=MH){$('st-h').textContent='-';return}
+  if(!RGB2ID){$('st-h').textContent=`${mx},${my}`;return}
+  const tmp=document.createElement('canvas');tmp.width=1;tmp.height=1;
+  const tx=tmp.getContext('2d');tx.drawImage(mapImg,mx,my,1,1,0,0,1,1);
+  const p=tx.getImageData(0,0,1,1).data;
+  const pid=RGB2ID[`${p[0]},${p[1]},${p[2]}`];
+  if(pid){
+    const cm=DATA.prov_color[viewMode]||{};
+    const c=cm[pid];
+    if(c){
+      // Find ruler with this color
+      const ruler=DATA.rulers.find(r=>r.color[0]===c[0]&&r.color[1]===c[1]&&r.color[2]===c[2]);
+      $('st-h').textContent=`省${pid} → ${ruler?ruler.name:'?'} (${viewMode})`;
+    } else {
+      $('st-h').textContent=`省${pid} (无领主)`;
+    }
+  } else $('st-h').textContent=`(${mx},${my})`;
+}
+
+function click(sx,sy){
+  const mx=Math.floor((sx-vx)/vs),my=Math.floor((sy-vy)/vs);
+  if(mx<0||mx>=MW||my<0||my>=MH||!RGB2ID)return;
+  const tmp=document.createElement('canvas');tmp.width=1;tmp.height=1;
+  const tx=tmp.getContext('2d');tx.drawImage(mapImg,mx,my,1,1,0,0,1,1);
+  const p=tx.getImageData(0,0,1,1).data;
+  const pid=RGB2ID[`${p[0]},${p[1]},${p[2]}`];
+  if(pid){
+    const cm=DATA.prov_color.sovereign;
+    const c=cm[pid];
+    if(c){
+      const ruler=DATA.rulers.find(r=>r.color[0]===c[0]&&r.color[1]===c[1]&&r.color[2]===c[2]);
+      if(ruler)selectRuler(ruler.key);
+    }
+  }
+}
+
+function selectRuler(key){
+  selKey=selKey===key?null:key;
+  const r=DATA.rulers.find(x=>x.key===key);
+  if(r&&selKey){
+    $('info-panel').style.display='block';
+    $('ip-title').textContent=r.name;
+    $('ip-key').textContent=r.key;
+    $('ip-tier').textContent={e:'帝国',h:'霸权',k:'王国',d:'公国'}[r.tier]||r.tier;
+    $('ip-holder').textContent=r.holder;
+    $('ip-provs').textContent=r.provinces;
+    $('ip-vassals').textContent=r.vassals.length?r.vassals.map(v=>DATA.rulers.find(x=>x.key===v)?.name||v).join(', '):'无';
+  } else {
+    $('info-panel').style.display='none';
+  }
+  buildList();render();
+}
+
+init();
+</script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+# TW mod game start - clean version without vanilla references
+on_game_start = {
+	on_actions = {
+		set_race_trait_action
+		tw_immortal_disease_immunity_start
+		tw_government_assignment_action
+	}
+
+	effect = {
+		# Epidemics 3 months grace
+		set_global_variable = {
+			name = start_epidemic_grace
+			value = yes
+			months = 3
+		}
+	}
+}
+
+tw_immortal_disease_immunity_start = {
+	effect = {
+		every_living_character = {
+			limit = {
+				OR = {
+					has_trait = creature_nurgle
+					has_trait = creature_tzeentch
+					has_trait = creature_vampire
+					has_trait = creature_woodelves
+					has_trait = creature_high_elves
+					has_trait = creature_dark_elves
+					has_trait = creature_tomb_kings
+					has_trait = creature_vampire_coast
+					has_trait = creature_khorne
+					has_trait = creature_slaanesh
+					has_trait = creature_chaos_daemon
+				}
+			}
+			add_character_flag = immune_to_disease
+		}
+	}
+}
+
+set_race_trait_action = {
+	effect = {
+		every_living_character = {
+			limit = {
+				NOT = {
+					has_trait_with_flag = race_trait
+				}
+			}
+			copy_race_effect = {
+				CHARACTER = this
+			}
+			trigger_race_giving_no_gene_effect = yes
+		}
+	}
+}
+
+tw_government_assignment_action = {
+	effect = {
+		every_living_character = {
+			limit = { is_landed = yes }
+
+			# Celestial - Cathay
+			if = {
+				limit = { has_culture = culture:cathay }
+				change_government = celestial_government
+			}
+			# Administrative - High Elves
+			else_if = {
+				limit = { has_culture = culture:high_elves }
+				change_government = administrative_government
+			}
+			# Mandala - Chaos Four Gods
+			else_if = {
+				limit = {
+					OR = {
+						has_culture = culture:nurgle
+						has_culture = culture:tzeentch
+						has_culture = culture:khorne
+						has_culture = culture:slaanesh
+					}
+				}
+				change_government = mandala_government
+			}
+			# Clan - Dwarfs
+			else_if = {
+				limit = {
+					OR = {
+						has_culture = culture:dwarf
+						has_culture = culture:chaos_dwarf
+					}
+				}
+				change_government = clan_government
+			}
+			# Tribal - Chaos Daemons, Beastmen, Orcs, Norsca, Ogres, Lizardmen, Skaven
+			else_if = {
+				limit = {
+					OR = {
+						has_culture = culture:chaos_daemon
+						has_culture = culture:beastman
+						has_culture = culture:orcs
+						has_culture = culture:norscan
+						has_culture = culture:norscan_troll
+						has_culture = culture:ogre
+						has_culture = culture:lizardmen
+						has_culture = culture:clan_skryre
+						has_culture = culture:clan_pestilens
+					}
+				}
+				change_government = tribal_government
+			}
+			# Feudal - Empire, Dark Elves, Wood Elves, Tomb Kings, Vampires, Bretonnia, Kislev, Southern Realms
+			else_if = {
+				limit = {
+					OR = {
+						has_culture = culture:empire
+						has_culture = culture:dark_elves
+						has_culture = culture:woodelves
+						has_culture = culture:tomb_kings
+						has_culture = culture:vampire
+						has_culture = culture:vampire_coast
+						has_culture = culture:bretonnia
+						has_culture = culture:kislev
+						has_culture = culture:southern_realms
+					}
+				}
+				change_government = feudal_government
+			}
+		}
+	}
+}

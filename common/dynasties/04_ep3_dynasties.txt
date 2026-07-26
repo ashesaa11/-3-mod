@@ -1,0 +1,657 @@
+﻿# Aragonese
+
+aragonese_cornel = {
+	name = "dynn_Cornel"
+}
+
+# Baloch
+
+baloch_makrani = {
+	name = "dynn_Makrani"
+}
+
+# Bavarian
+
+bavarian_iffeldorf = {
+	name = "dynn_Iffeldorf"
+}
+
+bavarian_falkenstein = {
+	name = "dynn_Falkenstein"
+}
+
+bavarian_raitenbuch = {
+	name = "dynn_Raitenbuch"
+}
+
+# Bedouin
+
+bedouin_dabbabid = {
+	name = "dynn_Dabbabid"
+}
+
+bedouin_manjawa = {
+	name = "dynn_Manjawa"
+}
+
+bedouin_nuwaylid = {
+	name = "dynn_Nuwaylid"
+}
+
+bedouin_zughbid = {
+	name = "dynn_Zughbid"
+}
+
+# Bengali
+
+bengali_gour = {
+	name = "dynn_Gour"
+}
+
+# Bosnian
+
+bosnian_boricevic = {
+	name = "dynn_Boricevic"
+}
+
+# Breton
+
+breton_retz = {
+	prefix = "dynnp_de"
+	name = "dynn_Retz"
+}
+
+# Butr
+
+butr_hintata = {
+	name = "dynn_Hintata"
+}
+
+# Catalan
+
+catalan_guardia = {
+	prefix = "dynnp_de"
+	name = "dynn_Guardia"
+}
+
+catalan_sanchez_munoz = {
+	name = "dynn_Sanchez_Munoz"
+}
+
+# Cisalpine
+
+cisalpine_asinelli = {
+	name = "dynn_Asinelli"
+}
+
+cisalpine_carpineto = {
+	prefix = "dynnp_da"
+	name = "dynn_Carpineto"
+}
+
+cisalpine_marcellino = {
+	name = "dynn_Marcellino"
+}
+
+cisalpine_osa = {
+	prefix = "dynnp_da"
+	name = "dynn_Osa"
+}
+
+# Croatian
+
+croatian_krcki = {
+	name = "dynn_Krcki"
+}
+
+# Dutch
+
+dutch_horne = {
+	prefix = "dynnp_van"
+	name = "dynn_Horne"
+}
+
+# English
+
+english_clavering = {
+	prefix = "dynnp_de"
+	name = "dynn_Clavering"
+}
+
+english_cornhill = {
+	prefix = "dynnp_de"
+	name = "dynn_Cornhill"
+}
+
+english_dover = {
+	prefix = "dynnp_of"
+	name = "dynn_Dover"
+}
+
+english_mohun = {
+	prefix = "dynnp_de"
+	name = "dynn_Mohun"
+}
+
+english_palmer = {
+	name = "dynn_Palmer"
+}
+
+english_stuteville = {
+	prefix = "dynnp_de"
+	name = "dynn_Stuteville"
+}
+
+english_vaux = {
+	prefix = "dynnp_de"
+	name = "dynn_Vaux"
+}
+	
+# Franconian
+
+franconian_abenberg = {
+	prefix = "dynnp_von"
+	name = "dynn_Abenberg"
+	culture = empire
+}
+
+franconian_durn = {
+	prefix = "dynnp_von"
+	name = "dynn_Durn"
+	culture = empire
+}
+
+franconian_sternberg = {
+	prefix = "dynnp_von"
+	name = "dynn_Sternberg"
+	culture = empire
+}
+
+franconian_wartha = {
+	prefix = "dynnp_von"
+	name = "dynn_Wartha"
+	culture = empire
+}
+
+# French
+
+french_challant = {
+	prefix = "dynnp_de"
+	name = "dynn_Challant"
+	culture = empire
+}
+
+french_neuville = {
+	prefix = "dynnp_de"
+	name = "dynn_Neuville"
+	culture = empire
+}
+
+# Frisian
+
+frisian_reinalda = {
+	name = "dynn_Reinalda"
+}
+
+frisian_roorda = {
+	name = "dynn_Roorda"
+}
+
+# Galician
+
+galician_castro = {
+	prefix = "dynnp_de"
+	name = "dynn_Castro"
+}
+
+# Georgian
+
+georgian_grigolisdze = {
+	name = "dynn_Grigolisdze"
+}
+
+georgian_surameli = {
+	name = "dynn_Surameli"
+}
+
+# Greek
+
+greek_karatzas = {
+	name = "dynn_Karatzas"
+}
+
+greek_lampardas = {
+	name = "dynn_Lampardas"
+}
+
+greek_areobindenos = {
+	name = "dynn_Areobindenos"
+}
+
+greek_machetarios = {
+	name = "dynn_Machetarios"
+}
+
+greek_saronites = {
+	name = "dynn_Saronites"
+}
+
+greek_xylinites = {
+	name = "dynn_Xylinites"
+}
+
+greek_garidas = {
+	name = "dynn_Garidas"
+}
+
+greek_alopos = {
+	name = "dynn_Alopos"
+}
+
+# Hungarian
+
+hungarian_balog = {
+    name = "dynn_Balog"
+}
+
+hungarian_bo = {
+    name = "dynn_Bo"
+}
+
+hungarian_kacsis = {
+    name = "dynn_Kacsis"
+}
+
+hungarian_kaplon = {
+    name = "dynn_Kaplon"
+}
+
+hungarian_miskolc = {
+    name = "dynn_Miskolc"
+}
+
+hungarian_osl = {
+    name = "dynn_Osl"
+}
+
+hungarian_orsur = {
+    name = "dynn_Orsur"
+}
+
+hungarian_ratot = {
+	name = "dynn_Ratot"
+}
+
+hungarian_rosd = {
+    name = "dynn_Rosd"
+}
+
+hungarian_szemere = {
+    name = "dynn_Szemere"
+}
+
+hungarian_szolnok = {
+    name = "dynn_Szolnok"
+}
+
+hungarian_teteny = {
+    name = "dynn_Teteny"
+}
+
+hungarian_turul = {
+    name = "dynn_Turul"
+}
+
+# Italian
+
+italian_bandinelli = {
+	name = "dynn_Bandinelli"
+	culture = empire
+}
+
+italian_barbolani = {
+	name = "dynn_Barbolani"
+	culture = empire
+}
+
+italian_cavalcanti = {
+	prefix = "dynnp_dei"
+	name = "dynn_Cavalcanti"
+	culture = empire
+}
+
+italian_monaldeschi = {
+	name = "dynn_Monaldeschi"
+	culture = empire
+}
+
+italian_piccolomini = {
+	name = "dynn_Piccolomini"
+	culture = empire
+}
+
+italian_porcari = {
+	name = "dynn_Porcari"
+	culture = empire
+}
+
+italian_salerno = {
+	prefix = "dynnp_da"
+	name = "dynn_Salerno"
+	culture = empire
+}
+
+# Kannauji
+
+kannauji_gupta = {
+	name = "dynn_Gupta"
+}
+
+# Khitan
+
+khitan_yelu = {
+	name = "dynn_YelU_"
+}
+
+# Levantine
+
+levantine_ishaqid = {
+	name = "dynn_Ishaqid"
+}
+
+levantine_al-ahwazi = {
+	prefix = "dynnp_al-"
+	name = "dynn_Ahwazi"
+}
+
+levantine_al_attar = {
+	prefix = "dynnp_al-"
+	name = "dynn_Attar"
+}
+
+levantine_al-farghani = {
+	prefix = "dynnp_al-"
+	name = "dynn_Farghani"
+}
+
+levantine_al-muqaddam = {
+	prefix = "dynnp_al-"
+	name = "dynn_Muqqadam"
+}
+
+levantine_munqidhid = {
+	name = "dynn_Munqidhid"
+}
+
+levantine_musikid = {
+	name = "dynn_Musikid"
+}
+
+levantine_al_sahib = {
+	prefix = "dynnp_al-"
+	name = "dynn_Sahib"
+}
+
+# Lombard
+
+lombard_guarna = {
+	name = "dynn_Guarna"
+}
+
+# Norman
+
+norman_lupin = {
+	name = "dynn_Lupin"
+}
+
+# Norman
+
+norman_mohac = {
+	prefix = "dynnp_de"
+	name = "dynn_Mohac"
+}
+
+# Norwegian
+
+norwegian_fluga = {
+	name = "dynn_Fluga"
+	culture = empire
+}
+
+norwegian_hit = {
+	name = "dynn_Hit"
+	culture = empire
+}
+
+norwegian_kongsbror = {
+	name = "dynn_Kongsbror"
+	culture = empire
+}
+
+norwegian_kula = {
+	name = "dynn_Kula"
+	culture = empire
+}
+
+norwegian_smattauga = {
+	name = "dynn_Smattauga"
+	culture = empire
+}
+
+norwegian_snak = {
+	name = "dynn_Snak"
+	culture = empire
+}
+
+# Occitan
+
+occitan_aubusson = {
+	name = "dynn_Aubusson"
+}
+
+occitan_polignac = {
+	prefix = "dynnp_de"
+	name = "dynn_Polignac"
+}
+
+occitan_saint_amand = {
+	prefix = "dynnp_de"
+	name = "dynn_Saint-Amand"
+}
+
+# Polish
+
+polish_gryfita = {
+	name = "dynn_Gryfita"
+	culture = empire
+}
+
+polish_pala = {
+	name = "dynn_Pala"
+	culture = empire
+}
+
+# Prussian
+
+prussian_skalauti = {
+	name = "dynn_Skalauti"
+}
+
+# Saxon
+
+saxon_blankenburg = {
+	prefix = "dynnp_von"
+	name = "dynn_Blankenburg"
+	culture = empire
+}
+
+saxon_dannenberg = {
+	prefix = "dynnp_von"
+	name = "dynn_Dannenberg"
+	culture = empire
+}
+
+saxon_everstein = {
+	prefix = "dynnp_von"
+	name = "dynn_Everstein"
+	culture = empire
+}
+
+saxon_seeburg = {
+	prefix = "dynnp_von"
+	name = "dynn_Seeburg"
+	culture = empire
+}
+
+# Sinhala
+
+sinhala_theemuge = {
+	name = "dynn_Theemuge"
+}
+
+# Swabian
+
+swabian_rechberg = {
+	prefix = "dynnp_von"
+	name = "dynn_Rechberg"
+}
+swabian_tegerfelden = {
+	prefix = "dynnp_von"
+	name = "dynn_Tegerfelden"
+}
+
+swabian_vaihingen = {
+	prefix = "dynnp_von"
+	name = "dynn_Vaihingen"
+}
+
+# Tajik
+
+tajik_kidani = {
+	name = "dynn_Kidani"
+}
+
+tajik_sanjari = {
+	name = "dynn_Sanjari"
+}
+
+tajik_timrani = {
+	name = "dynn_Timrani"
+}
+
+# Tamil
+
+tamil_hiremath = {
+	name = "dynn_Hiremath"
+}
+
+tamil_nayak = {
+	name = "dynn_Nayak"
+}
+
+tamil_prasad = {
+	name = "dynn_Prasad"
+}
+
+tamil_shankar = {
+	name = "dynn_Shankar"
+}
+
+tamil_venad_chera = {
+	name = "dynn_Venad_Chera"
+}
+
+# Telugu
+
+telugu_nellore_choda = {
+	name = "dynn_Nellore_Choda"
+}
+telugu_chakranarayana = {
+	name = "dynn_Chakranarayana"
+}
+
+# Turkish
+
+turkish_begteginid = {
+	name = "dynn_Begteginid"
+}
+
+turkish_muayyadid = {
+	name = "dynn_Muayyadid"
+}
+
+turkish_qarajid = {
+	name = "dynn_Qarajid"
+}
+
+turkish_qaraqushid = {
+	name = "dynn_Qaraqushid"
+}
+
+turkish_qushtoganid = {
+	name = "dynn_Qush-Toganid"
+}
+
+uyghur_yaglakar = {
+	name = "dynn_Ediz"
+}
+
+# Vlach
+
+moldavian_placeholder_dynasty_1 = {
+    name = "dynn_Basarab"
+}
+
+moldavian_placeholder_dynasty_2 = {
+    name = "dynn_Petenye"
+}
+
+moldavian_placeholder_dynasty_3 = {
+    name = "dynn_Cantemir"
+}
+
+moldavian_placeholder_dynasty_4 = {
+    name = "dynn_Dragusin"
+}
+
+moldavian_placeholder_dynasty_5 = {
+    name = "dynn_Miclescu"
+}
+
+moldavian_placeholder_dynasty_6 = {
+    name = "dynn_PleS_nilA_"
+}
+
+moldavian_placeholder_dynasty_7 = {
+    name = "dynn_VA_rdai"
+}
+
+moldavian_placeholder_dynasty_8 = {
+    name = "dynn_Korne"
+}
+
+moldavian_placeholder_dynasty_9 = {
+    name = "dynn_SelimoviC_"
+}
+
+moldavian_placeholder_dynasty_10 = {
+    name = "dynn_Golescu"
+}
+
+moldavian_placeholder_dynasty_11 = {
+    name = "dynn_Emandi"
+}
+
+moldavian_placeholder_dynasty_12 = {
+    name = "dynn_Jianu"
+}
+
+moldavian_placeholder_dynasty_13 = {
+    name = "dynn_Chirescu"
+}
+
+# Yemeni
+
+yemeni_hamdanid = {
+	name = "dynn_Hamdanid"
+}

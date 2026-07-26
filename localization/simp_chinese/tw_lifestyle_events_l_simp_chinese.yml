@@ -1,0 +1,33 @@
+﻿l_simp_chinese:
+ TW_LIFESTYLE.100.t:0 "狩猎远征"
+ TW_LIFESTYLE.100.desc:0 "你的领地中有一片广袤的森林，里面栖息着各种猎物。组织一次狩猎远征将是一个展示武勇、放松身心的好机会。"
+ TW_LIFESTYLE.100.a:0 "亲自带队，猎杀巨兽！"
+ TW_LIFESTYLE.100.b:0 "轻松狩猎，享受自然。"
+
+ TW_LIFESTYLE.200.t:0 "大图书馆"
+ TW_LIFESTYLE.200.desc:0 "你决定在你的宫廷中建立一座大图书馆，收藏来自世界各地的知识。这将成为学者们的圣地，也将提升你的学识。"
+ TW_LIFESTYLE.200.a:0 "投资建立大图书馆！"
+ TW_LIFESTYLE.200.b:0 "先提升自己的学识。"
+
+ TW_LIFESTYLE.300.t:0 "艺术赞助者"
+ TW_LIFESTYLE.300.desc:0 "你的领地中聚集了许多才华横溢的艺术家。赞助他们将为你带来荣耀，也将让你的宫廷成为文化的中心。"
+ TW_LIFESTYLE.300.a:0 "大力赞助艺术！"
+ TW_LIFESTYLE.300.b:0 "适度支持即可。"
+
+ TW_LIFESTYLE.400.t:0 "管理训练"
+ TW_LIFESTYLE.400.desc:0 "你的管家建议你接受更系统的管理训练。这将帮助你更好地治理领地，提升税收效率。"
+ TW_LIFESTYLE.400.a:0 "接受训练，提升能力。"
+ TW_LIFESTYLE.400.b:0 "投入资金，深入学习。"
+
+ TW_LIFESTYLE.500.t:0 "军事训练"
+ TW_LIFESTYLE.500.desc:0 "你的军事顾问建议你接受更严格的军事训练。这将帮助你更好地指挥军队，提升战场上的表现。"
+ TW_LIFESTYLE.500.a:0 "接受训练，提升武艺。"
+ TW_LIFESTYLE.500.b:0 "刻苦训练，精益求精。"
+
+ TW_LIFESTYLE.600.t:0 "密谋训练"
+ TW_LIFESTYLE.600.desc:0 "你的密探头子建议你接受更系统的密谋训练。这将帮助你更好地操控局势，发现敌人的阴谋。"
+ TW_LIFESTYLE.600.a:0 "接受训练，提升密谋。"
+ TW_LIFESTYLE.600.b:0 "深入学习，不择手段。"
+
+ tw_grand_library:0 "大图书馆"
+ tw_arts_patron:0 "艺术赞助者"

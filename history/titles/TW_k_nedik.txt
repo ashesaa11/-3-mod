@@ -1,0 +1,312 @@
+﻿####edie
+###nedik
+
+##fengkuangzhaozhe
+d_mad_summoners = {
+  2696.1.1 = {
+    holder = 3000026
+    liege = e_badlands
+  }
+}
+c_3106 = {
+  2696.1.1 = {
+    holder = 3000026
+    liege = d_mad_summoners
+  }
+}
+c_3107 = {
+  2696.1.1 = {
+    holder = 1001114
+    liege = d_mad_summoners
+  }
+}
+c_3108 = {
+  2696.1.1 = {
+    holder = 1001115
+    liege = d_mad_summoners
+  }
+}
+c_3109 = {
+  2696.1.1 = {
+    holder = 1001116
+    liege = d_mad_summoners
+  }
+}
+c_3110 = {
+  2696.1.1 = {
+    holder = 1001117
+    liege = d_mad_summoners
+  }
+}
+c_3111 = {
+  2696.1.1 = {
+    holder = 1001118
+    liege = d_mad_summoners
+  }
+}
+c_3112 = {
+  2696.1.1 = {
+    holder = 1001119
+    liege = d_mad_summoners
+  }
+}
+c_3113 = {
+  2696.1.1 = {
+    holder = 1001120
+    liege = d_mad_summoners
+  }
+}
+c_3114 = {
+  2696.1.1 = {
+    holder = 1001121
+    liege = d_mad_summoners
+  }
+}
+c_3115 = {
+  2696.1.1 = {
+    holder = 1001122
+    liege = d_mad_summoners
+  }
+}
+c_3116 = {
+  2696.1.1 = {
+    holder = 1001123
+    liege = d_mad_summoners
+  }
+}
+c_3117 = {
+  2696.1.1 = {
+    holder = 1000083
+    liege = d_mad_summoners
+  }
+}
+c_3118 = {
+  2696.1.1 = {
+    holder = 1001124
+    liege = d_mad_summoners
+  }
+}
+c_3119 = {
+  2696.1.1 = {
+    holder = 1000083
+    liege = d_mad_summoners
+  }
+}
+c_3120 = {
+  2696.1.1 = {
+    holder = 1001125
+    liege = d_mad_summoners
+  }
+}
+c_3121 = {
+  2696.1.1 = {
+    holder = 1001126
+    liege = d_mad_summoners
+  }
+}
+c_3122 = {
+  2696.1.1 = {
+    holder = 1001127
+    liege = d_mad_summoners
+  }
+}
+c_3123 = {
+  2696.1.1 = {
+    holder = 1000083
+    liege = d_mad_summoners
+  }
+}
+c_3124 = {
+  2696.1.1 = {
+    holder = 1000083
+    liege = d_mad_summoners
+  }
+}
+
+##xiedi
+d_evil_lands = {
+  2696.1.1 = {
+    holder = 1000084
+    liege = e_badlands
+  }
+}
+c_2695 = {
+  2696.1.1 = {
+    holder = 1001128
+    liege = d_evil_lands
+  }
+}
+c_2696 = {
+  2696.1.1 = {
+    holder = 1001129
+    liege = d_evil_lands
+  }
+}
+c_2697 = {
+  2696.1.1 = {
+    holder = 1001130
+    liege = d_evil_lands
+  }
+}
+c_2698 = {
+  2696.1.1 = {
+    holder = 1000084
+    liege = d_evil_lands
+  }
+}
+c_2699 = {
+  2696.1.1 = {
+    holder = 1001131
+    liege = d_evil_lands
+  }
+}
+c_2700 = {
+  2696.1.1 = {
+    holder = 1001132
+    liege = d_evil_lands
+  }
+}
+c_2701 = {
+  2696.1.1 = {
+    holder = 1001133
+    liege = d_evil_lands
+  }
+}
+c_2702 = {
+  2696.1.1 = {
+    holder = 1001134
+    liege = d_evil_lands
+  }
+}
+c_2703 = {
+  2696.1.1 = {
+    holder = 1001135
+    liege = d_evil_lands
+  }
+}
+c_2704 = {
+  2696.1.1 = {
+    holder = 1001136
+    liege = d_evil_lands
+  }
+}
+c_2705 = {
+  2696.1.1 = {
+    holder = 1001137
+    liege = d_evil_lands
+  }
+}
+c_2706 = {
+  2696.1.1 = {
+    holder = 1001138
+    liege = d_evil_lands
+  }
+}
+c_2707 = {
+  2696.1.1 = {
+    holder = 1001139
+    liege = d_evil_lands
+  }
+}
+c_2708 = {
+  2696.1.1 = {
+    holder = 1001140
+    liege = d_evil_lands
+  }
+}
+c_3071 = {
+  2696.1.1 = {
+    holder = 1001141
+    liege = d_evil_lands
+  }
+}
+c_3072 = {
+  2696.1.1 = {
+    holder = 1001142
+    liege = d_evil_lands
+  }
+}
+c_3073 = {
+  2696.1.1 = {
+    holder = 1001143
+    liege = d_evil_lands
+  }
+}
+c_3074 = {
+  2696.1.1 = {
+    holder = 1000084
+    liege = d_evil_lands
+  }
+}
+c_3075 = {
+  2696.1.1 = {
+    holder = 1001144
+    liege = d_evil_lands
+  }
+}
+c_3076 = {
+  2696.1.1 = {
+    holder = 1001145
+    liege = d_evil_lands
+  }
+}
+c_2838 = {
+  2696.1.1 = {
+    holder = 1001146
+    liege = d_evil_lands
+  }
+}
+c_2839 = {
+  2696.1.1 = {
+    holder = 1001147
+    liege = d_evil_lands
+  }
+}
+c_2840 = {
+  2696.1.1 = {
+    holder = 1000084
+    liege = d_evil_lands
+  }
+}
+c_2841 = {
+  2696.1.1 = {
+    holder = 1001148
+    liege = d_evil_lands
+  }
+}
+c_2842 = {
+  2696.1.1 = {
+    holder = 1001149
+    liege = d_evil_lands
+  }
+}
+c_2843 = {
+  2696.1.1 = {
+    holder = 1001150
+    liege = d_evil_lands
+  }
+}
+c_2844 = {
+  2696.1.1 = {
+    holder = 1001151
+    liege = d_evil_lands
+  }
+}
+c_2845 = {
+  2696.1.1 = {
+    holder = 1001152
+    liege = d_evil_lands
+  }
+}
+c_2846 = {
+  2696.1.1 = {
+    holder = 1001153
+    liege = d_evil_lands
+  }
+}
+c_2847 = {
+  2696.1.1 = {
+    holder = 1001154
+    liege = d_evil_lands
+  }
+}

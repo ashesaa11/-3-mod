@@ -1,0 +1,38 @@
+﻿namespace = THUMB
+
+THUMB.10 = {
+	type = character_event
+	# content_source = dlc_GOA
+	hidden = yes
+	trigger = {
+		OR = {
+			NOT = {
+				has_character_flag = race_giving_fired_flag
+			}
+			has_race_trait_trigger = no
+		}
+	}
+	immediate = {
+		copy_race_effect = {
+			CHARACTER = this
+		}
+		# if = {
+		# 	limit = {
+		# 		OR = {
+		# 			NOT = { has_character_flag = race_giving_fired_flag }
+		# 			has_race_trait_trigger = no
+		# 		}
+		# 	}
+		# 	if = { #Sets rules of species with special reproduction
+		# 		limit = { is_race_with_special_reproduction = yes }
+		# 		set_special_racial_reproduction = yes
+		# 	}
+		# 	try_to_set_race_effect = yes
+		# 	if = {
+		# 		limit = { game_start_undead_trigger = yes }
+		# 		become_undead_no_notification_effect = yes
+		# 	}
+		# 	scale_age_effect = yes
+		# }
+	}
+}

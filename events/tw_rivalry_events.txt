@@ -1,0 +1,243 @@
+namespace = TW_RIVALRY
+
+# TW_RIVALRY.100 - Rival insults your dynasty
+TW_RIVALRY.100 = {
+	type = character_event
+	title = TW_RIVALRY.100.t
+	desc = TW_RIVALRY.100.desc
+	theme = crown
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		any_rival = { is_ruler = yes }
+		NOT = { has_character_flag = tw_rival_insult_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.7
+	}
+
+	immediate = {
+		set_character_flag = tw_rival_insult_fired
+		random_rival = {
+			limit = { is_ruler = yes }
+			save_scope_as = tw_rival
+		}
+	}
+
+	option = {
+		name = TW_RIVALRY.100.a
+		add_prestige = 150
+		add_dread = 10
+		scope:tw_rival = {
+			add_opinion = {
+				target = root
+				modifier = tw_grudge_recorded
+			}
+		}
+	}
+
+	option = {
+		name = TW_RIVALRY.100.b
+		add_diplomacy_skill = 1
+		add_prestige = 50
+	}
+}
+
+# TW_RIVALRY.200 - Rival challenges your authority
+TW_RIVALRY.200 = {
+	type = character_event
+	title = TW_RIVALRY.200.t
+	desc = TW_RIVALRY.200.desc
+	theme = war
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		any_rival = { is_ruler = yes }
+		NOT = { has_character_flag = tw_rival_challenge_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.6
+	}
+
+	immediate = {
+		set_character_flag = tw_rival_challenge_fired
+		random_rival = {
+			limit = { is_ruler = yes }
+			save_scope_as = tw_rival
+		}
+	}
+
+	option = {
+		name = TW_RIVALRY.200.a
+		add_prowess = 1
+		add_prestige = 200
+	}
+
+	option = {
+		name = TW_RIVALRY.200.b
+		add_diplomacy_skill = 1
+		add_prestige = 100
+	}
+}
+
+# TW_RIVALRY.300 - Rival's spy caught
+TW_RIVALRY.300 = {
+	type = character_event
+	title = TW_RIVALRY.300.t
+	desc = TW_RIVALRY.300.desc
+	theme = intrigue
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		any_rival = { is_ruler = yes }
+		intrigue >= 8
+		NOT = { has_character_flag = tw_rival_spy_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_rival_spy_fired
+		random_rival = {
+			limit = { is_ruler = yes }
+			save_scope_as = tw_rival
+		}
+	}
+
+	option = {
+		name = TW_RIVALRY.300.a
+		add_dread = 15
+		add_prestige = 100
+	}
+
+	option = {
+		name = TW_RIVALRY.300.b
+		add_intrigue_skill = 1
+		add_gold = 50
+	}
+}
+
+# TW_RIVALRY.400 - Rival seeks reconciliation
+TW_RIVALRY.400 = {
+	type = character_event
+	title = TW_RIVALRY.400.t
+	desc = TW_RIVALRY.400.desc
+	theme = diplomacy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		any_rival = { is_ruler = yes }
+		NOT = { has_character_flag = tw_rival_reconcile_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.4
+	}
+
+	immediate = {
+		set_character_flag = tw_rival_reconcile_fired
+		random_rival = {
+			limit = { is_ruler = yes }
+			save_scope_as = tw_rival
+		}
+	}
+
+	option = {
+		name = TW_RIVALRY.400.a
+		add_prestige = 200
+		add_diplomacy_skill = 1
+	}
+
+	option = {
+		name = TW_RIVALRY.400.b
+		add_dread = 10
+		add_prestige = 100
+	}
+}
+
+# TW_RIVALRY.500 - Rival's territory weakened
+TW_RIVALRY.500 = {
+	type = character_event
+	title = TW_RIVALRY.500.t
+	desc = TW_RIVALRY.500.desc
+	theme = war
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		any_rival = { is_ruler = yes }
+		NOT = { has_character_flag = tw_rival_weakened_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_rival_weakened_fired
+		random_rival = {
+			limit = { is_ruler = yes }
+			save_scope_as = tw_rival
+		}
+	}
+
+	option = {
+		name = TW_RIVALRY.500.a
+		add_martial_skill = 1
+		add_prestige = 150
+	}
+
+	option = {
+		name = TW_RIVALRY.500.b
+		add_gold = 100
+		add_prestige = 50
+	}
+}
+
+# TW_RIVALRY.600 - Rival's heir scandal
+TW_RIVALRY.600 = {
+	type = character_event
+	title = TW_RIVALRY.600.t
+	desc = TW_RIVALRY.600.desc
+	theme = intrigue
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		any_rival = { is_ruler = yes }
+		intrigue >= 10
+		NOT = { has_character_flag = tw_rival_scandal_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.4
+	}
+
+	immediate = {
+		set_character_flag = tw_rival_scandal_fired
+		random_rival = {
+			limit = { is_ruler = yes }
+			save_scope_as = tw_rival
+		}
+	}
+
+	option = {
+		name = TW_RIVALRY.600.a
+		add_dread = 10
+		add_prestige = 150
+	}
+
+	option = {
+		name = TW_RIVALRY.600.b
+		add_intrigue_skill = 1
+		add_gold = 75
+	}
+}

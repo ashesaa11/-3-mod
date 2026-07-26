@@ -1,0 +1,473 @@
+﻿tondaiman = {
+	name = "dynn_Tondaiman"
+}
+
+khayyam = {
+	name = "dynn_Khayyam"
+}
+
+rabban = {
+	name = "dynn_Rabban"
+}
+
+von_bingen = {
+	prefix = "dynnp_von"
+	name = "dynn_Bingen"
+}
+
+aquinas = {
+	name = "dynn_Aquinas"
+}
+
+alighieri = {
+	name = "dynn_Alighieri"
+}
+
+ben_maimon = {
+	name = "dynn_Maimon"
+	prefix = "dynnp_ben"
+}
+
+de_troyes = {
+	prefix = "dynnp_de"
+	name = "dynn_Troyes"
+}
+
+skallagrimsson = {
+	name = "dynn_Skallagrimsson"
+}
+
+ormstunga = {
+	name = "dynn_Ormstunga"
+}
+
+rode = {
+	name = "dynn_Rode"
+}
+
+al_haytham = {
+	name = "dynn_al_haytham"
+}
+
+of_ockham = {
+	prefix = "dynnp_of"
+	name = "dynn_of_ockham"
+}
+
+chaucer = {
+	name = "dynn_chaucer"
+}
+
+bacon = {
+	name = "dynn_Bacon"
+}
+
+of_lincoln = {
+	prefix = "dynnp_of"
+	name = "dynn_Lincoln"
+}
+
+wycliffe = {
+	name = "dynn_Wycliffe"
+}
+
+abelard = {
+	name = "Abelard"
+}
+
+dargenteuil = {
+	prefix = "dynnp_d_"
+	name = "dynn_Argenteuil"
+}
+
+fibonacci = {
+	name = "dynn_Fibonacci"
+}
+
+petrarca = {
+	name = "dynn_Petrarca"
+}
+
+bondone = {
+	prefix = "dynnp_di"
+	name = "dynn_Bondone"
+}
+
+boccaccio = {
+	name = "dynn_Boccaccio"
+}
+
+de_pizan = {
+	prefix = "dynnp_de"
+	name = "dynn_Pizan"
+}
+
+sturluson = {
+	name = "dynn_Sturluson"
+}
+
+de_villa_nova = {
+	prefix = "dynnp_de"
+	name = "dynn_Villa_Nova"
+}
+
+khalduni = {
+	name = "dynn_khalduni"
+}
+
+rumi = {
+	name = "dynn_rumi"
+}
+
+sina = {
+	name = "dynn_Sina"
+}
+
+rushdi = {
+	name = "dynn_Rushdi"
+}
+
+biruni = {
+	name = "dynn_Biruni"
+}
+
+yitzchaki = {
+	name = "dynn_Yitzchaki"
+}
+
+halevi = {
+	name = "dynn_Halevi"
+}
+
+shaprut = {
+	prefix = "dynnpat_pre_ibn"
+	name = "dynn_Shaprut"
+}
+
+gershon = {
+	prefix = "dynnp_ben"
+	name = "dynn_Gershon"
+}
+
+ezra = {
+	prefix = "dynnpat_pre_ibn"
+	name = "dynn_Ezra"
+}
+
+gabirol = {
+	prefix = "dynnpat_pre_ibn"
+	name = "dynn_Gabirol"
+}
+
+nahman = {
+	name = "dynn_Nahman"
+}
+
+crescas = {
+	name = "dynn_Crescas"
+}
+
+gaon = {
+	name = "dynn_Gaon"
+}
+
+awkal = {
+	prefix = "dynnpat_pre_ibn"
+	name = "dynn_Awkal"
+}
+
+tudela = {
+	prefix = "dynnp_of"
+	name = "dynn_Tudela"
+}
+
+polo = {
+	name = "dynn_Polo"
+}
+
+eckhart = {
+	name = "dynn_Eckhart"
+}
+
+choniates = {
+	name = "dynn_Choniates"
+}
+
+psellos = {
+	name = "dynn_Psellos"
+}
+
+tzetzes = {
+	name = "dynn_Tzetzes"
+}
+
+blemmydes = {
+	name = "dynn_Blemmydes"
+}
+
+pachymeres = {
+	name = "dynn_Pachymeres"
+}
+
+moschopoulos = {
+	name = "dynn_Moschopoulos"
+}
+
+metochites = {
+	name = "dynn_Metochites"
+}
+
+choniates_2 = {
+	name = "dynn_Choniates"
+}
+
+tarchaneiotes = {
+	name = "dynn_Tarchaneiotes"
+}
+
+pletho = {
+	name = "dynn_Pletho"
+}
+
+lekapenos = {
+	name = "dynn_Lekapenos"
+}
+
+bessarion = {
+	name = "dynn_Bessarion"
+}
+
+kydones = {
+	name = "dynn_Kydones"
+}
+
+holobolos = {
+	name = "dynn_Holobolos"
+}
+
+axuch = {
+	name = "dynn_Axuch"
+}
+
+gosh = {
+	name = "dynn_Gosh"
+}
+
+rustaveli = {
+	name = "dynn_Rustaveli"
+}
+
+tatevatsi = {
+	name = "dynn_Tatevatsi"
+}
+
+pitsak = {
+	name = "dynn_Pitsak"
+}
+
+czarny = {
+	name = "dynn_Czarny"
+}
+
+medici = {
+	prefix = "dynnp_de"
+	name = "dynn_Medici"
+}
+
+borgia = {
+	prefix = "dynnp_de"
+	name = "dynn_Borgia"
+}
+
+wallace = {
+	name = "dynn_Wallace"
+}
+
+vignolles = {
+	prefix = "dynnp_de"
+	name = "dynn_Vignolles"
+}
+
+flor = {
+	prefix = "dynnp_de"
+	name = "Flor"
+}
+
+hodja = {
+	name = "dynn_Hodja"
+}
+
+corvey = {
+	prefix = "dynnp_of"
+	name = "dynn_Corvey"
+}
+
+prum = {
+	prefix = "dynnp_of"
+	name = "dynn_Prum"
+}
+
+monmouth = {
+	prefix = "dynnp_of"
+	name = "cn_monmouth"
+}
+
+hchar_jeong = {
+	name = "dynn_Jeong_912D" # 鄭
+}
+
+hchar_yi = {
+	name = "dynn_I_674E" # 李
+}
+
+penh = {
+	name = "dynn_Penh"
+}
+
+hchar_yue = {
+	name = "dynn_Yue_5CB3"
+}
+
+hchar_wen = {
+	name = "dynn_Wen_6587"
+}
+
+hchar_fan = {
+	name = "dynn_Fan_8303"
+}
+
+hchar_li = {
+	name = "dynn_Li_674E"
+}
+
+hchar_qiu = {
+	name = "dynn_Qiu"
+}
+
+hchar_chu = {
+	name = "dynn_Chu"
+}
+
+hchar_nguyen = {
+	name = "dynn_Nguyen_962E"
+}
+
+hchar_pham = {
+	name = "dynn_Pham_8303"
+}
+
+hchar_sakata = {
+	name = "dynn_Sakata" # 坂田
+}
+
+hchar_takezaki = {
+	name = "dynn_Takezaki" # 竹崎
+}
+
+hchar_mibu = {
+	name = "dynn_Mibu" # 壬生
+}
+
+hchar_hui = {
+	name = "dynn_Ding"
+}
+
+hchar_zhu = {
+	name = "dynn_Zhu_6731"
+}
+
+hchar_ki = {
+	name = "dynn_Gi_7B95"
+}
+
+hchar_upali = {
+	name = "dynn_Upali"
+}
+
+hchar_ly = {
+	name = "dynn_Ly_674E"
+}
+
+hchar_sirafi = {
+	name = "dynn_Sirafi"
+}
+
+hchar_song = {
+	name = "dynn_Song"
+}
+
+hchar_yang = {
+	name = "dynn_Yang_6768"
+}
+
+hchar_furong = {
+	name = "dynn_Furong_8299_84C9"
+}
+
+hchar_hiei = {
+	name = "dynn_Hiei"
+}
+
+hchar_isawa = {
+	name = "dynn_Isawa"
+}
+
+hchar_tsukushi = {
+	name = "dynn_Tsukushi"
+}
+
+hchar_gim = {
+	name = "dynn_Gim_91D1"
+}
+
+hchar_nammhae = { 
+	name = "dynn_Cheok_62D3" # random
+}
+
+hchar_khong = {
+	name = "dynn_Duong_694A"
+}
+
+hchar_yamankan = {
+	name = "dynn_Nga_8036"
+}
+
+hchar_bharada = {
+	name = "dynn_Bharada"
+}
+
+hchar_wang = {
+	name = "dynn_Wang_738B_KO"
+}
+
+hchar_jiang = {
+	name = "dynn_Jiang_59DC"
+}
+
+hchar_candala = {
+	name = "dynn_Candala"
+}
+
+hchar_zhu_2 = {
+	name = "dynn_Zhu_6731"
+}
+
+hchar_chen = {
+	name = "dynn_Chen_9673"
+}
+
+hchar_quach = {
+	name = "dynn_Quach_90ED"
+}
+
+hchar_chong = {
+	name = "dynn_Chong_8471"
+}
+
+hchar_gochi_in = {
+	name = "dynn_Kanazu" # fictional
+}
+
+hchar_capata = {
+	name = "dynn_Capata"
+}

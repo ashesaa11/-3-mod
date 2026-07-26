@@ -1,0 +1,252 @@
+# TW Custom Heritage and Language Pillars
+
+heritage_elf = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_elf
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_high_elves = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_high_elves
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_dark_elves = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_dark_elves
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_wood_elves = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_wood_elves
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_cathay = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_cathay
+		}
+	}
+	audio_parameter = mena
+}
+
+heritage_tomb_kings = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_tomb_kings
+		}
+	}
+	audio_parameter = mena
+}
+
+heritage_vampire_coast = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_vampire_coast
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_lizardmen = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_lizardmen
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_ogre = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_ogre
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_khorne = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_khorne
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_slaanesh = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_slaanesh
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_chaos_daemon = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_chaos_daemon
+		}
+	}
+	audio_parameter = european
+}
+
+heritage_chaos_dwarf = {
+	type = heritage
+	is_shown = {
+		heritage_is_shown_trigger = {
+			HERITAGE = heritage_chaos_dwarf
+		}
+	}
+	audio_parameter = european
+}
+
+language_cathay = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_cathay
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = chinese
+}
+
+language_elf = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_elf
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = greek
+}
+
+language_tomb_kings = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_tomb_kings
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = ancient_egyptian
+}
+
+language_vampire_coast = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_vampire_coast
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = romanian
+}
+
+language_lizardmen = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_lizardmen
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = nahuatl
+}
+
+language_bretonnia = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_bretonnia
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = french
+}
+
+language_ogre = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_ogre
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = mongol
+}
+
+language_khorne = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_khorne
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = norse
+}
+
+language_slaanesh = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_slaanesh
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = greek
+}
+
+language_chaos_daemon = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_chaos_daemon
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = latin
+}
+
+language_chaos_dwarf = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_chaos_dwarf
+		}
+	}
+	ai_will_do = { value = 10 }
+	color = assyrian
+}

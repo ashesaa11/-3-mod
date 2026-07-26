@@ -1,0 +1,9 @@
+﻿tw_load_1 = { priority = 2 }
+tw_load_2 = { priority = 2 }
+tw_load_3 = { priority = 2 }
+tw_load_4 = { priority = 2 }
+tw_load_5 = { priority = 2 }
+tw_load_6 = { priority = 2 }
+tw_load_7 = { priority = 2 }
+tw_load_8 = { priority = 2 }
+tw_load_9 = { priority = 2 }

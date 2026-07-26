@@ -1,0 +1,334 @@
+﻿namespace = TW_FLAVOR
+
+# TW_FLAVOR.100 - WAAAGH! Fever spreads among greenskins
+TW_FLAVOR.100 = {
+	type = character_event
+	title = TW_FLAVOR.100.t
+	desc = TW_FLAVOR.100.desc
+	theme = war
+	left_portrait = root
+
+	trigger = {
+		culture = { has_cultural_pillar = heritage_orcs }
+		is_ruler = yes
+		is_at_war = yes
+		NOT = { has_character_flag = tw_waaagh_fever_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+		modifier = {
+			add = 2
+			has_trait = brave
+		}
+	}
+
+	immediate = {
+		set_character_flag = tw_waaagh_fever_fired
+	}
+
+	option = {
+		name = TW_FLAVOR.100.a
+		add_character_modifier = {
+			modifier = tw_waaagh_frenzy
+			years = 3
+		}
+		add_prestige = 200
+	}
+
+	option = {
+		name = TW_FLAVOR.100.b
+		add_prestige = 100
+		add_dread = 20
+	}
+}
+
+# TW_FLAVOR.200 - The Lady of the Lake appears to a Bretonnian knight
+TW_FLAVOR.200 = {
+	type = character_event
+	title = TW_FLAVOR.200.t
+	desc = TW_FLAVOR.200.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		culture = { this = culture:bretonnia }
+		is_ruler = yes
+		piety_level >= 2
+		NOT = { has_character_flag = tw_lady_vision_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+		modifier = {
+			add = 2
+			has_trait = zealous
+		}
+	}
+
+	immediate = {
+		set_character_flag = tw_lady_vision_fired
+	}
+
+	option = {
+		name = TW_FLAVOR.200.a
+		add_piety = 300
+		add_character_modifier = {
+			modifier = tw_grail_knight_blessing
+			years = 5
+		}
+	}
+
+	option = {
+		name = TW_FLAVOR.200.b
+		add_prestige = 200
+		add_piety = 100
+	}
+}
+
+# TW_FLAVOR.300 - Vampire thirst grows unbearable
+TW_FLAVOR.300 = {
+	type = character_event
+	title = TW_FLAVOR.300.t
+	desc = TW_FLAVOR.300.desc
+	theme = crown
+	left_portrait = root
+
+	trigger = {
+		culture = { has_cultural_pillar = heritage_vampire }
+		is_ruler = yes
+		NOT = { has_character_flag = tw_vampire_thirst_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_vampire_thirst_fired
+	}
+
+	option = {
+		name = TW_FLAVOR.300.a
+		add_dread = 30
+		add_prestige = 100
+		random_vassal = {
+			limit = { is_ai = yes }
+			add_health = -1
+		}
+	}
+
+	option = {
+		name = TW_FLAVOR.300.b
+		add_stress = 30
+		add_piety = 100
+	}
+}
+
+# TW_FLAVOR.400 - Skaven scheming in the undercity
+TW_FLAVOR.400 = {
+	type = character_event
+	title = TW_FLAVOR.400.t
+	desc = TW_FLAVOR.400.desc
+	theme = intrigue
+	left_portrait = root
+
+	trigger = {
+		culture = { has_cultural_pillar = heritage_skaven }
+		is_ruler = yes
+		intrigue >= 8
+		NOT = { has_character_flag = tw_skaven_scheme_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+		modifier = {
+			add = 2
+			has_trait = deceitful
+		}
+	}
+
+	immediate = {
+		set_character_flag = tw_skaven_scheme_fired
+	}
+
+	option = {
+		name = TW_FLAVOR.400.a
+		add_intrigue_skill = 1
+		add_gold = 100
+	}
+
+	option = {
+		name = TW_FLAVOR.400.b
+		add_prestige = 150
+		add_dread = 15
+	}
+}
+
+# TW_FLAVOR.500 - Dwarf grudge demands satisfaction
+TW_FLAVOR.500 = {
+	type = character_event
+	title = TW_FLAVOR.500.t
+	desc = TW_FLAVOR.500.desc
+	theme = war
+	left_portrait = root
+
+	trigger = {
+		culture = { has_cultural_pillar = heritage_dwarf }
+		is_ruler = yes
+		NOT = { has_character_flag = tw_dwarf_grudge_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+		modifier = {
+			add = 2
+			has_trait = stubborn
+		}
+	}
+
+	immediate = {
+		set_character_flag = tw_dwarf_grudge_fired
+	}
+
+	option = {
+		name = TW_FLAVOR.500.a
+		add_prestige = 200
+		add_character_modifier = {
+			modifier = tw_grudge_unsettled
+			years = 5
+		}
+	}
+
+	option = {
+		name = TW_FLAVOR.500.b
+		add_gold = -100
+		add_prestige = 300
+	}
+}
+
+# TW_FLAVOR.600 - Chaos corruption spreads in the land
+TW_FLAVOR.600 = {
+	type = character_event
+	title = TW_FLAVOR.600.t
+	desc = TW_FLAVOR.600.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		faith = { religion_tag = chaos_religion }
+		is_ruler = yes
+		NOT = { has_character_flag = tw_chaos_corruption_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_chaos_corruption_fired
+	}
+
+	option = {
+		name = TW_FLAVOR.600.a
+		add_piety = 200
+		add_dread = 20
+		capital_county = {
+			add_county_modifier = {
+				modifier = tw_chaos_corruption_county
+				years = 10
+			}
+		}
+	}
+
+	option = {
+		name = TW_FLAVOR.600.b
+		add_prestige = 150
+		add_piety = 100
+	}
+}
+
+# TW_FLAVOR.700 - High Elves debate in the Tower of Hoeth
+TW_FLAVOR.700 = {
+	type = character_event
+	title = TW_FLAVOR.700.t
+	desc = TW_FLAVOR.700.desc
+	theme = learning
+	left_portrait = root
+
+	trigger = {
+		culture = { this = culture:high_elves }
+		is_ruler = yes
+		learning >= 10
+		NOT = { has_character_flag = tw_hoeth_debate_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+		modifier = {
+			add = 2
+			has_trait = scholar
+		}
+	}
+
+	immediate = {
+		set_character_flag = tw_hoeth_debate_fired
+	}
+
+	option = {
+		name = TW_FLAVOR.700.a
+		add_learning_skill = 1
+		add_prestige = 150
+	}
+
+	option = {
+		name = TW_FLAVOR.700.b
+		add_piety = 200
+		add_character_modifier = {
+			modifier = tw_hoeth_wisdom
+			years = 5
+		}
+	}
+}
+
+# TW_FLAVOR.800 - Tomb Kings awaken from ancient slumber
+TW_FLAVOR.800 = {
+	type = character_event
+	title = TW_FLAVOR.800.t
+	desc = TW_FLAVOR.800.desc
+	theme = crown
+	left_portrait = root
+
+	trigger = {
+		culture = { has_cultural_pillar = heritage_tomb_kings }
+		is_ruler = yes
+		NOT = { has_character_flag = tw_tomb_awakening_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_tomb_awakening_fired
+	}
+
+	option = {
+		name = TW_FLAVOR.800.a
+		add_prestige = 300
+		add_character_modifier = {
+			modifier = tw_ancient_power
+			years = 10
+		}
+	}
+
+	option = {
+		name = TW_FLAVOR.800.b
+		add_piety = 200
+		spawn_army = {
+			levies = 1000
+			location = capital_province
+			origin = capital_province
+		}
+	}
+}

@@ -1,0 +1,29 @@
+woodelves = {
+	color = { 26.0 32.0 41.0 }
+	created = 1.1.1
+	ethos = ethos_spiritual
+	heritage = heritage_wood_elves
+	language = language_elf
+	martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_tw_athel_loren
+		tradition_forest_folk
+		tradition_forest_wardens
+		tradition_sacred_groves
+		tradition_hunters
+		tradition_isolationist
+		tradition_music_theory
+	}
+	name_list = name_list_welsh
+	coa_gfx = { welsh_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { welsh_clothing_gfx western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
+	ethnicities = {
+		35 = caucasian_brown_hair
+		30 = caucasian_blond
+		20 = caucasian_ginger
+		15 = caucasian_dark_hair
+	}
+}

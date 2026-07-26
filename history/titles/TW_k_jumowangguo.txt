@@ -1,0 +1,326 @@
+﻿####dark_gods
+###jumowangguo
+
+##jurenzhixiangshanmai
+d_giant_home_mts = {
+  2696.1.1 = {
+    holder = 3000030
+    liege = e_norsca
+  }
+}
+c_828 = {
+  2696.1.1 = {
+    holder = 3000030
+    liege = d_giant_home_mts
+  }
+}
+c_829 = {
+  2696.1.1 = {
+    holder = 1000686
+    liege = d_giant_home_mts
+  }
+}
+c_830 = {
+  2696.1.1 = {
+    holder = 1000058
+    liege = d_giant_home_mts
+  }
+}
+c_831 = {
+  2696.1.1 = {
+    holder = 1000687
+    liege = d_giant_home_mts
+  }
+}
+c_832 = {
+  2696.1.1 = {
+    holder = 1000058
+    liege = d_giant_home_mts
+  }
+}
+c_875 = {
+  2696.1.1 = {
+    holder = 1000688
+    liege = d_giant_home_mts
+  }
+}
+c_876 = {
+  2696.1.1 = {
+    holder = 1000689
+    liege = d_giant_home_mts
+  }
+}
+c_877 = {
+  2696.1.1 = {
+    holder = 1000690
+    liege = d_giant_home_mts
+  }
+}
+c_878 = {
+  2696.1.1 = {
+    holder = 1000691
+    liege = d_giant_home_mts
+  }
+}
+c_879 = {
+  2696.1.1 = {
+    holder = 1000058
+    liege = d_giant_home_mts
+  }
+}
+c_943 = {
+  2696.1.1 = {
+    holder = 1000692
+    liege = d_giant_home_mts
+  }
+}
+c_944 = {
+  2696.1.1 = {
+    holder = 1000693
+    liege = d_giant_home_mts
+  }
+}
+c_945 = {
+  2696.1.1 = {
+    holder = 1000694
+    liege = d_giant_home_mts
+  }
+}
+c_946 = {
+  2696.1.1 = {
+    holder = 1000695
+    liege = d_giant_home_mts
+  }
+}
+c_947 = {
+  2696.1.1 = {
+    holder = 1000696
+    liege = d_giant_home_mts
+  }
+}
+c_948 = {
+  2696.1.1 = {
+    holder = 1000058
+    liege = d_giant_home_mts
+  }
+}
+c_949 = {
+  2696.1.1 = {
+    holder = 1000697
+    liege = d_giant_home_mts
+  }
+}
+c_950 = {
+  2696.1.1 = {
+    holder = 1000698
+    liege = d_giant_home_mts
+  }
+}
+c_908 = {
+  2696.1.1 = {
+    holder = 1000699
+    liege = d_giant_home_mts
+  }
+}
+
+##jumoshanmai
+d_troll_mts = {
+  2696.1.1 = {
+    holder = 1000059
+    liege = e_norsca
+  }
+}
+c_850 = {
+  2696.1.1 = {
+    holder = 1000700
+    liege = d_troll_mts
+  }
+}
+c_851 = {
+  2696.1.1 = {
+    holder = 1000701
+    liege = d_troll_mts
+  }
+}
+c_852 = {
+  2696.1.1 = {
+    holder = 1000702
+    liege = d_troll_mts
+  }
+}
+c_834 = {
+  2696.1.1 = {
+    holder = 1000703
+    liege = d_troll_mts
+  }
+}
+c_835 = {
+  2696.1.1 = {
+    holder = 1000704
+    liege = d_troll_mts
+  }
+}
+c_836 = {
+  2696.1.1 = {
+    holder = 1000705
+    liege = d_troll_mts
+  }
+}
+c_837 = {
+  2696.1.1 = {
+    holder = 1000706
+    liege = d_troll_mts
+  }
+}
+c_838 = {
+  2696.1.1 = {
+    holder = 1000707
+    liege = d_troll_mts
+  }
+}
+c_839 = {
+  2696.1.1 = {
+    holder = 1000059
+    liege = d_troll_mts
+  }
+}
+c_840 = {
+  2696.1.1 = {
+    holder = 1000708
+    liege = d_troll_mts
+  }
+}
+c_841 = {
+  2696.1.1 = {
+    holder = 1000709
+    liege = d_troll_mts
+  }
+}
+c_842 = {
+  2696.1.1 = {
+    holder = 1000710
+    liege = d_troll_mts
+  }
+}
+c_952 = {
+  2696.1.1 = {
+    holder = 1000711
+    liege = d_troll_mts
+  }
+}
+c_953 = {
+  2696.1.1 = {
+    holder = 1000059
+    liege = d_troll_mts
+  }
+}
+c_954 = {
+  2696.1.1 = {
+    holder = 1000712
+    liege = d_troll_mts
+  }
+}
+c_955 = {
+  2696.1.1 = {
+    holder = 1000059
+    liege = d_troll_mts
+  }
+}
+
+##diyushanmai
+d_hell_mts = {
+  2696.1.1 = {
+    holder = 1000060
+    liege = e_norsca
+  }
+}
+c_694 = {
+  2696.1.1 = {
+    holder = 1000060
+    liege = d_hell_mts
+  }
+}
+c_695 = {
+  2696.1.1 = {
+    holder = 1000713
+    liege = d_hell_mts
+  }
+}
+c_696 = {
+  2696.1.1 = {
+    holder = 1000714
+    liege = d_hell_mts
+  }
+}
+c_762 = {
+  2696.1.1 = {
+    holder = 1000715
+    liege = d_hell_mts
+  }
+}
+c_763 = {
+  2696.1.1 = {
+    holder = 1000716
+    liege = d_hell_mts
+  }
+}
+c_764 = {
+  2696.1.1 = {
+    holder = 1000060
+    liege = d_hell_mts
+  }
+}
+c_765 = {
+  2696.1.1 = {
+    holder = 1000717
+    liege = d_hell_mts
+  }
+}
+c_766 = {
+  2696.1.1 = {
+    holder = 1000718
+    liege = d_hell_mts
+  }
+}
+c_776 = {
+  2696.1.1 = {
+    holder = 1000719
+    liege = d_hell_mts
+  }
+}
+c_777 = {
+  2696.1.1 = {
+    holder = 1000720
+    liege = d_hell_mts
+  }
+}
+c_778 = {
+  2696.1.1 = {
+    holder = 1000721
+    liege = d_hell_mts
+  }
+}
+c_779 = {
+  2696.1.1 = {
+    holder = 1000722
+    liege = d_hell_mts
+  }
+}
+c_795 = {
+  2696.1.1 = {
+    holder = 1000723
+    liege = d_hell_mts
+  }
+}
+c_796 = {
+  2696.1.1 = {
+    holder = 1000724
+    liege = d_hell_mts
+  }
+}
+c_797 = {
+  2696.1.1 = {
+    holder = 1000060
+    liege = d_hell_mts
+  }
+}

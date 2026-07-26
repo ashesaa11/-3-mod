@@ -1,0 +1,57 @@
+clan_pestilens = {
+	color = { 213 24 256 }
+	created = 1.1.1
+	ethos = ethos_spiritual
+	heritage = heritage_skaven
+	language = language_skaven
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_tw_pestilens
+		tradition_strength_in_numbers
+		tradition_hidden_cities
+		tradition_quarrelsome
+		tradition_only_the_strong
+		tradition_zealous_people
+	}
+	name_list = name_list_old_saxon
+	coa_gfx = { german_group_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
+	ethnicities = {
+		25 = caucasian_blond
+		15 = caucasian_ginger
+		35 = caucasian_brown_hair
+		25 = caucasian_dark_hair
+	}
+}
+
+clan_skryre = {
+	color = { 213 24 200 }
+	created = 1.1.1
+	ethos = ethos_bureaucratic
+	heritage = heritage_skaven
+	language = language_skaven
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_tw_skryre
+		tradition_strength_in_numbers
+		tradition_hidden_cities
+		tradition_quarrelsome
+		tradition_only_the_strong
+		tradition_sorcerous_metallurgy
+	}
+	name_list = name_list_old_saxon
+	coa_gfx = { german_group_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
+	ethnicities = {
+		25 = caucasian_blond
+		15 = caucasian_ginger
+		35 = caucasian_brown_hair
+		25 = caucasian_dark_hair
+	}
+}

@@ -1,0 +1,295 @@
+namespace = TW_FLAVOR3
+
+# TW_FLAVOR3.100 - Chaos invasion warning
+TW_FLAVOR3.100 = {
+	type = character_event
+	title = TW_FLAVOR3.100.t
+	desc = TW_FLAVOR3.100.desc
+	theme = war
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { faith = { religion_tag = chaos_religion } }
+		NOT = { has_character_flag = tw_chaos_invasion_warning_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_chaos_invasion_warning_fired
+	}
+
+	option = {
+		name = TW_FLAVOR3.100.a
+		add_martial_skill = 1
+		add_prestige = 100
+	}
+
+	option = {
+		name = TW_FLAVOR3.100.b
+		add_piety = 150
+		add_diplomacy_skill = 1
+	}
+}
+
+# TW_FLAVOR3.200 - Warpstone meteor falls
+TW_FLAVOR3.200 = {
+	type = character_event
+	title = TW_FLAVOR3.200.t
+	desc = TW_FLAVOR3.200.desc
+	theme = learning
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { has_character_flag = tw_warpstone_meteor_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.3
+	}
+
+	immediate = {
+		set_character_flag = tw_warpstone_meteor_fired
+	}
+
+	option = {
+		name = TW_FLAVOR3.200.a
+		add_gold = 200
+		add_dread = 10
+	}
+
+	option = {
+		name = TW_FLAVOR3.200.b
+		add_learning_skill = 1
+		add_piety = -50
+	}
+
+	option = {
+		name = TW_FLAVOR3.200.c
+		add_piety = 100
+		add_prestige = 50
+	}
+}
+
+# TW_FLAVOR3.300 - Ancient tomb discovered
+TW_FLAVOR3.300 = {
+	type = character_event
+	title = TW_FLAVOR3.300.t
+	desc = TW_FLAVOR3.300.desc
+	theme = learning
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { has_character_flag = tw_ancient_tomb_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.4
+	}
+
+	immediate = {
+		set_character_flag = tw_ancient_tomb_fired
+	}
+
+	option = {
+		name = TW_FLAVOR3.300.a
+		random_list = {
+			50 = {
+				add_gold = 300
+				add_prestige = 100
+			}
+			50 = {
+				add_health = -1
+				add_prestige = -50
+			}
+		}
+	}
+
+	option = {
+		name = TW_FLAVOR3.300.b
+		add_piety = 200
+		add_learning_skill = 1
+	}
+}
+
+# TW_FLAVOR3.400 - Plague outbreak
+TW_FLAVOR3.400 = {
+	type = character_event
+	title = TW_FLAVOR3.400.t
+	desc = TW_FLAVOR3.400.desc
+	theme = health
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { culture = { has_cultural_pillar = heritage_nurgle } }
+		NOT = { has_character_flag = tw_plague_outbreak_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_plague_outbreak_fired
+	}
+
+	option = {
+		name = TW_FLAVOR3.400.a
+		add_gold = -100
+		add_prestige = 100
+	}
+
+	option = {
+		name = TW_FLAVOR3.400.b
+		add_learning_skill = 1
+		add_piety = 50
+	}
+}
+
+# TW_FLAVOR3.500 - Dragon sighting
+TW_FLAVOR3.500 = {
+	type = character_event
+	title = TW_FLAVOR3.500.t
+	desc = TW_FLAVOR3.500.desc
+	theme = nature
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { has_character_flag = tw_dragon_sighting_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.3
+	}
+
+	immediate = {
+		set_character_flag = tw_dragon_sighting_fired
+	}
+
+	option = {
+		name = TW_FLAVOR3.500.a
+		add_prestige = 200
+		add_dread = 15
+	}
+
+	option = {
+		name = TW_FLAVOR3.500.b
+		add_piety = 150
+		add_learning_skill = 1
+	}
+}
+
+# TW_FLAVOR3.600 - Merchant guild petition
+TW_FLAVOR3.600 = {
+	type = character_event
+	title = TW_FLAVOR3.600.t
+	desc = TW_FLAVOR3.600.desc
+	theme = economy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		gold >= 100
+		NOT = { has_character_flag = tw_merchant_guild_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.8
+	}
+
+	immediate = {
+		set_character_flag = tw_merchant_guild_fired
+	}
+
+	option = {
+		name = TW_FLAVOR3.600.a
+		add_gold = -100
+		add_character_modifier = {
+			modifier = tw_merchant_favor
+			years = 10
+		}
+	}
+
+	option = {
+		name = TW_FLAVOR3.600.b
+		add_gold = 50
+		add_prestige = -50
+	}
+}
+
+# TW_FLAVOR3.700 - Wandering wizard offers services
+TW_FLAVOR3.700 = {
+	type = character_event
+	title = TW_FLAVOR3.700.t
+	desc = TW_FLAVOR3.700.desc
+	theme = learning
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { has_character_flag = tw_wandering_wizard_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.6
+	}
+
+	immediate = {
+		set_character_flag = tw_wandering_wizard_fired
+	}
+
+	option = {
+		name = TW_FLAVOR3.700.a
+		add_gold = -75
+		add_learning_skill = 1
+	}
+
+	option = {
+		name = TW_FLAVOR3.700.b
+		add_prestige = 50
+	}
+}
+
+# TW_FLAVOR3.800 - Border skirmish
+TW_FLAVOR3.800 = {
+	type = character_event
+	title = TW_FLAVOR3.800.t
+	desc = TW_FLAVOR3.800.desc
+	theme = war
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		any_neighboring_and_across_water_realm_owner = {
+			NOT = { is_allied_to = root }
+		}
+		NOT = { has_character_flag = tw_border_skirmish_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.7
+	}
+
+	immediate = {
+		set_character_flag = tw_border_skirmish_fired
+	}
+
+	option = {
+		name = TW_FLAVOR3.800.a
+		add_martial_skill = 1
+		add_prestige = 100
+	}
+
+	option = {
+		name = TW_FLAVOR3.800.b
+		add_diplomacy_skill = 1
+		add_prestige = 50
+	}
+}

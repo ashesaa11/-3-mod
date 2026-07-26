@@ -1,0 +1,142 @@
+﻿### kaerkasong
+## kaerkasong
+#2487
+5447 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2488
+5424 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2489
+5140 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2490
+5118 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2491
+5568 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2492
+5212 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2623
+5927 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2624
+5773 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2625
+5715 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2626
+5988 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2627
+5524 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2628
+5455 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2629
+6038 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2630
+5629 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2631
+5884 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2632
+5935 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+## xialong
+#2478
+5124 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2479
+4972 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2480
+5039 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2481
+5357 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+## keweiluo
+#2421
+4739 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2422
+4836 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}
+#2423
+4607 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = castle_holding
+}

@@ -1,0 +1,15 @@
+﻿# Mod-specific holy site definitions (lore-mapped counties)
+ancestor_gods_1 = { county = c_2424 }
+athel_loren_1 = { county = c_2621 }
+chaos_beastman_1 = { county = c_3137 }
+chaos_nurgle_1 = { county = c_1379 }
+gork_mork_1 = { county = c_2594 }
+lady_of_the_lake_1 = { county = c_1575 }
+southern_pantheon_1 = { county = c_2834 }
+dark_gods_1 = { county = c_828 }
+sigmar_1 = { county = c_1925 }
+ulric_1 = { county = c_1756 }
+ursun_1 = { county = c_1123 }
+wsoran_1 = { county = c_1996 }
+great_horned_rat_1 = { county = c_2886 }
+great_maw_1 = { county = c_1859 }

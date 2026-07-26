@@ -1,0 +1,216 @@
+﻿####leimandiguo
+###bianjingqinwangling
+
+##xibianjingqinwangling
+d_west_border_princes = {
+  2696.1.1 = {
+    holder = 1000015
+    liege = e_southern_realms
+  }
+}
+c_2774 = {
+  2696.1.1 = {
+    holder = 1000295
+    liege = d_west_border_princes
+  }
+}
+c_2775 = {
+  2696.1.1 = {
+    holder = 1000296
+    liege = d_west_border_princes
+  }
+}
+c_2776 = {
+  2696.1.1 = {
+    holder = 1000297
+    liege = d_west_border_princes
+  }
+}
+c_2777 = {
+  2696.1.1 = {
+    holder = 1000298
+    liege = d_west_border_princes
+  }
+}
+c_2778 = {
+  2696.1.1 = {
+    holder = 1000299
+    liege = d_west_border_princes
+  }
+}
+c_2779 = {
+  2696.1.1 = {
+    holder = 1000300
+    liege = d_west_border_princes
+  }
+}
+c_2780 = {
+  2696.1.1 = {
+    holder = 1000301
+    liege = d_west_border_princes
+  }
+}
+c_2924 = {
+  2696.1.1 = {
+    holder = 1000302
+    liege = d_west_border_princes
+  }
+}
+c_2925 = {
+  2696.1.1 = {
+    holder = 1000303
+    liege = d_west_border_princes
+  }
+}
+c_2926 = {
+  2696.1.1 = {
+    holder = 1000017
+    liege = d_west_border_princes
+  }
+}
+c_2927 = {
+  2696.1.1 = {
+    holder = 1000304
+    liege = d_west_border_princes
+  }
+}
+c_2928 = {
+  2696.1.1 = {
+    holder = 1000305
+    liege = d_west_border_princes
+  }
+}
+c_2929 = {
+  2696.1.1 = {
+    holder = 1000306
+    liege = d_west_border_princes
+  }
+}
+c_3021 = {
+  2696.1.1 = {
+    holder = 1000307
+    liege = d_west_border_princes
+  }
+}
+c_3022 = {
+  2696.1.1 = {
+    holder = 1000308
+    liege = d_west_border_princes
+  }
+}
+c_3023 = {
+  2696.1.1 = {
+    holder = 1000017
+    liege = d_west_border_princes
+  }
+}
+c_3024 = {
+  2696.1.1 = {
+    holder = 1000017
+    liege = d_west_border_princes
+  }
+}
+c_3025 = {
+  2696.1.1 = {
+    holder = 1000017
+    liege = d_west_border_princes
+  }
+}
+c_3103 = {
+  2696.1.1 = {
+    holder = 1000309
+    liege = d_west_border_princes
+  }
+}
+
+##dongbianjingqinwangling
+d_east_border_princes = {
+  2696.1.1 = {
+    holder = 1000018
+    liege = e_southern_realms
+  }
+}
+c_2648 = {
+  2696.1.1 = {
+    holder = 1000310
+    liege = d_east_border_princes
+  }
+}
+c_2649 = {
+  2696.1.1 = {
+    holder = 1000018
+    liege = d_black_mts_duchy
+  }
+}
+c_2650 = {
+  2696.1.1 = {
+    holder = 1000311
+    liege = d_east_border_princes
+  }
+}
+c_2651 = {
+  2696.1.1 = {
+    holder = 1000312
+    liege = d_east_border_princes
+  }
+}
+c_2652 = {
+  2696.1.1 = {
+    holder = 1000313
+    liege = d_east_border_princes
+  }
+}
+c_2653 = {
+  2696.1.1 = {
+    holder = 1000314
+    liege = d_east_border_princes
+  }
+}
+c_2654 = {
+  2696.1.1 = {
+    holder = 1000315
+    liege = d_east_border_princes
+  }
+}
+c_2655 = {
+  2696.1.1 = {
+    holder = 1000316
+    liege = d_east_border_princes
+  }
+}
+c_2656 = {
+  2696.1.1 = {
+    holder = 1000317
+    liege = d_east_border_princes
+  }
+}
+c_2657 = {
+  2696.1.1 = {
+    holder = 1000018
+    liege = d_east_border_princes
+  }
+}
+c_2508 = {
+  2696.1.1 = {
+    holder = 1000318
+    liege = d_east_border_princes
+  }
+}
+c_2509 = {
+  2696.1.1 = {
+    holder = 1000018
+    liege = d_east_border_princes
+  }
+}
+c_2510 = {
+  2696.1.1 = {
+    holder = 1000319
+    liege = d_east_border_princes
+  }
+}
+c_2511 = {
+  2696.1.1 = {
+    holder = 1000320
+    liege = d_east_border_princes
+  }
+}

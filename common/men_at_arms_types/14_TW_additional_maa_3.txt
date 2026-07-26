@@ -1,0 +1,409 @@
+# Additional MAA for factions with fewest units
+
+# === Chaos Daemon - more daemon types ===
+tw_chaos_fiends = {
+	type = heavy_cavalry
+	damage = 30
+	toughness = 28
+	pursuit = 20
+	screen = 12
+	terrain_bonus = {
+		plains = { damage = 8 pursuit = 10 }
+	}
+	counters = { archers = 1 skirmishers = 0.5 }
+	can_recruit = { has_culture = culture:chaos_daemon }
+	buy_cost = { gold = 200 }
+	low_maintenance_cost = { gold = 2.5 }
+	high_maintenance_cost = { gold = 6 }
+	provision_cost = 12
+	stack = 50
+	ai_quality = { value = 85 }
+	icon = heavy_cavalry
+}
+
+tw_chaos_marauders = {
+	type = skirmishers
+	damage = 16
+	toughness = 18
+	pursuit = 12
+	screen = 10
+	counters = { archers = 0.5 }
+	can_recruit = { has_culture = culture:chaos_daemon }
+	buy_cost = { gold = 80 }
+	low_maintenance_cost = { gold = 0.8 }
+	high_maintenance_cost = { gold = 2 }
+	provision_cost = 3
+	stack = 150
+	ai_quality = { value = 65 }
+	icon = light_footmen
+}
+
+# === Empire - more units ===
+tw_empire_greatswords = {
+	type = heavy_infantry
+	damage = 28
+	toughness = 26
+	pursuit = 8
+	screen = 10
+	terrain_bonus = {
+		plains = { damage = 5 }
+	}
+	counters = { heavy_cavalry = 0.5 skirmishers = 1 }
+	can_recruit = { has_culture = culture:empire }
+	buy_cost = { gold = 160 }
+	low_maintenance_cost = { gold = 1.8 }
+	high_maintenance_cost = { gold = 4.5 }
+	provision_cost = 7
+	stack = 75
+	ai_quality = { value = 80 }
+	icon = heavy_infantry
+}
+
+tw_empire_handgunners = {
+	type = archers
+	damage = 32
+	toughness = 12
+	pursuit = 2
+	screen = 6
+	counters = { heavy_infantry = 0.5 }
+	can_recruit = { has_culture = culture:empire }
+	buy_cost = { gold = 140 }
+	low_maintenance_cost = { gold = 1.5 }
+	high_maintenance_cost = { gold = 4 }
+	provision_cost = 7
+	stack = 100
+	ai_quality = { value = 75 }
+	icon = archers
+}
+
+tw_empire_outriders = {
+	type = light_cavalry
+	damage = 18
+	toughness = 16
+	pursuit = 25
+	screen = 12
+	terrain_bonus = {
+		plains = { damage = 5 pursuit = 10 }
+	}
+	counters = { archers = 1 }
+	can_recruit = { has_culture = culture:empire }
+	buy_cost = { gold = 150 }
+	low_maintenance_cost = { gold = 1.5 }
+	high_maintenance_cost = { gold = 4 }
+	provision_cost = 7
+	stack = 75
+	ai_quality = { value = 75 }
+	icon = light_cavalry
+}
+
+# === Vampire - more units ===
+tw_vampire_bats = {
+	type = skirmishers
+	damage = 14
+	toughness = 10
+	pursuit = 20
+	screen = 15
+	counters = { archers = 0.5 }
+	can_recruit = { has_culture = culture:vampire }
+	buy_cost = { gold = 70 }
+	low_maintenance_cost = { gold = 0.6 }
+	high_maintenance_cost = { gold = 1.5 }
+	provision_cost = 3
+	stack = 150
+	ai_quality = { value = 60 }
+	icon = light_footmen
+}
+
+tw_vampire_wights = {
+	type = heavy_infantry
+	damage = 24
+	toughness = 30
+	pursuit = 5
+	screen = 12
+	counters = { heavy_cavalry = 0.5 }
+	can_recruit = { has_culture = culture:vampire }
+	buy_cost = { gold = 140 }
+	low_maintenance_cost = { gold = 1.2 }
+	high_maintenance_cost = { gold = 3.5 }
+	provision_cost = 7
+	stack = 100
+	ai_quality = { value = 75 }
+	icon = heavy_infantry
+}
+
+tw_vampire_hexwraiths = {
+	type = light_cavalry
+	damage = 22
+	toughness = 18
+	pursuit = 22
+	screen = 10
+	terrain_bonus = {
+		plains = { damage = 5 pursuit = 8 }
+	}
+	counters = { archers = 1 skirmishers = 0.5 }
+	can_recruit = { has_culture = culture:vampire }
+	buy_cost = { gold = 170 }
+	low_maintenance_cost = { gold = 2 }
+	high_maintenance_cost = { gold = 5 }
+	provision_cost = 7
+	stack = 50
+	ai_quality = { value = 80 }
+	icon = light_cavalry
+}
+
+# === Orcs - more units ===
+tw_orc_goblins = {
+	type = skirmishers
+	damage = 12
+	toughness = 10
+	pursuit = 15
+	screen = 12
+	counters = { archers = 0.5 }
+	can_recruit = { has_culture = culture:orcs }
+	buy_cost = { gold = 50 }
+	low_maintenance_cost = { gold = 0.4 }
+	high_maintenance_cost = { gold = 1 }
+	provision_cost = 3
+	stack = 200
+	ai_quality = { value = 55 }
+	icon = light_footmen
+}
+
+tw_orc_boar_boyz = {
+	type = heavy_cavalry
+	damage = 28
+	toughness = 22
+	pursuit = 20
+	screen = 10
+	terrain_bonus = {
+		plains = { damage = 8 pursuit = 8 }
+	}
+	counters = { archers = 1 skirmishers = 0.5 }
+	can_recruit = { has_culture = culture:orcs }
+	buy_cost = { gold = 180 }
+	low_maintenance_cost = { gold = 2 }
+	high_maintenance_cost = { gold = 5 }
+	provision_cost = 7
+	stack = 75
+	ai_quality = { value = 80 }
+	icon = heavy_cavalry
+}
+
+tw_orc_trolls = {
+	type = heavy_infantry
+	damage = 35
+	toughness = 40
+	pursuit = 5
+	screen = 12
+	terrain_bonus = {
+		hills = { damage = 5 toughness = 5 }
+	}
+	counters = { heavy_cavalry = 1 }
+	can_recruit = { has_culture = culture:orcs }
+	buy_cost = { gold = 220 }
+	low_maintenance_cost = { gold = 2.5 }
+	high_maintenance_cost = { gold = 6 }
+	provision_cost = 12
+	stack = 50
+	ai_quality = { value = 85 }
+	icon = heavy_infantry
+}
+
+# === Dwarf - more units ===
+tw_dwarf_rangers = {
+	type = archers
+	damage = 28
+	toughness = 18
+	pursuit = 5
+	screen = 8
+	terrain_bonus = {
+		mountains = { damage = 8 toughness = 5 }
+		hills = { damage = 5 }
+	}
+	counters = { heavy_infantry = 0.5 }
+	can_recruit = { has_culture = culture:dwarf }
+	buy_cost = { gold = 150 }
+	low_maintenance_cost = { gold = 1.5 }
+	high_maintenance_cost = { gold = 4 }
+	provision_cost = 7
+	stack = 75
+	ai_quality = { value = 80 }
+	icon = archers
+}
+
+tw_dwarf_gyrocopters = {
+	type = light_cavalry
+	damage = 20
+	toughness = 14
+	pursuit = 25
+	screen = 8
+	terrain_bonus = {
+		mountains = { damage = 5 pursuit = 5 }
+	}
+	counters = { archers = 1 }
+	can_recruit = { has_culture = culture:dwarf }
+	buy_cost = { gold = 200 }
+	low_maintenance_cost = { gold = 2.5 }
+	high_maintenance_cost = { gold = 6 }
+	provision_cost = 7
+	stack = 25
+	ai_quality = { value = 80 }
+	icon = light_cavalry
+}
+
+# === Beastman - more units ===
+tw_beastman_ungors = {
+	type = skirmishers
+	damage = 14
+	toughness = 12
+	pursuit = 12
+	screen = 10
+	counters = { archers = 0.5 }
+	can_recruit = { has_culture = culture:beastman }
+	buy_cost = { gold = 60 }
+	low_maintenance_cost = { gold = 0.5 }
+	high_maintenance_cost = { gold = 1.5 }
+	provision_cost = 3
+	stack = 150
+	ai_quality = { value = 60 }
+	icon = light_footmen
+}
+
+tw_beastman_minotaurs = {
+	type = heavy_infantry
+	damage = 38
+	toughness = 35
+	pursuit = 10
+	screen = 12
+	terrain_bonus = {
+		forest = { damage = 8 toughness = 5 }
+	}
+	counters = { heavy_cavalry = 1 heavy_infantry = 0.5 }
+	can_recruit = { has_culture = culture:beastman }
+	buy_cost = { gold = 230 }
+	low_maintenance_cost = { gold = 2.5 }
+	high_maintenance_cost = { gold = 6 }
+	provision_cost = 12
+	stack = 50
+	ai_quality = { value = 85 }
+	icon = heavy_infantry
+}
+
+# === Tomb Kings - more units ===
+tw_tomb_skeletons = {
+	type = skirmishers
+	damage = 12
+	toughness = 14
+	pursuit = 5
+	screen = 10
+	counters = { archers = 0.5 }
+	can_recruit = { has_culture = culture:tomb_kings }
+	buy_cost = { gold = 60 }
+	low_maintenance_cost = { gold = 0.5 }
+	high_maintenance_cost = { gold = 1.5 }
+	provision_cost = 3
+	stack = 150
+	ai_quality = { value = 60 }
+	icon = light_footmen
+}
+
+tw_tomb_sphinx = {
+	type = heavy_cavalry
+	damage = 40
+	toughness = 45
+	pursuit = 10
+	screen = 15
+	terrain_bonus = {
+		desert = { damage = 10 toughness = 10 }
+	}
+	counters = { heavy_infantry = 1 heavy_cavalry = 0.5 }
+	can_recruit = { has_culture = culture:tomb_kings }
+	buy_cost = { gold = 300 }
+	low_maintenance_cost = { gold = 3.5 }
+	high_maintenance_cost = { gold = 8 }
+	provision_cost = 12
+	stack = 25
+	ai_quality = { value = 90 }
+	icon = heavy_cavalry
+}
+
+# === Ogre - more units ===
+tw_ogre_gnoblars = {
+	type = skirmishers
+	damage = 10
+	toughness = 8
+	pursuit = 12
+	screen = 10
+	counters = { archers = 0.5 }
+	can_recruit = { has_culture = culture:ogre }
+	buy_cost = { gold = 40 }
+	low_maintenance_cost = { gold = 0.3 }
+	high_maintenance_cost = { gold = 1 }
+	provision_cost = 3
+	stack = 200
+	ai_quality = { value = 50 }
+	icon = light_footmen
+}
+
+tw_ogre_mournfang = {
+	type = heavy_cavalry
+	damage = 35
+	toughness = 30
+	pursuit = 18
+	screen = 12
+	terrain_bonus = {
+		mountains = { damage = 8 toughness = 5 }
+		hills = { damage = 5 }
+	}
+	counters = { heavy_infantry = 1 }
+	can_recruit = { has_culture = culture:ogre }
+	buy_cost = { gold = 240 }
+	low_maintenance_cost = { gold = 3 }
+	high_maintenance_cost = { gold = 7 }
+	provision_cost = 12
+	stack = 50
+	ai_quality = { value = 85 }
+	icon = heavy_cavalry
+}
+
+# === Norscan - more units ===
+tw_norscan_skinwolves = {
+	type = heavy_infantry
+	damage = 30
+	toughness = 24
+	pursuit = 15
+	screen = 8
+	terrain_bonus = {
+		forest = { damage = 8 }
+		hills = { damage = 5 }
+	}
+	counters = { skirmishers = 1 }
+	can_recruit = { has_culture = culture:norscan }
+	buy_cost = { gold = 170 }
+	low_maintenance_cost = { gold = 2 }
+	high_maintenance_cost = { gold = 5 }
+	provision_cost = 7
+	stack = 75
+	ai_quality = { value = 80 }
+	icon = heavy_infantry
+}
+
+tw_norscan_chaos_trolls = {
+	type = heavy_infantry
+	damage = 38
+	toughness = 42
+	pursuit = 5
+	screen = 12
+	terrain_bonus = {
+		mountains = { damage = 8 toughness = 8 }
+	}
+	counters = { heavy_cavalry = 1 }
+	can_recruit = { has_culture = culture:norscan }
+	buy_cost = { gold = 240 }
+	low_maintenance_cost = { gold = 3 }
+	high_maintenance_cost = { gold = 7 }
+	provision_cost = 12
+	stack = 25
+	ai_quality = { value = 85 }
+	icon = heavy_infantry
+}

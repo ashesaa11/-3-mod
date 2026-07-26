@@ -1,0 +1,28 @@
+﻿####aosuan
+###zanchuanfenchangk
+
+##zanchuanfenchangk
+d_ship_graveyard_d = {
+  2696.1.1 = {
+    holder = 3000064
+    liege = e_ulthuan
+  }
+}
+c_2968 = {
+  2696.1.1 = {
+    holder = 3000064
+    liege = d_ship_graveyard_d
+  }
+}
+c_2969 = {
+  2696.1.1 = {
+    holder = 1000200
+    liege = d_ship_graveyard_d
+  }
+}
+c_2970 = {
+  2696.1.1 = {
+    holder = 1000200
+    liege = d_ship_graveyard_d
+  }
+}

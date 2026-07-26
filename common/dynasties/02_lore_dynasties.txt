@@ -1,0 +1,345 @@
+﻿# lore dynasties
+2300001 = {
+	name = "dynn_2300001"
+	culture = empire
+	motto = tw_motto_2300001
+}
+2300002 = {
+	name = "dynn_2300002"
+	culture = empire
+	motto = tw_motto_2300002
+}
+2300003 = {
+	name = "dynn_2300003"
+	culture = empire
+	motto = tw_motto_2300003
+}
+2300004 = {
+	name = "dynn_2300004"
+	culture = empire
+	motto = tw_motto_2300004
+}
+2300005 = {
+	name = "dynn_2300005"
+	culture = empire
+	motto = tw_motto_2300005
+}
+2300006 = {
+	name = "dynn_2300006"
+	culture = vampire
+	motto = tw_motto_2300006
+}
+2300007 = {
+	name = "dynn_2300007"
+	culture = bretonnia
+	motto = tw_motto_2300007
+}
+2300008 = {
+	name = "dynn_2300008"
+	culture = bretonnia
+	motto = tw_motto_2300008
+}
+2300009 = {
+	name = "dynn_2300009"
+	culture = woodelves
+	motto = tw_motto_2300009
+}
+2300010 = {
+	name = "dynn_2300010"
+	culture = kislev
+	motto = tw_motto_2300010
+}
+2300011 = {
+	name = "dynn_2300011"
+	culture = kislev
+	motto = tw_motto_2300011
+}
+2300012 = {
+	name = "dynn_2300012"
+	culture = cathay
+	motto = tw_motto_2300012
+}
+2300013 = {
+	name = "dynn_2300013"
+	culture = cathay
+	motto = tw_motto_2300013
+}
+2300014 = {
+	name = "dynn_2300014"
+	culture = cathay
+	motto = tw_motto_2300014
+}
+2300015 = {
+	name = "dynn_2300015"
+	culture = high_elves
+	motto = tw_motto_2300015
+}
+2300016 = {
+	name = "dynn_2300016"
+	culture = high_elves
+	motto = tw_motto_2300016
+}
+2300017 = {
+	name = "dynn_2300017"
+	culture = high_elves
+	motto = tw_motto_2300017
+}
+2300018 = {
+	name = "dynn_2300018"
+	culture = high_elves
+	motto = tw_motto_2300018
+}
+2300019 = {
+	name = "dynn_2300019"
+	culture = dark_elves
+	motto = tw_motto_2300019
+}
+2300020 = {
+	name = "dynn_2300020"
+	culture = dark_elves
+	motto = tw_motto_2300020
+}
+2300021 = {
+	name = "dynn_2300021"
+	culture = dark_elves
+	motto = tw_motto_2300021
+}
+2300022 = {
+	name = "dynn_2300022"
+	culture = dwarf
+	motto = tw_motto_2300022
+}
+2300023 = {
+	name = "dynn_2300023"
+	culture = dwarf
+	motto = tw_motto_2300023
+}
+2300024 = {
+	name = "dynn_2300024"
+	culture = orcs
+	motto = tw_motto_2300024
+}
+2300025 = {
+	name = "dynn_2300025"
+	culture = orcs
+	motto = tw_motto_2300025
+}
+2300026 = {
+	name = "dynn_2300026"
+	culture = orcs
+	motto = tw_motto_2300026
+}
+2300027 = {
+	name = "dynn_2300027"
+	culture = tomb_kings
+	motto = tw_motto_2300027
+}
+2300028 = {
+	name = "dynn_2300028"
+	culture = tomb_kings
+	motto = tw_motto_2300028
+}
+2300029 = {
+	name = "dynn_2300029"
+	culture = norscan
+	motto = tw_motto_2300029
+}
+2300030 = {
+	name = "dynn_2300030"
+	culture = norscan_troll
+	motto = tw_motto_2300030
+}
+2300031 = {
+	name = "dynn_2300031"
+	culture = ogre
+	motto = tw_motto_2300031
+}
+2300032 = {
+	name = "dynn_2300032"
+	culture = tomb_kings
+	motto = tw_motto_2300032
+}
+2300033 = {
+	name = "dynn_2300033"
+	culture = chaos_daemon
+	motto = tw_motto_2300033
+}
+2300034 = {
+	name = "dynn_2300034"
+	culture = chaos_daemon
+	motto = tw_motto_2300034
+}
+2300035 = {
+	name = "dynn_2300035"
+	culture = chaos_daemon
+	motto = tw_motto_2300035
+}
+2300036 = {
+	name = "dynn_2300036"
+	culture = chaos_dwarf
+	motto = tw_motto_2300036
+}
+2300037 = {
+	name = "dynn_2300037"
+	culture = chaos_dwarf
+	motto = tw_motto_2300037
+}
+2300038 = {
+	name = "dynn_2300038"
+	culture = lizardmen
+	motto = tw_motto_2300038
+}
+2300039 = {
+	name = "dynn_2300039"
+	culture = lizardmen
+	motto = tw_motto_2300039
+}
+2300040 = {
+	name = "dynn_2300040"
+	culture = lizardmen
+	motto = tw_motto_2300040
+}
+2300041 = {
+	name = "dynn_2300041"
+	culture = lizardmen
+	motto = tw_motto_2300041
+}
+2300042 = {
+	name = "dynn_2300042"
+	culture = empire
+	motto = tw_motto_2300042
+}
+2300043 = {
+	name = "dynn_2300043"
+	culture = empire
+	motto = tw_motto_2300043
+}
+2300044 = {
+	name = "dynn_2300044"
+	culture = empire
+	motto = tw_motto_2300044
+}
+2300045 = {
+	name = "dynn_2300045"
+	culture = empire
+	motto = tw_motto_2300045
+}
+2300046 = {
+	name = "dynn_2300046"
+	culture = vampire
+	motto = tw_motto_2300046
+}
+2300047 = {
+	name = "dynn_2300047"
+	culture = high_elves
+	motto = tw_motto_2300047
+}
+2300048 = {
+	name = "dynn_2300048"
+	culture = woodelves
+	motto = tw_motto_2300048
+}
+2300049 = {
+	name = "dynn_2300049"
+	culture = dwarf
+	motto = tw_motto_2300049
+}
+2300050 = {
+	name = "dynn_2300050"
+	culture = dwarf
+	motto = tw_motto_2300050
+}
+2300051 = {
+	name = "dynn_2300051"
+	culture = dwarf
+	motto = tw_motto_2300051
+}
+2300052 = {
+	name = "dynn_2300052"
+	culture = tomb_kings
+	motto = tw_motto_2300052
+}
+2300053 = {
+	name = "dynn_2300053"
+	culture = tomb_kings
+	motto = tw_motto_2300053
+}
+2300054 = {
+	name = "dynn_2300054"
+	culture = ogre
+	motto = tw_motto_2300054
+}
+2300055 = {
+	name = "dynn_2300055"
+	culture = chaos_daemon
+	motto = tw_motto_2300055
+}
+2300056 = {
+	name = "dynn_2300056"
+	culture = nurgle
+	motto = tw_motto_2300056
+}
+2300057 = {
+	name = "dynn_2300057"
+	culture = nurgle
+	motto = tw_motto_2300057
+}
+2300058 = {
+	name = "dynn_2300058"
+	culture = lizardmen
+	motto = tw_motto_2300058
+}
+2300059 = {
+	name = "dynn_2300059"
+	culture = lizardmen
+	motto = tw_motto_2300059
+}
+2300060 = {
+	name = "dynn_2300060"
+	culture = lizardmen
+	motto = tw_motto_2300060
+}
+2300064 = {
+	name = "dynn_2300064"
+	culture = vampire_coast
+	motto = tw_motto_2300064
+}
+2300065 = {
+	name = "dynn_2300065"
+	culture = beastman
+	motto = tw_motto_2300065
+}
+2300068 = {
+	name = "dynn_2300068"
+	culture = lizardmen
+	motto = tw_motto_2300068
+}
+2300069 = {
+	name = "dynn_2300069"
+	culture = tomb_kings
+	motto = tw_motto_2300069
+}
+2300070 = {
+	name = "dynn_2300070"
+	culture = chaos_daemon
+	motto = tw_motto_2300070
+}
+
+2300071 = {
+	name = "dynn_2300071"
+	culture = dwarf
+	motto = tw_motto_2300071
+}
+
+2300072 = {
+	name = "dynn_2300072"
+	culture = dwarf
+	motto = tw_motto_2300072
+}
+
+2300073 = {
+	name = "dynn_2300073"
+	culture = high_elves
+	motto = tw_motto_2300073
+}
+

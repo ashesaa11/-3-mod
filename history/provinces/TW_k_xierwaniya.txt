@@ -1,0 +1,219 @@
+﻿### xierwaniya
+## beixierwaniya
+#1996
+3966 = {
+	culture = vampire
+	religion = wsoran
+	holding = temple_holding
+}
+#1997
+4101 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#1998
+3643 = {
+	culture = vampire
+	religion = wsoran
+	holding = temple_holding
+}
+#1999
+3675 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#2000
+3306 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#2001
+3758 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#1931
+3655 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#1932
+3307 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#1933
+3142 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#1855
+2931 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#1856
+3097 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#1857
+3132 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+## nanxierwaniya
+#2284
+4217 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#2285
+4165 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#2286
+4251 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#2287
+4504 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#2063
+3618 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#2064
+4020 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#2065
+3877 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#2066
+3566 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#2067
+4144 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#1994
+3272 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#1995
+3481 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#1916
+4130 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#1917
+3505 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#1918
+3109 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#1919
+4109 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#1920
+3460 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#1921
+3394 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#1922
+3863 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#2288
+4347 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#2289
+4310 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#2290
+4545 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#2291
+4546 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#2292
+4524 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}
+#2293
+4421 = {
+	culture = vampire
+	religion = wsoran
+	holding = castle_holding
+}

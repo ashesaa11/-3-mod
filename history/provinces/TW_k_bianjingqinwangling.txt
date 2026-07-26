@@ -1,0 +1,201 @@
+﻿### bianjingqinwangling
+## xibianjingqinwangling
+#2774
+5970 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2775
+6249 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2776
+5788 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2777
+6240 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2778
+6050 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2779
+5947 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2780
+6211 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2924
+6586 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2925
+6388 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2926
+6379 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2927
+6389 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2928
+6708 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2929
+6908 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#3021
+6748 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#3022
+6907 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = temple_holding
+}
+#3023
+7091 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#3024
+6906 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#3025
+7141 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#3103
+7052 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+## dongbianjingqinwangling
+#2648
+5688 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = city_holding
+}
+#2649
+5642 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = temple_holding
+}
+#2650
+5480 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = city_holding
+}
+#2651
+5689 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = city_holding
+}
+#2652
+5775 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2653
+6051 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2654
+5732 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = temple_holding
+}
+#2655
+5852 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = city_holding
+}
+#2656
+5531 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2657
+5945 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = city_holding
+}
+#2508
+5328 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2509
+5301 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2510
+5327 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}
+#2511
+5121 = {
+	culture = southern_realms
+	religion = southern_pantheon
+	holding = castle_holding
+}

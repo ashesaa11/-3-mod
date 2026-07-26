@@ -1,0 +1,64 @@
+﻿####dark_gods
+###aobienk
+
+##aobien
+d_aobien = {
+  2696.1.1 = {
+    holder = 1000065
+    liege = e_norsca
+  }
+}
+c_1215 = {
+  2696.1.1 = {
+    holder = 1000065
+    liege = d_aobien
+  }
+}
+c_1216 = {
+  2696.1.1 = {
+    holder = 1000065
+    liege = d_aobien
+  }
+}
+c_1311 = {
+  2696.1.1 = {
+    holder = 1000795
+    liege = d_aobien
+  }
+}
+c_1312 = {
+  2696.1.1 = {
+    holder = 1000796
+    liege = d_aobien
+  }
+}
+c_1313 = {
+  2696.1.1 = {
+    holder = 1000065
+    liege = d_aobien
+  }
+}
+c_1314 = {
+  2696.1.1 = {
+    holder = 1000797
+    liege = d_aobien
+  }
+}
+c_1315 = {
+  2696.1.1 = {
+    holder = 1000065
+    liege = d_aobien
+  }
+}
+c_1351 = {
+  2696.1.1 = {
+    holder = 1000798
+    liege = d_aobien
+  }
+}
+c_1422 = {
+  2696.1.1 = {
+    holder = 1000799
+    liege = d_aobien
+  }
+}

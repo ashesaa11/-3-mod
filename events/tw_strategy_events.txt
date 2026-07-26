@@ -1,0 +1,238 @@
+namespace = TW_STRATEGY
+
+# TW_STRATEGY.100 - Fortify the borders
+TW_STRATEGY.100 = {
+	type = character_event
+	title = TW_STRATEGY.100.t
+	desc = TW_STRATEGY.100.desc
+	theme = crown
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		gold >= 150
+		any_neighboring_and_across_water_realm_owner = {
+			NOT = { is_allied_to = root }
+		}
+		NOT = { has_character_flag = tw_fortify_borders_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_fortify_borders_fired
+	}
+
+	option = {
+		name = TW_STRATEGY.100.a
+		add_gold = -150
+		capital_county = {
+			add_county_modifier = {
+				modifier = tw_fortified_borders
+				years = 10
+			}
+		}
+	}
+
+	option = {
+		name = TW_STRATEGY.100.b
+		add_prestige = 100
+	}
+}
+
+# TW_STRATEGY.200 - Trade route expansion
+TW_STRATEGY.200 = {
+	type = character_event
+	title = TW_STRATEGY.200.t
+	desc = TW_STRATEGY.200.desc
+	theme = economy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		stewardship >= 8
+		NOT = { has_character_flag = tw_trade_expansion_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_trade_expansion_fired
+	}
+
+	option = {
+		name = TW_STRATEGY.200.a
+		add_gold = -100
+		add_character_modifier = {
+			modifier = tw_trade_expansion
+			years = 10
+		}
+	}
+
+	option = {
+		name = TW_STRATEGY.200.b
+		add_stewardship_skill = 1
+	}
+}
+
+# TW_STRATEGY.300 - Military reform
+TW_STRATEGY.300 = {
+	type = character_event
+	title = TW_STRATEGY.300.t
+	desc = TW_STRATEGY.300.desc
+	theme = war
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		martial >= 10
+		NOT = { has_character_flag = tw_military_reform_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_military_reform_fired
+	}
+
+	option = {
+		name = TW_STRATEGY.300.a
+		add_gold = -120
+		add_character_modifier = {
+			modifier = tw_military_reform
+			years = 10
+		}
+	}
+
+	option = {
+		name = TW_STRATEGY.300.b
+		add_martial_skill = 1
+		add_prestige = 100
+	}
+}
+
+# TW_STRATEGY.400 - Diplomatic summit
+TW_STRATEGY.400 = {
+	type = character_event
+	title = TW_STRATEGY.400.t
+	desc = TW_STRATEGY.400.desc
+	theme = diplomacy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		diplomacy >= 10
+		any_neighboring_and_across_water_realm_owner = {
+			is_ruler = yes
+			NOT = { is_at_war_with = root }
+		}
+		NOT = { has_character_flag = tw_diplomatic_summit_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_diplomatic_summit_fired
+	}
+
+	option = {
+		name = TW_STRATEGY.400.a
+		add_prestige = 200
+		add_diplomacy_skill = 1
+	}
+
+	option = {
+		name = TW_STRATEGY.400.b
+		add_gold = 100
+		add_prestige = 50
+	}
+}
+
+# TW_STRATEGY.500 - Religious patronage
+TW_STRATEGY.500 = {
+	type = character_event
+	title = TW_STRATEGY.500.t
+	desc = TW_STRATEGY.500.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		piety_level >= 2
+		gold >= 100
+		NOT = { has_character_flag = tw_religious_patronage_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_religious_patronage_fired
+	}
+
+	option = {
+		name = TW_STRATEGY.500.a
+		add_gold = -100
+		add_piety = 300
+		add_character_modifier = {
+			modifier = tw_religious_patron
+			years = 10
+		}
+	}
+
+	option = {
+		name = TW_STRATEGY.500.b
+		add_piety = 100
+		add_prestige = 100
+	}
+}
+
+# TW_STRATEGY.600 - Infrastructure development
+TW_STRATEGY.600 = {
+	type = character_event
+	title = TW_STRATEGY.600.t
+	desc = TW_STRATEGY.600.desc
+	theme = economy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		stewardship >= 8
+		gold >= 200
+		NOT = { has_character_flag = tw_infrastructure_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_infrastructure_fired
+	}
+
+	option = {
+		name = TW_STRATEGY.600.a
+		add_gold = -200
+		capital_county = {
+			add_county_modifier = {
+				modifier = tw_infrastructure_boost
+				years = 15
+			}
+		}
+	}
+
+	option = {
+		name = TW_STRATEGY.600.b
+		add_stewardship_skill = 1
+		add_gold = -50
+	}
+}

@@ -1,0 +1,19 @@
+﻿# Skaven territories (Under-Empire cells, independent)
+c_2888 = {
+	2696.1.1 = {
+		holder = 3000061
+		liege = 0
+	}
+}
+c_2890 = {
+	2696.1.1 = {
+		holder = 3000061
+		liege = c_2888
+	}
+}
+c_3588 = {
+	2696.1.1 = {
+		holder = 3000062
+		liege = 0
+	}
+}

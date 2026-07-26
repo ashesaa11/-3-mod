@@ -1,0 +1,270 @@
+﻿namespace = TW_DYNASTY
+
+# TW_DYNASTY.100 - Child shows signs of warpstone sensitivity (Skaven)
+TW_DYNASTY.100 = {
+	type = character_event
+	title = TW_DYNASTY.100.t
+	desc = TW_DYNASTY.100.desc
+	theme = family
+	left_portrait = root
+
+	trigger = {
+		culture = { has_cultural_pillar = heritage_skaven }
+		is_ruler = yes
+		any_child = {
+			is_adult = no
+			age >= 6
+		}
+		NOT = { has_character_flag = tw_skaven_child_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_skaven_child_fired
+		random_child = {
+			limit = { is_adult = no age >= 6 }
+			save_scope_as = tw_child
+		}
+	}
+
+	option = {
+		name = TW_DYNASTY.100.a
+		scope:tw_child = {
+			add_trait = tw_skaven_cunning
+		}
+	}
+
+	option = {
+		name = TW_DYNASTY.100.b
+		scope:tw_child = {
+			add_learning_skill = 2
+		}
+	}
+}
+
+# TW_DYNASTY.200 - Heir demonstrates martial prowess (Empire)
+TW_DYNASTY.200 = {
+	type = character_event
+	title = TW_DYNASTY.200.t
+	desc = TW_DYNASTY.200.desc
+	theme = family
+	left_portrait = root
+
+	trigger = {
+		culture = { this = culture:empire }
+		is_ruler = yes
+		any_child = {
+			is_adult = no
+			age >= 8
+		}
+		NOT = { has_character_flag = tw_empire_heir_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_empire_heir_fired
+		random_child = {
+			limit = { is_adult = no age >= 8 }
+			save_scope_as = tw_child
+		}
+	}
+
+	option = {
+		name = TW_DYNASTY.200.a
+		scope:tw_child = {
+			add_martial_skill = 2
+			add_prowess = 2
+		}
+	}
+
+	option = {
+		name = TW_DYNASTY.200.b
+		scope:tw_child = {
+			add_learning_skill = 2
+			add_diplomacy_skill = 1
+		}
+	}
+}
+
+# TW_DYNASTY.300 - Young dwarf learns the Book of Grudges
+TW_DYNASTY.300 = {
+	type = character_event
+	title = TW_DYNASTY.300.t
+	desc = TW_DYNASTY.300.desc
+	theme = family
+	left_portrait = root
+
+	trigger = {
+		culture = { has_cultural_pillar = heritage_dwarf }
+		is_ruler = yes
+		any_child = {
+			is_adult = no
+			age >= 10
+		}
+		NOT = { has_character_flag = tw_dwarf_grudge_child_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_dwarf_grudge_child_fired
+		random_child = {
+			limit = { is_adult = no age >= 10 }
+			save_scope_as = tw_child
+		}
+	}
+
+	option = {
+		name = TW_DYNASTY.300.a
+		scope:tw_child = {
+			add_trait = tw_grudgekeeper
+		}
+	}
+
+	option = {
+		name = TW_DYNASTY.300.b
+		scope:tw_child = {
+			add_diplomacy_skill = 2
+			add_stewardship_skill = 1
+		}
+	}
+}
+
+# TW_DYNASTY.400 - Bretonnian child hears tales of the Lady
+TW_DYNASTY.400 = {
+	type = character_event
+	title = TW_DYNASTY.400.t
+	desc = TW_DYNASTY.400.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		culture = { this = culture:bretonnia }
+		is_ruler = yes
+		any_child = {
+			is_adult = no
+			age >= 7
+		}
+		NOT = { has_character_flag = tw_bretonnia_child_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_bretonnia_child_fired
+		random_child = {
+			limit = { is_adult = no age >= 7 }
+			save_scope_as = tw_child
+		}
+	}
+
+	option = {
+		name = TW_DYNASTY.400.a
+		scope:tw_child = {
+			add_piety = 100
+			add_prowess = 1
+		}
+	}
+
+	option = {
+		name = TW_DYNASTY.400.b
+		scope:tw_child = {
+			add_diplomacy_skill = 2
+		}
+	}
+}
+
+# TW_DYNASTY.500 - Dynasty rival challenges your claim (generic)
+TW_DYNASTY.500 = {
+	type = character_event
+	title = TW_DYNASTY.500.t
+	desc = TW_DYNASTY.500.desc
+	theme = crown
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		prestige_level >= 2
+		any_rival = {
+			is_ruler = yes
+		}
+		NOT = { has_character_flag = tw_dynasty_rival_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_dynasty_rival_fired
+		random_rival = {
+			limit = { is_ruler = yes }
+			save_scope_as = tw_rival
+		}
+	}
+
+	option = {
+		name = TW_DYNASTY.500.a
+		add_prestige = 200
+		add_dread = 10
+		scope:tw_rival = {
+			add_opinion = {
+				target = root
+				modifier = tw_grudge_recorded
+			}
+		}
+	}
+
+	option = {
+		name = TW_DYNASTY.500.b
+		add_prestige = -100
+		add_diplomacy_skill = 1
+	}
+}
+
+# TW_DYNASTY.600 - Dynasty legacy: ancient artifact discovered
+TW_DYNASTY.600 = {
+	type = character_event
+	title = TW_DYNASTY.600.t
+	desc = TW_DYNASTY.600.desc
+	theme = learning
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		dynasty = {
+			exists = this
+		}
+		NOT = { has_character_flag = tw_dynasty_artifact_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_dynasty_artifact_fired
+	}
+
+	option = {
+		name = TW_DYNASTY.600.a
+		add_prestige = 300
+		add_gold = 100
+	}
+
+	option = {
+		name = TW_DYNASTY.600.b
+		add_learning_skill = 1
+		add_piety = 200
+	}
+}

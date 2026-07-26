@@ -1,0 +1,468 @@
+# Warhammer Fantasy modifiers for ThumbWar decisions
+
+tw_waaagh_frenzy = {
+	icon = martial_positive
+	prowess = 5
+	levy_size = 0.3
+	raid_speed = 0.5
+	enemy_hard_casualty_modifier = 0.2
+}
+
+tw_grail_knight_blessing = {
+	icon = prestige_positive
+	prowess = 8
+	knight_effectiveness_mult = 0.3
+	monthly_piety = 2
+}
+
+tw_blood_god_favor = {
+	icon = martial_positive
+	prowess = 10
+	enemy_hard_casualty_modifier = 0.3
+	dread_baseline_add = 30
+}
+
+tw_nurgle_blessing = {
+	icon = health_positive
+	health = 2
+	hostile_raid_time_mult = 0.5
+	enemy_hard_casualty_modifier = 0.15
+	dread_baseline_add = 20
+}
+
+tw_tzeentch_scheming = {
+	icon = intrigue_positive
+	intrigue = 5
+	scheme_power = 20
+	hostile_scheme_power_add = 15
+}
+
+tw_necromantic_surge = {
+	icon = martial_positive
+	levy_size = 0.4
+	levy_reinforcement_rate = 0.5
+	monthly_piety = -1
+}
+
+tw_under_empire = {
+	icon = intrigue_positive
+	intrigue = 4
+	scheme_resistance_add = 20
+	monthly_gold = 3
+}
+
+tw_emperor_crowned = {
+	icon = prestige_positive
+	diplomacy = 3
+	martial = 2
+	vassal_opinion = 10
+	monthly_prestige = 3
+}
+
+tw_great_awakening = {
+	icon = martial_positive
+	levy_size = 0.5
+	levy_reinforcement_rate = 0.3
+	monthly_piety = 2
+}
+
+tw_harmony_restored = {
+	icon = learning_positive
+	learning = 4
+	development_growth = 0.3
+	monthly_prestige = 2
+	build_speed = -0.2
+}
+
+# Event modifiers
+
+tw_grudge_unsettled = {
+	icon = martial_negative
+	prowess = 3
+	diplomacy = -2
+	monthly_prestige = 1
+}
+
+tw_chaos_corruption_county = {
+	icon = health_negative
+	monthly_income = -1
+	levy_size = -0.1
+	development_growth = -0.1
+}
+
+tw_hoeth_wisdom = {
+	icon = learning_positive
+	learning = 3
+	monthly_prestige = 1
+	culture_conversion_speed = 0.1
+}
+
+tw_ancient_power = {
+	icon = prestige_positive
+	prowess = 4
+	dread_baseline_add = 15
+	monthly_piety = 2
+}
+
+tw_ice_magic = {
+	icon = learning_positive
+	learning = 2
+	prowess = 2
+	monthly_piety = 1
+}
+
+tw_ladys_blessing_county = {
+	icon = prestige_positive
+	monthly_income = 2
+	levy_size = 0.1
+	development_growth = 0.2
+}
+
+tw_engineering_progress = {
+	icon = learning_positive
+	development_growth = 0.3
+	build_speed = -0.15
+	monthly_income = 1
+}
+
+tw_raid_season = {
+	icon = martial_positive
+	raid_speed = 0.4
+	levy_size = 0.1
+	monthly_gold = 2
+}
+
+tw_spy_network = {
+	icon = intrigue_positive
+	intrigue = 3
+	scheme_power = 15
+	hostile_scheme_power_add = 10
+	scheme_resistance_add = 10
+}
+
+tw_merchant_favor = {
+	icon = prestige_positive
+	monthly_gold = 3
+	development_growth = 0.2
+	build_gold_cost = -0.1
+}
+
+tw_fortified_borders = {
+	icon = martial_positive
+	fort_level = 2
+	defender_advantage = 5
+	levy_size = 0.1
+}
+
+tw_trade_expansion = {
+	icon = prestige_positive
+	monthly_gold = 2
+	development_growth = 0.15
+}
+
+tw_military_reform = {
+	icon = martial_positive
+	levy_size = 0.15
+	men_at_arms_maintenance = -0.1
+	knight_effectiveness_mult = 0.1
+}
+
+tw_religious_patron = {
+	icon = prestige_positive
+	monthly_piety = 1.5
+	clergy_opinion = 10
+}
+
+tw_infrastructure_boost = {
+	icon = prestige_positive
+	development_growth = 0.3
+	monthly_income = 2
+	build_speed = -0.2
+}
+
+tw_grail_blessed = {
+	icon = prestige_positive
+	prowess = 5
+	monthly_piety = 2
+	knight_effectiveness_mult = 0.2
+	health = 1
+}
+
+tw_waaagh_prophet = {
+	icon = martial_positive
+	prowess = 4
+	levy_size = 0.2
+	raid_speed = 0.3
+	dread_baseline_add = 15
+}
+
+tw_dragon_mandate = {
+	icon = prestige_positive
+	diplomacy = 3
+	stewardship = 2
+	vassal_opinion = 10
+	monthly_prestige = 2
+}
+
+tw_everchosen_ambition = {
+	icon = martial_positive
+	prowess = 5
+	martial = 3
+	dread_baseline_add = 25
+	enemy_hard_casualty_modifier = 0.15
+}
+
+tw_sacred_relic_keeper = {
+	icon = prestige_positive
+	monthly_piety = 2
+	monthly_prestige = 1
+	clergy_opinion = 15
+}
+
+tw_mining_rights = {
+	icon = prestige_positive
+	monthly_gold = 3
+	development_growth = 0.1
+}
+
+tw_trade_fair_host = {
+	icon = prestige_positive
+	monthly_gold = 2
+	monthly_prestige = 1
+}
+
+tw_artisan_patron = {
+	icon = prestige_positive
+	build_speed = -0.15
+	build_gold_cost = -0.1
+	monthly_income = 1
+}
+
+tw_new_roads = {
+	icon = prestige_positive
+	development_growth = 0.25
+	monthly_income = 2
+	levy_reinforcement_rate = 0.2
+}
+
+tw_dynasty_pride = {
+	icon = prestige_positive
+	monthly_prestige = 2
+	monthly_dynasty_prestige_mult = 0.1
+	vassal_opinion = 5
+}
+
+tw_weapon_innovation = {
+	icon = martial_positive
+	men_at_arms_maintenance = -0.15
+	knight_effectiveness_mult = 0.15
+	advantage = 3
+}
+
+tw_border_fortress = {
+	icon = martial_positive
+	fort_level = 3
+	defender_advantage = 8
+	garrison_size = 0.3
+}
+
+tw_secret_society_member = {
+	icon = intrigue_positive
+	intrigue = 2
+	scheme_power = 10
+	hostile_scheme_power_add = 10
+	scheme_resistance_add = 15
+}
+
+tw_grand_library = {
+	icon = learning_positive
+	learning = 3
+	monthly_lifestyle_xp_gain_mult = 0.2
+	culture_conversion_speed = 0.1
+}
+
+tw_arts_patron = {
+	icon = prestige_positive
+	monthly_prestige = 2
+	diplomacy = 1
+	general_opinion = 5
+}
+
+tw_final_stand_prep = {
+	icon = martial_positive
+	defender_advantage = 10
+	fort_level = 2
+	levy_size = 0.2
+	dread_baseline_add = 10
+}
+
+# Faction decision modifiers
+
+tw_grudge_settled = {
+	icon = martial_positive
+	prowess = 3
+	dread_baseline_add = 15
+	monthly_prestige = 2
+}
+
+tw_phoenix_court = {
+	icon = learning_positive
+	learning = 3
+	monthly_prestige = 2
+	culture_conversion_speed = 0.15
+}
+
+tw_khaine_blessed = {
+	icon = martial_positive
+	prowess = 5
+	dread_baseline_add = 20
+	enemy_hard_casualty_modifier = 0.1
+}
+
+tw_great_feast = {
+	icon = prestige_positive
+	levy_size = 0.15
+	monthly_prestige = 1
+	general_opinion = 10
+}
+
+tw_great_plan_active = {
+	icon = learning_positive
+	learning = 3
+	development_growth = 0.2
+	monthly_piety = 2
+}
+
+tw_herd_gathered = {
+	icon = martial_positive
+	levy_size = 0.2
+	raid_speed = 0.3
+	prowess = 2
+}
+
+tw_sea_plunder = {
+	icon = prestige_positive
+	monthly_gold = 3
+	raid_speed = 0.4
+	dread_baseline_add = 10
+}
+
+tw_ice_court_blessing = {
+	icon = prestige_positive
+	piety_level_impact = 1
+	monthly_piety = 2
+	defender_advantage = 5
+}
+
+tw_forest_council = {
+	icon = prestige_positive
+	diplomacy = 2
+	monthly_prestige = 1
+	vassal_opinion = 10
+}
+
+# Dilemma event modifiers
+
+tw_purged_corruption = {
+	icon = faith_positive
+	monthly_piety = 1
+	dread_baseline_add = 10
+	general_opinion = -5
+}
+
+tw_tolerated_corruption = {
+	icon = learning_positive
+	learning = 2
+	monthly_piety = -0.5
+	scheme_power = 5
+}
+
+tw_refugee_influx = {
+	icon = prestige_positive
+	development_growth = 0.2
+	levy_size = 0.05
+	monthly_income = -1
+}
+
+tw_ancient_artifact = {
+	icon = prestige_positive
+	monthly_prestige = 2
+	diplomacy = 1
+	martial = 1
+}
+
+tw_quarantine = {
+	icon = health_positive
+	health = 1
+	monthly_income = -2
+	development_growth = -0.1
+}
+
+tw_orthodox_stance = {
+	icon = faith_positive
+	monthly_piety = 1.5
+	clergy_opinion = 15
+	learning = -1
+}
+
+tw_reformist_stance = {
+	icon = learning_positive
+	learning = 2
+	monthly_piety = -0.5
+	clergy_opinion = -10
+}
+
+tw_border_fortified = {
+	icon = martial_positive
+	defender_advantage = 3
+	fort_level = 1
+	monthly_gold = -1
+}
+
+# End Times chain modifiers
+
+tw_storm_preparation = {
+	icon = martial_positive
+	martial = 1
+	levy_size = 0.1
+	monthly_prestige = 1
+}
+
+tw_war_council_active = {
+	icon = martial_positive
+	martial = 2
+	advantage = 3
+}
+
+tw_alliance_against_chaos = {
+	icon = prestige_positive
+	diplomacy = 2
+	levy_size = 0.1
+	monthly_prestige = 1
+}
+
+tw_undead_research = {
+	icon = learning_positive
+	learning = 2
+	scheme_power = 5
+}
+
+tw_ward_against_undead = {
+	icon = faith_positive
+	monthly_piety = 1
+	defender_advantage = 3
+	health = 0.5
+}
+
+tw_anti_orc_tactics = {
+	icon = martial_positive
+	martial = 1
+	advantage = 5
+}
+
+tw_elven_unity = {
+	icon = prestige_positive
+	diplomacy = 2
+	monthly_prestige = 2
+	general_opinion = 5
+}

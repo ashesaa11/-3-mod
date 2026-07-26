@@ -1,0 +1,438 @@
+namespace = TW_DILEMMA
+
+# TW_DILEMMA.100 - Chaos corruption spreading in your realm
+TW_DILEMMA.100 = {
+	type = character_event
+	title = TW_DILEMMA.100.t
+	desc = TW_DILEMMA.100.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { faith = { religion_tag = chaos_religion } }
+		NOT = { has_character_flag = tw_dilemma_chaos_corruption }
+		any_sub_realm_county = {
+			county_opinion < 0
+		}
+	}
+
+	weight_multiplier = {
+		base = 1
+		modifier = {
+			add = 2
+			any_neighboring_and_across_water_realm_owner = {
+				faith = { religion_tag = chaos_religion }
+			}
+		}
+	}
+
+	immediate = {
+		set_character_flag = tw_dilemma_chaos_corruption
+	}
+
+	option = {
+		name = TW_DILEMMA.100.a
+		add_piety = 200
+		add_dread = 20
+		add_character_modifier = {
+			modifier = tw_purged_corruption
+			years = 10
+		}
+	}
+
+	option = {
+		name = TW_DILEMMA.100.b
+		add_learning_skill = 1
+		add_piety = -100
+		add_character_modifier = {
+			modifier = tw_tolerated_corruption
+			years = 10
+		}
+	}
+
+	option = {
+		name = TW_DILEMMA.100.c
+		trigger = {
+			intrigue >= 12
+		}
+		add_intrigue_skill = 1
+		add_dread = 10
+		add_gold = 100
+	}
+}
+
+# TW_DILEMMA.200 - Refugee crisis from war-torn neighbor
+TW_DILEMMA.200 = {
+	type = character_event
+	title = TW_DILEMMA.200.t
+	desc = TW_DILEMMA.200.desc
+	theme = diplomacy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { has_character_flag = tw_dilemma_refugees }
+		any_neighboring_and_across_water_realm_owner = {
+			is_at_war = yes
+		}
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_dilemma_refugees
+	}
+
+	option = {
+		name = TW_DILEMMA.200.a
+		add_piety = 150
+		add_prestige = 100
+		add_gold = -100
+		capital_county = {
+			add_county_modifier = {
+				modifier = tw_refugee_influx
+				years = 5
+			}
+		}
+	}
+
+	option = {
+		name = TW_DILEMMA.200.b
+		add_dread = 15
+		add_prestige = -50
+	}
+
+	option = {
+		name = TW_DILEMMA.200.c
+		trigger = {
+			stewardship >= 10
+		}
+		add_stewardship_skill = 1
+		add_prestige = 150
+		add_gold = 50
+	}
+}
+
+# TW_DILEMMA.300 - Ancient artifact discovered
+TW_DILEMMA.300 = {
+	type = character_event
+	title = TW_DILEMMA.300.t
+	desc = TW_DILEMMA.300.desc
+	theme = learning
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { has_character_flag = tw_dilemma_artifact }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_dilemma_artifact
+	}
+
+	option = {
+		name = TW_DILEMMA.300.a
+		add_prestige = 300
+		add_character_modifier = {
+			modifier = tw_ancient_artifact
+			years = 20
+		}
+	}
+
+	option = {
+		name = TW_DILEMMA.300.b
+		add_gold = 300
+		add_prestige = -50
+	}
+
+	option = {
+		name = TW_DILEMMA.300.c
+		trigger = {
+			learning >= 12
+		}
+		add_learning_skill = 2
+		add_piety = 100
+	}
+}
+
+# TW_DILEMMA.400 - Vassal rebellion brewing
+TW_DILEMMA.400 = {
+	type = character_event
+	title = TW_DILEMMA.400.t
+	desc = TW_DILEMMA.400.desc
+	theme = crown
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		any_vassal = {
+			opinion = {
+				target = root
+				value < -20
+			}
+		}
+		NOT = { has_character_flag = tw_dilemma_rebellion }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_dilemma_rebellion
+	}
+
+	option = {
+		name = TW_DILEMMA.400.a
+		add_dread = 25
+		add_prestige = 100
+		every_vassal = {
+			limit = {
+				opinion = {
+					target = root
+					value < -20
+				}
+			}
+			add_opinion = {
+				target = root
+				opinion = -20
+			}
+		}
+	}
+
+	option = {
+		name = TW_DILEMMA.400.b
+		add_gold = -150
+		every_vassal = {
+			limit = {
+				opinion = {
+					target = root
+					value < -20
+				}
+			}
+			add_opinion = {
+				target = root
+				opinion = 20
+			}
+		}
+	}
+
+	option = {
+		name = TW_DILEMMA.400.c
+		trigger = {
+			diplomacy >= 12
+		}
+		add_diplomacy_skill = 1
+		every_vassal = {
+			limit = {
+				opinion = {
+					target = root
+					value < 0
+				}
+			}
+			add_opinion = {
+				target = root
+				opinion = 10
+			}
+		}
+	}
+}
+
+# TW_DILEMMA.500 - Plague outbreak
+TW_DILEMMA.500 = {
+	type = character_event
+	title = TW_DILEMMA.500.t
+	desc = TW_DILEMMA.500.desc
+	theme = health
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { culture = { has_cultural_pillar = heritage_nurgle } }
+		NOT = { has_character_flag = tw_dilemma_plague }
+	}
+
+	weight_multiplier = {
+		base = 0.7
+	}
+
+	immediate = {
+		set_character_flag = tw_dilemma_plague
+	}
+
+	option = {
+		name = TW_DILEMMA.500.a
+		add_gold = -100
+		add_piety = 100
+		capital_county = {
+			add_county_modifier = {
+				modifier = tw_quarantine
+				years = 3
+			}
+		}
+	}
+
+	option = {
+		name = TW_DILEMMA.500.b
+		add_dread = 20
+		add_prestige = -50
+	}
+
+	option = {
+		name = TW_DILEMMA.500.c
+		trigger = {
+			learning >= 10
+		}
+		add_learning_skill = 1
+		add_prestige = 100
+	}
+}
+
+# TW_DILEMMA.600 - Trade route dispute
+TW_DILEMMA.600 = {
+	type = character_event
+	title = TW_DILEMMA.600.t
+	desc = TW_DILEMMA.600.desc
+	theme = economy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		stewardship >= 8
+		NOT = { has_character_flag = tw_dilemma_trade }
+	}
+
+	weight_multiplier = {
+		base = 0.8
+	}
+
+	immediate = {
+		set_character_flag = tw_dilemma_trade
+	}
+
+	option = {
+		name = TW_DILEMMA.600.a
+		add_gold = 200
+		add_prestige = -50
+	}
+
+	option = {
+		name = TW_DILEMMA.600.b
+		add_prestige = 150
+		add_diplomacy_skill = 1
+	}
+
+	option = {
+		name = TW_DILEMMA.600.c
+		trigger = {
+			martial >= 10
+		}
+		add_martial_skill = 1
+		add_dread = 10
+		add_gold = 100
+	}
+}
+
+# TW_DILEMMA.700 - Religious schism
+TW_DILEMMA.700 = {
+	type = character_event
+	title = TW_DILEMMA.700.t
+	desc = TW_DILEMMA.700.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		piety_level >= 2
+		NOT = { has_character_flag = tw_dilemma_schism }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_dilemma_schism
+	}
+
+	option = {
+		name = TW_DILEMMA.700.a
+		add_piety = 300
+		add_dread = 15
+		add_character_modifier = {
+			modifier = tw_orthodox_stance
+			years = 10
+		}
+	}
+
+	option = {
+		name = TW_DILEMMA.700.b
+		add_learning_skill = 1
+		add_piety = -100
+		add_character_modifier = {
+			modifier = tw_reformist_stance
+			years = 10
+		}
+	}
+}
+
+# TW_DILEMMA.800 - Border skirmish escalation
+TW_DILEMMA.800 = {
+	type = character_event
+	title = TW_DILEMMA.800.t
+	desc = TW_DILEMMA.800.desc
+	theme = war
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		is_at_war = no
+		any_neighboring_and_across_water_realm_owner = {
+			is_at_war = no
+			NOT = { is_allied_to = root }
+		}
+		NOT = { has_character_flag = tw_dilemma_border }
+	}
+
+	weight_multiplier = {
+		base = 0.8
+	}
+
+	immediate = {
+		set_character_flag = tw_dilemma_border
+	}
+
+	option = {
+		name = TW_DILEMMA.800.a
+		add_martial_skill = 1
+		add_prestige = 100
+		add_character_modifier = {
+			modifier = tw_border_fortified
+			years = 5
+		}
+	}
+
+	option = {
+		name = TW_DILEMMA.800.b
+		add_diplomacy_skill = 1
+		add_prestige = 50
+	}
+
+	option = {
+		name = TW_DILEMMA.800.c
+		trigger = {
+			martial >= 12
+			prestige_level >= 2
+		}
+		add_martial_skill = 1
+		add_prestige = 200
+		add_dread = 15
+	}
+}

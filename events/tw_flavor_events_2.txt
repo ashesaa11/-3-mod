@@ -1,0 +1,365 @@
+﻿namespace = TW_FLAVOR2
+
+# TW_FLAVOR2.100 - Norscan raiders sighted on the coast
+TW_FLAVOR2.100 = {
+	type = character_event
+	title = TW_FLAVOR2.100.t
+	desc = TW_FLAVOR2.100.desc
+	theme = war
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { culture = { this = culture:norscan } }
+		any_neighboring_and_across_water_realm_owner = {
+			culture = { this = culture:norscan }
+		}
+		NOT = { has_character_flag = tw_norscan_raid_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_norscan_raid_fired
+	}
+
+	option = {
+		name = TW_FLAVOR2.100.a
+		add_prestige = 100
+		add_martial_skill = 1
+	}
+
+	option = {
+		name = TW_FLAVOR2.100.b
+		add_gold = -50
+		add_prestige = -50
+	}
+}
+
+# TW_FLAVOR2.200 - Dark Elves corsairs raid trade routes
+TW_FLAVOR2.200 = {
+	type = character_event
+	title = TW_FLAVOR2.200.t
+	desc = TW_FLAVOR2.200.desc
+	theme = intrigue
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { culture = { this = culture:dark_elves } }
+		NOT = { has_character_flag = tw_druchii_raid_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_druchii_raid_fired
+	}
+
+	option = {
+		name = TW_FLAVOR2.200.a
+		add_gold = -100
+		add_prestige = 50
+	}
+
+	option = {
+		name = TW_FLAVOR2.200.b
+		add_prestige = -100
+	}
+}
+
+# TW_FLAVOR2.300 - Wood Elves demand trespassers leave their forest
+TW_FLAVOR2.300 = {
+	type = character_event
+	title = TW_FLAVOR2.300.t
+	desc = TW_FLAVOR2.300.desc
+	theme = nature
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { culture = { this = culture:woodelves } }
+		NOT = { has_character_flag = tw_woodelf_warning_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_woodelf_warning_fired
+	}
+
+	option = {
+		name = TW_FLAVOR2.300.a
+		add_prestige = -50
+		add_piety = 100
+	}
+
+	option = {
+		name = TW_FLAVOR2.300.b
+		add_prestige = 100
+		add_piety = -50
+	}
+}
+
+# TW_FLAVOR2.400 - Ogre mercenary company offers services
+TW_FLAVOR2.400 = {
+	type = character_event
+	title = TW_FLAVOR2.400.t
+	desc = TW_FLAVOR2.400.desc
+	theme = war
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		gold >= 200
+		is_at_war = yes
+		NOT = { has_character_flag = tw_ogre_mercs_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_ogre_mercs_fired
+	}
+
+	option = {
+		name = TW_FLAVOR2.400.a
+		add_gold = -200
+		spawn_army = {
+			levies = 1500
+			location = capital_province
+			origin = capital_province
+		}
+	}
+
+	option = {
+		name = TW_FLAVOR2.400.b
+		add_prestige = 50
+	}
+}
+
+# TW_FLAVOR2.500 - Cathayan caravan arrives with exotic goods
+TW_FLAVOR2.500 = {
+	type = character_event
+	title = TW_FLAVOR2.500.t
+	desc = TW_FLAVOR2.500.desc
+	theme = economy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { culture = { has_cultural_pillar = heritagh_china } }
+		NOT = { has_character_flag = tw_cathay_caravan_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.8
+	}
+
+	immediate = {
+		set_character_flag = tw_cathay_caravan_fired
+	}
+
+	option = {
+		name = TW_FLAVOR2.500.a
+		add_gold = -100
+		add_learning_skill = 1
+	}
+
+	option = {
+		name = TW_FLAVOR2.500.b
+		add_gold = 50
+	}
+}
+
+# TW_FLAVOR2.600 - Kislev ice magic manifests
+TW_FLAVOR2.600 = {
+	type = character_event
+	title = TW_FLAVOR2.600.t
+	desc = TW_FLAVOR2.600.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		culture = { has_cultural_pillar = heritage_kislev }
+		is_ruler = yes
+		NOT = { has_character_flag = tw_kislev_ice_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_kislev_ice_fired
+	}
+
+	option = {
+		name = TW_FLAVOR2.600.a
+		add_piety = 200
+		add_character_modifier = {
+			modifier = tw_ice_magic
+			years = 5
+		}
+	}
+
+	option = {
+		name = TW_FLAVOR2.600.b
+		add_prestige = 150
+	}
+}
+
+# TW_FLAVOR2.700 - Lizardmen emerge from the jungle
+TW_FLAVOR2.700 = {
+	type = character_event
+	title = TW_FLAVOR2.700.t
+	desc = TW_FLAVOR2.700.desc
+	theme = nature
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { culture = { has_cultural_pillar = heritage_lizardmen } }
+		NOT = { has_character_flag = tw_lizardmen_emerge_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_lizardmen_emerge_fired
+	}
+
+	option = {
+		name = TW_FLAVOR2.700.a
+		add_prestige = 100
+		add_dread = 20
+	}
+
+	option = {
+		name = TW_FLAVOR2.700.b
+		add_piety = 100
+	}
+}
+
+# TW_FLAVOR2.800 - Chaos Dwarf slave revolt
+TW_FLAVOR2.800 = {
+	type = character_event
+	title = TW_FLAVOR2.800.t
+	desc = TW_FLAVOR2.800.desc
+	theme = crown
+	left_portrait = root
+
+	trigger = {
+		culture = { has_cultural_pillar = heritage_chaos_dwarf }
+		is_ruler = yes
+		NOT = { has_character_flag = tw_chaos_dwarf_revolt_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_chaos_dwarf_revolt_fired
+	}
+
+	option = {
+		name = TW_FLAVOR2.800.a
+		add_dread = 30
+		add_prestige = 100
+	}
+
+	option = {
+		name = TW_FLAVOR2.800.b
+		add_gold = -100
+		add_prestige = -50
+	}
+}
+
+# TW_FLAVOR2.900 - Empire elector count demands reforms
+TW_FLAVOR2.900 = {
+	type = character_event
+	title = TW_FLAVOR2.900.t
+	desc = TW_FLAVOR2.900.desc
+	theme = diplomacy
+	left_portrait = root
+
+	trigger = {
+		culture = { this = culture:empire }
+		is_ruler = yes
+		highest_held_title_tier >= tier_kingdom
+		NOT = { has_character_flag = tw_elector_demands_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_elector_demands_fired
+	}
+
+	option = {
+		name = TW_FLAVOR2.900.a
+		add_prestige = -100
+		add_diplomacy_skill = 1
+		every_vassal = {
+			limit = { culture = { this = culture:empire } }
+			add_opinion = {
+				target = root
+				modifier = tw_empire_loyalty
+			}
+		}
+	}
+
+	option = {
+		name = TW_FLAVOR2.900.b
+		add_prestige = 200
+		add_dread = 15
+	}
+}
+
+# TW_FLAVOR2.1000 - Beastman herd approaches
+TW_FLAVOR2.1000 = {
+	type = character_event
+	title = TW_FLAVOR2.1000.t
+	desc = TW_FLAVOR2.1000.desc
+	theme = war
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { culture = { has_cultural_pillar = heritage_beastman } }
+		NOT = { has_character_flag = tw_beastman_herd_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_beastman_herd_fired
+	}
+
+	option = {
+		name = TW_FLAVOR2.1000.a
+		add_martial_skill = 1
+		add_prestige = 100
+	}
+
+	option = {
+		name = TW_FLAVOR2.1000.b
+		add_gold = -75
+		add_prestige = -50
+	}
+}

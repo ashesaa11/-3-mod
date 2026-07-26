@@ -1,0 +1,557 @@
+﻿ablavel_godesteiz = {
+	name = "dynn_GodestE_iz" # Ablavel Godestéiz Dynasty
+}
+
+alfonso = {
+	name = "dynn_Alfonso"
+}
+
+alvarez = {
+	name = "dynn_A_lvarez"
+}
+
+anaya = {
+	name = "dynn_Anaya"
+}
+
+aranga = {
+	prefix = "dynnp_de"
+	name = "dynn_Aranga"
+}
+
+arias_tetoniz = {
+	name = "dynn_Arias"
+}
+
+arias_3 = {
+	name = "dynn_Arias"
+}
+
+armentariz = {
+	name = "dynn_ArmentA_riz"
+}
+
+benfrogia = {
+	name = "dynn_Benfrogia"
+}
+
+banumirel = {
+	name = "dynn_Banu_Mirel"
+}
+
+belloch = {
+	prefix = "dynnp_de"
+	name = "dynn_Belloch"
+}
+
+bierzo = {
+	prefix = "dynnp_del"
+	name = "dynn_Bierzo"
+}
+
+bustillo = {
+	prefix = "dynnp_de"
+	name = "dynn_Bustillo"
+}
+
+calders = {
+	prefix = "dynnp_de"
+	name = "dynn_Calders"
+}
+
+candamo = {
+	prefix = "dynnp_de"
+	name = "dynn_Candamo"
+}
+
+canis = {
+	name = "dynn_Canis"
+}
+
+castilla = {
+	prefix = "dynnp_de"
+	name = "dynn_Castella"
+}
+
+castrillo = {
+	prefix = "dynnp_de"
+	name = "dynn_Castrillo"
+}
+
+conflent = {
+	prefix = "dynnp_de"
+	name = "dynn_Conflent"
+}
+
+emporion = {
+	prefix = "dynnp_d_"
+	name = "dynn_Emporion"
+}
+
+ermegildez = {
+	name = "dynn_ErmegI_ldez"
+}
+
+frankish_aragon = {
+	prefix = "dynnp_d_"
+	name = "dynn_Aragon"
+}
+
+faro = {
+	prefix = "dynnp_de"
+	name = "dynn_Faro"
+}
+
+folienz = {
+	name = "dynn_Folienz" # Mendo Folienz Dynasty
+}
+
+ennecones = {
+	name = "dynn_Ennecones"
+}
+
+estigi = {
+	prefix = "dynnp_de"
+	name = "dynn_Estigi"
+}
+
+fruela_bermudez = {
+	name = "dynn_Froilaz" # Fruela Bermúdez Dynasty
+}
+
+galinda = {
+	name = "dynn_Galinda"
+}
+
+galindez = {
+	name = "dynn_GalI_ndez"
+}
+
+girona = {
+	prefix = "dynnp_de"
+	name = "dynn_Girona"
+}
+
+godesteo_diaz = {
+	name = "dynn_GodestE_iz" # Godesteo Díaz Dynasty
+}
+
+gonzalez = {
+	name = "dynn_GonzA_lez"
+}
+
+gonzalo_munoz = {
+	name = "dynn_GonzA_lez" # Gonzalo Muñoz Dynasty
+}
+
+gutierre_fernandez = {
+	name = "dynn_GutiE_rrez" # Gutierre Fernández Dynasty
+}
+
+iniga = {
+	name = "dynn_I_N_iga"
+}
+
+lanhoso = {
+	prefix = "dynnp_de"
+	name = "dynn_Lanhoso"
+}
+
+lugo = {
+	prefix = "dynnp_de"
+	name = "dynn_Lugo"
+}
+
+maceratiz = {
+	name = "dynn_MacerA_tiz"
+}
+
+moles = {
+	name = "dynn_Moles"
+}
+
+munio_diaz = {
+	name = "dynn_MuN_oz" # Munio Díaz Dynasty
+}
+
+munio_fernandez = {
+	name = "dynn_MuN_iz" # Munio Fernández Dynasty
+}
+
+munio_godesteiz = {
+	name = "dynn_GodestE_iz" # Munio Godestéiz Dynasty
+}
+
+muniz = {
+	name = "dynn_MuN_iz"
+}
+
+pedro_munoz = {
+	name = "dynn_PE_rez" # Pedro Muñoz Dynasty
+}
+
+purcellis = {
+	name = "dynn_Purcellis"
+}
+
+ordoniz = {
+	name = "dynn_OrdO_niz"
+}
+
+ordono_ramirez = {
+	name = "dynn_OrdO_N_ez" # Ordoño Ramírez Dynasty
+}
+
+ordono_romaniz = {
+	name = "dynn_OrdO_N_ez"
+}
+
+penagate = {
+	prefix = "dynnp_de"
+	name = "dynn_Penagate"
+}
+
+rodanez = {
+	name = "dynn_RO_danez"
+}
+
+rodriguez = {
+	name = "dynn_RodrI_guez"
+}
+
+romaniz = {
+	name = "dynn_RomA_niz"
+}
+
+salamirez = {
+	name = "dynn_SalamI_rez"
+}
+
+sales = {
+	prefix = "dynnp_de"
+	name = "dynn_Sales"
+}
+
+sanchez_2 = {
+	name = "dynn_SA_nchez"
+}
+
+sancho_fortunez = {
+	name = "dynn_SA_nchez" # Sancho Fortúnez Dynasty
+}
+
+sancho_perez = {
+	name = "dynn_SA_nchez" # Sancho Pérez Dynasty
+}
+
+silva = {
+	prefix = "dynnp_da"
+	name = "dynn_Silva"
+}
+
+spasandez = {
+	name = "dynn_SpasA_ndez"
+}
+
+tellez = {
+	name = "dynn_TE_llez"
+}
+
+tost = {
+	prefix = "dynnp_de"
+	name = "dynn_Tost"
+}
+
+ufes = {
+	name = "dynn_Ufes"
+}
+
+umbert = {
+	name = "dynn_Umbert"
+}
+
+uskara = {
+	name = "dynn_Uskarid"
+}
+
+velasco = {
+	name = "dynn_Velasco"
+}
+
+1046037 = {
+	name = "dynn_Muzahimid"
+}
+
+1046038 = {
+	name = "dynn_Lajmid"
+}
+
+aflahid = {
+	name = "dynn_Aflahid"
+}
+
+aguilo = {
+	prefix = "dynnp_de"
+	name = "dynn_AguilO_"
+}
+
+al-amiri = {
+	name = "dynn_Amirid"
+}
+
+al-birzali = {
+	name = "dynn_Birzalid"
+}
+
+al-urqubi = {
+	name = "dynn_Urqubid"
+}
+
+al-surunbaqi = {
+	name = "dynn_Surunbaqid"
+}
+
+athanagildiana = {
+	name = "dynn_Athanagildiana"
+}
+
+banu_attaf = {
+	name = "dynn_Attafid"
+}
+
+banu_harun = {
+	name = "dynn_Harunid"
+}
+
+banu_jalaf = {
+	name = "dynn_Khalafid"
+}
+
+banu_jalid = {
+	name = "dynn_Jalidid"
+}
+
+banu_manyuh = {
+	name = "dynn_Manyuhid"
+}
+
+banu_masarra = {
+	name = "dynn_Masarrid"
+}
+
+banu_mughit = {
+	name = "dynn_Mughitid"
+}
+
+banu_muzayn = {
+	name = "dynn_Muzaynid"
+}
+
+banu_qasim = {
+	name = "dynn_Qasimid"
+}
+
+burgusid = {
+	name = "dynn_Burgusid"
+}
+
+castallid = {
+	name = "dynn_Castallid"
+}
+
+erwigiana = {
+	name = "dynn_Erwigiana"
+}
+
+girone = {
+	prefix = "dynnp_de"
+	name = "dynn_Girone"
+}
+
+jayranid = {
+	name = "dynn_Jayranid"
+}
+
+khindaswinthiana = {
+	name = "dynn_Khindaswinthiana"
+}
+
+labibid = {
+	name = "dynn_Labibid"
+}
+
+muhammadid = {
+	name = "dynn_Muhammadid"
+}
+
+mulinid = {
+	name = "dynn_Mulinid"
+}
+
+muqatilid = {
+	name = "dynn_Muqatilid"
+}
+
+nabilid = {
+	name = "dynn_Nabilid"
+}
+
+nayid = {
+	name = "dynn_Nayid"
+}
+
+ramlid = {
+	name = "dynn_Ramlid"
+}
+
+ramponing = {
+	name = "dynn_Ramponing"
+}
+
+rawasid = {
+	name = "dynn_Rawasid"
+}
+
+salamanqid = {
+	name = "dynn_Salamanqid"
+}
+
+tayfur = {
+	name = "dynn_Tayfurid"
+}
+
+ulmetid = {
+	name = "dynn_Ulmetid"
+}
+
+walidid = {
+	name = "dynn_Walidid"
+}
+
+wadihid = {
+	name = "dynn_Wadihid"
+}
+
+wambiana = {
+	name = "dynn_Wambiana"
+}
+
+witiziana = {
+	name = "dynn_Witiziana"
+}
+
+yalaid = {
+	name = "dynn_Ya_laid"
+}
+
+zuhayrid = {
+	name = "dynn_Zuhayrid"
+}
+
+velasquez = {
+	name = "dynn_Velasques"
+}
+
+75 = {
+	name = "dynn_MenE_ndez"
+}
+
+279 = {
+	prefix = "dynnp_de"
+	name = "dynn_Trasancos"
+}
+
+629 = {
+	prefix = "dynnp_de"
+	name = "dynn_Barcelona"
+}
+
+776 = {
+	prefix = "dynnp_de"
+	name = "dynn_BraN_osera"
+}
+
+8615 = {
+	name = "dynn_Ochoa"
+}
+
+8742 = {
+	name = "dynn_PE_rez"
+}
+
+8747 = {
+	name = "dynn_FA_N_ez"
+}
+
+8758 = {
+	prefix = "dynnp_de"
+	name = "dynn_Berga"
+}
+
+8780 = {
+	prefix = "dynnp_de"
+	name = "dynn_Reynel"
+	culture = empire
+}
+
+12115 = {
+	prefix = "dynnp_de"
+	name = "dynn_Milany"
+}
+
+12161 = {
+	prefix = "dynnp_de"
+	name = "dynn_Hinojosa"
+}
+
+12202 = {
+	name = "dynn_Suleymanid"
+}
+
+12288 = {
+	name = "dynn_FernA_ndez"
+}
+
+12294 = {
+	name = "dynn_Muntilid"
+}
+
+12303 = {
+	name = "dynn_Masarrid"
+}
+
+12313 = {
+	name = "dynn_Mayurqid"
+}
+
+12314 = {
+	name = "dynn_Siqubiyyahid"
+}
+
+20059 = {
+	prefix = "dynnp_de"
+	name = "dynn_TrastAAmara"
+}
+
+100157 = {
+	name = "dynn_OdoA_riz"
+}
+
+1020110 = {
+	prefix = "dynnp_de"
+	name = "dynn_Celanova"
+}
+
+1020120 = {
+	name = "dynn_GuedeA_o"
+}
+
+1046004 = {
+	name = "dynn_Ansarid"
+}
+
+1046023 = {
+	name = "dynn_Saburid"
+}
+
+

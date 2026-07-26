@@ -1,0 +1,221 @@
+namespace = TW_FAITH
+
+# TW_FAITH.100 - Faith crisis
+TW_FAITH.100 = {
+	type = character_event
+	title = TW_FAITH.100.t
+	desc = TW_FAITH.100.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		piety_level <= 1
+		NOT = { has_character_flag = tw_faith_crisis_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_faith_crisis_fired
+	}
+
+	option = {
+		name = TW_FAITH.100.a
+		add_piety = 200
+		add_stress = -20
+	}
+
+	option = {
+		name = TW_FAITH.100.b
+		add_learning_skill = 1
+		add_piety = -50
+	}
+}
+
+# TW_FAITH.200 - Religious festival
+TW_FAITH.200 = {
+	type = character_event
+	title = TW_FAITH.200.t
+	desc = TW_FAITH.200.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		piety_level >= 2
+		gold >= 50
+		NOT = { has_character_flag = tw_religious_festival_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.8
+	}
+
+	immediate = {
+		set_character_flag = tw_religious_festival_fired
+	}
+
+	option = {
+		name = TW_FAITH.200.a
+		add_gold = -50
+		add_piety = 200
+		add_prestige = 100
+		every_vassal = {
+			limit = { faith = root.faith }
+			add_opinion = {
+				target = root
+				opinion = 10
+			}
+		}
+	}
+
+	option = {
+		name = TW_FAITH.200.b
+		add_piety = 50
+	}
+}
+
+# TW_FAITH.300 - Heretic preacher
+TW_FAITH.300 = {
+	type = character_event
+	title = TW_FAITH.300.t
+	desc = TW_FAITH.300.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { has_character_flag = tw_heretic_preacher_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.5
+	}
+
+	immediate = {
+		set_character_flag = tw_heretic_preacher_fired
+	}
+
+	option = {
+		name = TW_FAITH.300.a
+		add_piety = 150
+		add_dread = 10
+	}
+
+	option = {
+		name = TW_FAITH.300.b
+		add_learning_skill = 1
+		add_piety = -50
+	}
+}
+
+# TW_FAITH.400 - Sacred relic discovered
+TW_FAITH.400 = {
+	type = character_event
+	title = TW_FAITH.400.t
+	desc = TW_FAITH.400.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		piety_level >= 2
+		NOT = { has_character_flag = tw_sacred_relic_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.4
+	}
+
+	immediate = {
+		set_character_flag = tw_sacred_relic_fired
+	}
+
+	option = {
+		name = TW_FAITH.400.a
+		add_piety = 300
+		add_prestige = 200
+		add_character_modifier = {
+			modifier = tw_sacred_relic_keeper
+			years = 15
+		}
+	}
+
+	option = {
+		name = TW_FAITH.400.b
+		add_gold = 150
+		add_piety = 100
+	}
+}
+
+# TW_FAITH.500 - Pilgrimage calling
+TW_FAITH.500 = {
+	type = character_event
+	title = TW_FAITH.500.t
+	desc = TW_FAITH.500.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		piety_level >= 1
+		NOT = { has_character_flag = tw_pilgrimage_calling_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.6
+	}
+
+	immediate = {
+		set_character_flag = tw_pilgrimage_calling_fired
+	}
+
+	option = {
+		name = TW_FAITH.500.a
+		add_gold = -75
+		add_piety = 250
+		add_learning_skill = 1
+	}
+
+	option = {
+		name = TW_FAITH.500.b
+		add_piety = 50
+	}
+}
+
+# TW_FAITH.600 - Divine omen
+TW_FAITH.600 = {
+	type = character_event
+	title = TW_FAITH.600.t
+	desc = TW_FAITH.600.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { has_character_flag = tw_divine_omen_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.4
+	}
+
+	immediate = {
+		set_character_flag = tw_divine_omen_fired
+	}
+
+	option = {
+		name = TW_FAITH.600.a
+		add_piety = 150
+		add_prestige = 100
+	}
+
+	option = {
+		name = TW_FAITH.600.b
+		add_dread = 15
+		add_piety = 50
+	}
+}

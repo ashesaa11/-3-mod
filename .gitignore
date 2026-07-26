@@ -1,0 +1,20 @@
+# CK3 mod gitignore
+*.dds
+*.tga
+*.png
+!thumbnail.png
+
+# Keep map_data PNGs (heightmap, provinces, masks are essential)
+!map_data/heightmap.png
+!map_data/provinces.png
+!map_data/rivers.png
+!map_data/packed_heightmap.png
+!map_data/indirection_heightmap.png
+!gfx/map/terrain/masks/*.png
+
+# Large binary files
+*.heightmap
+
+# OS files
+.DS_Store
+Thumbs.db

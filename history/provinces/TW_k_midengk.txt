@@ -1,0 +1,415 @@
+﻿### midengk
+## midengling
+#1756
+2928 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1757
+2857 = {
+	culture = empire
+	religion = ulric
+	holding = city_holding
+}
+#1758
+2858 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1759
+2795 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1760
+2972 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1761
+2770 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1762
+2938 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1533
+2403 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1534
+2575 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1535
+2122 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1536
+2494 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1537
+2463 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1538
+2516 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1539
+2709 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1540
+2361 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1541
+2374 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1542
+2477 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1477
+2131 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1478
+2082 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1479
+2231 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1480
+2039 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1481
+1931 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1498
+2033 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1499
+2250 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1500
+2006 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1610
+2298 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1611
+2554 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1612
+2396 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+## nuodengling
+#1263
+1629 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1264
+1374 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1265
+1505 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1266
+1736 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1223
+1523 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1224
+1653 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1225
+1390 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1226
+1302 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1227
+1776 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1228
+1614 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1229
+1370 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1230
+1748 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+## laolunluolunsenlin
+#1376
+1850 = {
+	culture = beastman
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#1377
+1877 = {
+	culture = beastman
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#1378
+1706 = {
+	culture = beastman
+	religion = chaos_undivided
+	holding = castle_holding
+}
+## huokeling
+#1455
+2198 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1456
+2002 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1457
+2237 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1458
+2182 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1459
+1982 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1400
+1983 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1401
+1879 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1402
+1716 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+## zhongbushanmai
+#1356
+1777 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1357
+1688 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1358
+1615 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1359
+1878 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1360
+1670 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1361
+1851 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+## aositeling
+#1217
+1566 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1218
+1384 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1219
+1351 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1220
+1321 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1221
+1596 = {
+	culture = empire
+	religion = ulric
+	holding = temple_holding
+}
+#1222
+1403 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1294
+1737 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1295
+1443 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1296
+1421 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}
+#1297
+1590 = {
+	culture = empire
+	religion = ulric
+	holding = temple_holding
+}
+#1298
+1641 = {
+	culture = empire
+	religion = ulric
+	holding = castle_holding
+}

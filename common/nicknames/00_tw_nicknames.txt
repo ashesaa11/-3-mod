@@ -1,0 +1,170 @@
+# Warhammer Fantasy Nicknames for ThumbWar mod
+
+# Empire / Human nicknames
+nick_the_witch_hunter = {}
+nick_the_flagellant = {}
+nick_the_engineer = {}
+nick_the_lector = {}
+nick_the_grand_theogonist = {}
+nick_the_elector = {}
+nick_the_reikland = {}
+nick_the_middenheim = {}
+nick_the_talabheim = {}
+nick_the_nuln = {}
+nick_the_altdorf = {}
+nick_the_steam_tank = {}
+nick_the_hammer_of_sigmar = {}
+nick_the_light_of_morr = {}
+nick_the_iron_disciplinarian = {}
+
+# Bretonnia nicknames
+nick_the_grail_knight = {}
+nick_the_ladys_champion = {}
+nick_the_pure_heart = {}
+nick_the_oathsworn = {}
+nick_the_green_knight = {}
+nick_the_damsels_guardian = {}
+nick_the_questing = {}
+nick_the_valiant = {}
+nick_the_fleur_de_lis = {}
+
+# Dwarf nicknames
+nick_the_grudgebearer = {}
+nick_the_oathkeeper = {}
+nick_the_ironbeard = {}
+nick_the_stonefist = {}
+nick_the_rune_smith = {}
+nick_the_ancestor_honored = {}
+nick_the_book_of_grudges = {}
+nick_the_unbreakable = {}
+nick_the_deep_delver = {}
+nick_the_golden_hoard = {}
+nick_the_thunderbolt = {}
+nick_the_ironbreaker = {}
+
+# Greenskin nicknames
+nick_da_big_boss = {}
+nick_da_warboss = {}
+nick_da_kunnin = {}
+nick_da_brutal = {}
+nick_da_green_tide = {}
+nick_da_skull_crusha = {}
+nick_da_mighty = {}
+nick_da_undisputed = {}
+nick_da_waaagh = {}
+nick_da_gob_smasha = {}
+
+# Vampire nicknames
+nick_the_necromancer = {}
+nick_the_blood_drinker = {}
+nick_the_night_lord = {}
+nick_the_undying = {}
+nick_the_crimson = {}
+nick_the_pale_count = {}
+nick_the_grave_lord = {}
+nick_the_eternal = {}
+nick_the_cursed = {}
+nick_the_shadow_of_death = {}
+
+# Chaos nicknames
+nick_the_chosen = {}
+nick_the_everchosen = {}
+nick_the_daemon_prince = {}
+nick_the_bloodthirster = {}
+nick_the_plaguebearer = {}
+nick_the_schemer = {}
+nick_the_seducer = {}
+nick_the_undivided = {}
+nick_the_chaos_lord = {}
+nick_the_exalted = {}
+nick_the_desecrator = {}
+nick_the_warp_touched = {}
+
+# Skaven nicknames
+nick_the_grey_seer = {}
+nick_the_warlord = {}
+nick_the_plague_lord = {}
+nick_the_warp_engineer = {}
+nick_the_assassin = {}
+nick_the_vermin_lord = {}
+nick_the_claw = {}
+nick_the_rat_king = {}
+nick_the_tunnel_lord = {}
+
+# High Elf nicknames
+nick_the_phoenix = {}
+nick_the_shadow_warrior = {}
+nick_the_swordmaster = {}
+nick_the_mage_of_hoeth = {}
+nick_the_sea_guard = {}
+nick_the_everqueen = {}
+nick_the_phoenix_king = {}
+nick_the_star_fire = {}
+
+# Dark Elf nicknames
+nick_the_harvester = {}
+nick_the_witch_king = {}
+nick_the_corsair = {}
+nick_the_shade = {}
+nick_the_blood_witch = {}
+nick_the_dark_admiral = {}
+nick_the_khainite = {}
+nick_the_torturer = {}
+
+# Wood Elf nicknames
+nick_the_wild_hunter = {}
+nick_the_treelord = {}
+nick_the_wardancer = {}
+nick_the_glade_lord = {}
+nick_the_forest_spirit = {}
+nick_the_eternal_guard = {}
+nick_the_hawk_rider = {}
+
+# Norscan nicknames
+nick_the_marauder = {}
+nick_the_skin_wolf = {}
+nick_the_frost_born = {}
+nick_the_northman = {}
+nick_the_tribal_chief = {}
+nick_the_mammoth_rider = {}
+nick_the_chaos_thrall = {}
+
+# Tomb Kings nicknames
+nick_the_undying_king = {}
+nick_the_pharaoh = {}
+nick_the_lord_of_sands = {}
+nick_the_bone_lord = {}
+nick_the_desert_king = {}
+nick_the_eternal_ruler = {}
+nick_the_sphinx_lord = {}
+
+# Lizardmen nicknames
+nick_the_old_blood = {}
+nick_the_saurus_chief = {}
+nick_the_skink_priest = {}
+nick_the_temple_guard = {}
+nick_the_stegadon_rider = {}
+nick_the_great_plan = {}
+
+# Ogre nicknames
+nick_the_tyrant = {}
+nick_the_bully = {}
+nick_the_gutlord = {}
+nick_the_maw_priest = {}
+nick_the_ironbladder = {}
+nick_the_mournefang = {}
+
+# Cathay nicknames
+nick_the_dragon_emperor = {}
+nick_the_jade_lord = {}
+nick_the_iron_harmonist = {}
+nick_the_celestial = {}
+nick_the_warden = {}
+nick_the_bastion_keeper = {}
+
+# Kislev nicknames
+nick_the_ice_court = {}
+nick_the_bear_lord = {}
+nick_the_frost_ataman = {}
+nick_the_ungol_chief = {}
+nick_the_winged_lancer = {}

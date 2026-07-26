@@ -1,0 +1,656 @@
+### Generated history for k_couronne (None)
+## culture=bretonnia, religion=lady_of_the_lake
+
+2196 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2229 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+2282 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2297 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+2323 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+2340 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+2348 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2395 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2400 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2401 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2402 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2462 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2475 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+2476 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2493 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2502 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2548 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2617 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2630 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+2650 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+2698 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2732 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+2741 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2777 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+2812 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+2821 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2846 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2856 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2870 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+2935 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3023 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3032 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3049 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3050 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3076 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3149 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3158 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3187 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3263 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3279 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3303 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3304 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3346 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3355 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3407 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3418 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3431 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3440 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3441 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3457 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3496 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3497 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3513 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3526 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3654 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3663 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3672 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3673 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3708 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3728 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3766 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3824 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3831 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3841 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3857 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3872 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3890 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3921 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+3961 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+3991 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+4045 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+4046 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+4119 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4129 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4141 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+4186 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4205 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4222 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4262 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4272 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4307 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4315 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4380 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4381 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+4418 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4438 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+4463 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+4489 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4490 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+4501 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+4503 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4543 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+4595 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4596 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+4608 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4673 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4681 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+4697 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+4721 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4727 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+4776 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4828 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4835 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4837 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}
+
+4847 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4905 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+4997 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+5024 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = city_holding
+}
+
+5047 = {
+	culture = bretonnia
+	religion = lady_of_the_lake
+	holding = temple_holding
+}

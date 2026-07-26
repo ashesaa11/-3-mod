@@ -1,0 +1,82 @@
+on_birth_child = {
+	on_actions = {
+		tw_immortal_disease_immunity_birth
+	}
+}
+
+tw_immortal_disease_immunity_birth = {
+	effect = {
+		if = {
+			limit = {
+				OR = {
+					has_trait = creature_nurgle
+					has_trait = creature_tzeentch
+					has_trait = creature_vampire
+					has_trait = creature_woodelves
+					has_trait = creature_high_elves
+					has_trait = creature_dark_elves
+					has_trait = creature_tomb_kings
+					has_trait = creature_vampire_coast
+					has_trait = creature_khorne
+					has_trait = creature_slaanesh
+					has_trait = creature_chaos_daemon
+				}
+			}
+			add_character_flag = immune_to_disease
+		}
+	}
+}
+
+on_birthday = {
+	on_actions = {
+		tw_immortal_disease_immunity_birthday
+		tw_immortal_remove_ailments
+	}
+}
+
+tw_immortal_disease_immunity_birthday = {
+	effect = {
+		if = {
+			limit = {
+				NOT = { has_character_flag = immune_to_disease }
+				OR = {
+					has_trait = creature_nurgle
+					has_trait = creature_tzeentch
+					has_trait = creature_vampire
+					has_trait = creature_woodelves
+					has_trait = creature_high_elves
+					has_trait = creature_dark_elves
+					has_trait = creature_tomb_kings
+					has_trait = creature_vampire_coast
+					has_trait = creature_khorne
+					has_trait = creature_slaanesh
+					has_trait = creature_chaos_daemon
+				}
+			}
+			add_character_flag = immune_to_disease
+		}
+	}
+}
+
+tw_immortal_remove_ailments = {
+	effect = {
+		if = {
+			limit = {
+				has_trait_with_flag = is_immortal
+				OR = {
+					any_character_trait = { has_trait_flag = age_related_ailment }
+					any_character_trait = { has_trait_flag = illness }
+				}
+			}
+			every_character_trait = {
+				limit = {
+					OR = {
+						has_trait_flag = age_related_ailment
+						has_trait_flag = illness
+					}
+				}
+				remove_trait = prev
+			}
+		}
+	}
+}

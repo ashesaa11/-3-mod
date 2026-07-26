@@ -1,0 +1,20 @@
+﻿l_simp_chinese:
+ tw_waaagh_war:0 "WAAAGH!"
+ tw_waaagh_war_victory_desc:0 "[attacker.GetName]的绿皮大军碾碎了[defender.GetName]的防线！WAAAGH!的狂潮席卷了整片土地。"
+ tw_waaagh_war_white_peace_desc:0 "绿皮小子们暂时失去了兴趣，但WAAAGH!永远不会真正结束。"
+ tw_waaagh_war_defeat_desc:0 "[attacker.GetName]的WAAAGH!被击退了！[defender.GetName]的军队证明了他们的实力。"
+
+ tw_grail_quest_war:0 "圣杯远征"
+ tw_grail_quest_war_victory_desc:0 "湖中女士的旨意得以彰显！[attacker.GetName]以骑士之道征服了这片土地。"
+ tw_grail_quest_war_white_peace_desc:0 "远征暂时中止，但骑士的誓言永不褪色。"
+ tw_grail_quest_war_defeat_desc:0 "[attacker.GetName]的远征失败了。也许湖中女士认为时机尚未成熟。"
+
+ tw_chaos_crusade:0 "混沌入侵"
+ tw_chaos_crusade_victory_desc:0 "混沌的力量吞噬了[defender.GetName]的领地！黑暗诸神的意志不可违抗。"
+ tw_chaos_crusade_white_peace_desc:0 "混沌的浪潮暂时退去，但腐蚀已经深入骨髓。"
+ tw_chaos_crusade_defeat_desc:0 "[attacker.GetName]的入侵被击退了！秩序的力量暂时占了上风。"
+
+ tw_undead_expansion:0 "亡灵扩张"
+ tw_undead_expansion_victory_desc:0 "死亡的阴影笼罩了[defender.GetName]的领地。亡者的军团永不停歇。"
+ tw_undead_expansion_white_peace_desc:0 "亡灵暂时退回了墓穴之中，但死亡永远不会真正离去。"
+ tw_undead_expansion_defeat_desc:0 "[attacker.GetName]的亡灵军团被击散了。生者暂时保住了他们的土地。"

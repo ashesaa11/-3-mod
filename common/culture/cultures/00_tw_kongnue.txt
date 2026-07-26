@@ -1,0 +1,27 @@
+khorne = {
+	color = { 132 236 231 }
+	created = 1.1.1
+	ethos = ethos_bellicose
+	heritage = heritage_khorne
+	language = language_khorne
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_tw_khorne_blood
+		tradition_warrior_culture
+		tradition_only_the_strong
+		tradition_martial_admiration
+		tradition_fp1_trials_by_combat
+	}
+	name_list = name_list_norwegian
+	coa_gfx = { norse_coa_gfx western_coa_gfx }
+	building_gfx = { norse_building_gfx }
+	clothing_gfx = { northern_clothing_gfx }
+	unit_gfx = { norse_unit_gfx }
+	ethnicities = {
+		25 = caucasian_blond
+		15 = caucasian_ginger
+		35 = caucasian_brown_hair
+		25 = caucasian_dark_hair
+	}
+}

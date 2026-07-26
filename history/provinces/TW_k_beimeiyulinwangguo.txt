@@ -1,0 +1,903 @@
+﻿### beimeiyulinwangguo
+## taitanqunfeng
+#2482
+5102 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2483
+4980 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = temple_holding
+}
+#2484
+5223 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2485
+5005 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2513
+5136 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2514
+5475 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2515
+5252 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2516
+5268 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2517
+5436 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2512
+5396 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#108
+3300 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#591
+3437 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#344
+3414 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#264
+3722 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = temple_holding
+}
+#261
+3756 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#596
+3838 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#404
+3955 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#120
+3944 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = city_holding
+}
+#282
+4196 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#119
+4283 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#448
+4823 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#179
+4859 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#328
+4591 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#442
+4604 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#59
+4478 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#364
+4592 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#64
+4856 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#556
+4725 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#378
+5003 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#179
+#181
+4914 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#629
+4795 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#179
+#485
+4860 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#181
+#102
+5100 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#290
+5101 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2513
+#2516
+#2515
+#2514
+#2517
+#2482
+#2483
+#2484
+#312
+4158 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+## qilianghaian
+#2013
+3554 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2014
+3379 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2015
+3723 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2016
+3703 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2017
+3415 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2018
+3764 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2019
+3405 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2030
+4388 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2031
+4069 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2032
+3740 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = city_holding
+}
+#2033
+4041 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2034
+4114 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2035
+4212 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2036
+3739 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2037
+3631 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2038
+3803 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2039
+4322 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2040
+3888 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2297
+4213 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2298
+4467 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2299
+4415 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2300
+4333 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2407
+4522 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2408
+4915 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = temple_holding
+}
+#2409
+4834 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2410
+4814 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2411
+4897 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2412
+4583 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2413
+4736 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2221
+3945 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = city_holding
+}
+#2061
+3547 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2025
+3429 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#382
+4057 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+## huibaihaian
+#2180
+4304 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2181
+4001 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2182
+3918 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = temple_holding
+}
+#2183
+4124 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2184
+4282 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2185
+4313 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2401
+4664 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2402
+5122 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2403
+4793 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2404
+5045 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2405
+4590 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = temple_holding
+}
+#2406
+4903 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2525
+5626 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2526
+5395 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2527
+5627 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2528
+5422 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2529
+5366 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2530
+5194 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2496
+5288 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2497
+5445 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2498
+5167 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2523
+5159 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2465
+4913 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2581
+5317 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2582
+5435 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2429
+4734 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+## lusiqiyadixia
+#2921
+6618 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2922
+6423 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2923
+6604 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#229
+6109 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#420
+6069 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#262
+6209 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#168
+6226 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#294
+6458 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#76
+6395 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#606
+6294 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2922
+#2923
+#2921
+#320
+5615 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#568
+5783 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#246
+5807 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#172
+5808 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = city_holding
+}
+#383
+5943 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = city_holding
+}
+## dixiahaiang
+#2807
+6132 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2808
+6030 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2809
+6278 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2810
+6271 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2811
+6210 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#306
+6023 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#443
+6063 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#150
+5918 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = temple_holding
+}
+#520
+5762 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#567
+5506 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#214
+5437 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#136
+5754 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#480
+5512 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#419
+5890 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+## pahualaxiaayulin
+#3004
+6965 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = city_holding
+}
+#3005
+6944 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = city_holding
+}
+#3006
+6733 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#3007
+6885 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2948
+6605 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2949
+6453 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2950
+6546 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2951
+6492 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2952
+6559 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2953
+6714 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2954
+6751 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2955
+6558 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2956
+6843 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2957
+6567 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2958
+6752 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2959
+6930 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#2960
+6757 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = temple_holding
+}
+#551
+6802 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#461
+6834 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#299
+6999 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#186
+6886 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#111
+7075 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#114
+7067 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}
+#620
+7031 = {
+	culture = lizardmen
+	religion = old_ones
+	holding = tribal_holding
+}

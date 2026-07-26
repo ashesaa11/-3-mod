@@ -1,0 +1,272 @@
+﻿trigger_race_giving_no_gene_effect = {
+	trigger_event = THUMB.10
+}
+
+set_race_effect = {
+	remove_racial_traits_effect = yes
+	add_trait = $RACE$
+	# if = {
+	# 	limit = { has_trait = creature_vrykul }
+	# 	if = {
+	# 		limit = {
+	# 			age > 300 #Leave this one be
+	# 			exists = location
+	# 			location = { geographical_region = world_northrend_howling_fjord }
+	# 		}
+	# 		add_character_modifier = hibernated_modifier
+	# 	}
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		OR = {
+	# 			is_being_gene_trigger = { BEING = being_undead }
+	# 			has_trait_with_flag = undead_class
+	# 		}
+	# 	}
+	# 	become_undead_no_notification_event_effect = yes
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		OR = {
+	# 			is_being_gene_trigger = { BEING = being_demon }
+	# 		}
+	# 	}
+	# 	become_demon_effect = yes
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		OR = {
+	# 			is_being_gene_trigger = { BEING = being_void }
+	# 		}
+	# 	}
+	# 	become_being_void_effect = yes
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		OR = {
+	# 			is_being_gene_trigger = { BEING = being_life }
+	# 		}
+	# 	}
+	# 	become_being_life_effect = yes
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		OR = {
+	# 			is_being_gene_trigger = { BEING = being_order }
+	# 		}
+	# 	}
+	# 	become_being_order_effect = yes
+	# }
+	# else_if = {
+	# 	limit = {
+	# 		is_being_gene_trigger = { BEING = being_light }
+	# 	}
+	# 	become_being_light_effect = yes
+	# }
+	# if = {
+	# 	limit = {
+	# 		has_trait = dire
+	# 		dire_possible_trigger = no
+	# 	}
+	# 	remove_trait = dire
+	# }
+	# if = {
+	# 	limit = {
+	# 		has_trait = scaly
+	# 		scaly_possible_trigger = no
+	# 	}
+	# 	remove_trait = scaly
+	# }
+	# if = {
+	# 	limit = {
+	# 		has_trait = wretched
+	# 		wretched_possible_trigger = no
+	# 	}
+	# 	remove_trait = wretched
+	# }
+	if = {
+		limit = {
+			OR = {
+				has_trait = creature_nurgle
+				has_trait = creature_tzeentch
+				has_trait = creature_vampire
+				has_trait = creature_woodelves
+				has_trait = creature_high_elves
+				has_trait = creature_dark_elves
+				has_trait = creature_tomb_kings
+				has_trait = creature_vampire_coast
+				has_trait = creature_khorne
+				has_trait = creature_slaanesh
+				has_trait = creature_chaos_daemon
+			}
+		}
+		add_character_flag = immune_to_disease
+	}
+	add_character_flag = race_giving_fired_flag
+}
+
+# copy_race_effect = {
+# 	# Add new races always at the end
+# 	$CHARACTER$ = {
+# 		# if = {
+# 		# 	limit = {
+# 		# 		has_culture = culture:empire
+# 		# 	}
+# 		# 	add_character_flag = race_human
+# 		# }
+# 		# if = {
+# 		# 	limit = {
+# 		# 		has_culture = culture:nurgle
+# 		# 	}
+# 		# 	random_character_trait = {
+# 		# 		limit = {
+# 		# 			has_trait_flag = race_trait
+# 		# 			has_trait_flag = nurgle_class
+# 		# 		}
+# 		# 		save_temporary_scope_as = this_trait
+# 		# 	}
+# 		# }
+# 		random_character_trait = {
+# 			limit = {
+# 				has_trait_flag = race_trait
+# 				# has_trait_flag = human_class
+# 			}
+# 			save_temporary_scope_as = this_trait
+# 		}
+# 	}
+
+# 	if = {
+# 		limit = {
+# 			exists = scope:this_trait
+# 		}
+# 		set_race_effect = {
+# 			RACE = scope:this_trait
+# 		}
+# 	}
+# }
+
+copy_race_effect = {
+	$CHARACTER$ = {
+		if = {
+			limit = { has_culture = culture:empire }
+			set_race_effect = { RACE = creature_empirehuman }
+		}
+		if = {
+			limit = { has_culture = culture:nurgle }
+			set_race_effect = { RACE = creature_nurgle }
+		}
+		if = {
+			limit = { has_culture = culture:tzeentch }
+			set_race_effect = { RACE = creature_tzeentch }
+		}
+		if = {
+			limit = { has_culture = culture:vampire }
+			set_race_effect = { RACE = creature_vampire }
+		}
+		if = {
+			limit = { has_culture = culture:woodelves }
+			set_race_effect = { RACE = creature_woodelves }
+		}
+		if = {
+			limit = { has_culture = culture:orcs }
+			set_race_effect = { RACE = creature_orcs }
+		}
+		if = {
+			limit = { has_culture = culture:beastman }
+			set_race_effect = { RACE = creature_beastman }
+		}
+		if = {
+			limit = { has_culture = culture:kislev }
+			set_race_effect = { RACE = creature_kislev }
+		}
+		if = {
+			limit = { has_culture = culture:norscan }
+			set_race_effect = { RACE = creature_norscan }
+		}
+		if = {
+			limit = { has_culture = culture:norscan_troll }
+			set_race_effect = { RACE = creature_norscan_troll }
+		}
+		if = {
+			limit = { has_culture = culture:bretonnia }
+			set_race_effect = { RACE = creature_bretonnia }
+		}
+		if = {
+			limit = { has_culture = culture:dwarf }
+			set_race_effect = { RACE = creature_dwarf }
+		}
+		if = {
+			limit = { has_culture = culture:clan_skryre }
+			set_race_effect = { RACE = creature_skaven }
+		}
+		if = {
+			limit = { has_culture = culture:clan_pestilens }
+			set_race_effect = { RACE = creature_skaven }
+		}
+		if = {
+			limit = { has_culture = culture:southern_realms }
+			set_race_effect = { RACE = creature_southern_realms }
+		}
+		if = {
+			limit = { has_culture = culture:cathay }
+			set_race_effect = { RACE = creaturh_china }
+		}
+		if = {
+			limit = { has_culture = culture:high_elves }
+			set_race_effect = { RACE = creature_high_elves }
+		}
+		if = {
+			limit = { has_culture = culture:dark_elves }
+			set_race_effect = { RACE = creature_dark_elves }
+		}
+		if = {
+			limit = { has_culture = culture:tomb_kings }
+			set_race_effect = { RACE = creature_tomb_kings }
+		}
+		if = {
+			limit = { has_culture = culture:vampire_coast }
+			set_race_effect = { RACE = creature_vampire_coast }
+		}
+		if = {
+			limit = { has_culture = culture:khorne }
+			set_race_effect = { RACE = creature_khorne }
+		}
+		if = {
+			limit = { has_culture = culture:slaanesh }
+			set_race_effect = { RACE = creature_slaanesh }
+		}
+		if = {
+			limit = { has_culture = culture:chaos_dwarf }
+			set_race_effect = { RACE = creature_chaos_dwarf }
+		}
+		if = {
+			limit = { has_culture = culture:chaos_daemon }
+			set_race_effect = { RACE = creature_chaos_daemon }
+		}
+		if = {
+			limit = { has_culture = culture:ogre }
+			set_race_effect = { RACE = creature_ogre }
+		}
+		if = {
+			limit = { has_culture = culture:lizardmen }
+			set_race_effect = { RACE = creature_lizardmen }
+		}
+	}
+}
+
+
+remove_racial_traits_effect = {
+	if = {
+		limit = {
+			any_character_trait = {
+				has_trait_flag = race_trait
+			}
+		}
+		random_character_trait = {
+			limit = {
+				has_trait_flag = race_trait
+			}
+			prev = { remove_trait = prev }
+		}
+	}
+}

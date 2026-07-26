@@ -1,0 +1,29 @@
+high_elves = {
+	color = { 210 43 23 }
+	created = 1.1.1
+	ethos = ethos_stoic
+	heritage = heritage_high_elves
+	language = language_elf
+	martial_custom = martial_custom_equal
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_tw_asuryan
+		tradition_the_witenagemot
+		tradition_chivalry
+		tradition_isolationist
+		tradition_stalwart_defenders
+		tradition_cultural_primacy
+		tradition_hereditary_hierarchy
+	}
+	name_list = name_list_anglo_saxon
+	coa_gfx = { english_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { english_clothing_gfx western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
+	ethnicities = {
+		40 = caucasian_blond
+		30 = caucasian_brown_hair
+		20 = caucasian_ginger
+		10 = caucasian_dark_hair
+	}
+}

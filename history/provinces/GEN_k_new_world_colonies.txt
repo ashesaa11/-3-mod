@@ -1,0 +1,200 @@
+### Generated history for k_new_world_colonies (e_new_world_colonies)
+## culture=high_elves, religion=asuryan
+
+8806 = {
+	culture = high_elves
+	religion = asuryan
+	holding = temple_holding
+}
+
+8821 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+8888 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+8890 = {
+	culture = high_elves
+	religion = asuryan
+	holding = temple_holding
+}
+
+8891 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+8926 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+8945 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+8948 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+8949 = {
+	culture = high_elves
+	religion = asuryan
+	holding = temple_holding
+}
+
+8990 = {
+	culture = high_elves
+	religion = asuryan
+	holding = temple_holding
+}
+
+8991 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+8992 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+9000 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+9002 = {
+	culture = high_elves
+	religion = asuryan
+	holding = temple_holding
+}
+
+9019 = {
+	culture = high_elves
+	religion = asuryan
+	holding = temple_holding
+}
+
+9026 = {
+	culture = high_elves
+	religion = asuryan
+	holding = temple_holding
+}
+
+9033 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+9034 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+9041 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+9053 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+9062 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+9063 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+9069 = {
+	culture = high_elves
+	religion = asuryan
+	holding = temple_holding
+}
+
+9073 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+9089 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+9104 = {
+	culture = high_elves
+	religion = asuryan
+	holding = temple_holding
+}
+
+9106 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+9109 = {
+	culture = high_elves
+	religion = asuryan
+	holding = temple_holding
+}
+
+9119 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+9133 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+9158 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+9237 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+
+9245 = {
+	culture = high_elves
+	religion = asuryan
+	holding = temple_holding
+}

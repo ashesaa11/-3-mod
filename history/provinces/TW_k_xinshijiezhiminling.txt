@@ -1,0 +1,200 @@
+﻿### xinshijiezhiminling
+## liedaoxin
+#3656
+9202 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#3644
+9125 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#3626
+8969 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#3620
+8906 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#3642
+9047 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#3629
+9020 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#3645
+9150 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#3627
+9030 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#3628
+8980 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+#3625
+8961 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#3619
+8896 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#3611
+8881 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#99
+8869 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+#399
+8871 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#307
+8835 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#428
+9095 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#506
+9108 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#432
+9084 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#356
+9135 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#346
+9072 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#203
+9010 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#505
+8977 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+#488
+9085 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#104
+8994 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#609
+8918 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+#611
+8901 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+#122
+8953 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#144
+9054 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#462
+9021 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#295
+9110 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#335
+9229 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#81
+9234 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}
+#385
+9251 = {
+	culture = empire
+	religion = sigmar
+	holding = castle_holding
+}

@@ -1,0 +1,419 @@
+﻿# Warhammer Fantasy Title Flavorization for ThumbWar mod
+# Gives faction-appropriate ruler titles
+
+# === Empire ===
+tw_empire_emperor = {
+	type = character
+	gender = male
+	tier = empire
+	priority = 301
+	heritages = { heritage_central_germanic }
+}
+
+tw_empire_empress = {
+	type = character
+	gender = female
+	tier = empire
+	priority = 301
+	heritages = { heritage_central_germanic }
+}
+
+tw_empire_king = {
+	type = character
+	gender = male
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_central_germanic }
+}
+
+tw_empire_elector = {
+	type = character
+	gender = male
+	tier = duchy
+	priority = 301
+	heritages = { heritage_central_germanic }
+}
+
+# === Bretonnia ===
+tw_bretonnia_king = {
+	type = character
+	gender = male
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_frankish }
+}
+
+tw_bretonnia_queen = {
+	type = character
+	gender = female
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_frankish }
+}
+
+tw_bretonnia_duke = {
+	type = character
+	gender = male
+	tier = duchy
+	priority = 301
+	heritages = { heritage_frankish }
+}
+
+# === Greenskins ===
+tw_orc_warboss = {
+	type = character
+	gender = male
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_orcs }
+}
+
+tw_orc_big_boss = {
+	type = character
+	gender = male
+	tier = duchy
+	priority = 301
+	heritages = { heritage_orcs }
+}
+
+tw_orc_emperor = {
+	type = character
+	gender = male
+	tier = empire
+	priority = 301
+	heritages = { heritage_orcs }
+}
+
+# === Dwarf ===
+tw_dwarf_high_king = {
+	type = character
+	gender = male
+	tier = empire
+	priority = 301
+	heritages = { heritage_dwarf }
+}
+
+tw_dwarf_king = {
+	type = character
+	gender = male
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_dwarf }
+}
+
+tw_dwarf_lord = {
+	type = character
+	gender = male
+	tier = duchy
+	priority = 301
+	heritages = { heritage_dwarf }
+}
+
+# === Vampire ===
+tw_vampire_count = {
+	type = character
+	gender = male
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_vampire }
+}
+
+tw_vampire_countess = {
+	type = character
+	gender = female
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_vampire }
+}
+
+tw_vampire_lord = {
+	type = character
+	gender = male
+	tier = empire
+	priority = 301
+	heritages = { heritage_vampire }
+}
+
+# === Skaven ===
+tw_skaven_warlord = {
+	type = character
+	gender = male
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_skaven }
+}
+
+tw_skaven_grey_seer = {
+	type = character
+	gender = male
+	tier = empire
+	priority = 301
+	heritages = { heritage_skaven }
+}
+
+tw_skaven_clan_lord = {
+	type = character
+	gender = male
+	tier = duchy
+	priority = 301
+	heritages = { heritage_skaven }
+}
+
+# === High Elves ===
+tw_helf_phoenix_king = {
+	type = character
+	gender = male
+	tier = empire
+	priority = 301
+	heritages = { heritage_high_elves }
+}
+
+tw_helf_phoenix_queen = {
+	type = character
+	gender = female
+	tier = empire
+	priority = 301
+	heritages = { heritage_high_elves }
+}
+
+tw_helf_king = {
+	type = character
+	gender = male
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_high_elves }
+}
+
+tw_helf_prince = {
+	type = character
+	gender = male
+	tier = duchy
+	priority = 301
+	heritages = { heritage_high_elves }
+}
+
+# === Dark Elves ===
+tw_delf_witch_king = {
+	type = character
+	gender = male
+	tier = empire
+	priority = 301
+	heritages = { heritage_dark_elves }
+}
+
+tw_delf_king = {
+	type = character
+	gender = male
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_dark_elves }
+}
+
+tw_delf_lord = {
+	type = character
+	gender = male
+	tier = duchy
+	priority = 301
+	heritages = { heritage_dark_elves }
+}
+
+# === Tomb Kings ===
+tw_tomb_pharaoh = {
+	type = character
+	gender = male
+	tier = empire
+	priority = 301
+	heritages = { heritage_tomb_kings }
+}
+
+tw_tomb_king = {
+	type = character
+	gender = male
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_tomb_kings }
+}
+
+tw_tomb_lord = {
+	type = character
+	gender = male
+	tier = duchy
+	priority = 301
+	heritages = { heritage_tomb_kings }
+}
+
+# === Norscan ===
+tw_norscan_king = {
+	type = character
+	gender = male
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_north_germanic }
+}
+
+tw_norscan_chieftain = {
+	type = character
+	gender = male
+	tier = duchy
+	priority = 301
+	heritages = { heritage_north_germanic }
+}
+
+tw_norscan_emperor = {
+	type = character
+	gender = male
+	tier = empire
+	priority = 301
+	heritages = { heritage_north_germanic }
+}
+
+# === Beastmen ===
+tw_beastman_warherd_chief = {
+	type = character
+	gender = male
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_beastman }
+}
+
+tw_beastman_bray_shaman = {
+	type = character
+	gender = male
+	tier = duchy
+	priority = 301
+	heritages = { heritage_beastman }
+}
+
+# === Cathay ===
+tw_cathay_dragon_emperor = {
+	type = character
+	gender = male
+	tier = empire
+	priority = 301
+	heritages = { heritage_cathay }
+}
+
+tw_cathay_dragon_empress = {
+	type = character
+	gender = female
+	tier = empire
+	priority = 301
+	heritages = { heritage_cathay }
+}
+
+tw_cathay_king = {
+	type = character
+	gender = male
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_cathay }
+}
+
+tw_cathay_warden = {
+	type = character
+	gender = male
+	tier = duchy
+	priority = 301
+	heritages = { heritage_cathay }
+}
+
+# === Kislev ===
+tw_kislev_tsar = {
+	type = character
+	gender = male
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_east_slavic }
+}
+
+tw_kislev_tsarina = {
+	type = character
+	gender = female
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_east_slavic }
+}
+
+tw_kislev_ataman = {
+	type = character
+	gender = male
+	tier = duchy
+	priority = 301
+	heritages = { heritage_east_slavic }
+}
+
+# === Ogre ===
+tw_ogre_tyrant = {
+	type = character
+	gender = male
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_ogre }
+}
+
+tw_ogre_bully = {
+	type = character
+	gender = male
+	tier = duchy
+	priority = 301
+	heritages = { heritage_ogre }
+}
+
+# === Lizardmen ===
+tw_lizardmen_mage_priest = {
+	type = character
+	gender = male
+	tier = empire
+	priority = 301
+	heritages = { heritage_lizardmen }
+}
+
+tw_lizardmen_saurus_chief = {
+	type = character
+	gender = male
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_lizardmen }
+}
+
+# === Wood Elves ===
+tw_woodelf_king = {
+	type = character
+	gender = male
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_wood_elves }
+}
+
+tw_woodelf_queen = {
+	type = character
+	gender = female
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_wood_elves }
+}
+
+tw_woodelf_lord = {
+	type = character
+	gender = male
+	tier = duchy
+	priority = 301
+	heritages = { heritage_wood_elves }
+}
+
+# === Chaos Dwarf ===
+tw_chaos_dwarf_sorcerer_prophet = {
+	type = character
+	gender = male
+	tier = empire
+	priority = 301
+	heritages = { heritage_chaos_dwarf }
+}
+
+tw_chaos_dwarf_lord = {
+	type = character
+	gender = male
+	tier = kingdom
+	priority = 301
+	heritages = { heritage_chaos_dwarf }
+}

@@ -1,0 +1,590 @@
+### Generated history for k_north_gray_mts (e_worlds_edge_mts)
+## culture=dwarf, religion=ancestor_gods
+
+769 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+812 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+816 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+824 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+840 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+871 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+881 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+928 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1029 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1041 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1146 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1168 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1205 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1249 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1304 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1357 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1378 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1379 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1424 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1436 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1459 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1469 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1508 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1549 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1563 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1576 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1582 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1598 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1616 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = city_holding
+}
+
+1632 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1633 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1637 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1661 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = temple_holding
+}
+
+1662 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1712 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1726 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1744 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1750 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1756 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1764 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1791 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1802 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1901 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = city_holding
+}
+
+1927 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1932 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1942 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+1957 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2027 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2046 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2054 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2067 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2105 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2133 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2142 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2193 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2215 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = city_holding
+}
+
+2220 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2272 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2283 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2300 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2337 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2343 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2398 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2413 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2457 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2470 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2508 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2550 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2561 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2618 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2624 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2645 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2659 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2682 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2683 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2724 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2725 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2726 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2745 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = city_holding
+}
+
+2805 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2813 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = temple_holding
+}
+
+2849 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2915 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = temple_holding
+}
+
+2920 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+2922 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3002 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3035 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3056 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3057 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3058 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3088 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3110 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3150 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3200 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3251 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3252 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3359 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+
+3374 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}

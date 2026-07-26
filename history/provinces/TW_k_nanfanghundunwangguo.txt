@@ -1,0 +1,588 @@
+﻿### nanfanghundunwangguo
+## langye
+#2303
+5097 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2304
+5341 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2305
+4919 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2309
+4790 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2310
+4851 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2313
+5409 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2314
+5375 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2315
+4408 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2317
+5052 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2319
+4600 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2320
+4939 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = city_holding
+}
+#2322
+5431 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2323
+5374 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2329
+4967 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2330
+4537 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2332
+5373 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2334
+4276 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2335
+5087 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2336
+4440 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2337
+4598 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2342
+4958 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2343
+5155 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2344
+5217 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2346
+5265 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2347
+4901 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = city_holding
+}
+#2351
+5491 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+## bengxinghuanagyuan
+#2469
+5030 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2470
+5351 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2471
+5154 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2472
+5400 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2473
+5128 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2474
+5282 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2475
+5293 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2476
+5197 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2477
+5142 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2658
+5740 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = city_holding
+}
+#2659
+5811 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2660
+5813 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = temple_holding
+}
+#2661
+5990 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2662
+5680 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2663
+5586 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2664
+5758 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2665
+5606 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2666
+5972 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2667
+6025 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2668
+5911 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2669
+5588 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2670
+5558 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2671
+5605 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+## huxiaohuangyuan
+#2672
+6403 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2673
+6053 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2674
+6052 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2675
+6250 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2676
+5922 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2677
+5721 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2678
+6508 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2679
+6237 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2680
+5741 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2681
+6064 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2682
+6011 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2683
+6431 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2684
+6259 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2685
+5955 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2686
+5594 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2687
+5973 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2688
+5880 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = city_holding
+}
+#2689
+6161 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2690
+6322 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2691
+6415 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2692
+6305 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2693
+5525 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2694
+6126 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+## haigupingyuan
+#2916
+6329 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2917
+6483 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2918
+6721 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2919
+6639 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2920
+6542 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2995
+6740 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = city_holding
+}
+#2996
+7073 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2997
+6846 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = city_holding
+}
+#2998
+7043 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2999
+6883 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = temple_holding
+}
+#3000
+6807 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#3001
+6657 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#3002
+6969 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#3003
+6729 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#411
+6936 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#377
+6869 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = city_holding
+}
+#66
+7094 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#371
+6983 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+## siyanliekou
+#2192
+4525 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2193
+4666 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2194
+4569 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = city_holding
+}
+#2195
+4885 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2196
+4208 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2197
+5041 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}
+#2198
+3925 = {
+	culture = chaos_dwarf
+	religion = chaos_undivided
+	holding = castle_holding
+}

@@ -1,0 +1,24 @@
+ogre = {
+	color = { 14 23 231 }
+	created = 1.1.1
+	ethos = ethos_bellicose
+	heritage = heritage_ogre
+	language = language_ogre
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_tw_great_maw
+		tradition_only_the_strong
+		tradition_hunters
+		tradition_martial_admiration
+		tradition_strength_in_numbers
+	}
+	name_list = name_list_old_saxon
+	coa_gfx = { mongol_coa_gfx steppe_coa_gfx }
+	building_gfx = { steppe_building_gfx }
+	clothing_gfx = { mongol_clothing_gfx }
+	unit_gfx = { mongol_unit_gfx }
+	ethnicities = {
+		10 = asian_mongol
+	}
+}

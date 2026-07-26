@@ -1,0 +1,296 @@
+### Generated history for k_reikland (e_hre)
+## culture=empire, religion=sigmar
+
+3000 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3051 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+
+3128 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3131 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+
+3141 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+
+3192 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3229 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3239 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3249 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3264 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3271 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3282 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+
+3338 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3347 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3356 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+
+3357 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+
+3371 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+
+3372 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3373 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+
+3390 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3391 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3459 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3478 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+
+3479 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3480 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3504 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3528 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3530 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3531 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+
+3548 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3549 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3583 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+
+3596 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+
+3606 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3607 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3617 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+
+3634 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+
+3685 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+
+3686 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3710 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3730 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3731 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3768 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3806 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+
+3827 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3891 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}
+
+3912 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+3932 = {
+	culture = empire
+	religion = sigmar
+	holding = city_holding
+}
+
+4018 = {
+	culture = empire
+	religion = sigmar
+	holding = temple_holding
+}

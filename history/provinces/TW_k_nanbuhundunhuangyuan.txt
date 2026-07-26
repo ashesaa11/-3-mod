@@ -1,0 +1,623 @@
+﻿### nanbuhundunhuangyuan
+## binghuopingyuan
+#3691
+9277 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3692
+9357 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3693
+9303 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3694
+9323 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3695
+9281 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3696
+9414 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#418
+9412 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#259
+9354 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#521
+9398 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#473
+9310 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#581
+9372 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#543
+9341 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#327
+9294 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#392
+9338 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#373
+9384 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#330
+9300 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#559
+9344 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#116
+#3691
+#3693
+#3694
+#3692
+#3696
+#3695
+## nanbuhuangyuan
+#3681
+9284 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3682
+9289 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3683
+9271 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3684
+9311 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3685
+9268 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3686
+9331 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3687
+9346 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3688
+9258 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3689
+9400 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3690
+9270 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3659
+9261 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3660
+9373 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3661
+9269 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3662
+9256 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3663
+9306 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3664
+9399 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3665
+9312 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3666
+9244 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3667
+9378 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3668
+9243 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#409
+9253 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#617
+9241 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#393
+9240 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#481
+9247 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#613
+9264 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#616
+9265 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#544
+9262 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#484
+9296 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#625
+9291 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#236
+9325 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#379
+9319 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#552
+9381 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+## wudibingchuan
+#3708
+9393 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3709
+9374 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3710
+9403 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3711
+9329 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3669
+9279 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3670
+9365 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3671
+9307 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3672
+9332 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3673
+9318 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3674
+9410 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3675
+9288 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3676
+9259 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3677
+9313 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3678
+9411 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3679
+9274 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3680
+9368 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#487
+9297 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#532
+9304 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#253
+9337 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#208
+9369 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#278
+9355 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#387
+9402 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#626
+9375 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#470
+9333 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#557
+9362 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#280
+9356 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#58
+9417 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#239
+9421 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3708
+#3709
+#3711
+#3710
+## emolin
+#3697
+9395 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3698
+9290 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3699
+9340 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3700
+9409 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3701
+9308 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3702
+9322 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3703
+9405 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3704
+9324 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3705
+9397 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3706
+9334 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#3707
+9420 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#525
+9315 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#366
+9272 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#322
+9282 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#326
+9326 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#164
+9316 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#362
+9317 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#286
+9394 = {
+	culture = tomb_kings
+	religion = nehekhara
+	holding = tribal_holding
+}
+#605
+9293 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#614
+9366 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#72
+9367 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#300
+9408 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#563
+9407 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#612
+9416 = {
+	culture = chaos_daemon
+	religion = chaos_daemon
+	holding = tribal_holding
+}
+#286

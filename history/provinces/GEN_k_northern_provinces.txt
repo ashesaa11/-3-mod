@@ -1,0 +1,686 @@
+﻿### Generated history for k_northern_provinces (e_kislev)
+## culture=kislev, religion=ursun
+
+215 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+846 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+857 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+868 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+869 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+880 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+883 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+893 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+898 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+900 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+901 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+902 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+907 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+915 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+916 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+918 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+933 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+934 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+939 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+956 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+960 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+965 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+968 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+975 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+977 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+984 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+989 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+997 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+998 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1000 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1007 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1008 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1028 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1039 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1040 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1058 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1059 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1060 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1061 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1062 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1064 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1065 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1069 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1070 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1080 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1084 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1089 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1096 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1098 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1103 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1113 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1120 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1121 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1130 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1133 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1134 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1138 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1143 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1164 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1165 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1166 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1167 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1175 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1178 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1183 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1184 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1187 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1191 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1192 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1193 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1215 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1218 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1221 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1222 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1228 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1229 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1237 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1238 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1247 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1262 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1268 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1269 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1278 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1287 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1292 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1294 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1295 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1303 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1310 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1315 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1322 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1337 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1345 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1346 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1366 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1375 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1376 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1377 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1395 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1404 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1407 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1422 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1433 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1434 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1444 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1449 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1450 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1452 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1453 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1481 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1519 = {
+	culture = kislev
+	religion = ursun
+	holding = city_holding
+}
+
+1539 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1567 = {
+	culture = kislev
+	religion = ursun
+	holding = temple_holding
+}
+
+1760 = {
+	culture = chaos_daemon
+	religion = chaos_undivided
+	holding = city_holding
+}

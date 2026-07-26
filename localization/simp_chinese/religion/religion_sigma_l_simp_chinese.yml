@@ -1,0 +1,88 @@
+﻿l_simp_chinese:
+ sigmar: "西格玛教会"
+ sigmar_adj: "西格玛教会"
+ order_religion: "秩序"
+ order_religion_adj: "秩序"
+
+ ulric: "尤里克"
+ ulric_adj: "尤里克"
+
+ ursun: "乌尔松"
+ ursun_adj: "乌尔松"
+
+ ancestor_gods: "矮人先祖"
+ ancestor_gods_adj: "矮人先祖"
+ 
+ lady_of_the_lake: "湖神仙女"
+ lady_of_the_lake_adj: "湖神仙女"
+
+ athel_loren: "艾索洛伦"
+ athel_loren_adj: "艾索洛伦"
+ 
+ southern_pantheon: "南方信仰"
+ southern_pantheon_adj: "南方信仰"
+
+ dark_gods: "黑暗诸神"
+ dark_gods_adj: "黑暗诸神"
+
+ great_horned_rat: "大角鼠"
+ great_horned_rat_adj: "大角鼠"
+
+
+
+ chaos_nurgle: "纳垢"
+ chaos_nurgle_adj: "纳垢"
+ chaos_tzeentch: "奸奇"
+ chaos_tzeentch_adj: "奸奇"
+ chaos_beastman: "统合混沌"
+ chaos_beastman_adj: "统合混沌"
+ chaos_religion: "混沌"
+ chaos_religion_adj: "混沌"
+
+ wsoran: "瓦沙内什"
+ wsoran_adj: "瓦沙内什"
+ dark_religion: "黑暗"
+ dark_religion_adj: "黑暗"
+
+ orcs_religion: "兽人信仰"
+ orcs_religion_adj: "兽人信仰"
+ gork_mork: "搞毛"
+ gork_mork_adj: "搞毛"
+
+
+ #Catholic-Group Faiths
+ chaos_undivided: "混沌无分"
+ chaos_undivided_adj: "混沌无分"
+ old_ones: "古圣"
+ old_ones_adj: "古圣"
+ cathayan_pantheon: "龙帝月后"
+ cathayan_pantheon_adj: "龙帝月后"
+ nehekhara: "尼赫喀拉"
+ nehekhara_adj: "尼赫喀拉"
+ khaine: "凯恩"
+ khaine_adj: "凯恩"
+ asuryan: "阿苏焉"
+ asuryan_adj: "阿苏焉"
+ orc_religion: "兽人信仰"
+ orc_religion_adj: "兽人信仰"
+ norsca_religion: "黑暗诸神"
+ norsca_religion_adj: "黑暗诸神"
+
+ # 圣地
+ sigmar_1: "阿尔道夫"
+ ulric_1: "米登海姆"
+ ursun_1: "基斯里夫城"
+ lady_of_the_lake_1: "湖神之湖"
+ ancestor_gods_1: "卡拉兹-卡拉克"
+ athel_loren_1: "王之林地"
+ dark_gods_1: "混沌荒原"
+ great_horned_rat_1: "斯卡文魔都"
+ gork_mork_1: "黑岩堡"
+ southern_pantheon_1: "托巴罗"
+ chaos_beastman_1: "德拉克瓦尔德森林"
+ chaos_nurgle_1: "纳垢花园"
+ wsoran_1: "德拉肯霍夫城堡"
+ great_maw: "大胃神"
+ great_maw_adj: "大胃神"
+ great_maw_1:0 "大胃神殿"
+ jenne:0 "杰内"

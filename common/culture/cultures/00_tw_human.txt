@@ -1,0 +1,119 @@
+empire = {
+	color = { 21.0 24.0 256.0 }
+	created = 843.1.1
+	ethos = ethos_courtly
+	heritage = heritage_central_germanic
+	language = language_empire
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_tw_empire
+		tradition_formation_fighting
+		tradition_ruling_caste
+		tradition_astute_diplomats
+		tradition_hereditary_hierarchy
+		tradition_fortress_mastery
+	}
+	name_list = name_list_saxon
+	coa_gfx = { german_group_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { dde_hre_clothing_gfx western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
+	ethnicities = {
+		25 = caucasian_blond
+		15 = caucasian_ginger
+		35 = caucasian_brown_hair
+		25 = caucasian_dark_hair
+	}
+}
+
+bretonnia = {
+	color = french
+	created = 862.1.1
+	ethos = ethos_courtly
+	heritage = heritage_frankish
+	language = language_bretonnia
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_tw_bretonnia
+		tradition_chanson_de_geste
+		tradition_hereditary_hierarchy
+		tradition_chivalry
+		tradition_fervent_temple_builders
+	}
+	name_list = name_list_french
+	coa_gfx = { french_coa_gfx frankish_group_coa_gfx western_coa_gfx }
+	building_gfx = { western_building_gfx }
+	clothing_gfx = { french_clothing_gfx western_clothing_gfx }
+	unit_gfx = { western_unit_gfx }
+	ethnicities = {
+		10 = caucasian_blond
+		5 = caucasian_ginger
+		45 = caucasian_brown_hair
+		35 = caucasian_dark_hair
+	}
+}
+
+kislev = {
+	color = russian
+	created = 800.1.1
+	ethos = ethos_communal
+	heritage = heritage_east_slavic
+	language = language_kislev
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_tw_kislev_ice
+		tradition_druzhina
+		tradition_mendicant_mystics
+		tradition_winter_warriors
+		tradition_welcoming
+		tradition_forest_folk
+	}
+	name_list = name_list_ilmenian
+	coa_gfx = { east_slavic_group_coa_gfx western_coa_gfx }
+	building_gfx = { east_slavic_building_gfx western_building_gfx }
+	clothing_gfx = { east_slavic_clothing_gfx northern_clothing_gfx }
+	unit_gfx = { eastern_unit_gfx }
+	ethnicities = {
+		60 = slavic_northern_blond
+		5 = slavic_northern_ginger
+		25 = slavic_northern_brown_hair
+		10 = slavic_northern_dark_hair
+	}
+}
+
+southern_realms = {
+	color = castilian
+	created = 800.1.1
+	ethos = ethos_communal
+	heritage = heritage_iberian
+	language = language_southern_realms
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_tw_southern_mercs
+		tradition_martial_admiration
+		tradition_castle_keepers
+		tradition_chivalry
+		tradition_maritime_mercantilism
+	}
+	dlc_tradition = {
+		trait = tradition_fp2_strategy_gamers
+		requires_dlc_flag = the_fate_of_iberia
+		fallback = tradition_hit_and_run
+	}
+	dlc_tradition = {
+		trait = tradition_fp2_ritualised_friendship
+		requires_dlc_flag = the_fate_of_iberia
+	}
+	name_list = name_list_castilian
+	coa_gfx = { castilian_coa_gfx iberian_group_coa_gfx western_coa_gfx }
+	building_gfx = { iberian_building_gfx }
+	clothing_gfx = { iberian_christian_clothing_gfx western_clothing_gfx }
+	unit_gfx = { iberian_christian_unit_gfx }
+	ethnicities = {
+		10 = mediterranean
+	}
+}

@@ -1,0 +1,81 @@
+﻿### beibuhuiseshanmaiwangguo
+## jintekuanshan
+#1812
+2927 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+#1813
+3013 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+#1814
+3086 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+#1815
+2804 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+#1816
+2722 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = temple_holding
+}
+## beibuhuiseshanmai
+#2026
+3674 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+#2027
+3605 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+#2028
+3633 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+#2029
+3442 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+#2137
+4154 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+#2138
+3826 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = city_holding
+}
+#2139
+3709 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}
+#2002
+3419 = {
+	culture = dwarf
+	religion = ancestor_gods
+	holding = castle_holding
+}

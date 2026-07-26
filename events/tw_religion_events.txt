@@ -1,0 +1,322 @@
+namespace = TW_RELIGION
+
+# TW_RELIGION.100 - Sigmarite preacher rallies the faithful
+TW_RELIGION.100 = {
+	type = character_event
+	title = TW_RELIGION.100.t
+	desc = TW_RELIGION.100.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		faith = faith:sigmar
+		is_ruler = yes
+		piety_level >= 2
+		NOT = { has_character_flag = tw_sigmar_rally_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_sigmar_rally_fired
+	}
+
+	option = {
+		name = TW_RELIGION.100.a
+		add_piety = 300
+		add_prestige = 100
+		every_vassal = {
+			limit = { faith = faith:sigmar }
+			add_opinion = {
+				target = root
+				modifier = tw_empire_loyalty
+			}
+		}
+	}
+
+	option = {
+		name = TW_RELIGION.100.b
+		add_gold = 100
+		add_piety = 100
+	}
+}
+
+# TW_RELIGION.200 - Ulrican wolf priest challenges authority
+TW_RELIGION.200 = {
+	type = character_event
+	title = TW_RELIGION.200.t
+	desc = TW_RELIGION.200.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		faith = faith:ulric
+		is_ruler = yes
+		NOT = { has_character_flag = tw_ulric_challenge_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_ulric_challenge_fired
+	}
+
+	option = {
+		name = TW_RELIGION.200.a
+		add_prowess = 2
+		add_prestige = 150
+	}
+
+	option = {
+		name = TW_RELIGION.200.b
+		add_piety = 200
+		add_diplomacy_skill = 1
+	}
+}
+
+# TW_RELIGION.300 - Chaos cult discovered in your realm
+TW_RELIGION.300 = {
+	type = character_event
+	title = TW_RELIGION.300.t
+	desc = TW_RELIGION.300.desc
+	theme = intrigue
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { faith = { religion_tag = chaos_religion } }
+		NOT = { has_character_flag = tw_chaos_cult_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+		modifier = {
+			add = 1
+			any_vassal = {
+				faith = { religion_tag = chaos_religion }
+			}
+		}
+	}
+
+	immediate = {
+		set_character_flag = tw_chaos_cult_fired
+	}
+
+	option = {
+		name = TW_RELIGION.300.a
+		add_prestige = 200
+		add_dread = 15
+		add_piety = 100
+	}
+
+	option = {
+		name = TW_RELIGION.300.b
+		add_intrigue_skill = 1
+		add_gold = 50
+	}
+
+	option = {
+		name = TW_RELIGION.300.c
+		trigger = {
+			NOT = { has_trait = tw_chaos_touched }
+		}
+		add_trait = tw_chaos_touched
+		add_learning_skill = 2
+		add_piety = -200
+	}
+}
+
+# TW_RELIGION.400 - Ancestor gods speak through dreams (Kislev)
+TW_RELIGION.400 = {
+	type = character_event
+	title = TW_RELIGION.400.t
+	desc = TW_RELIGION.400.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		faith = faith:ancestor_gods
+		is_ruler = yes
+		NOT = { has_character_flag = tw_ancestor_dreams_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_ancestor_dreams_fired
+	}
+
+	option = {
+		name = TW_RELIGION.400.a
+		add_piety = 200
+		add_learning_skill = 1
+	}
+
+	option = {
+		name = TW_RELIGION.400.b
+		add_prowess = 2
+		add_martial_skill = 1
+	}
+}
+
+# TW_RELIGION.500 - Lady of the Lake blesses the realm (Bretonnia)
+TW_RELIGION.500 = {
+	type = character_event
+	title = TW_RELIGION.500.t
+	desc = TW_RELIGION.500.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		faith = faith:lady_of_the_lake
+		is_ruler = yes
+		piety_level >= 3
+		NOT = { has_character_flag = tw_lady_blessing_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_lady_blessing_fired
+	}
+
+	option = {
+		name = TW_RELIGION.500.a
+		add_piety = 500
+		add_prestige = 200
+		capital_county = {
+			add_county_modifier = {
+				modifier = tw_ladys_blessing_county
+				years = 10
+			}
+		}
+	}
+
+	option = {
+		name = TW_RELIGION.500.b
+		add_prowess = 3
+		add_piety = 300
+	}
+}
+
+# TW_RELIGION.600 - Great Horned Rat demands sacrifice (Skaven)
+TW_RELIGION.600 = {
+	type = character_event
+	title = TW_RELIGION.600.t
+	desc = TW_RELIGION.600.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		faith = faith:great_horned_rat
+		is_ruler = yes
+		NOT = { has_character_flag = tw_horned_rat_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_horned_rat_fired
+	}
+
+	option = {
+		name = TW_RELIGION.600.a
+		add_piety = 300
+		add_dread = 20
+		add_gold = -100
+	}
+
+	option = {
+		name = TW_RELIGION.600.b
+		add_piety = -100
+		add_gold = 100
+		add_intrigue_skill = 1
+	}
+}
+
+# TW_RELIGION.700 - Gork (or Mork) shows favor (Greenskins)
+TW_RELIGION.700 = {
+	type = character_event
+	title = TW_RELIGION.700.t
+	desc = TW_RELIGION.700.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		faith = faith:gork_mork
+		is_ruler = yes
+		NOT = { has_character_flag = tw_gork_mork_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_gork_mork_fired
+	}
+
+	option = {
+		name = TW_RELIGION.700.a
+		add_prowess = 3
+		add_prestige = 200
+	}
+
+	option = {
+		name = TW_RELIGION.700.b
+		add_martial_skill = 2
+		add_levy_size = 0.1
+	}
+}
+
+# TW_RELIGION.800 - Nehekharan rites strengthen the dead (Tomb Kings)
+TW_RELIGION.800 = {
+	type = character_event
+	title = TW_RELIGION.800.t
+	desc = TW_RELIGION.800.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		faith = faith:nehekhara
+		is_ruler = yes
+		NOT = { has_character_flag = tw_nehekhara_rites_fired }
+	}
+
+	weight_multiplier = {
+		base = 1
+	}
+
+	immediate = {
+		set_character_flag = tw_nehekhara_rites_fired
+	}
+
+	option = {
+		name = TW_RELIGION.800.a
+		add_piety = 300
+		add_character_modifier = {
+			modifier = tw_ancient_power
+			years = 10
+		}
+	}
+
+	option = {
+		name = TW_RELIGION.800.b
+		spawn_army = {
+			levies = 1500
+			location = capital_province
+			origin = capital_province
+		}
+		add_piety = -100
+	}
+}

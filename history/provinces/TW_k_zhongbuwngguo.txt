@@ -1,0 +1,515 @@
+﻿### zhongbuwngguo
+## awalong
+#2241
+4176 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2242
+4126 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2243
+4125 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2244
+4088 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2245
+4346 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2144
+4259 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+#2145
+4139 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2146
+3990 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2147
+3958 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2148
+4127 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2149
+3792 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2150
+4089 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2151
+4248 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2152
+4028 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2153
+4291 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+## ailiang
+#2278
+4616 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+#2279
+4202 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2280
+4605 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2281
+4369 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2282
+4446 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2283
+4696 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+## yitaien
+#355
+5325 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#156
+5483 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#302
+5522 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+#463
+#98
+5876 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#175
+5785 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#302
+#288
+5859 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#452
+5714 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#182
+5803 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#618
+5439 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#267
+5495 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#103
+#542
+5747 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+## safurui
+#2518
+5350 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2519
+5203 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2520
+5242 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2521
+5215 = {
+	culture = high_elves
+	religion = asuryan
+	holding = temple_holding
+}
+#2522
+5404 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2144
+#2151
+#2150
+#145
+4117 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#273
+4162 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#73
+4108 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#80
+4506 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#202
+4468 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#242
+#210
+4762 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#89
+4874 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#423
+5022 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#507
+5023 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2521
+#2520
+#2518
+#2522
+## menwei
+#2199
+5123 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2200
+4701 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2201
+5299 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2202
+4257 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2203
+5038 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2204
+5146 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2205
+5138 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2206
+4873 = {
+	culture = high_elves
+	religion = asuryan
+	holding = temple_holding
+}
+#2207
+4554 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2208
+4542 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2209
+5145 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2210
+4541 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2211
+4846 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+#2212
+4925 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2213
+4695 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2214
+4694 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2215
+3927 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2216
+5021 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2217
+5108 = {
+	culture = high_elves
+	religion = asuryan
+	holding = city_holding
+}
+#2218
+4636 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2219
+5202 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2220
+5241 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2229
+3957 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2230
+4391 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2231
+4345 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2232
+4200 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2140
+3765 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2141
+3855 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2142
+4014 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2143
+3854 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2046
+3830 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2047
+3642 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2048
+3947 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2049
+3791 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2050
+3682 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2051
+3641 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}
+#2052
+3492 = {
+	culture = high_elves
+	religion = asuryan
+	holding = castle_holding
+}

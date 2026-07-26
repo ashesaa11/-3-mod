@@ -1,0 +1,402 @@
+﻿# End Times lore ruler title history (overrides generated holders via load order)
+e_hre = {
+	2694.1.1 = {
+		holder = 3000001
+	}
+}
+# k_reikland = {
+# 	2694.1.1 = {
+# 		holder = 3000001
+# 		liege = e_hre
+# 	}
+# }
+# k_middenland = {
+# 	2694.1.1 = {
+# 		holder = 3000002
+# 		liege = e_hre
+# 	}
+# }
+# k_talabecland = {
+# 	2694.1.1 = {
+# 		holder = 3000003
+# 		liege = e_hre
+# 	}
+# }
+# k_wissenland = {
+# 	2694.1.1 = {
+# 		holder = 3000004
+# 		liege = e_hre
+# 	}
+# }
+# k_western_marches = {
+# 	2694.1.1 = {
+# 		holder = 3000005
+# 		liege = e_hre
+# 	}
+# }
+# k_sylvania = {
+# 	2694.1.1 = {
+# 		holder = 3000006
+# 	}
+# }
+e_bretonnia = {
+	2694.1.1 = {
+		holder = 3000007
+	}
+}
+k_couronne = {
+	2694.1.1 = {
+		holder = 3000007
+		liege = 0
+	}
+}
+k_carcassonne = {
+	2694.1.1 = {
+		holder = 3000008
+		liege = e_bretonnia
+	}
+}
+k_loren = {
+	2694.1.1 = {
+		holder = 3000009
+		liege = 0
+	}
+}
+e_kislev = {
+	2694.1.1 = {
+		holder = 3000010
+	}
+}
+# k_northern_provinces = {
+# 	2694.1.1 = {
+# 		holder = 3000010
+# 	}
+# }
+# k_southern_provinces = {
+# 	2694.1.1 = {
+# 		holder = 3000011
+# 		liege = e_kislev
+# 	}
+# }
+e_cathay = {
+	2694.1.1 = {
+		holder = 3000012
+		liege = h_china
+	}
+}
+# k_yue = {
+# 	2694.1.1 = {
+# 		holder = 3000012
+# 		liege = e_cathay
+# 	}
+# }
+# k_westmark = {
+# 	2694.1.1 = {
+# 		holder = 3000013
+# 		liege = e_cathay
+# 	}
+# }
+# k_western_protectorate = {
+# 	2694.1.1 = {
+# 		holder = 3000014
+# 		liege = e_cathay
+# 	}
+# }
+e_ulthuan = {
+	2694.1.1 = {
+		holder = 3000015
+	}
+}
+# k_central_kingdom = {
+# 	2694.1.1 = {
+# 		holder = 3000015
+# 		liege = e_ulthuan
+# 	}
+# }
+# k_eastern_kingdom = {
+# 	2694.1.1 = {
+# 		holder = 3000016
+# 		liege = e_ulthuan
+# 	}
+# }
+# k_northern_ulthuan = {
+# 	2694.1.1 = {
+# 		holder = 3000017
+# 		liege = e_ulthuan
+# 	}
+# }
+# k_ship_graveyard = {
+# 	2694.1.1 = {
+# 		holder = 3000064
+# 		liege = e_ulthuan
+# 	}
+# }
+e_naggaroth = {
+	2694.1.1 = {
+		holder = 3000019
+	}
+}
+# k_wastelands = {
+# 	2694.1.1 = {
+# 		holder = 3000019
+# 		liege = e_naggaroth
+# 	}
+# }
+# k_realms_of_terror = {
+# 	2694.1.1 = {
+# 		holder = 3000020
+# 		liege = e_naggaroth
+# 	}
+# }
+# k_western_desert = {
+# 	2694.1.1 = {
+# 		holder = 3000021
+# 		liege = e_naggaroth
+# 	}
+# }
+e_worlds_edge_mts = {
+	2694.1.1 = {
+		holder = 3000022
+	}
+}
+# k_southern_black_mts = {
+# 	2694.1.1 = {
+# 		holder = 3000022
+# 	}
+# }
+# k_north_gray_mts = {
+# 	2694.1.1 = {
+# 		holder = 3000023
+# 		liege = e_worlds_edge_mts
+# 	}
+# }
+e_badlands = {
+	2694.1.1 = {
+		holder = 3000024
+	}
+}
+# k_north_badlands = {
+# 	2694.1.1 = {
+# 		holder = 3000024
+# 	}
+# }
+# k_edict = {
+# 	2694.1.1 = {
+# 		holder = 3000025
+# 		liege = e_badlands
+# 	}
+# }
+# k_nordland = {
+# 	2694.1.1 = {
+# 		holder = 3000026
+# 		liege = e_badlands
+# 	}
+# }
+e_nehekhara = {
+	2694.1.1 = {
+		holder = 3000027
+	}
+}
+# k_northern_realms = {
+# 	2694.1.1 = {
+# 		holder = 3000027
+# 	}
+# }
+# k_southern_realms = {
+# 	2694.1.1 = {
+# 		holder = 3000028
+# 		liege = e_nehekhara
+# 	}
+# }
+e_norsca = {
+	2694.1.1 = {
+		holder = 3000029
+	}
+}
+# k_northern_kingdom = {
+# 	2694.1.1 = {
+# 		holder = 3000029
+# 	}
+# }
+# k_troll_country = {
+# 	2694.1.1 = {
+# 		holder = 3000030
+# 		liege = e_norsca
+# 	}
+# }
+e_ogre_kingdoms = {
+	2694.1.1 = {
+		holder = 3000031
+	}
+}
+# k_ogre_kingdoms = {
+# 	2694.1.1 = {
+# 		holder = 3000031
+# 	}
+# }
+# k_nagash_izar = {
+# 	2694.1.1 = {
+# 		holder = 3000032
+# 	}
+# }
+e_chaos_wastes = {
+	2694.1.1 = {
+		holder = 3000033
+	}
+}
+# k_central_wastes = {
+# 	2694.1.1 = {
+# 		holder = 3000033
+# 	}
+# }
+# k_western_wastes = {
+# 	2694.1.1 = {
+# 		holder = 3000034
+# 		liege = e_chaos_wastes
+# 	}
+# }
+# k_eastern_wastes = {
+# 	2694.1.1 = {
+# 		holder = 3000035
+# 		liege = e_chaos_wastes
+# 	}
+# }
+e_gash_kadarak = {
+	2694.1.1 = {
+		holder = 3000036
+	}
+}
+# k_northern_wastes = {
+# 	2694.1.1 = {
+# 		holder = 3000036
+# 	}
+# }
+# k_south_chaos_kingdom = {
+# 	2694.1.1 = {
+# 		holder = 3000037
+# 		liege = e_gash_kadarak
+# 	}
+# }
+e_lustria = {
+	2694.1.1 = {
+		holder = 3000038
+	}
+}
+# k_central_lush_kingdom = {
+# 	2694.1.1 = {
+# 		holder = 3000038
+# 	}
+# }
+# k_south_forest_kingdom = {
+# 	2694.1.1 = {
+# 		holder = 3000039
+# 		liege = e_lustria
+# 	}
+# }
+# k_northern_forests = {
+# 	2694.1.1 = {
+# 		holder = 3000040
+# 		liege = e_lustria
+# 	}
+# }
+# k_lost_kingdom = {
+# 	2694.1.1 = {
+# 		holder = 3000041
+# 		liege = e_lustria
+# 	}
+# }
+# k_eastmark = {
+# 	2694.1.1 = {
+# 		holder = 3000066
+# 		liege = e_cathay
+# 	}
+# }
+# k_southmark = {
+# 	2694.1.1 = {
+# 		holder = 3000067
+# 		liege = e_cathay
+# 	}
+# }
+# k_south_lush_kingdom = {
+# 	2694.1.1 = {
+# 		holder = 3000053
+# 		liege = e_lustria
+# 	}
+# }
+# k_north_lush_kingdom = {
+# 	2694.1.1 = {
+# 		holder = 3000021
+# 		liege = e_naggaroth
+# 	}
+# }
+# k_arabia = {
+# 	2694.1.1 = {
+# 		holder = 3000069
+# 		liege = e_nehekhara
+# 	}
+# }
+# k_south_chaos_wastes = {
+# 	2694.1.1 = {
+# 		holder = 3000070
+# 		liege = e_chaos_wastes
+# 	}
+# }
+# k_south_gray_mts_kingdom = {
+# 	2694.1.1 = {
+# 		holder = 3000071
+# 		liege = e_worlds_edge_mts
+# 	}
+# }
+# k_north_gray_mts_kingdom = {
+# 	2694.1.1 = {
+# 		holder = 3000072
+# 		liege = e_worlds_edge_mts
+# 	}
+# }
+# k_western_kingdom = {
+# 	2694.1.1 = {
+# 		holder = 3000073
+# 		liege = e_ulthuan
+# 	}
+# }
+
+# Lore hero title assignments ( End Times 2695.1.1)
+
+# Southern Realms (human) title assignments
+e_southern_realms = {
+	2694.1.1 = {
+		holder = 1000013
+	}
+}
+# k_estalia = {
+# 	2694.1.1 = {
+# 		holder = 1000013
+# 		liege = e_southern_realms
+# 	}
+# }
+# k_tilea = {
+# 	2694.1.1 = {
+# 		holder = 1000014
+# 		liege = e_southern_realms
+# 	}
+# }
+# k_border_princes = {
+# 	2694.1.1 = {
+# 		holder = 1000015
+# 		liege = e_southern_realms
+# 	}
+# }
+
+# Gray Mountains empire holder
+e_gray_mountains = {
+	2694.1.1 = {
+		holder = 3000072
+	}
+}
+
+h_china = {
+	2694.1.1 = {
+		holder = 3000012
+	}
+}
+

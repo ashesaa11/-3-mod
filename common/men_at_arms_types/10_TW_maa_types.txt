@@ -1,0 +1,506 @@
+﻿# standard costs
+@maa_buy_cost = 150
+@maa_low_maintenance_cost = 1.0
+@maa_high_maintenance_cost = 5.0
+@cultural_maa_extra_ai_score = 80 # Equivalent to having 8 extra regiments beyond what the code scoring would indicate (see NEGATIVE_SCORE_PER_EXISTING_REGIMENT)
+
+# Must be synced between files with the values located at "# Provisions Costs #".
+@provisions_cost_infantry_cheap = 3
+@provisions_cost_infantry_moderate = 7
+@provisions_cost_infantry_expensive = 12
+@provisions_cost_infantry_bankrupting = 15
+
+@provisions_cost_cavalry_cheap = 7
+@provisions_cost_cavalry_moderate = 15
+@provisions_cost_cavalry_expensive = 21
+@provisions_cost_cavalry_bankrupting = 30
+
+@provisions_cost_special_cheap = 6
+@provisions_cost_special_moderate = 12
+@provisions_cost_special_expensive = 18
+@provisions_cost_special_bankrupting = 24
+
+tank = {#蒸汽坦克
+	type = heavy_cavalry
+
+	damage = 2000
+	toughness = 1700
+	pursuit = 100
+	screen = 10
+	
+	terrain_bonus = {
+		steppe = { damage = 80 }
+		plains = { damage = 100 }
+		drylands = { damage = 10 }
+		hills = { damage = -200 }
+		mountains = { damage = -500 }
+		desert_mountains = { damage = -500 }
+		wetlands = { damage = -500 toughness = -200 pursuit = -200 }
+	}
+
+	counters = {
+		archers = 1
+		archer_cavalry = 0.5
+	}
+
+	winter_bonus = {
+		harsh_winter = { damage = -50 }
+	}
+
+	can_recruit = {
+		has_culture = culture:empire
+	}
+
+	buy_cost = { gold = 700 }
+	low_maintenance_cost = { gold = 3 }
+	high_maintenance_cost = { gold = 9 }
+	provision_cost = @provisions_cost_cavalry_cheap
+
+	stack = 1
+	ai_quality = {
+		value = @cultural_maa_extra_ai_score
+		add = counter_synergy_ai_weight_heavy_cavalry
+	}
+	icon = tank
+}
+
+swordsmen = {#帝国剑士
+	type = skirmishers
+
+	damage = 10
+	toughness = 32 
+	pursuit = 1
+	screen = 8
+	
+	terrain_bonus = {
+		mountains = { damage = 10 toughness = 10 }
+		desert_mountains = { damage = 6 toughness = 6 }
+		hills = { damage = 6 toughness = 6 }
+		forest = { toughness = 4 }
+		wetlands = { toughness = 4 }
+	}
+
+	counters = {
+		heavy_infantry = 1
+		archers = 1
+	}
+
+	winter_bonus = {
+		harsh_winter = { damage = -50 }
+	}
+
+	can_recruit = {
+		has_culture = culture:empire
+	}
+
+	buy_cost = { gold = 30 }
+	low_maintenance_cost = { gold = 0.25 }
+	high_maintenance_cost = { gold = 0.75 }
+	provision_cost = @provisions_cost_cavalry_cheap
+
+	stack = 130
+	ai_quality = { value = @[cultural_maa_extra_ai_score - 90] }
+	icon = swordsmen
+}
+
+grailknight = {#圣杯骑士
+	type = heavy_cavalry
+
+	damage = 500
+	toughness = 430
+	pursuit = 120
+	screen = 15
+	
+	terrain_bonus = {
+		steppe = { damage = 80 }
+		plains = { damage = 100 }
+		drylands = { damage = 10 }
+		hills = { damage = -200 }
+		mountains = { damage = -500 }
+		desert_mountains = { damage = -500 }
+		wetlands = { damage = -500 toughness = -200 pursuit = -200 }
+	}
+
+	counters = {
+		archers = 1
+		archer_cavalry = 0.5
+	}
+
+	winter_bonus = {
+		harsh_winter = { damage = -50 }
+	}
+
+	can_recruit = {
+		has_culture = culture:bretonnia
+	}
+
+	buy_cost = { gold = 800  piety = 300}
+	low_maintenance_cost = { gold = 2.4 }
+	high_maintenance_cost = { gold = 7.3 }
+	provision_cost = @provisions_cost_cavalry_cheap
+
+	stack = 30
+	ai_quality = {
+		value = @cultural_maa_extra_ai_score
+		add = counter_synergy_ai_weight_heavy_cavalry
+	}
+	icon = grailknight
+}
+
+bloodknights = {#血骑士
+	type = heavy_cavalry
+
+	damage = 600
+	toughness = 180
+	pursuit = 180
+	screen = 8
+	
+	terrain_bonus = {
+		steppe = { damage = 80 }
+		plains = { damage = 100 }
+		drylands = { damage = 10 }
+		hills = { damage = -200 }
+		mountains = { damage = -500 }
+		desert_mountains = { damage = -500 }
+		wetlands = { damage = -500 toughness = -200 pursuit = -200 }
+	}
+
+	counters = {
+		archers = 1
+		archer_cavalry = 0.5
+	}
+
+	winter_bonus = {
+		harsh_winter = { damage = -50 }
+	}
+
+	can_recruit = {
+		has_culture = culture:vampire
+	}
+
+	buy_cost = { gold = 800 }
+	low_maintenance_cost = { gold = 2.4 }
+	high_maintenance_cost = { gold = 7.3 }
+	provision_cost = @provisions_cost_cavalry_cheap
+
+	stack = 30
+	ai_quality = {
+		value = @cultural_maa_extra_ai_score
+		add = counter_synergy_ai_weight_heavy_cavalry
+	}
+	icon = bloodknights
+}
+
+chaoswarriors = {#混沌勇士
+	type = heavy_infantry
+
+	damage = 90
+	toughness = 80
+	pursuit = 3
+	screen = 30
+
+	counters = {
+		pikemen = 1
+	}
+
+	can_recruit = {
+		has_culture = culture:nurgle
+		# valid_for_maa_trigger = { PARAMETER = unlock_maa_chaoswarriors }
+	}
+
+	buy_cost = { gold = 120 }
+	low_maintenance_cost = { gold = 1.4 }
+	high_maintenance_cost = { gold = 2.0 }
+	provision_cost = @provisions_cost_infantry_moderate
+
+	holy_order_fallback = yes
+
+	stack = 100
+	ai_quality = {
+		value = culture_ai_weight_heavy_infantry
+		add = counter_synergy_ai_weight_heavy_infantry
+	}
+	icon = chaoswarriors
+}
+
+nurglelords = {#大不净者
+	type = heavy_infantry
+
+	damage = 8000
+	toughness = 100000
+	pursuit = 20
+	screen = 10
+
+	counters = {
+		pikemen = 1
+	}
+
+	can_recruit = {
+		has_culture = culture:nurgle
+		# valid_for_maa_trigger = { PARAMETER = unlock_maa_chaoswarriors }
+	}
+
+	buy_cost = { gold = 1200 piety = 1000 }
+	low_maintenance_cost = { gold = 2.4 }
+	high_maintenance_cost = { gold = 15.3 }
+	provision_cost = @provisions_cost_infantry_moderate
+
+	holy_order_fallback = yes
+
+	stack = 1
+	ai_quality = {
+		value = culture_ai_weight_heavy_infantry
+		add = counter_synergy_ai_weight_heavy_infantry
+	}
+	icon = nurglelords
+}
+
+norscan_warriors = {#诺斯卡勇士
+	type = heavy_infantry
+
+	damage = 70
+	toughness = 45
+	pursuit = 10
+	screen = 30
+
+	counters = {
+		pikemen = 1
+	}
+
+	can_recruit = {
+		OR = {
+			has_culture = culture:norscan_troll
+			has_culture = culture:norscan
+		}
+		# valid_for_maa_trigger = { PARAMETER = unlock_maa_chaoswarriors }
+	}
+
+	buy_cost = { gold = 70 }
+	low_maintenance_cost = { gold = 0.3 }
+	high_maintenance_cost = { gold = 2.0 }
+	provision_cost = @provisions_cost_infantry_moderate
+
+	holy_order_fallback = yes
+
+	stack = 100
+	ai_quality = {
+		value = culture_ai_weight_heavy_infantry
+		add = counter_synergy_ai_weight_heavy_infantry
+	}
+	icon = norscan_warriors
+}
+
+graveguard = {#荒坟守卫
+	type = heavy_infantry
+
+	damage = 30
+	toughness = 60
+	pursuit = 0
+	screen = 10
+
+	counters = {
+		pikemen = 1
+	}
+
+	can_recruit = {
+		has_culture = culture:vampire
+		# valid_for_maa_trigger = { PARAMETER = unlock_maa_chaoswarriors }
+	}
+
+	buy_cost = { gold = 40 }
+	low_maintenance_cost = { gold = 0.4 }
+	high_maintenance_cost = { gold = 1.3 }
+	provision_cost = @provisions_cost_infantry_moderate
+
+	holy_order_fallback = yes
+
+	stack = 100
+	ai_quality = {
+		value = culture_ai_weight_heavy_infantry
+		add = counter_synergy_ai_weight_heavy_infantry
+	}
+	icon = graveguard
+}
+
+blackorc = {#黑兽人
+	type = heavy_infantry
+
+	damage = 100
+	toughness = 30
+	pursuit = 0
+	screen = 10
+
+	counters = {
+		pikemen = 1
+	}
+
+	can_recruit = {
+		has_culture = culture:orcs
+		# valid_for_maa_trigger = { PARAMETER = unlock_maa_chaoswarriors }
+	}
+
+	buy_cost = { gold = 70 }
+	low_maintenance_cost = { gold = 0.6 }
+	high_maintenance_cost = { gold = 2.4 }
+	provision_cost = @provisions_cost_infantry_moderate
+
+	holy_order_fallback = yes
+
+	stack = 100
+	ai_quality = {
+		value = culture_ai_weight_heavy_infantry
+		add = counter_synergy_ai_weight_heavy_infantry
+	}
+	icon = blackorc
+}
+
+ironbreakers = {#碎铁勇士
+	type = heavy_infantry
+
+	damage = 20
+	toughness = 130
+	pursuit = 0
+	screen = 50
+
+	counters = {
+		pikemen = 1
+	}
+
+	can_recruit = {
+		has_culture = culture:dwarf
+		# valid_for_maa_trigger = { PARAMETER = unlock_maa_chaoswarriors }
+	}
+
+	buy_cost = { gold = 105 }
+	low_maintenance_cost = { gold = 0.9 }
+	high_maintenance_cost = { gold = 2.8 }
+	provision_cost = @provisions_cost_infantry_moderate
+
+	holy_order_fallback = yes
+
+	stack = 100
+	ai_quality = {
+		value = culture_ai_weight_heavy_infantry
+		add = counter_synergy_ai_weight_heavy_infantry
+	}
+	icon = ironbreakers
+}
+
+skavenslaver = {#奴隶鼠
+	type = skirmishers
+	
+	damage = 5
+	toughness = 6
+	pursuit = 8
+	screen = 4
+	
+	terrain_bonus = {
+		forest = { damage = 4 toughness = 6 }
+		taiga = { damage = 4 toughness = 6 }
+		jungle = { damage = 4 toughness = 6 }
+	}
+
+	counters = {
+		heavy_infantry = 1
+	}
+
+	can_recruit = {
+		OR = {
+			has_culture = culture:clan_pestilens
+			has_culture = culture:clan_skryre
+		}
+	}
+
+	should_show_when_unavailable = {
+		government_allows = subject_men_at_arms
+	}
+
+	buy_cost = { gold = 30 }
+	low_maintenance_cost = { gold = 0.1 }
+	high_maintenance_cost = { gold = 0.4 }
+	provision_cost = @provisions_cost_infantry_cheap
+
+	holy_order_fallback = yes
+
+	stack = 300
+	ai_quality = { value = culture_ai_weight_skirmishers }
+	icon = skavenslaver
+}
+
+bigbeastman = {#大角兽
+	type = heavy_infantry
+
+	damage = 50
+	toughness = 10
+	pursuit = 0
+	screen = 10
+
+	counters = {
+		pikemen = 1
+	}
+
+	can_recruit = {
+		has_culture = culture:beastman
+		# valid_for_maa_trigger = { PARAMETER = unlock_maa_chaoswarriors }
+	}
+
+	buy_cost = { gold = 40 }
+	low_maintenance_cost = { gold = 0.5 }
+	high_maintenance_cost = { gold = 1.8 }
+	provision_cost = @provisions_cost_infantry_moderate
+
+	holy_order_fallback = yes
+
+	stack = 100
+	ai_quality = {
+		value = culture_ai_weight_heavy_infantry
+		add = counter_synergy_ai_weight_heavy_infantry
+	}
+	icon = beastman
+}
+
+gesa = {#披甲哥萨
+	type = heavy_infantry
+
+	damage = 30
+	toughness = 80
+	pursuit = 0
+	screen = 10
+
+	counters = {
+		pikemen = 1
+	}
+
+	can_recruit = {
+		has_culture = culture:kislev
+		# valid_for_maa_trigger = { PARAMETER = unlock_maa_chaoswarriors }
+	}
+
+	buy_cost = { gold = 80 }
+	low_maintenance_cost = { gold = 0.6 }
+	high_maintenance_cost = { gold = 1.9 }
+	provision_cost = @provisions_cost_infantry_moderate
+
+	holy_order_fallback = yes
+
+	stack = 100
+	ai_quality = {
+		value = culture_ai_weight_heavy_infantry
+		add = counter_synergy_ai_weight_heavy_infantry
+	}
+	icon = gesa
+}
+
+	# can_recruit = {
+	# 	culture = {
+	# 		has_innovation = innovation_quilted_armor
+	# 	}
+	# 	NOT = {
+	# 		culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+	# 	}
+	# 	NOR = {
+	# 		government_has_flag = government_is_nomadic
+	# 		government_has_flag = government_is_herder
+	# 	}
+	# }
+

@@ -1,0 +1,168 @@
+﻿####aosuan
+###xibuwnagguo
+
+##tailunluoke
+d_tyrion_locke = {
+  2696.1.1 = {
+    holder = 3000073
+    liege = e_ulthuan
+  }
+}
+c_2486 = {
+  2696.1.1 = {
+    holder = 3000073
+    liege = d_tyrion_locke
+  }
+}
+c_2389 = {
+  2696.1.1 = {
+    holder = 1003168
+    liege = d_tyrion_locke
+  }
+}
+c_2301 = {
+  2696.1.1 = {
+    holder = 1003169
+    liege = d_tyrion_locke
+  }
+}
+c_401 = {
+  2696.1.1 = {
+    holder = 1003170
+    liege = d_tyrion_locke
+  }
+}
+c_2215 = {
+  2696.1.1 = {
+    holder = 1003171
+    liege = d_tyrion_locke
+  }
+}
+c_2202 = {
+  2696.1.1 = {
+    holder = 1003172
+    liege = d_tyrion_locke
+  }
+}
+c_2200 = {
+  2696.1.1 = {
+    holder = 1000187
+    liege = d_tyrion_locke
+  }
+}
+c_2218 = {
+  2696.1.1 = {
+    holder = 1003173
+    liege = d_tyrion_locke
+  }
+}
+c_2214 = {
+  2696.1.1 = {
+    holder = 1003174
+    liege = d_tyrion_locke
+  }
+}
+c_2211 = {
+  2696.1.1 = {
+    holder = 1000187
+    liege = d_tyrion_locke
+  }
+}
+c_2217 = {
+  2696.1.1 = {
+    holder = 1003175
+    liege = d_tyrion_locke
+  }
+}
+c_2216 = {
+  2696.1.1 = {
+    holder = 1003176
+    liege = d_tyrion_locke
+  }
+}
+c_2209 = {
+  2696.1.1 = {
+    holder = 1003177
+    liege = d_tyrion_locke
+  }
+}
+c_2217 = {
+  2696.1.1 = {
+    holder = 1003178
+    liege = d_tyrion_locke
+  }
+}
+c_2219 = {
+  2696.1.1 = {
+    holder = 1000187
+    liege = d_tyrion_locke
+  }
+}
+c_2199 = {
+  2696.1.1 = {
+    holder = 1003179
+    liege = d_tyrion_locke
+  }
+}
+c_2201 = {
+  2696.1.1 = {
+    holder = 1003180
+    liege = d_tyrion_locke
+  }
+}
+c_2210 = {
+  2696.1.1 = {
+    holder = 1003181
+    liege = d_tyrion_locke
+  }
+}
+
+##kaleduo
+d_caledor = {
+  2696.1.1 = {
+    holder = 1000188
+    liege = e_ulthuan
+  }
+}
+c_576 = {
+  2696.1.1 = {
+    holder = 1003182
+    liege = d_caledor
+  }
+}
+c_433 = {
+  2696.1.1 = {
+    holder = 1000188
+    liege = d_caledor
+  }
+}
+c_118 = {
+  2696.1.1 = {
+    holder = 1003183
+    liege = d_caledor
+  }
+}
+c_232 = {
+  2696.1.1 = {
+    holder = 1000188
+    liege = d_caledor
+  }
+}
+c_263 = {
+  2696.1.1 = {
+    holder = 1000188
+    liege = d_caledor
+  }
+}
+c_463 = {
+  2696.1.1 = {
+    holder = 1003184
+    liege = d_caledor
+  }
+}
+c_173 = {
+  2696.1.1 = {
+    holder = 1003185
+    liege = d_caledor
+  }
+}

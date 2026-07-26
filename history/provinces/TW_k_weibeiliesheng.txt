@@ -1,0 +1,685 @@
+﻿### weibeiliesheng
+## changcheng
+#1799
+2701 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1800
+2866 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1784
+2715 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1785
+2695 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1782
+2678 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1783
+2861 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+## yanbingyuan
+#1788
+3325 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1789
+2978 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+#1790
+3144 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1791
+3326 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1792
+3464 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1793
+3544 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1794
+2874 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1795
+2775 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1796
+3241 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1797
+2860 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1798
+3545 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1818
+3286 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1819
+3216 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1820
+2881 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1821
+3377 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1822
+2925 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1823
+2768 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1824
+2967 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1825
+3117 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1826
+3571 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1827
+3047 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1828
+3327 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2125
+3998 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+#2126
+3903 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2127
+3717 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2128
+3938 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2129
+4080 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2130
+3658 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2131
+3647 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+## jinjilu
+#1837
+3328 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1838
+2986 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1839
+3218 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1840
+3146 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1841
+3389 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1842
+3402 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1843
+3591 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1844
+3453 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1845
+3101 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1846
+2910 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1847
+3228 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1848
+2901 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+#2117
+3970 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2118
+4054 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2119
+3895 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+#2120
+3648 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2121
+3820 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2122
+3940 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2123
+4022 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2124
+3640 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2068
+4399 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2069
+4166 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2070
+3867 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2071
+3650 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2072
+4006 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2073
+4239 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2074
+4412 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2075
+3573 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2076
+3882 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2077
+3896 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#2078
+3850 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+## xuanyuan
+#413
+3344 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#77
+3261 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#223
+3427 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#422
+3613 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#376
+3627 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#311
+3277 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#406
+3735 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#170
+3917 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+#215
+3802 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#170
+#177
+4007 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#447
+4123 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#425
+3614 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#395
+4151 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#113
+4112 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#564
+4351 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#478
+4220 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#78
+4413 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#127
+4240 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#317
+4374 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#384
+4563 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#188
+4647 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#574
+4564 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#292
+4519 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#250
+4603 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#163
+4845 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#436
+5043 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+## xiaoliulu
+#1801
+2996 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1802
+3153 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1803
+2790 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1804
+2719 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1805
+3003 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1806
+2865 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1807
+3071 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1808
+2932 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1809
+3258 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1810
+3116 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1811
+3082 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1949
+3689 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = city_holding
+}
+#1950
+3351 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1951
+3552 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1952
+3486 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1953
+3679 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1954
+3598 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1955
+3451 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1956
+3915 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = temple_holding
+}
+#1957
+3447 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}
+#1958
+3310 = {
+	culture = cathay
+	religion = cathayan_pantheon
+	holding = castle_holding
+}

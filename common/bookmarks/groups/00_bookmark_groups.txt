@@ -1,0 +1,7 @@
+# bm_group_867 = {
+# 	default_start_date = 867.1.1
+# }
+
+bm_group_end_times = {
+	default_start_date = 2696.1.1
+}

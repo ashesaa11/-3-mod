@@ -1,0 +1,234 @@
+﻿####empire
+###xierwaniya
+
+##beixierwaniya
+d_north_sylvania = {
+  2696.1.1 = {
+    holder = 3000006
+    liege = e_hre
+  }
+}
+c_1996 = {
+  2696.1.1 = {
+    holder = 3000006
+    liege = d_north_sylvania
+  }
+}
+c_1997 = {
+  2696.1.1 = {
+    holder = 1000049
+    liege = d_north_sylvania
+  }
+}
+c_1998 = {
+  2696.1.1 = {
+    holder = 1000587
+    liege = d_north_sylvania
+  }
+}
+c_1999 = {
+  2696.1.1 = {
+    holder = 1000588
+    liege = d_north_sylvania
+  }
+}
+c_2000 = {
+  2696.1.1 = {
+    holder = 1000589
+    liege = d_north_sylvania
+  }
+}
+c_2001 = {
+  2696.1.1 = {
+    holder = 1000049
+    liege = d_north_sylvania
+  }
+}
+c_1931 = {
+  2696.1.1 = {
+    holder = 1000590
+    liege = d_north_sylvania
+  }
+}
+c_1932 = {
+  2696.1.1 = {
+    holder = 1000591
+    liege = d_north_sylvania
+  }
+}
+c_1933 = {
+  2696.1.1 = {
+    holder = 1000592
+    liege = d_north_sylvania
+  }
+}
+c_1855 = {
+  2696.1.1 = {
+    holder = 1000593
+    liege = d_north_sylvania
+  }
+}
+c_1856 = {
+  2696.1.1 = {
+    holder = 1000049
+    liege = d_north_sylvania
+  }
+}
+c_1857 = {
+  2696.1.1 = {
+    holder = 1000594
+    liege = d_north_sylvania
+  }
+}
+
+##nanxierwaniya
+d_south_sylvania = {
+  2696.1.1 = {
+    holder = 3000046
+    liege = e_hre
+  }
+}
+c_2284 = {
+  2696.1.1 = {
+    holder = 1000595
+    liege = d_south_sylvania
+  }
+}
+c_2285 = {
+  2696.1.1 = {
+    holder = 1000050
+    liege = d_south_sylvania
+  }
+}
+c_2286 = {
+  2696.1.1 = {
+    holder = 1000596
+    liege = d_south_sylvania
+  }
+}
+c_2287 = {
+  2696.1.1 = {
+    holder = 1000050
+    liege = d_south_sylvania
+  }
+}
+c_2063 = {
+  2696.1.1 = {
+    holder = 1000597
+    liege = d_south_sylvania
+  }
+}
+c_2064 = {
+  2696.1.1 = {
+    holder = 1000598
+    liege = d_south_sylvania
+  }
+}
+c_2065 = {
+  2696.1.1 = {
+    holder = 1000599
+    liege = d_south_sylvania
+  }
+}
+c_2066 = {
+  2696.1.1 = {
+    holder = 1000050
+    liege = d_south_sylvania
+  }
+}
+c_2067 = {
+  2696.1.1 = {
+    holder = 1000600
+    liege = d_south_sylvania
+  }
+}
+c_1994 = {
+  2696.1.1 = {
+    holder = 1000601
+    liege = d_south_sylvania
+  }
+}
+c_1995 = {
+  2696.1.1 = {
+    holder = 1000602
+    liege = d_south_sylvania
+  }
+}
+c_1916 = {
+  2696.1.1 = {
+    holder = 1000603
+    liege = d_south_sylvania
+  }
+}
+c_1917 = {
+  2696.1.1 = {
+    holder = 1000604
+    liege = d_south_sylvania
+  }
+}
+c_1918 = {
+  2696.1.1 = {
+    holder = 1000605
+    liege = d_south_sylvania
+  }
+}
+c_1919 = {
+  2696.1.1 = {
+    holder = 1000606
+    liege = d_south_sylvania
+  }
+}
+c_1920 = {
+  2696.1.1 = {
+    holder = 1000607
+    liege = d_south_sylvania
+  }
+}
+c_1921 = {
+  2696.1.1 = {
+    holder = 1000608
+    liege = d_south_sylvania
+  }
+}
+c_1922 = {
+  2696.1.1 = {
+    holder = 1000609
+    liege = d_south_sylvania
+  }
+}
+c_2288 = {
+  2696.1.1 = {
+    holder = 1000610
+    liege = d_south_sylvania
+  }
+}
+c_2289 = {
+  2696.1.1 = {
+    holder = 1000050
+    liege = d_south_sylvania
+  }
+}
+c_2290 = {
+  2696.1.1 = {
+    holder = 1000611
+    liege = d_south_sylvania
+  }
+}
+c_2291 = {
+  2696.1.1 = {
+    holder = 1000612
+    liege = d_south_sylvania
+  }
+}
+c_2292 = {
+  2696.1.1 = {
+    holder = 1000613
+    liege = d_south_sylvania
+  }
+}
+c_2293 = {
+  2696.1.1 = {
+    holder = 1000614
+    liege = d_south_sylvania
+  }
+}

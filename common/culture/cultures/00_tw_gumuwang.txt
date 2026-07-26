@@ -1,0 +1,25 @@
+tomb_kings = {
+	color = { 23 150 255 }
+	created = 1.1.1
+	ethos = ethos_stoic
+	heritage = heritage_tomb_kings
+	language = language_tomb_kings
+	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
+	traditions = {
+		tradition_tw_nehekharan
+		tradition_fervent_temple_builders
+		tradition_mystical_ancestors
+		tradition_hereditary_hierarchy
+		tradition_staunch_traditionalists
+		tradition_agrarian
+	}
+	name_list = name_list_ancient_egyptian
+	coa_gfx = { east_african_group_coa_gfx }
+	building_gfx = { mena_building_gfx }
+	clothing_gfx = { mena_clothing_gfx }
+	unit_gfx = { mena_unit_gfx }
+	ethnicities = {
+		10 = east_african
+	}
+}

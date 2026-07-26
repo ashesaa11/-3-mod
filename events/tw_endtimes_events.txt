@@ -1,0 +1,220 @@
+namespace = TW_ENDTIMES
+
+# TW_ENDTIMES.100 - Chaos rift opens
+TW_ENDTIMES.100 = {
+	type = character_event
+	title = TW_ENDTIMES.100.t
+	desc = TW_ENDTIMES.100.desc
+	theme = war
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { faith = { religion_tag = chaos_religion } }
+		NOT = { has_character_flag = tw_chaos_rift_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.3
+	}
+
+	immediate = {
+		set_character_flag = tw_chaos_rift_fired
+	}
+
+	option = {
+		name = TW_ENDTIMES.100.a
+		add_martial_skill = 1
+		add_prestige = 200
+		add_dread = 15
+	}
+
+	option = {
+		name = TW_ENDTIMES.100.b
+		add_piety = 200
+		add_learning_skill = 1
+	}
+}
+
+# TW_ENDTIMES.200 - Skaven uprising
+TW_ENDTIMES.200 = {
+	type = character_event
+	title = TW_ENDTIMES.200.t
+	desc = TW_ENDTIMES.200.desc
+	theme = war
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { culture = { has_cultural_pillar = heritage_skaven } }
+		NOT = { has_character_flag = tw_skaven_uprising_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.3
+	}
+
+	immediate = {
+		set_character_flag = tw_skaven_uprising_fired
+	}
+
+	option = {
+		name = TW_ENDTIMES.200.a
+		add_martial_skill = 1
+		add_prestige = 150
+	}
+
+	option = {
+		name = TW_ENDTIMES.200.b
+		add_intrigue_skill = 1
+		add_gold = -50
+	}
+}
+
+# TW_ENDTIMES.300 - Undead rising
+TW_ENDTIMES.300 = {
+	type = character_event
+	title = TW_ENDTIMES.300.t
+	desc = TW_ENDTIMES.300.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { culture = { has_cultural_pillar = heritage_vampire } }
+		NOT = { culture = { has_cultural_pillar = heritage_tomb_kings } }
+		NOT = { has_character_flag = tw_undead_rising_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.3
+	}
+
+	immediate = {
+		set_character_flag = tw_undead_rising_fired
+	}
+
+	option = {
+		name = TW_ENDTIMES.300.a
+		add_piety = 200
+		add_prestige = 100
+	}
+
+	option = {
+		name = TW_ENDTIMES.300.b
+		add_martial_skill = 1
+		add_dread = 10
+	}
+}
+
+# TW_ENDTIMES.400 - Dark omens
+TW_ENDTIMES.400 = {
+	type = character_event
+	title = TW_ENDTIMES.400.t
+	desc = TW_ENDTIMES.400.desc
+	theme = faith
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { has_character_flag = tw_dark_omens_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.4
+	}
+
+	immediate = {
+		set_character_flag = tw_dark_omens_fired
+	}
+
+	option = {
+		name = TW_ENDTIMES.400.a
+		add_piety = 150
+		add_stress = -10
+	}
+
+	option = {
+		name = TW_ENDTIMES.400.b
+		add_dread = 15
+		add_prestige = 100
+	}
+}
+
+# TW_ENDTIMES.500 - Alliance against darkness
+TW_ENDTIMES.500 = {
+	type = character_event
+	title = TW_ENDTIMES.500.t
+	desc = TW_ENDTIMES.500.desc
+	theme = diplomacy
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		NOT = { faith = { religion_tag = chaos_religion } }
+		any_neighboring_and_across_water_realm_owner = {
+			is_ruler = yes
+			NOT = { faith = { religion_tag = chaos_religion } }
+			NOT = { is_allied_to = root }
+		}
+		NOT = { has_character_flag = tw_alliance_darkness_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.4
+	}
+
+	immediate = {
+		set_character_flag = tw_alliance_darkness_fired
+	}
+
+	option = {
+		name = TW_ENDTIMES.500.a
+		add_prestige = 200
+		add_diplomacy_skill = 1
+	}
+
+	option = {
+		name = TW_ENDTIMES.500.b
+		add_prestige = 100
+		add_martial_skill = 1
+	}
+}
+
+# TW_ENDTIMES.600 - Final stand preparation
+TW_ENDTIMES.600 = {
+	type = character_event
+	title = TW_ENDTIMES.600.t
+	desc = TW_ENDTIMES.600.desc
+	theme = war
+	left_portrait = root
+
+	trigger = {
+		is_ruler = yes
+		prestige_level >= 3
+		NOT = { has_character_flag = tw_final_stand_fired }
+	}
+
+	weight_multiplier = {
+		base = 0.3
+	}
+
+	immediate = {
+		set_character_flag = tw_final_stand_fired
+	}
+
+	option = {
+		name = TW_ENDTIMES.600.a
+		add_character_modifier = {
+			modifier = tw_final_stand_prep
+			years = 10
+		}
+		add_prestige = 300
+	}
+
+	option = {
+		name = TW_ENDTIMES.600.b
+		add_martial_skill = 2
+		add_prowess = 2
+	}
+}

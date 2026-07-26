@@ -1,0 +1,7 @@
+bm_end_times = {
+	start_date = 2696.1.1
+	is_playable = yes
+	group = bm_group_end_times
+
+	weight = { value = 100 }
+}

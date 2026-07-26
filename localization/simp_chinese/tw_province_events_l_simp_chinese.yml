@@ -1,0 +1,30 @@
+﻿l_simp_chinese:
+ TW_PROVINCE.100.t:0 "省份暴动"
+ TW_PROVINCE.100.desc:0 "你的一个省份爆发了暴动。百姓们不满你的统治，拿起武器反抗。你必须迅速采取行动，否则局势将失控。"
+ TW_PROVINCE.100.a:0 "派军队镇压！"
+ TW_PROVINCE.100.b:0 "减免税赋，安抚民心。"
+
+ TW_PROVINCE.200.t:0 "省份繁荣"
+ TW_PROVINCE.200.desc:0 "你的一个省份迎来了繁荣时期。商贸兴旺，百姓安居乐业。这是你治理有方的证明。"
+ TW_PROVINCE.200.a:0 "收取更多税收！"
+ TW_PROVINCE.200.b:0 "让百姓享受繁荣。"
+
+ TW_PROVINCE.300.t:0 "边境争端"
+ TW_PROVINCE.300.desc:0 "你的邻国对边境的一片土地提出了主权要求。他们的使者带来了最后通牒，要求你割让领土。"
+ TW_PROVINCE.300.a:0 "拒绝！用武力保卫领土！"
+ TW_PROVINCE.300.b:0 "谈判解决，避免战争。"
+
+ TW_PROVINCE.400.t:0 "贸易路线争端"
+ TW_PROVINCE.400.desc:0 "你的商人报告说，一条重要的贸易路线被邻国封锁了。这严重影响了你的收入。"
+ TW_PROVINCE.400.a:0 "开辟新路线，绕过封锁！"
+ TW_PROVINCE.400.b:0 "提升管理能力，寻找替代方案。"
+
+ TW_PROVINCE.500.t:0 "难民危机"
+ TW_PROVINCE.500.desc:0 "战争和灾难导致大量难民涌入你的领地。他们饥寒交迫，需要你的帮助。但接纳他们也会带来负担。"
+ TW_PROVINCE.500.a:0 "接纳难民，提供庇护。"
+ TW_PROVINCE.500.b:0 "关闭边境，拒绝入境。"
+
+ TW_PROVINCE.600.t:0 "地方庆典"
+ TW_PROVINCE.600.desc:0 "你的一个省份正在举办传统庆典。百姓们邀请你参加，这将是一个展示亲民形象的好机会。"
+ TW_PROVINCE.600.a:0 "参加庆典，与民同乐！"
+ TW_PROVINCE.600.b:0 "派代表参加即可。"

@@ -1,0 +1,500 @@
+### Generated history for k_nordland (e_badlands)
+## culture=orcs, religion=gork_mork
+
+5544 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+5583 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+5619 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+5778 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+5779 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+5833 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+5870 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6133 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6151 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6189 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6195 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6196 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6234 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6242 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6266 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6272 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6285 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6288 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6320 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6341 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6354 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6355 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6361 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6420 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6429 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6441 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6459 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6466 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6490 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6517 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6540 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6597 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6644 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6651 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6661 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6699 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6749 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6763 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6773 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6781 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6800 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6804 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6888 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6890 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6895 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6909 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6910 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6933 = {
+	culture = orcs
+	religion = gork_mork
+	holding = temple_holding
+}
+
+6938 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+6976 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7014 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7021 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7077 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7078 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7107 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7131 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7136 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7152 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7159 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7174 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7204 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7213 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7226 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7227 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7268 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7285 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7306 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7333 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7339 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7345 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7374 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7390 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7403 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7404 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7421 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7425 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7443 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7447 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7468 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7481 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7502 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7508 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
+
+7518 = {
+	culture = orcs
+	religion = gork_mork
+	holding = tribal_holding
+}
