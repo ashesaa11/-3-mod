@@ -1,10 +1,10 @@
 """
-CK3 领地编辑器 - 公国liege修正工具
-功能：显示哪些公国没有liege或liege错误，点击修正。
+CK3 政治地图工具 - 基于 title history 的独立领主映射图
 """
 import re
+import os
 from pathlib import Path
-from flask import Flask, jsonify, request, send_file, send_from_directory
+from flask import Flask, jsonify, send_file, send_from_directory
 from flask_cors import CORS
 
 MOD_DIR = Path(__file__).resolve().parent.parent
@@ -14,60 +14,86 @@ app = Flask(__name__, static_folder=str(TOOLS_DIR))
 CORS(app)
 
 
-def load_landed_titles():
-    """Parse landed_titles -> duchy_key -> {color, provinces:[pid]}"""
+def parse_landed_titles():
+    """Parse landed_titles into hierarchy tree with colors and province lists."""
     content = (MOD_DIR / "common" / "landed_titles" / "00_landed_titles.txt").read_text(encoding="utf-8")
-    duchies = {}
-    current_duchy = None
-    stack = []
+
+    titles = {}  # key -> {color, tier, parent, children, provinces}
+    stack = []  # (indent, key)
 
     for line in content.split("\n"):
-        m = re.match(r'^(\s*)([ekdcb]_\w+) = \{', line)
+        m = re.match(r'^(\s*)([ehkdcb]_[\w]+)\s*=\s*\{', line)
         if m:
             indent = len(m.group(1))
             key = m.group(2)
-            prefix = key[0]
+            tier = key[0]
             while stack and stack[-1][0] >= indent:
                 stack.pop()
-            if prefix == 'd':
-                current_duchy = key
-                duchies[key] = {"color": [128, 128, 128], "provinces": []}
-            elif prefix == 'b' and current_duchy:
-                pm = re.search(r'province = (\d+)', line)
-                if pm:
-                    duchies[current_duchy]["provinces"].append(int(pm.group(1)))
-            stack.append((indent, prefix, key))
-            continue
-        cm = re.match(r'^\s+color = \{ (\d+) (\d+) (\d+) \}', line)
-        if cm and stack and stack[-1][2] in duchies:
-            duchies[stack[-1][2]]["color"] = [int(cm.group(i)) for i in range(1, 4)]
+            parent = stack[-1][1] if stack else None
+            titles[key] = {"color": [128, 128, 128], "tier": tier, "parent": parent, "children": [], "provinces": []}
+            if parent and parent in titles:
+                titles[parent]["children"].append(key)
+            stack.append((indent, key))
 
-    return duchies
+        pm = re.search(r'province\s*=\s*(\d+)', line)
+        if pm and stack:
+            pid = int(pm.group(1))
+            current = stack[-1][1]
+            if current in titles:
+                titles[current]["provinces"].append(pid)
+
+        cm = re.match(r'^\s+color\s*=\s*\{\s*(\d+)\s+(\d+)\s+(\d+)\s*\}', line)
+        if cm and stack:
+            current = stack[-1][1]
+            if current in titles:
+                titles[current]["color"] = [int(cm.group(i)) for i in range(1, 4)]
+
+    # Propagate provinces up the hierarchy
+    def collect_provinces(key):
+        t = titles[key]
+        if t["provinces"]:
+            return t["provinces"]
+        all_prov = []
+        for child in t["children"]:
+            all_prov.extend(collect_provinces(child))
+        t["provinces"] = all_prov
+        return all_prov
+
+    for key in titles:
+        if titles[key]["parent"] is None:
+            collect_provinces(key)
+
+    return titles
 
 
-def load_liege_assignments():
-    """Parse zz_lore_kings.txt -> {title_key: {holder, liege}}"""
-    f = MOD_DIR / "history" / "titles" / "zz_lore_kings.txt"
-    if not f.exists():
-        return {}
-    content = f.read_text(encoding="utf-8-sig")
-    assignments = {}
-    current_title = None
-    for line in content.split("\n"):
-        m = re.match(r'^([ekd]_\w+) = \{', line)
-        if m:
-            current_title = m.group(1)
-            if current_title not in assignments:
-                assignments[current_title] = {}
-            continue
-        if current_title:
-            hm = re.search(r'holder = (\d+)', line)
-            if hm:
-                assignments[current_title]["holder"] = int(hm.group(1))
-            lm = re.search(r'liege = (\S+)', line)
-            if lm:
-                assignments[current_title]["liege"] = lm.group(1)
-    return assignments
+def parse_title_history():
+    """Parse all title history files, merge with load order."""
+    history = {}  # title_key -> {holder, liege}
+    titles_dir = MOD_DIR / "history" / "titles"
+
+    # Load TW_k_*.txt first (alphabetical), then zz_*.txt last
+    files = sorted(titles_dir.glob("TW_k_*.txt"))
+    files += sorted(titles_dir.glob("zz_*.txt"))
+
+    for fpath in files:
+        content = fpath.read_text(encoding="utf-8-sig", errors="ignore")
+        current_title = None
+        for line in content.split("\n"):
+            m = re.match(r'^([ehkdcb]_[\w]+)\s*=\s*\{', line)
+            if m:
+                current_title = m.group(1)
+                if current_title not in history:
+                    history[current_title] = {}
+                continue
+            if current_title:
+                hm = re.search(r'holder\s*=\s*(\d+)', line)
+                if hm:
+                    history[current_title]["holder"] = int(hm.group(1))
+                lm = re.search(r'liege\s*=\s*(\S+)', line)
+                if lm:
+                    history[current_title]["liege"] = lm.group(1)
+
+    return history
 
 
 def load_localization():
@@ -83,48 +109,174 @@ def load_localization():
     return loc
 
 
-def save_liege(title_key, new_liege):
-    """Update a single title's liege in zz_lore_kings.txt."""
-    f = MOD_DIR / "history" / "titles" / "zz_lore_kings.txt"
-    content = f.read_text(encoding="utf-8-sig")
-    # Find the block for this title and replace/add liege line
-    # Pattern: title_key = {\n\t2696.1.1 = {\n\t\tholder = NNN\n\t\tliege = XXX\n\t}
-    pattern = rf'({re.escape(title_key)} = \{{\s*\n\s*2696\.1\.1 = \{{\s*\n\s*holder = \d+\s*\n\s*)liege = \S+'
-    if re.search(pattern, content):
-        content = re.sub(pattern, rf'\1liege = {new_liege}', content)
-    else:
-        # No liege line exists, add one after holder line
-        pattern2 = rf'({re.escape(title_key)} = \{{\s*\n\s*2696\.1\.1 = \{{\s*\n\s*holder = \d+\s*\n)'
-        if re.search(pattern2, content):
-            content = re.sub(pattern2, rf'\1\t\tliege = {new_liege}\n', content)
-    f.write_text(content, encoding="utf-8-sig")
+def build_political_data(titles, history, loc):
+    """Build province->sovereign color mapping and ruler hierarchy."""
 
+    # Build effective liege: combine history liege with landed_titles structure
+    # For e/h/k tier: history liege is authoritative (0 = independent)
+    # For d/c/b tier: if history liege is 0 or missing, use landed_titles parent
+    effective_liege = {}
+    for key, h in history.items():
+        if not h.get("holder"):
+            continue
+        tier = titles.get(key, {}).get("tier", "?")
+        hist_liege = h.get("liege", "0")
+        if tier in ("e", "h", "k"):
+            # Kingdom/empire: history liege is truth
+            effective_liege[key] = hist_liege if hist_liege and hist_liege != "0" else None
+        else:
+            # Duchy/county/barony: use history liege if valid, else structural parent
+            if hist_liege and hist_liege != "0" and hist_liege in history:
+                effective_liege[key] = hist_liege
+            else:
+                effective_liege[key] = titles.get(key, {}).get("parent")
 
-def save_loc(key, value):
-    """Update a single localization entry."""
-    f = MOD_DIR / "localization" / "simp_chinese" / "thumb_titles_l_simp_chinese.yml"
-    content = f.read_text(encoding="utf-8-sig")
-    pattern = rf'^(\s*{re.escape(key)}:\s*").*?(")'
-    if re.search(pattern, content, re.MULTILINE):
-        content = re.sub(pattern, rf'\g<1>{value}\2', content, flags=re.MULTILINE)
-    else:
-        # Add new entry before end
-        content = content.rstrip() + f'\n {key}: "{value}"\n'
-    f.write_text(content, encoding="utf-8-sig")
+    # Find sovereign for each title (walk up effective liege chain)
+    sovereign_cache = {}
+
+    def find_sovereign(key):
+        if key in sovereign_cache:
+            return sovereign_cache[key]
+        liege = effective_liege.get(key)
+        if liege is None or liege not in history:
+            sovereign_cache[key] = key
+            return key
+        result = find_sovereign(liege)
+        sovereign_cache[key] = result
+        return result
+
+    for key in effective_liege:
+        find_sovereign(key)
+
+    # Build province -> color mapping at different levels
+    prov_sovereign = {}
+    prov_kingdom = {}
+    prov_duchy = {}
+
+    # Build province -> barony
+    prov_to_barony = {}
+    for key, t in titles.items():
+        if t["tier"] == "b":
+            for pid in t["provinces"]:
+                prov_to_barony[pid] = key
+
+    def get_chain(key):
+        chain = [key]
+        current = key
+        while current and titles.get(current, {}).get("parent"):
+            current = titles[current]["parent"]
+            chain.append(current)
+        return chain
+
+    for pid, barony in prov_to_barony.items():
+        chain = get_chain(barony)
+
+        highest_sovereign = None
+        highest_kingdom = None
+        highest_duchy = None
+
+        for title_key in chain:
+            if title_key in history and history[title_key].get("holder"):
+                tier = titles.get(title_key, {}).get("tier", "?")
+                if tier in ("e", "h", "k"):
+                    highest_kingdom = title_key
+                    highest_duchy = title_key
+                    highest_sovereign = find_sovereign(title_key)
+                elif tier == "d":
+                    highest_duchy = title_key
+                    if highest_sovereign is None:
+                        highest_sovereign = find_sovereign(title_key)
+
+        if highest_sovereign:
+            prov_sovereign[pid] = highest_sovereign
+        if highest_kingdom:
+            prov_kingdom[pid] = highest_kingdom
+        if highest_duchy:
+            prov_duchy[pid] = highest_duchy
+
+    def make_color_map(prov_map):
+        result = {}
+        for pid, ruler_key in prov_map.items():
+            color = titles.get(ruler_key, {}).get("color", [128, 128, 128])
+            result[str(pid)] = color
+        return result
+
+    prov_color_sovereign = make_color_map(prov_sovereign)
+    prov_color_kingdom = make_color_map(prov_kingdom)
+    prov_color_duchy = make_color_map(prov_duchy)
+
+    # Build ruler list (independent rulers = effective_liege is None)
+    rulers = []
+    for key in effective_liege:
+        if effective_liege[key] is None:
+            tier = titles.get(key, {}).get("tier", "?")
+            color = titles.get(key, {}).get("color", [128, 128, 128])
+            prov_count = len(titles.get(key, {}).get("provinces", []))
+            vassals = [k for k, v in effective_liege.items() if v == key]
+            rulers.append({
+                "key": key,
+                "name": loc.get(key, key),
+                "color": color,
+                "holder": history[key]["holder"],
+                "tier": tier,
+                "provinces": prov_count,
+                "vassals": sorted(vassals),
+            })
+
+    rulers.sort(key=lambda r: ({"h": 0, "e": 1, "k": 2, "d": 3}.get(r["tier"], 9), r["name"]))
+
+    # Build hierarchy tree for sidebar
+    def build_tree(ruler_key, depth=0):
+        if depth > 5:
+            return None
+        node = {
+            "key": ruler_key,
+            "name": loc.get(ruler_key, ruler_key),
+            "color": titles.get(ruler_key, {}).get("color", [128, 128, 128]),
+            "tier": titles.get(ruler_key, {}).get("tier", "?"),
+            "children": [],
+        }
+        vassals = [k for k, v in effective_liege.items() if v == ruler_key]
+        for v in sorted(vassals):
+            child = build_tree(v, depth + 1)
+            if child:
+                node["children"].append(child)
+        return node
+
+    hierarchy = []
+    for r in rulers:
+        tree = build_tree(r["key"])
+        if tree:
+            hierarchy.append(tree)
+
+    return {
+        "prov_color": {
+            "sovereign": prov_color_sovereign,
+            "kingdom": prov_color_kingdom,
+            "duchy": prov_color_duchy,
+        },
+        "rulers": rulers,
+        "hierarchy": hierarchy,
+    }
 
 
 # === Load at startup ===
-print("Loading...")
-DUCHIES = load_landed_titles()
-LIEGE = load_liege_assignments()
-LOC = load_localization()
-print(f"  Duchies: {len(DUCHIES)}, Liege entries: {len(LIEGE)}, Loc: {len(LOC)}")
+print("Loading landed_titles...")
+TITLES = parse_landed_titles()
+print(f"  Titles: {len(TITLES)}")
 
-# Build province -> duchy
-PROV_TO_DUCHY = {}
-for dk, dd in DUCHIES.items():
-    for pid in dd["provinces"]:
-        PROV_TO_DUCHY[pid] = dk
+print("Loading title history...")
+HISTORY = parse_title_history()
+print(f"  History entries: {len(HISTORY)}")
+
+print("Loading localization...")
+LOC = load_localization()
+print(f"  Loc entries: {len(LOC)}")
+
+print("Building political data...")
+POLITICAL = build_political_data(TITLES, HISTORY, LOC)
+print(f"  Rulers: {len(POLITICAL['rulers'])}")
+print(f"  Provinces colored (sovereign): {len(POLITICAL['prov_color']['sovereign'])}")
 
 
 @app.route("/")
@@ -132,32 +284,9 @@ def index():
     return send_from_directory(str(TOOLS_DIR), "index.html")
 
 
-@app.route("/api/data")
-def api_data():
-    """Return all data needed by frontend in one call."""
-    duchy_list = []
-    for dk in sorted(DUCHIES.keys()):
-        dd = DUCHIES[dk]
-        la = LIEGE.get(dk, {})
-        liege = la.get("liege", "")
-        holder = la.get("holder")
-        has_liege = bool(liege) and liege != "0"
-        duchy_list.append({
-            "key": dk,
-            "loc_name": LOC.get(dk, ""),
-            "liege": liege,
-            "liege_name": LOC.get(liege, "") if liege else "",
-            "holder": holder,
-            "has_liege": has_liege,
-            "province_count": len(dd["provinces"]),
-        })
-    return jsonify({
-        "duchies": duchy_list,
-        "prov_to_duchy": PROV_TO_DUCHY,
-        "all_kingdoms": sorted(set(
-            LOC.get(k, k) + "|" + k for k in LIEGE.keys() if k.startswith("k_")
-        )),
-    })
+@app.route("/api/political")
+def api_political():
+    return jsonify(POLITICAL)
 
 
 @app.route("/api/provinces.png")
@@ -171,32 +300,12 @@ def api_definition():
     with open(MOD_DIR / "map_data" / "definition.csv", "r", encoding="latin-1") as f:
         for line in f:
             parts = line.strip().split(";")
-            if len(parts) >= 4:
+            if len(parts) >= 4 and parts[0].isdigit():
                 rgb_to_id[f"{parts[1]},{parts[2]},{parts[3]}"] = int(parts[0])
     return jsonify(rgb_to_id)
 
 
-@app.route("/api/save", methods=["POST"])
-def api_save():
-    data = request.json
-    dk = data["duchy"]
-    new_liege = data.get("liege", "")
-    new_loc = data.get("loc_name")
-
-    # Update liege
-    if new_liege is not None:
-        save_liege(dk, new_liege)
-        LIEGE.setdefault(dk, {})["liege"] = new_liege
-
-    # Update localization
-    if new_loc is not None:
-        save_loc(dk, new_loc)
-        LOC[dk] = new_loc
-
-    return jsonify({"status": "ok"})
-
-
 if __name__ == "__main__":
-    print(f"\n=== CK3 公国Liege修正工具 ===")
+    print(f"\n=== CK3 政治地图工具 ===")
     print(f"打开: http://localhost:5000")
     app.run(host="127.0.0.1", port=5000, debug=False)
